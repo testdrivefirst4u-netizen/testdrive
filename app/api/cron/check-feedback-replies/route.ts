@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { checkForFeedbackReplies } from "@/lib/email-inbox";
+import { recordCronHealth } from "@/lib/cron-health";
 
 // Call this route from a cron service (e.g. Vercel Cron, GitHub Actions, cron-job.org)
 // with header: Authorization: Bearer <CRON_SECRET>
@@ -14,7 +15,14 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  const { checked, matched } = await checkForFeedbackReplies();
-  console.log(`[CRON check-feedback-replies] Checked ${checked} new email(s), matched ${matched} to a trip.`);
-  return NextResponse.json({ ok: true, checked, matched });
+  try {
+    const { checked, matched } = await checkForFeedbackReplies();
+    console.log(`[CRON check-feedback-replies] Checked ${checked} new email(s), matched ${matched} to a trip.`);
+    await recordCronHealth("check_feedback_replies", true, `checked=${checked} matched=${matched}`);
+    return NextResponse.json({ ok: true, checked, matched });
+  } catch (e: any) {
+    console.error("[CRON check-feedback-replies] failed", e);
+    await recordCronHealth("check_feedback_replies", false, e?.message ?? "Unknown error");
+    return NextResponse.json({ error: "Cron failed" }, { status: 500 });
+  }
 }

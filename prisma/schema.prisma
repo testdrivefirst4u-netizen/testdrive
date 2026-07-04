@@ -569,6 +569,9 @@ model TestDriveVisit {
   // Reminder tracking — avoid sending the same reminder twice
   reminder24hSentAt     DateTime?
   reminder2hSentAt      DateTime?
+  // Set once the dealer has been emailed that this trip is overdue (still SCHEDULED,
+  // past its slot) — avoids re-sending the same escalation every cron run.
+  overdueAlertSentAt    DateTime?
   // Customer's own feedback submission (distinct from the driver's logged account)
   customerRatingSubmitted   Int?
   customerFeedbackSubmitted String?

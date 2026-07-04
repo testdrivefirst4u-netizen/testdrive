@@ -375,6 +375,7 @@ export default function DealerTestDrivesPage() {
             const flagDistance = visit.distanceFromCustomerM != null && visit.distanceFromCustomerM > 2000;
             const flagPickup = visit.pickupDistanceM != null && visit.pickupDistanceM > 2000;
             const nextAction = NEXT_STATUS[visit.status];
+            const isOverdue = visit.status === "SCHEDULED" && !!visit.scheduledAt && new Date(visit.scheduledAt) < new Date();
 
             return (
               <div key={visit.id} className="bg-white border border-gray-100 rounded-2xl shadow-sm p-5 space-y-4">
@@ -385,6 +386,11 @@ export default function DealerTestDrivesPage() {
                       <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${STATUS_STYLES[visit.status]}`}>
                         {visit.status.replace("_", " ")}
                       </span>
+                      {isOverdue && (
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-100 animate-pulse">
+                          Overdue — not started
+                        </span>
+                      )}
                     </div>
                     <p className="text-sm text-gray-700 font-semibold mt-1">{visit.lead.name}</p>
                   </div>

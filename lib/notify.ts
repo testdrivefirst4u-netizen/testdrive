@@ -588,3 +588,55 @@ export async function notifyDealerFollowUp(params: FollowUpParams) {
     html,
   }).catch((e) => console.error("[FOLLOWUP EMAIL]", e));
 }
+
+interface OverdueTripParams {
+  dealerEmail: string;
+  dealerName: string;
+  leadName: string;
+  vehicleName?: string | null;
+  scheduledDate?: string | null;
+  scheduledTime?: string | null;
+  executiveName: string;
+  reason: string;
+}
+
+export async function notifyDealerOverdueTrip(params: OverdueTripParams) {
+  const transporter = getTransporter();
+  if (!transporter) return;
+
+  const siteUrl = getSiteUrl();
+  const html = `
+<!DOCTYPE html><html><head><meta charset="utf-8"/>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8fafc;margin:0;padding:20px}
+  .card{max-width:480px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.08)}
+  .head{background:linear-gradient(135deg,#b91c1c,#dc2626);padding:24px 28px}
+  .head h1{color:#fff;margin:0;font-size:18px;font-weight:700}
+  .body{padding:24px 28px}
+  .row{display:flex;gap:8px;margin-bottom:10px}
+  .label{font-size:11px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.05em;min-width:110px;padding-top:2px}
+  .val{font-size:14px;color:#0f172a;font-weight:600}
+  .btn{display:inline-block;background:#dc2626;color:#fff;font-weight:700;font-size:13px;padding:10px 20px;border-radius:10px;text-decoration:none;margin-top:12px}
+  .foot{background:#f8fafc;padding:14px 28px;border-top:1px solid #f1f5f9;font-size:11px;color:#94a3b8}
+</style></head><body>
+<div class="card">
+  <div class="head"><h1>⚠️ Test Drive Needs Attention</h1></div>
+  <div class="body">
+    <p style="font-size:14px;color:#475569;margin:0 0 12px">${params.executiveName} ${params.reason}. You may want to check in or reassign it.</p>
+    <div class="row"><span class="label">Customer</span><span class="val">${params.leadName}</span></div>
+    <div class="row"><span class="label">Vehicle</span><span class="val">${params.vehicleName || "—"}</span></div>
+    <div class="row"><span class="label">Was due</span><span class="val">${[params.scheduledDate, params.scheduledTime].filter(Boolean).join(" at ") || "—"}</span></div>
+    <div class="row"><span class="label">Executive</span><span class="val">${params.executiveName}</span></div>
+    <a href="${siteUrl}/dealer/test-drives" class="btn">Open Test Drives →</a>
+  </div>
+  <div class="foot">Automated alert from Walley.</div>
+</div>
+</body></html>`;
+
+  await transporter.sendMail({
+    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    to:   params.dealerEmail,
+    subject: `Action needed: ${params.leadName}'s test drive`,
+    html,
+  }).catch((e) => console.error("[OVERDUE TRIP EMAIL]", e));
+}

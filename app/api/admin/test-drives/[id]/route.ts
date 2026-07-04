@@ -45,6 +45,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
       driverLastLat: null,
       driverLastLon: null,
       driverLastLocationAt: null,
+      overdueAlertSentAt: null,
     };
   } else {
     return NextResponse.json({ error: "Invalid action" }, { status: 400 });

@@ -77,6 +77,9 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
       ...(status && { status }),
       ...(notes !== undefined && { notes }),
       ...(driverId !== undefined && { assignedDriverId: driverId || null }),
+      // Reassigning resets the overdue-escalation flag so a fresh delay under the new
+      // executive gets its own alert instead of being silently suppressed.
+      ...(driverId !== undefined && driverId !== visit.assignedDriverId && { overdueAlertSentAt: null }),
       ...(status === "EN_ROUTE" && !visit.enRouteAt && { enRouteAt: now }),
       ...(status === "ARRIVED" && !visit.arrivedAt && { arrivedAt: now }),
       ...(status === "COMPLETED" && !visit.completedAt && { completedAt: now }),

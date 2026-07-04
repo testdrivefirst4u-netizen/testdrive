@@ -30,6 +30,7 @@ import {
   Upload,
   MapPin,
   Navigation,
+  HeartPulse,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useEffect, useState } from 'react';
@@ -75,6 +76,7 @@ const nav = [
   { label: 'Users', href: '/admin/users', icon: Users },
   { label: 'AI Settings', href: '/admin/ai-settings', icon: BrainCircuit },
   { label: 'SEO', href: '/admin/seo', icon: Globe },
+  { label: 'System Health', href: '/admin/system-health', icon: HeartPulse },
   { label: 'Site Settings', href: '/admin/settings', icon: Settings },
 ];
 
