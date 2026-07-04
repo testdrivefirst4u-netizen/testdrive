@@ -3,8 +3,8 @@ import { NextResponse } from "next/server";
 export async function GET() {
   return NextResponse.json(
     {
-      name: "TestDriveFirst — Driver",
-      short_name: "TDF Driver",
+      name: "TestDriveFirst — Test Drive Executive",
+      short_name: "TDF Executive",
       description: "Manage your assigned test drives, track trips, and log customer feedback.",
       start_url: "/driver/dashboard",
       display: "standalone",

@@ -67,6 +67,6 @@ export async function POST(req: NextRequest) {
   } catch (e: any) {
     if (e.code === "P2002") return NextResponse.json({ error: "Email already exists" }, { status: 409 });
     console.error("[DRIVER CREATE]", e);
-    return NextResponse.json({ error: "Failed to create driver" }, { status: 500 });
+    return NextResponse.json({ error: "Failed to create test drive executive" }, { status: 500 });
   }
 }

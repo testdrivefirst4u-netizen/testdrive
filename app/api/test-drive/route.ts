@@ -3,108 +3,38 @@ import prisma from "@/lib/prisma";
 import { assignDealer } from "@/lib/assign-dealer";
 import { rateLimit } from "@/lib/rate-limit";
 import { pushLeadToCrm, buildCrmPayload } from "@/lib/crm-push";
-import { notifyDealerTestDriveBooked } from "@/lib/notify";
-import { sendPushToUser } from "@/lib/push";
+import { notifyDealerNewRequest, notifyCustomerRequestReceived } from "@/lib/notify";
 
-// Picks a driver from the dealer's team who has no other trip scheduled within
-// 1 hour of the requested slot — so a driver is never double-booked for the same time.
-// Among the drivers who are free, the one with the fewest trips that day gets it,
-// so bookings spread out evenly instead of always landing on the same driver.
-async function findAvailableDriver(dealerId: string, scheduledAt: Date | null): Promise<string | null> {
-  if (!scheduledAt) return null;
-
-  const drivers = await prisma.user.findMany({
-    where: { dealerId, role: "DRIVER", isActive: true },
-    select: { id: true },
-  });
-  if (!drivers.length) return null;
-
-  const bufferMs = 60 * 60 * 1000; // 1 hour conflict window either side
-  const windowStart = new Date(scheduledAt.getTime() - bufferMs);
-  const windowEnd = new Date(scheduledAt.getTime() + bufferMs);
-
-  const conflicting = await prisma.testDriveVisit.findMany({
-    where: {
-      assignedDriverId: { in: drivers.map((d) => d.id) },
-      status: { in: ["SCHEDULED", "EN_ROUTE", "ARRIVED"] },
-      scheduledAt: { gte: windowStart, lte: windowEnd },
-    },
-    select: { assignedDriverId: true },
-  });
-  const busyIds = new Set(conflicting.map((c) => c.assignedDriverId));
-  const freeDrivers = drivers.filter((d) => !busyIds.has(d.id));
-
-  if (freeDrivers.length <= 1) return freeDrivers[0]?.id ?? null;
-
-  const dayStart = new Date(scheduledAt); dayStart.setHours(0, 0, 0, 0);
-  const dayEnd = new Date(scheduledAt); dayEnd.setHours(23, 59, 59, 999);
-
-  const dayTrips = await prisma.testDriveVisit.findMany({
-    where: {
-      assignedDriverId: { in: freeDrivers.map((d) => d.id) },
-      status: { in: ["SCHEDULED", "EN_ROUTE", "ARRIVED", "COMPLETED"] },
-      scheduledAt: { gte: dayStart, lte: dayEnd },
-    },
-    select: { assignedDriverId: true },
-  });
-
-  const loadCount = new Map<string, number>(freeDrivers.map((d) => [d.id, 0]));
-  for (const t of dayTrips) {
-    loadCount.set(t.assignedDriverId!, (loadCount.get(t.assignedDriverId!) ?? 0) + 1);
-  }
-
-  return freeDrivers.reduce((least, d) =>
-    (loadCount.get(d.id) ?? 0) < (loadCount.get(least.id) ?? 0) ? d : least
-  ).id;
-}
-
-async function upsertVisit(leadId: string, dealerId: string, vehicleName: string, customerName: string, date?: string, time?: string) {
+async function upsertPendingVisit(leadId: string, dealerId: string, vehicleName: string, date?: string, time?: string) {
   const scheduledAt = date ? new Date(`${date}T${time || "10:00"}:00`) : null;
 
-  const existing = await prisma.testDriveVisit.findUnique({
-    where: { leadId },
-    select: { assignedDriverId: true },
-  });
-
-  // Only auto-assign if nobody is already manually assigned to this booking
-  const autoDriverId = existing?.assignedDriverId ? null : await findAvailableDriver(dealerId, scheduledAt);
-
+  // A request awaiting approval always resets back to PENDING — the dealer needs
+  // to review the (possibly updated) date/time again, even if this lead re-books.
   await prisma.testDriveVisit.upsert({
     where: { leadId },
     update: {
-      dealerId, vehicleName, scheduledAt: scheduledAt ?? undefined, status: "SCHEDULED",
-      ...(autoDriverId && { assignedDriverId: autoDriverId }),
+      dealerId, vehicleName, scheduledAt: scheduledAt ?? undefined, status: "PENDING",
+      assignedDriverId: null, proposedDate: null, proposedTime: null, rejectionReason: null,
     },
-    create: { leadId, dealerId, vehicleName, scheduledAt, assignedDriverId: autoDriverId },
+    create: { leadId, dealerId, vehicleName, scheduledAt, status: "PENDING" },
   });
-
-  if (autoDriverId) {
-    sendPushToUser(autoDriverId, {
-      title: "New Test Drive Assigned",
-      body: `${vehicleName} for ${customerName}${time ? ` at ${time}` : ""}`,
-      url: "/driver/dashboard",
-    }).catch(() => {});
-  }
 }
 
-async function notifyDealerOfBooking(dealerId: string, params: {
+async function notifyDealerOfRequest(dealerId: string, params: {
   name: string; mobileClean: string; model: string;
   date?: string; time?: string; address?: string; city?: string;
-  lat?: number; lon?: number;
 }) {
   const dealer = await prisma.dealer.findUnique({ where: { id: dealerId }, select: { email: true, name: true } });
   if (!dealer) return;
-  notifyDealerTestDriveBooked({
+  notifyDealerNewRequest({
     dealerEmail: dealer.email,
     dealerName: dealer.name,
     leadName: params.name,
     leadMobile: params.mobileClean,
     vehicleName: params.model,
-    scheduledDate: params.date || null,
-    scheduledTime: params.time || null,
+    requestedDate: params.date || null,
+    requestedTime: params.time || null,
     address: params.address || params.city || null,
-    latitude: params.lat ?? null,
-    longitude: params.lon ?? null,
   }).catch(() => {});
 }
 
@@ -116,7 +46,8 @@ export async function POST(req: NextRequest) {
     }
 
     const body = await req.json();
-    const { name, phone, city, model, date, time, brandId, latitude, longitude, address } = body;
+    const { name, phone, email, city, model, date, time, brandId, latitude, longitude, address } = body;
+    const emailClean = typeof email === "string" && email.trim() ? email.trim().toLowerCase() : undefined;
 
     if (!name || !phone || !model) {
       return NextResponse.json({ error: "Name, phone, and vehicle model are required." }, { status: 400 });
@@ -144,6 +75,7 @@ export async function POST(req: NextRequest) {
         data: {
           name,
           vehicleName: model,
+          ...(emailClean && { email: emailClean }),
           ...(city && { city }),
           ...(date && { buyTime: date }),
           ...(time && { preferredTime: time }),
@@ -156,8 +88,18 @@ export async function POST(req: NextRequest) {
       pushLeadToCrm(updated.dealerId, buildCrmPayload(updated));
 
       if (updated.dealerId) {
-        await upsertVisit(updated.id, updated.dealerId, model, name, date, time);
-        await notifyDealerOfBooking(updated.dealerId, { name, mobileClean, model, date, time, address, city, lat, lon });
+        await upsertPendingVisit(updated.id, updated.dealerId, model, date, time);
+        await notifyDealerOfRequest(updated.dealerId, { name, mobileClean, model, date, time, address, city });
+      }
+
+      if (emailClean) {
+        notifyCustomerRequestReceived({
+          customerEmail: emailClean,
+          customerName: name,
+          vehicleName: model,
+          requestedDate: date || null,
+          requestedTime: time || null,
+        }).catch(() => {});
       }
 
       return NextResponse.json({ success: true, updated: true });
@@ -169,6 +111,7 @@ export async function POST(req: NextRequest) {
       data: {
         name,
         mobile:        mobileClean,
+        email:         emailClean || null,
         city:          city      || null,
         vehicleName:   model,
         vehicleType:   "CAR",
@@ -186,8 +129,18 @@ export async function POST(req: NextRequest) {
     pushLeadToCrm(dealerId, buildCrmPayload(lead));
 
     if (dealerId) {
-      await upsertVisit(lead.id, dealerId, model, name, date, time);
-      await notifyDealerOfBooking(dealerId, { name, mobileClean, model, date, time, address, city, lat, lon });
+      await upsertPendingVisit(lead.id, dealerId, model, date, time);
+      await notifyDealerOfRequest(dealerId, { name, mobileClean, model, date, time, address, city });
+    }
+
+    if (emailClean) {
+      notifyCustomerRequestReceived({
+        customerEmail: emailClean,
+        customerName: name,
+        vehicleName: model,
+        requestedDate: date || null,
+        requestedTime: time || null,
+      }).catch(() => {});
     }
 
     return NextResponse.json({ success: true });

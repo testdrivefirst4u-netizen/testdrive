@@ -62,7 +62,7 @@ export async function POST(req: NextRequest) {
 
     // Drivers don't self-service reset — their dealer or an admin sets their password directly.
     if (portal === "driver") {
-      return NextResponse.json({ error: "Drivers cannot reset their own password. Please contact your dealer." }, { status: 403 });
+      return NextResponse.json({ error: "Test Drive Executives cannot reset their own password. Please contact your dealer." }, { status: 403 });
     }
 
     const user = await prisma.user.findUnique({ where: { email } });

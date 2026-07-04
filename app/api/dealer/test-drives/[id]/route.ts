@@ -51,7 +51,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   if (driverId) {
     const driver = await prisma.user.findUnique({ where: { id: driverId } });
     if (!driver || driver.dealerId !== dealerId || driver.role !== "DRIVER") {
-      return NextResponse.json({ error: "Invalid driver" }, { status: 400 });
+      return NextResponse.json({ error: "Invalid test drive executive" }, { status: 400 });
     }
 
     const activeTrip = await prisma.testDriveVisit.findFirst({
@@ -64,7 +64,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
     });
     if (activeTrip) {
       return NextResponse.json(
-        { error: `${driver.name} is currently on another trip (${activeTrip.vehicleName ?? "vehicle"}) — wait for it to finish or pick another driver.` },
+        { error: `${driver.name} is currently on another trip (${activeTrip.vehicleName ?? "vehicle"}) — wait for it to finish or pick another test drive executive.` },
         { status: 409 }
       );
     }

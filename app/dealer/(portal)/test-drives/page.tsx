@@ -27,7 +27,7 @@ interface Driver {
 interface Visit {
   id: string;
   vehicleName: string | null;
-  status: "SCHEDULED" | "EN_ROUTE" | "ARRIVED" | "COMPLETED" | "CANCELLED";
+  status: "PENDING" | "SCHEDULED" | "RESCHEDULE_PROPOSED" | "EN_ROUTE" | "ARRIVED" | "COMPLETED" | "CANCELLED";
   scheduledAt: string | null;
   enRouteAt: string | null;
   arrivedAt: string | null;
@@ -42,11 +42,20 @@ interface Visit {
   assignedDriver: Driver | null;
   customerFeedback?: string | null;
   customerRating?: number | null;
+  customerRatingSubmitted?: number | null;
+  customerFeedbackSubmitted?: string | null;
   driverLastLat?: number | null;
   driverLastLon?: number | null;
   driverLastLocationAt?: string | null;
   tripDistanceKm?: number | null;
   pickupDistanceM?: number | null;
+  proposedDate?: string | null;
+  proposedTime?: string | null;
+  rejectionReason?: string | null;
+  emailReplyText?: string | null;
+  emailReplyPreviousText?: string | null;
+  emailReplyReceivedAt?: string | null;
+  emailReviewStatus?: "PENDING" | "APPROVED" | "REJECTED" | null;
 }
 
 function timeAgo(iso: string | null | undefined): string {
@@ -60,7 +69,9 @@ function timeAgo(iso: string | null | undefined): string {
 }
 
 const STATUS_STYLES: Record<Visit["status"], string> = {
+  PENDING: "bg-orange-50 text-orange-700 border-orange-200",
   SCHEDULED: "bg-slate-100 text-slate-600 border-slate-200",
+  RESCHEDULE_PROPOSED: "bg-amber-50 text-amber-700 border-amber-200",
   EN_ROUTE: "bg-amber-50 text-amber-700 border-amber-200",
   ARRIVED: "bg-blue-50 text-blue-700 border-blue-200",
   COMPLETED: "bg-emerald-50 text-emerald-700 border-emerald-200",
@@ -102,6 +113,13 @@ export default function DealerTestDrivesPage() {
   const [notifying, setNotifying] = useState<string | null>(null);
   const [uploading, setUploading] = useState<string | null>(null);
   const [assigning, setAssigning] = useState<string | null>(null);
+  const [decidingReview, setDecidingReview] = useState<string | null>(null);
+  const [accepting, setAccepting] = useState<string | null>(null);
+  const [rejectModal, setRejectModal] = useState<Visit | null>(null);
+  const [rejectDate, setRejectDate] = useState("");
+  const [rejectTime, setRejectTime] = useState("");
+  const [rejectReason, setRejectReason] = useState("");
+  const [rejecting, setRejecting] = useState(false);
   const fileInputRefs = useRef<Record<string, HTMLInputElement | null>>({});
 
   const load = useCallback(async () => {
@@ -139,6 +157,53 @@ export default function DealerTestDrivesPage() {
     return () => clearInterval(interval);
   }, [visits]);
 
+  async function acceptRequest(visit: Visit) {
+    setAccepting(visit.id);
+    try {
+      const res = await fetch(`/api/dealer/test-drives/${visit.id}/accept`, { method: "POST" });
+      const data = await res.json();
+      if (!res.ok) { toast.error(data.error ?? "Failed to accept"); return; }
+      setVisits((prev) => prev.map((v) => (v.id === visit.id ? { ...v, ...data.visit } : v)));
+      toast.success(data.driverAssigned ? "Accepted — test drive executive assigned" : "Accepted — assign a test drive executive when ready");
+    } catch {
+      toast.error("Failed to accept request");
+    } finally {
+      setAccepting(null);
+    }
+  }
+
+  function openRejectModal(visit: Visit) {
+    setRejectModal(visit);
+    setRejectDate("");
+    setRejectTime("");
+    setRejectReason("");
+  }
+
+  async function submitReject() {
+    if (!rejectModal) return;
+    setRejecting(true);
+    try {
+      const res = await fetch(`/api/dealer/test-drives/${rejectModal.id}/reject`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          proposedDate: rejectDate || undefined,
+          proposedTime: rejectTime || undefined,
+          reason: rejectReason || undefined,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) { toast.error(data.error ?? "Failed to reject"); return; }
+      setVisits((prev) => prev.map((v) => (v.id === rejectModal.id ? { ...v, ...data.visit } : v)));
+      toast.success(rejectDate ? "Alternate time suggested to customer" : "Request declined");
+      setRejectModal(null);
+    } catch {
+      toast.error("Failed to reject request");
+    } finally {
+      setRejecting(false);
+    }
+  }
+
   async function assignDriver(visit: Visit, driverId: string) {
     setAssigning(visit.id);
     try {
@@ -148,14 +213,33 @@ export default function DealerTestDrivesPage() {
         body: JSON.stringify({ driverId: driverId || null }),
       });
       const data = await res.json();
-      if (!res.ok) { toast.error(data.error ?? "Failed to assign driver"); return; }
+      if (!res.ok) { toast.error(data.error ?? "Failed to assign test drive executive"); return; }
       const assignedDriver = driverId ? drivers.find((d) => d.id === driverId) ?? null : null;
       setVisits((prev) => prev.map((v) => (v.id === visit.id ? { ...v, ...data.visit, assignedDriver } : v)));
-      toast.success(driverId ? "Driver assigned" : "Driver unassigned");
+      toast.success(driverId ? "Test Drive Executive assigned" : "Test Drive Executive unassigned");
     } catch {
-      toast.error("Failed to assign driver");
+      toast.error("Failed to assign test drive executive");
     } finally {
       setAssigning(null);
+    }
+  }
+
+  async function decideEmailReview(visit: Visit, action: "approve" | "reject") {
+    setDecidingReview(visit.id);
+    try {
+      const res = await fetch(`/api/dealer/test-drives/${visit.id}/email-review`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action }),
+      });
+      const data = await res.json();
+      if (!res.ok) { toast.error(data.error ?? "Failed to update review"); return; }
+      setVisits((prev) => prev.map((v) => (v.id === visit.id ? { ...v, ...data.visit } : v)));
+      toast.success(action === "approve" ? "Review published to the website" : "Review dismissed");
+    } catch {
+      toast.error("Failed to update review");
+    } finally {
+      setDecidingReview(null);
     }
   }
 
@@ -251,7 +335,7 @@ export default function DealerTestDrivesPage() {
 
       {/* Filter tabs */}
       <div className="flex flex-wrap gap-2">
-        {(["ALL", "SCHEDULED", "EN_ROUTE", "ARRIVED", "COMPLETED", "CANCELLED"] as const).map((s) => (
+        {(["ALL", "PENDING", "RESCHEDULE_PROPOSED", "SCHEDULED", "EN_ROUTE", "ARRIVED", "COMPLETED", "CANCELLED"] as const).map((s) => (
           <button
             key={s}
             onClick={() => setFilter(s)}
@@ -332,33 +416,109 @@ export default function DealerTestDrivesPage() {
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2">
-                  <label className="text-xs font-semibold text-gray-500 shrink-0">Driver</label>
-                  <select
-                    value={visit.assignedDriver?.id ?? ""}
-                    onChange={(e) => assignDriver(visit, e.target.value)}
-                    disabled={assigning === visit.id || drivers.length === 0}
-                    className="flex-1 text-sm border border-gray-200 rounded-lg px-2.5 py-1.5 bg-white disabled:opacity-50"
-                  >
-                    <option value="">{drivers.length === 0 ? "No drivers added" : "Unassigned"}</option>
-                    {drivers.map((d) => (
-                      <option key={d.id} value={d.id}>{d.name}</option>
-                    ))}
-                  </select>
-                  {assigning === visit.id && <Loader2 className="w-3.5 h-3.5 animate-spin text-gray-400" />}
-                </div>
+                {visit.status === "PENDING" && (
+                  <div className="flex items-center gap-2 pt-1">
+                    <button
+                      onClick={() => acceptRequest(visit)}
+                      disabled={accepting === visit.id}
+                      className="flex-1 flex items-center justify-center gap-1.5 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-4 py-2.5 rounded-xl disabled:opacity-50"
+                    >
+                      {accepting === visit.id ? <Loader2 className="w-4 h-4 animate-spin" /> : <CheckCircle2 className="w-4 h-4" />}
+                      Accept
+                    </button>
+                    <button
+                      onClick={() => openRejectModal(visit)}
+                      className="flex-1 flex items-center justify-center gap-1.5 text-sm font-bold text-red-600 border border-red-200 hover:bg-red-50 px-4 py-2.5 rounded-xl"
+                    >
+                      <XCircle className="w-4 h-4" />
+                      Reject / Suggest Time
+                    </button>
+                  </div>
+                )}
+
+                {visit.status === "RESCHEDULE_PROPOSED" && (
+                  <div className="flex items-center gap-2 text-xs bg-amber-50 border border-amber-100 rounded-xl px-3 py-2">
+                    <Clock className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                    <span className="text-amber-800">
+                      Suggested {visit.proposedDate ? new Date(visit.proposedDate).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : ""} {visit.proposedTime ?? ""} — awaiting customer confirmation
+                    </span>
+                  </div>
+                )}
+
+                {visit.status !== "PENDING" && visit.status !== "RESCHEDULE_PROPOSED" && visit.status !== "CANCELLED" && (
+                  <div className="flex items-center gap-2">
+                    <label className="text-xs font-semibold text-gray-500 shrink-0">Test Drive Executive</label>
+                    <select
+                      value={visit.assignedDriver?.id ?? ""}
+                      onChange={(e) => assignDriver(visit, e.target.value)}
+                      disabled={assigning === visit.id || drivers.length === 0}
+                      className="flex-1 text-sm border border-gray-200 rounded-lg px-2.5 py-1.5 bg-white disabled:opacity-50"
+                    >
+                      <option value="">{drivers.length === 0 ? "No test drive executives added" : "Unassigned"}</option>
+                      {drivers.map((d) => (
+                        <option key={d.id} value={d.id}>{d.name}</option>
+                      ))}
+                    </select>
+                    {assigning === visit.id && <Loader2 className="w-3.5 h-3.5 animate-spin text-gray-400" />}
+                  </div>
+                )}
+
+                {visit.customerFeedbackSubmitted && (
+                  <div className="bg-blue-50 border border-blue-100 rounded-xl px-3 py-2.5 text-xs text-gray-700">
+                    <p className="font-bold text-blue-700 mb-1">Customer's own feedback:</p>
+                    {visit.customerRatingSubmitted != null && (
+                      <p className="font-bold text-amber-500 mb-1">{"★".repeat(visit.customerRatingSubmitted)}{"☆".repeat(5 - visit.customerRatingSubmitted)}</p>
+                    )}
+                    "{visit.customerFeedbackSubmitted}"
+                  </div>
+                )}
+
+                {visit.emailReplyText && (
+                  <div className={`rounded-xl px-3 py-2.5 text-xs border ${
+                    visit.emailReviewStatus === "APPROVED" ? "bg-emerald-50 border-emerald-100 text-gray-700" :
+                    visit.emailReviewStatus === "REJECTED" ? "bg-gray-50 border-gray-200 text-gray-500" :
+                    "bg-amber-50 border-amber-100 text-gray-700"
+                  }`}>
+                    <p className={`font-bold mb-1 ${
+                      visit.emailReviewStatus === "APPROVED" ? "text-emerald-700" :
+                      visit.emailReviewStatus === "REJECTED" ? "text-gray-500" : "text-amber-700"
+                    }`}>
+                      Customer replied by email
+                      {visit.emailReviewStatus === "APPROVED" ? " — live on website" :
+                       visit.emailReviewStatus === "REJECTED" ? " — dismissed" : " — awaiting your review"}
+                    </p>
+                    "{visit.emailReplyText}"
+                    {visit.emailReplyPreviousText && (
+                      <p className="mt-1.5 pt-1.5 border-t border-black/5 text-gray-400 italic">
+                        Previous reply: "{visit.emailReplyPreviousText}"
+                      </p>
+                    )}
+                    {visit.emailReviewStatus === "PENDING" && (
+                      <div className="flex gap-2 mt-2">
+                        <button onClick={() => decideEmailReview(visit, "approve")} disabled={decidingReview === visit.id}
+                          className="flex items-center gap-1 text-[11px] font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-2.5 py-1 rounded-lg disabled:opacity-50">
+                          {decidingReview === visit.id ? <Loader2 className="w-3 h-3 animate-spin" /> : <CheckCircle2 className="w-3 h-3" />} Publish to Website
+                        </button>
+                        <button onClick={() => decideEmailReview(visit, "reject")} disabled={decidingReview === visit.id}
+                          className="flex items-center gap-1 text-[11px] font-bold text-gray-600 bg-gray-100 hover:bg-gray-200 px-2.5 py-1 rounded-lg disabled:opacity-50">
+                          <XCircle className="w-3 h-3" /> Dismiss
+                        </button>
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {flagPickup && (
                   <div className="flex items-center gap-2 text-xs text-amber-700 bg-amber-50 border border-amber-100 rounded-xl px-3 py-2">
                     <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
-                    Driver marked "picked up" {(visit.pickupDistanceM! / 1000).toFixed(1)} km from the customer's shared location — please verify.
+                    Test Drive Executive marked "picked up" {(visit.pickupDistanceM! / 1000).toFixed(1)} km from the customer's shared location — please verify.
                   </div>
                 )}
 
                 {(visit.status === "EN_ROUTE" || visit.status === "ARRIVED") && visit.driverLastLocationAt && (
                   <div className="flex items-center gap-2 text-xs bg-red-50 border border-red-100 rounded-xl px-3 py-2">
                     <Radio className="w-3.5 h-3.5 text-red-500 animate-pulse shrink-0" />
-                    <span className="text-red-700 font-semibold">Driver live</span>
+                    <span className="text-red-700 font-semibold">Test Drive Executive live</span>
                     <span className="text-gray-500">— last seen {timeAgo(visit.driverLastLocationAt)}</span>
                     {visit.driverLastLat != null && visit.driverLastLon != null && (
                       <a href={`https://maps.google.com/?q=${visit.driverLastLat},${visit.driverLastLon}`} target="_blank" rel="noopener noreferrer" className="text-indigo-600 font-semibold ml-auto shrink-0 hover:underline">
@@ -400,6 +560,7 @@ export default function DealerTestDrivesPage() {
                   </div>
                 )}
 
+                {visit.status !== "PENDING" && visit.status !== "RESCHEDULE_PROPOSED" && (
                 <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-gray-50">
                   {nextAction && visit.status !== "CANCELLED" && (
                     <button
@@ -449,9 +610,55 @@ export default function DealerTestDrivesPage() {
                     </button>
                   )}
                 </div>
+                )}
               </div>
             );
           })}
+        </div>
+      )}
+
+      {/* Reject / suggest alternate time modal */}
+      {rejectModal && (
+        <div className="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md">
+            <div className="px-6 py-4 border-b border-gray-100">
+              <h2 className="font-bold text-gray-900">Reject or Suggest a Different Time</h2>
+              <p className="text-xs text-gray-500 mt-0.5">{rejectModal.lead.name} — {rejectModal.vehicleName}</p>
+            </div>
+            <div className="p-6 space-y-4">
+              <p className="text-xs text-gray-500">
+                Leave date/time blank to simply decline. Fill them in to suggest an alternate slot — the customer gets an email to confirm it.
+              </p>
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <label className="text-xs font-semibold text-gray-500 block mb-1.5">Suggested Date</label>
+                  <input type="date" value={rejectDate} onChange={(e) => setRejectDate(e.target.value)}
+                    className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                </div>
+                <div>
+                  <label className="text-xs font-semibold text-gray-500 block mb-1.5">Suggested Time</label>
+                  <input type="time" value={rejectTime} onChange={(e) => setRejectTime(e.target.value)}
+                    className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                </div>
+              </div>
+              <div>
+                <label className="text-xs font-semibold text-gray-500 block mb-1.5">Reason (optional)</label>
+                <textarea rows={2} value={rejectReason} onChange={(e) => setRejectReason(e.target.value)}
+                  placeholder="e.g. Vehicle not available at that time"
+                  className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none" />
+              </div>
+            </div>
+            <div className="px-6 py-4 border-t border-gray-100 flex gap-3 justify-end">
+              <button onClick={() => setRejectModal(null)} className="px-4 py-2 text-sm font-semibold text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-xl">
+                Cancel
+              </button>
+              <button onClick={submitReject} disabled={rejecting}
+                className="px-5 py-2 text-sm font-bold text-white bg-red-600 hover:bg-red-700 rounded-xl flex items-center gap-2 disabled:opacity-50">
+                {rejecting && <Loader2 className="w-3.5 h-3.5 animate-spin" />}
+                {rejectDate ? "Suggest This Time" : "Reject Request"}
+              </button>
+            </div>
+          </div>
         </div>
       )}
     </div>

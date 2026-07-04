@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { driverAuth } from "@/lib/auth-driver";
 import prisma from "@/lib/prisma";
 import { haversineDistanceMeters } from "@/lib/geo";
-import { notifyCustomerTripUpdate } from "@/lib/notify";
+import { notifyCustomerTripUpdate, notifyCustomerFeedbackRequest, getSiteUrl } from "@/lib/notify";
 
 async function getDriverSession() {
   const session = await driverAuth();
@@ -80,6 +80,9 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
       customerFeedback,
       customerRating: Math.max(1, Math.min(5, Math.round(customerRating))),
       tripDistanceKm: Math.round((distanceMeters / 1000) * 10) / 10,
+      feedbackRequestedAt: now,
+      // Lets a reply to the feedback-request email be matched back to this visit later.
+      feedbackEmailMessageId: `<feedback-${trip.publicToken}@testdrivefirst.com>`,
     };
   } else {
     return NextResponse.json({ error: "Invalid action for current trip status" }, { status: 400 });
@@ -87,15 +90,30 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
 
   const updated = await prisma.testDriveVisit.update({ where: { id }, data });
 
+  if (action === "end") {
+    await prisma.lead.update({ where: { id: trip.leadId }, data: { status: "test_drive_completed" } }).catch(() => {});
+  }
+
   // Best-effort customer email — only sent if the customer provided one at booking time
-  if (trip.lead.email && (action === "start" || action === "end")) {
-    notifyCustomerTripUpdate({
-      customerEmail: trip.lead.email,
-      customerName: trip.lead.name,
-      vehicleName: trip.vehicleName,
-      dealerName: trip.dealer.name,
-      event: action === "start" ? "started" : "completed",
-    }).catch(() => {});
+  if (trip.lead.email) {
+    if (action === "start" || action === "pickup") {
+      notifyCustomerTripUpdate({
+        customerEmail: trip.lead.email,
+        customerName: trip.lead.name,
+        vehicleName: trip.vehicleName,
+        dealerName: trip.dealer.name,
+        event: action === "start" ? "started" : "arrived",
+      }).catch(() => {});
+    } else if (action === "end") {
+      const siteUrl = getSiteUrl();
+      notifyCustomerFeedbackRequest({
+        customerEmail: trip.lead.email,
+        customerName: trip.lead.name,
+        vehicleName: trip.vehicleName,
+        feedbackUrl: `${siteUrl}/feedback/${trip.publicToken}`,
+        messageId: data.feedbackEmailMessageId,
+      }).catch(() => {});
+    }
   }
 
   return NextResponse.json({ trip: updated });

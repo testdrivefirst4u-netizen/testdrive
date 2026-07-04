@@ -76,9 +76,9 @@ export default function AdminDriversPage() {
   return (
     <div className="p-6 space-y-6 max-w-5xl mx-auto">
       <div>
-        <h1 className="text-2xl font-bold text-gray-900">Drivers</h1>
+        <h1 className="text-2xl font-bold text-gray-900">Test Drive Executives</h1>
         <p className="text-sm text-gray-500 mt-0.5">
-          {drivers.length} drivers across all dealers
+          {drivers.length} test drive executives across all dealers
           {drivers.length > 0 && (
             <> · <span className="text-amber-600 font-semibold">
               {drivers.filter((d) => d._count.pushSubscriptions === 0).length} without trip alerts enabled
@@ -93,7 +93,7 @@ export default function AdminDriversPage() {
         </div>
       ) : drivers.length === 0 ? (
         <div className="text-center py-24 text-gray-400 border-2 border-dashed border-gray-200 rounded-3xl">
-          No drivers found.
+          No test drive executives found.
         </div>
       ) : (
         <div className="space-y-8">
@@ -105,7 +105,7 @@ export default function AdminDriversPage() {
                 {group.brand && (
                   <span className="text-[10px] font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">{group.brand}</span>
                 )}
-                <span className="text-xs text-gray-400">{group.drivers.length} driver{group.drivers.length !== 1 ? "s" : ""}</span>
+                <span className="text-xs text-gray-400">{group.drivers.length} Test Drive Executive{group.drivers.length !== 1 ? "s" : ""}</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {group.drivers.map((d) => (
@@ -153,7 +153,7 @@ export default function AdminDriversPage() {
             </div>
             <div className="p-6 space-y-4">
               <p className="text-xs text-gray-500">
-                Passwords are hashed and can't be viewed — only replaced. Share the new password with the driver directly.
+                Passwords are hashed and can't be viewed — only replaced. Share the new password with the test drive executive directly.
               </p>
               <div>
                 <label className="text-xs font-semibold text-gray-500 block mb-1.5">New Password</label>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { Loader2, MapPin, Navigation, AlertTriangle, RefreshCw, Camera, Star, XCircle, RotateCcw } from "lucide-react";
+import { Loader2, MapPin, Navigation, AlertTriangle, RefreshCw, Camera, Star, XCircle, RotateCcw, CheckCircle2 } from "lucide-react";
 import { toast } from "sonner";
 
 interface Visit {
@@ -24,6 +24,13 @@ interface Visit {
   tripEndLon: number | null;
   customerFeedback: string | null;
   customerRating: number | null;
+  customerRatingSubmitted: number | null;
+  customerFeedbackSubmitted: string | null;
+  emailReplyText: string | null;
+  emailReplyPreviousText: string | null;
+  emailReviewStatus: "PENDING" | "APPROVED" | "REJECTED" | null;
+  proposedDate: string | null;
+  proposedTime: string | null;
   driverLastLat: number | null;
   driverLastLon: number | null;
   driverLastLocationAt: string | null;
@@ -57,7 +64,9 @@ function timeAgo(iso: string | null): string {
 }
 
 const STATUS_STYLES: Record<string, string> = {
+  PENDING: "bg-orange-50 text-orange-700",
   SCHEDULED: "bg-slate-100 text-slate-600",
+  RESCHEDULE_PROPOSED: "bg-amber-50 text-amber-700",
   EN_ROUTE: "bg-amber-50 text-amber-700",
   ARRIVED: "bg-blue-50 text-blue-700",
   COMPLETED: "bg-emerald-50 text-emerald-700",
@@ -69,6 +78,7 @@ export default function AdminTestDrivesPage() {
   const [loading, setLoading] = useState(true);
   const [status, setStatus] = useState("");
   const [managing, setManaging] = useState<string | null>(null);
+  const [decidingReview, setDecidingReview] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -104,6 +114,25 @@ export default function AdminTestDrivesPage() {
     }
   }
 
+  async function decideEmailReview(id: string, action: "approve" | "reject") {
+    setDecidingReview(id);
+    try {
+      const res = await fetch(`/api/admin/test-drives/${id}/email-review`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action }),
+      });
+      const data = await res.json();
+      if (!res.ok) { toast.error(data.error ?? "Failed to update review"); return; }
+      setVisits((prev) => prev.map((v) => (v.id === id ? { ...v, ...data.visit } : v)));
+      toast.success(action === "approve" ? "Review published to the website" : "Review dismissed");
+    } catch {
+      toast.error("Network error");
+    } finally {
+      setDecidingReview(null);
+    }
+  }
+
   return (
     <div className="p-6 space-y-6 max-w-6xl mx-auto">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -118,6 +147,8 @@ export default function AdminTestDrivesPage() {
             className="border border-gray-200 rounded-xl px-3 py-2 text-sm bg-white"
           >
             <option value="">All statuses</option>
+            <option value="PENDING">Pending Approval</option>
+            <option value="RESCHEDULE_PROPOSED">Reschedule Proposed</option>
             <option value="SCHEDULED">Scheduled</option>
             <option value="EN_ROUTE">En Route</option>
             <option value="ARRIVED">Arrived</option>
@@ -153,7 +184,7 @@ export default function AdminTestDrivesPage() {
                 <th className="px-4 py-3">Scheduled</th>
                 <th className="px-4 py-3">Location</th>
                 <th className="px-4 py-3">Status</th>
-                <th className="px-4 py-3">Driver &amp; Journey</th>
+                <th className="px-4 py-3">Test Drive Executive &amp; Journey</th>
                 <th className="px-4 py-3">Feedback</th>
                 <th className="px-4 py-3">Proof</th>
                 <th className="px-4 py-3">Actions</th>
@@ -251,6 +282,49 @@ export default function AdminTestDrivesPage() {
                         </>
                       ) : (
                         <span className="text-xs text-gray-300">—</span>
+                      )}
+                      {v.customerFeedbackSubmitted && (
+                        <div className="mt-1.5 pt-1.5 border-t border-gray-100">
+                          <p className="text-[9px] font-bold text-blue-500 uppercase">Customer's own:</p>
+                          {v.customerRatingSubmitted != null && (
+                            <div className="flex items-center gap-0.5 mb-0.5">
+                              {Array.from({ length: 5 }).map((_, i) => (
+                                <Star key={i} className={`w-3 h-3 ${i < v.customerRatingSubmitted! ? "fill-blue-400 text-blue-400" : "text-gray-200"}`} />
+                              ))}
+                            </div>
+                          )}
+                          <p className="text-xs text-gray-600 line-clamp-2">"{v.customerFeedbackSubmitted}"</p>
+                        </div>
+                      )}
+                      {v.emailReplyText && (
+                        <div className="mt-1.5 pt-1.5 border-t border-gray-100">
+                          <p className={`text-[9px] font-bold uppercase ${
+                            v.emailReviewStatus === "APPROVED" ? "text-emerald-500" :
+                            v.emailReviewStatus === "REJECTED" ? "text-gray-400" : "text-amber-500"
+                          }`}>
+                            Email reply
+                            {v.emailReviewStatus === "APPROVED" ? " · live" : v.emailReviewStatus === "REJECTED" ? " · dismissed" : " · pending"}
+                          </p>
+                          <p className="text-xs text-gray-600 line-clamp-2">"{v.emailReplyText}"</p>
+                          {v.emailReviewStatus === "PENDING" && (
+                            <div className="flex gap-1 mt-1">
+                              <button
+                                onClick={() => decideEmailReview(v.id, "approve")}
+                                disabled={decidingReview === v.id}
+                                className="flex items-center gap-1 text-[10px] font-bold text-white bg-emerald-600 hover:bg-emerald-700 px-2 py-0.5 rounded-lg disabled:opacity-50"
+                              >
+                                {decidingReview === v.id ? <Loader2 className="w-3 h-3 animate-spin" /> : <CheckCircle2 className="w-3 h-3" />} Approve
+                              </button>
+                              <button
+                                onClick={() => decideEmailReview(v.id, "reject")}
+                                disabled={decidingReview === v.id}
+                                className="flex items-center gap-1 text-[10px] font-bold text-gray-600 bg-gray-100 hover:bg-gray-200 px-2 py-0.5 rounded-lg disabled:opacity-50"
+                              >
+                                <XCircle className="w-3 h-3" /> Reject
+                              </button>
+                            </div>
+                          )}
+                        </div>
                       )}
                     </td>
                     <td className="px-4 py-3">

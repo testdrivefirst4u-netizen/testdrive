@@ -33,6 +33,8 @@ interface CompletedTrip {
   tripDistanceKm: number | null;
   customerFeedback: string | null;
   customerRating: number | null;
+  customerRatingSubmitted: number | null;
+  customerFeedbackSubmitted: string | null;
   proofPhotos: string[];
   lead: Lead;
 }
@@ -165,6 +167,7 @@ export default function DriverTripHistoryPage() {
 
               {trip.customerFeedback && (
                 <div className="bg-slate-50 border border-slate-100 rounded-xl px-3 py-2.5">
+                  <p className="text-[9px] font-bold text-gray-400 uppercase tracking-wide mb-1">Your note</p>
                   {trip.customerRating != null && (
                     <div className="flex items-center gap-0.5 mb-1">
                       {Array.from({ length: 5 }).map((_, i) => (
@@ -173,6 +176,20 @@ export default function DriverTripHistoryPage() {
                     </div>
                   )}
                   <p className="text-xs text-gray-700">"{trip.customerFeedback}"</p>
+                </div>
+              )}
+
+              {trip.customerFeedbackSubmitted && (
+                <div className="bg-blue-50 border border-blue-100 rounded-xl px-3 py-2.5">
+                  <p className="text-[9px] font-bold text-blue-500 uppercase tracking-wide mb-1">Customer's own review</p>
+                  {trip.customerRatingSubmitted != null && (
+                    <div className="flex items-center gap-0.5 mb-1">
+                      {Array.from({ length: 5 }).map((_, i) => (
+                        <Star key={i} className={`w-3.5 h-3.5 ${i < trip.customerRatingSubmitted! ? "fill-blue-400 text-blue-400" : "text-gray-200"}`} />
+                      ))}
+                    </div>
+                  )}
+                  <p className="text-xs text-gray-700">"{trip.customerFeedbackSubmitted}"</p>
                 </div>
               )}
 

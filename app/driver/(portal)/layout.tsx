@@ -19,8 +19,8 @@ export default async function DriverPortalLayout({ children }: { children: React
             <Navigation className="w-4 h-4 text-white" />
           </div>
           <div>
-            <p className="text-sm font-bold text-gray-900 leading-none">{(session.user as any)?.name ?? "Driver"}</p>
-            <p className="text-[10px] text-gray-400 mt-0.5">Driver Portal</p>
+            <p className="text-sm font-bold text-gray-900 leading-none">{(session.user as any)?.name ?? "Test Drive Executive"}</p>
+            <p className="text-[10px] text-gray-400 mt-0.5">Test Drive Executive Portal</p>
           </div>
         </div>
         <form action={driverSignOutAction}>

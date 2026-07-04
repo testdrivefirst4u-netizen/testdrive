@@ -3,9 +3,10 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import {
-  Car, CheckCircle2, MapPin, Calendar, Phone, User,
+  Car, CheckCircle2, MapPin, Calendar, Phone, User, Mail,
   Star, Zap, Shield, Clock, ArrowRight, Loader2, Tag, Navigation, Edit3,
 } from "lucide-react";
+import TestDriveReviews from "@/components/test-drive-reviews";
 
 const POPULAR_MODELS = [
   { brand: "Tata",     model: "Nexon",    price: "₹8.1 – 15.5L", badge: "Best Seller" },
@@ -39,7 +40,7 @@ export default function TestDrivePage() {
   const [selected, setSelected] = useState("");
   const [brandId,  setBrandId] = useState("");
   const [brands,   setBrands]  = useState<Brand[]>([]);
-  const [form, setForm] = useState({ name: "", phone: "", city: "", date: "", time: "" });
+  const [form, setForm] = useState({ name: "", phone: "", email: "", city: "", date: "", time: "" });
   const [loading,  setLoading] = useState(false);
   const [apiError, setApiError] = useState("");
   const [coords, setCoords] = useState<{ lat: number; lon: number } | null>(null);
@@ -113,7 +114,7 @@ export default function TestDrivePage() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name: form.name, phone: form.phone,
+          name: form.name, phone: form.phone, email: form.email || undefined,
           city: form.city, date: form.date, time: form.time,
           latitude: coords?.lat, longitude: coords?.lon, address: address || undefined,
           model: selected, brandId,
@@ -368,6 +369,17 @@ export default function TestDrivePage() {
                 </div>
               </div>
               <div>
+                <label className="block text-sm font-semibold text-gray-700 mb-1.5">
+                  Email <span className="text-gray-400 font-normal">(optional — for booking confirmation)</span>
+                </label>
+                <div className="relative">
+                  <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+                  <input type="email" placeholder="you@example.com" value={form.email}
+                    onChange={(e) => setForm({ ...form, email: e.target.value })}
+                    className="w-full h-12 pl-10 pr-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                </div>
+              </div>
+              <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-1.5">Preferred Date</label>
                 <div className="relative">
                   <Calendar className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
@@ -437,6 +449,8 @@ export default function TestDrivePage() {
           </div>
         )}
       </div>
+
+      <TestDriveReviews />
     </div>
   );
 }

@@ -32,7 +32,7 @@ import {
   Navigation,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const nav = [
   { label: 'Dashboard', href: '/admin/dashboard', icon: LayoutDashboard },
@@ -69,7 +69,7 @@ const nav = [
   { label: 'Test Drives', href: '/admin/test-drives', icon: MapPin },
   { label: 'Newsletter', href: '/admin/newsletter', icon: Mail },
   { label: 'Dealers',    href: '/admin/dealers',    icon: Building2 },
-  { label: 'Drivers',    href: '/admin/drivers',    icon: Navigation },
+  { label: 'Test Drive Executives', href: '/admin/drivers', icon: Navigation },
   { label: 'Banners', href: '/admin/banners', icon: MonitorPlay },
   { label: 'Media Library', href: '/admin/media', icon: ImageIcon },
   { label: 'Users', href: '/admin/users', icon: Users },
@@ -91,6 +91,23 @@ export function AdminSidebar({
 }: Props) {
   const pathname = usePathname();
   const [open, setOpen] = useState<string[]>(['Vehicles', 'Content']);
+
+  // Customer reviews captured from feedback-email replies, awaiting a dealer's approval
+  const [reviewPending, setReviewPending] = useState(0);
+  useEffect(() => {
+    async function poll() {
+      try {
+        const res = await fetch('/api/admin/test-drives/pending-reviews');
+        if (res.ok) {
+          const data = await res.json();
+          setReviewPending(data.pending ?? 0);
+        }
+      } catch {}
+    }
+    poll();
+    const id = setInterval(poll, 60_000);
+    return () => clearInterval(id);
+  }, []);
 
   const isEditor = user.role === 'EDITOR';
   // Extract the segment key from an href like "/admin/spec-groups" → "spec-groups"
@@ -158,6 +175,11 @@ export function AdminSidebar({
                 {item.label === 'Follow-ups' && (
                   <span className='ml-auto text-[9px] font-black bg-blue-500 text-white px-1.5 py-0.5 rounded-full leading-none opacity-80'>
                     ↗
+                  </span>
+                )}
+                {item.label === 'Test Drives' && reviewPending > 0 && (
+                  <span className='ml-auto text-[9px] font-black bg-amber-500 text-white px-1.5 py-0.5 rounded-full leading-none animate-pulse'>
+                    {reviewPending > 99 ? '99+' : reviewPending}
                   </span>
                 )}
               </Link>

@@ -56,7 +56,7 @@ export default function DealerDriversPage() {
     setModal(false);
     setForm({ name: "", email: "", phone: "", password: "" });
     load();
-    toast.success("Driver added");
+    toast.success("Test Drive Executive added");
   }
 
   async function handleDelete(id: string) {
@@ -95,12 +95,12 @@ export default function DealerDriversPage() {
     <div className="p-6 space-y-5 max-w-5xl mx-auto">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-bold text-gray-900">My Drivers</h1>
-          <p className="text-sm text-gray-500 mt-0.5">{drivers.length} drivers — assign them to test drives</p>
+          <h1 className="text-xl font-bold text-gray-900">My Test Drive Executives</h1>
+          <p className="text-sm text-gray-500 mt-0.5">{drivers.length} test drive executives — assign them to test drives</p>
         </div>
         <button onClick={() => setModal(true)}
           className="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl">
-          <Plus className="w-4 h-4" /> Add Driver
+          <Plus className="w-4 h-4" /> Add Test Drive Executive
         </button>
       </div>
 
@@ -111,9 +111,9 @@ export default function DealerDriversPage() {
       ) : drivers.length === 0 ? (
         <div className="text-center py-20 text-gray-400">
           <Navigation className="w-12 h-12 mx-auto mb-3 opacity-30" />
-          <p className="font-medium">No drivers yet</p>
+          <p className="font-medium">No test drive executives yet</p>
           <button onClick={() => setModal(true)} className="mt-3 text-indigo-600 text-sm font-semibold hover:underline">
-            Add your first driver
+            Add your first test drive executive
           </button>
         </div>
       ) : (
@@ -158,7 +158,7 @@ export default function DealerDriversPage() {
         <div className="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-2xl shadow-2xl w-full max-w-md">
             <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100">
-              <h2 className="font-bold text-gray-900">Add Driver</h2>
+              <h2 className="font-bold text-gray-900">Add Test Drive Executive</h2>
               <button onClick={() => { setModal(false); setError(""); }}
                 className="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-gray-100">
                 <X className="w-4 h-4" />
@@ -220,7 +220,7 @@ export default function DealerDriversPage() {
             </div>
             <div className="p-6 space-y-4">
               <p className="text-xs text-gray-500">
-                For security, existing passwords can't be viewed — only replaced. Share the new password with your driver directly.
+                For security, existing passwords can't be viewed — only replaced. Share the new password with your test drive executive directly.
               </p>
               <div>
                 <label className="text-xs font-semibold text-gray-500 block mb-1.5">New Password</label>

@@ -549,7 +549,8 @@ model TestDriveVisit {
   dealerId              String    @db.ObjectId
   assignedDriverId      String?   @db.ObjectId
   vehicleName           String?
-  status                String    @default("SCHEDULED") // SCHEDULED, EN_ROUTE, ARRIVED, COMPLETED, CANCELLED
+  // PENDING, SCHEDULED, RESCHEDULE_PROPOSED, EN_ROUTE, ARRIVED, COMPLETED, CANCELLED
+  status                String    @default("PENDING")
   scheduledAt           DateTime?
   enRouteAt             DateTime?
   arrivedAt             DateTime?
@@ -559,6 +560,32 @@ model TestDriveVisit {
   visitLongitude        Float?
   distanceFromCustomerM Float?
   notes                 String?
+  // Public link identifier (customer-facing reschedule-confirm / feedback pages)
+  publicToken           String    @unique @default(cuid())
+  // Dealer's suggested alternate slot when rejecting the original request
+  proposedDate          String?
+  proposedTime          String?
+  rejectionReason       String?
+  // Reminder tracking — avoid sending the same reminder twice
+  reminder24hSentAt     DateTime?
+  reminder2hSentAt      DateTime?
+  // Customer's own feedback submission (distinct from the driver's logged account)
+  customerRatingSubmitted   Int?
+  customerFeedbackSubmitted String?
+  feedbackRequestedAt   DateTime?
+  // Customer review captured by simply replying to the feedback-request email (no web form).
+  // feedbackEmailMessageId is the Message-ID we sent the request under, so the reply can be
+  // matched back to this visit via its In-Reply-To/References header.
+  feedbackEmailMessageId String?
+  emailReplyText        String?
+  // Kept when a newer reply overwrites this field, so the dealer/admin has context
+  // instead of the previous reply just silently vanishing.
+  emailReplyPreviousText String?
+  emailReplyFrom         String?
+  emailReplyReceivedAt   DateTime?
+  // PENDING (just arrived) | APPROVED (dealer published it) | REJECTED (dealer dismissed it)
+  emailReviewStatus      String?
+  emailReviewDecidedAt   DateTime?
   // Driver trip journey — start (leaves dealership), pickup (reaches customer), end (drive finished)
   tripStartLat          Float?
   tripStartLon          Float?

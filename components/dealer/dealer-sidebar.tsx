@@ -21,7 +21,7 @@ const NAV = [
   { href: '/dealer/dashboard',    label: 'Dashboard',   icon: LayoutDashboard },
   { href: '/dealer/leads',        label: 'My Leads',    icon: Car },
   { href: '/dealer/test-drives',  label: 'Test Drives', icon: MapPin },
-  { href: '/dealer/drivers',      label: 'My Drivers',  icon: Navigation },
+  { href: '/dealer/drivers',      label: 'My Test Drive Executives', icon: Navigation },
   { href: '/dealer/follow-ups',   label: 'Follow-ups',  icon: CalendarClock },
   { href: '/dealer/offers',       label: 'My Offers',   icon: Tag },
   { href: '/dealer/team',         label: 'My Team',     icon: Users, adminOnly: true },
@@ -51,6 +51,9 @@ export default function DealerSidebar({
   // Follow-up badge (overdue + today)
   const [fuUrgent, setFuUrgent] = useState(0);
 
+  // Pending customer reviews (captured from feedback-email replies) awaiting approval
+  const [reviewPending, setReviewPending] = useState(0);
+
   useEffect(() => {
     async function pollLeads() {
       try {
@@ -72,12 +75,24 @@ export default function DealerSidebar({
       } catch {}
     }
 
+    async function pollReviews() {
+      try {
+        const res = await fetch('/api/dealer/test-drives/pending-reviews');
+        if (res.ok) {
+          const data = await res.json();
+          setReviewPending(data.pending ?? 0);
+        }
+      } catch {}
+    }
+
     pollLeads();
     pollFollowUps();
+    pollReviews();
 
     const id1 = setInterval(pollLeads,     30_000);
     const id2 = setInterval(pollFollowUps, 60_000);
-    return () => { clearInterval(id1); clearInterval(id2); };
+    const id3 = setInterval(pollReviews,   60_000);
+    return () => { clearInterval(id1); clearInterval(id2); clearInterval(id3); };
   }, [lastCheck]);
 
   function markRead() {
@@ -126,6 +141,7 @@ export default function DealerSidebar({
             const active      = path.startsWith(item.href);
             const isLeads     = item.href === '/dealer/leads';
             const isFollowUps = item.href === '/dealer/follow-ups';
+            const isTestDrives = item.href === '/dealer/test-drives';
 
             return (
               <Link
@@ -161,6 +177,14 @@ export default function DealerSidebar({
                     active ? 'bg-white/20 text-white' : 'bg-red-500 text-white animate-pulse'
                   }`}>
                     {fuUrgent > 99 ? '99+' : fuUrgent}
+                  </span>
+
+                /* Pending review badge */
+                ) : isTestDrives && reviewPending > 0 ? (
+                  <span className={`text-[10px] font-black px-1.5 py-0.5 rounded-full min-w-[18px] text-center leading-none ${
+                    active ? 'bg-white/20 text-white' : 'bg-amber-500 text-white animate-pulse'
+                  }`}>
+                    {reviewPending > 99 ? '99+' : reviewPending}
                   </span>
                 ) : active ? (
                   <ChevronRight className="w-3.5 h-3.5 text-white/50" />
