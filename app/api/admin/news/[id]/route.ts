@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
+import { pingIndexNow } from "@/lib/indexnow";
 
 export async function GET(_: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   try {
@@ -30,6 +31,7 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
         publishedAt: status === "PUBLISHED" ? (publishedAt ? new Date(publishedAt) : new Date()) : null,
       },
     });
+    if (news.status === "PUBLISHED") pingIndexNow([`/news/${news.slug}`]).catch(() => {});
     return NextResponse.json(news);
   } catch {
     return NextResponse.json({ error: "Failed to update" }, { status: 500 });

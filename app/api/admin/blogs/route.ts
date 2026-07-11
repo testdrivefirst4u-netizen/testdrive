@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
 import { slugify } from "@/lib/slugify";
+import { pingIndexNow } from "@/lib/indexnow";
 
 export async function GET(req: NextRequest) {
   try {
@@ -47,6 +48,7 @@ export async function POST(req: NextRequest) {
         publishedAt: status === "PUBLISHED" ? new Date() : null,
       },
     });
+    if (blog.status === "PUBLISHED") pingIndexNow([`/blog/${blog.slug}`]).catch(() => {});
     return NextResponse.json(blog, { status: 201 });
   } catch {
     return NextResponse.json({ error: "Failed to create blog" }, { status: 500 });

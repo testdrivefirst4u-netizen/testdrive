@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
+import { pingIndexNow } from "@/lib/indexnow";
 
 export async function GET(_: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -25,6 +26,7 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
       publishedAt: status === "PUBLISHED" ? new Date() : null,
     },
   });
+  if (blog.status === "PUBLISHED") pingIndexNow([`/blog/${blog.slug}`]).catch(() => {});
   return NextResponse.json(blog);
 }
 

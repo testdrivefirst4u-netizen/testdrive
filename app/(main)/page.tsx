@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { getSiteUrl } from "@/lib/site-url";
 import { Hero } from "@/components/hero";
 import { PopularBrands } from "@/components/popular-brands";
 import { VehicleSection } from "@/components/home/VehicleSection";
@@ -95,7 +96,7 @@ function CompareSkeleton() {
   );
 }
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://testdrivefirst.com";
+const SITE_URL = getSiteUrl();
 
 const organizationJsonLd = {
   "@context": "https://schema.org",

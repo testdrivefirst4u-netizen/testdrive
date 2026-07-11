@@ -58,6 +58,9 @@ export default async function EditVehiclePage({
             transmission: v.transmission ?? undefined,
             mileage: v.mileage ?? undefined,
             range: v.range ?? undefined,
+            engine: v.engine ?? undefined,
+            power: v.power ?? undefined,
+            torque: v.torque ?? undefined,
           })),
 
           images: vehicle.images.map((i) => ({

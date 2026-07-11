@@ -1,7 +1,8 @@
 import { MetadataRoute } from "next";
 import prisma from "@/lib/prisma";
+import { getSiteUrl } from "@/lib/site-url";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://testdrivefirst.com";
+const SITE_URL = getSiteUrl();
 
 // Regenerate sitemap every 12 hours
 export const revalidate = 43200;
@@ -16,16 +17,17 @@ function typeToSlug(type: string): string {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  let vehicles: any[] = [], news: any[] = [], blogs: any[] = [], brands: any[] = [];
+  let vehicles: any[] = [], news: any[] = [], blogs: any[] = [];
 
   try {
-    [vehicles, news, blogs, brands] = await Promise.all([
+    [vehicles, news, blogs] = await Promise.all([
       prisma.vehicle.findMany({
         where:   { status: "PUBLISHED" },
         select:  {
           slug: true, type: true, name: true,
-          brand:    { select: { slug: true, name: true } },
-          images:   { select: { url: true }, orderBy: { sortOrder: "asc" }, take: 1 },
+          brand:    { select: { slug: true, name: true, logo: true } },
+          featuredImage: true,
+          images:   { select: { url: true }, orderBy: { sortOrder: "asc" }, take: 20 },
           updatedAt: true,
           isPopular: true,
         },
@@ -41,10 +43,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         select:  { slug: true, title: true, coverImage: true, updatedAt: true, publishedAt: true },
         orderBy: { publishedAt: "desc" },
         take:    500,
-      }),
-      prisma.brand.findMany({
-        where:   { status: "PUBLISHED" },
-        select:  { slug: true, name: true, updatedAt: true },
       }),
     ]);
   } catch {
@@ -82,22 +80,44 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/terms`,                   lastModified: new Date(), changeFrequency: "yearly",  priority: 0.3 },
   ];
 
-  /* ── Brand pages ── */
-  const brandPages: MetadataRoute.Sitemap = brands.map(b => ({
-    url:             `${SITE_URL}/cars?brand=${b.slug}`,
-    lastModified:    b.updatedAt,
-    changeFrequency: "weekly" as const,
-    priority:        0.75,
-  }));
-
   /* ── Vehicle detail pages ── */
-  const vehiclePages: MetadataRoute.Sitemap = vehicles.map(v => ({
-    url:             `${SITE_URL}/${typeToSlug(v.type)}/${v.brand.slug}/${v.slug}`,
-    lastModified:    v.updatedAt,
+  const vehiclePages: MetadataRoute.Sitemap = vehicles.map(v => {
+    // Full gallery (deduped, featured image first) for the image sitemap — improves
+    // Google/Bing image search indexing beyond just the single thumbnail.
+    const gallery = Array.from(new Set([
+      ...(v.featuredImage ? [v.featuredImage] : []),
+      ...v.images.map((img: { url: string }) => img.url),
+    ]));
+    return {
+      url:             `${SITE_URL}/${typeToSlug(v.type)}/${v.brand.slug}/${v.slug}`,
+      lastModified:    v.updatedAt,
+      changeFrequency: "weekly" as const,
+      priority:        v.isPopular ? 0.85 : 0.75,
+      ...(gallery.length ? { images: gallery } : {}),
+    };
+  });
+
+  /* ── Brand pages (real, unique per-brand listing pages — only for buckets that have one) ── */
+  const brandPageBuckets = new Set(["cars", "bikes", "ev"]);
+  const brandPageMap = new Map<string, { url: string; lastModified: Date; hasPopular: boolean; logo: string | null }>();
+  for (const v of vehicles) {
+    const bucket = typeToSlug(v.type);
+    if (!brandPageBuckets.has(bucket)) continue;
+    const key = `${bucket}/${v.brand.slug}`;
+    const existing = brandPageMap.get(key);
+    if (!existing) {
+      brandPageMap.set(key, { url: `${SITE_URL}/${bucket}/${v.brand.slug}`, lastModified: v.updatedAt, hasPopular: v.isPopular, logo: v.brand.logo ?? null });
+    } else {
+      if (v.updatedAt > existing.lastModified) existing.lastModified = v.updatedAt;
+      if (v.isPopular) existing.hasPopular = true;
+    }
+  }
+  const brandPages: MetadataRoute.Sitemap = Array.from(brandPageMap.values()).map(({ url, lastModified, hasPopular, logo }) => ({
+    url,
+    lastModified,
     changeFrequency: "weekly" as const,
-    priority:        v.isPopular ? 0.85 : 0.75,
-    // images field for image sitemap (improves image search indexing)
-    ...(v.images[0]?.url ? { images: [v.images[0].url] } : {}),
+    priority: hasPopular ? 0.8 : 0.7,
+    ...(logo ? { images: [logo] } : {}),
   }));
 
   /* ── Popular compare pairs ── */
@@ -148,8 +168,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticPages,
-    ...brandPages,
     ...vehiclePages,
+    ...brandPages,
     ...comparePages,
     ...newsPages,
     ...blogPages,

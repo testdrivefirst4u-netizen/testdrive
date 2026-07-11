@@ -4,13 +4,14 @@ import Image from "next/image";
 import Link from "next/link";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
+import { getSiteUrl } from "@/lib/site-url";
 import { CompareClientSection, type CompareVehicle } from "@/components/compare/CompareClientSection";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://walley.broaddcast.com";
+const SITE_URL = getSiteUrl();
 
 function parseVehicleSlugs(param: string): string[] {
   return param.split("-vs-").filter(Boolean);

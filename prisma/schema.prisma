@@ -431,6 +431,15 @@ model Faq {
 
 model Seo {
   id              String   @id @default(auto()) @map("_id") @db.ObjectId
+  // @unique is required here for the one-to-one @relation below to validate, but a plain
+  // MongoDB unique index on a nullable field treats every document where it's absent as a
+  // colliding "null" — only one Seo row in the WHOLE table could ever have each FK unset.
+  // Since every row here only ever sets exactly one of these four FKs, that silently blocked
+  // all but the very first Seo save across vehicles/brands/news/blogs. Fixed by manually
+  // replacing the underlying MongoDB indexes with PARTIAL unique indexes (only enforced when
+  // the field actually exists) — see scripts one-off migration; `prisma db push` does not
+  // know about the partial filter and would recreate a plain index, so re-run that fix if
+  // this schema is ever pushed again.
   vehicleId       String?  @unique @db.ObjectId
   brandId         String?  @unique @db.ObjectId
   newsId          String?  @unique @db.ObjectId

@@ -8,6 +8,10 @@ import {
   CheckCircle2, AlertCircle, Car, DollarSign, Zap, FileText,
   Settings2,
 } from "lucide-react";
+
+function scrollToSection(id: string) {
+  document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+}
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -43,7 +47,7 @@ interface VehicleData {
   brochureUrl?: string | null; brochureFileId?: string | null;
   status?: string;
   seo?: { metaTitle?: string | null; metaDescription?: string | null; metaKeywords?: string | null; canonicalUrl?: string | null; ogTitle?: string | null; ogDescription?: string | null; ogImage?: string | null } | null;
-  variants?: Array<{ id?: string; name: string; priceDisplay?: string; fuelType?: string; transmission?: string; mileage?: string; range?: string }>;
+  variants?: Array<{ id?: string; name: string; priceDisplay?: string; fuelType?: string; transmission?: string; mileage?: string; range?: string; engine?: string; power?: string; torque?: string }>;
   images?: Array<{ id?: string; url: string; fileId?: string; type?: string; sortOrder?: number }>;
   colours?: Array<{ id?: string; name: string; hexCode?: string; imageUrl?: string }>;
   faqs?: Array<{ id?: string; question: string; answer: string }>;
@@ -56,17 +60,20 @@ function genSlug(name: string) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
-function SectionHeader({ icon: Icon, title, description, action }: {
-  icon: any; title: string; description?: string; action?: React.ReactNode;
+function SectionHeader({ icon: Icon, title, description, action, step }: {
+  icon: any; title: React.ReactNode; description?: string; action?: React.ReactNode; step?: number;
 }) {
   return (
-    <div className="flex items-start justify-between mb-4">
-      <div className="flex items-center gap-2.5">
-        <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center">
-          <Icon className="w-4 h-4 text-blue-600" />
+    <div className="flex items-start justify-between gap-4 mb-6 pb-5 border-b border-gray-100">
+      <div className="flex items-center gap-3.5">
+        {step != null && (
+          <span className="text-xs font-semibold text-gray-300 tabular-nums shrink-0">{String(step).padStart(2, "0")}</span>
+        )}
+        <div className="w-9 h-9 rounded-xl bg-indigo-50 flex items-center justify-center shrink-0">
+          <Icon className="w-4 h-4 text-indigo-600" />
         </div>
         <div>
-          <h3 className="text-sm font-semibold text-gray-900">{title}</h3>
+          <h3 className="text-[15px] font-bold text-gray-900 leading-tight">{title}</h3>
           {description && <p className="text-xs text-gray-500 mt-0.5">{description}</p>}
         </div>
       </div>
@@ -235,6 +242,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
   const [autofilling, setAutofilling] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [validationErrors, setValidationErrors] = useState<string[]>([]);
+  const [galleryUrlInput, setGalleryUrlInput] = useState("");
 
   const [form, setForm] = useState({
     name: vehicle?.name || "",
@@ -308,8 +316,8 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
   const [colours, setColours] = useState<Array<{ name: string; hexCode?: string; imageUrl?: string }>>(
     (vehicle?.colours || []).map((c) => ({ name: c.name, hexCode: c.hexCode || "", imageUrl: c.imageUrl || "" }))
   );
-  const [variants, setVariants] = useState<Array<{ name: string; priceDisplay?: string; fuelType?: string; transmission?: string; mileage?: string; range?: string }>>(
-    (vehicle?.variants || []).map((v) => ({ name: v.name, priceDisplay: v.priceDisplay || "", fuelType: v.fuelType || "", transmission: v.transmission || "", mileage: v.mileage || "", range: v.range || "" }))
+  const [variants, setVariants] = useState<Array<{ name: string; priceDisplay?: string; fuelType?: string; transmission?: string; mileage?: string; range?: string; engine?: string; power?: string; torque?: string }>>(
+    (vehicle?.variants || []).map((v) => ({ name: v.name, priceDisplay: v.priceDisplay || "", fuelType: v.fuelType || "", transmission: v.transmission || "", mileage: v.mileage || "", range: v.range || "", engine: v.engine || "", power: v.power || "", torque: v.torque || "" }))
   );
 
   const vehicleFeatures = (vehicle?.features || []).filter((f) => f.category === "features");
@@ -328,9 +336,33 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
   const showEV = form.type === "EV" || form.isElectric;
   const brandName = brands.find((b) => b.id === form.brandId)?.name || "";
 
+  // Once the admin (or an existing vehicle) has a slug, stop silently rewriting it —
+  // changing an already-published vehicle's slug breaks its live URL. New vehicles keep
+  // auto-following name/brand changes until the admin edits the slug field themselves.
+  const [slugTouched, setSlugTouched] = useState(!!vehicle?.slug);
+
   function autoSlug() {
     if (!form.name) return;
     set("slug", genSlug(`${brandName} ${form.name}`));
+    setSlugTouched(false);
+  }
+
+  function handleNameChange(name: string) {
+    set("name", name);
+    if (!slugTouched) set("slug", genSlug(`${brandName} ${name}`));
+  }
+
+  function handleBrandChange(newBrandId: string) {
+    set("brandId", newBrandId);
+    if (!slugTouched) {
+      const newBrandName = brands.find((b) => b.id === newBrandId)?.name || "";
+      set("slug", genSlug(`${newBrandName} ${form.name}`));
+    }
+  }
+
+  function handleSlugChange(slug: string) {
+    set("slug", slug);
+    setSlugTouched(true);
   }
 
   async function uploadImage(file: File) {
@@ -373,9 +405,25 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
       set("featuredImage", url);
       set("featuredFileId", fileId);
       if (!seo.ogImage) setSeoField("ogImage", url);
+      // An empty gallery would otherwise show no images at all on the vehicle page —
+      // default it to the featured image until the admin adds real gallery shots.
+      setImages((prev) => (prev.length === 0 ? [{ url, fileId, type: "gallery" }] : prev));
       toast.success("Featured image uploaded");
     } catch { toast.error("Upload failed"); }
     finally { setUploading(false); }
+  }
+
+  // Only backfill the gallery once the admin is done editing the URL (blur), not on every
+  // keystroke — otherwise a half-typed URL would get baked into the gallery mid-paste.
+  function backfillGalleryFromFeatured() {
+    setImages((prev) => (prev.length === 0 && form.featuredImage ? [{ url: form.featuredImage, fileId: form.featuredFileId, type: "gallery" }] : prev));
+  }
+
+  function addGalleryImageByUrl() {
+    const url = galleryUrlInput.trim();
+    if (!url) return;
+    setImages((prev) => [...prev, { url, fileId: "", type: "gallery" }]);
+    setGalleryUrlInput("");
   }
 
   async function generateAI(field: string) {
@@ -415,6 +463,10 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
       if (data.error) throw new Error(data.error);
       const d = data.result;
       if (!d || typeof d !== "object" || Array.isArray(d)) throw new Error("AI returned unexpected data. Try again.");
+      // The AI sometimes returns a bare number for what's actually a free-text schema field
+      // (e.g. batteryCapacity: 50 instead of "50 kWh") — Prisma rejects a number for a
+      // String? column with a 500, so coerce everything except the genuinely numeric fields.
+      const str = (v: any): string | undefined => (v === undefined || v === null || v === "" ? undefined : String(v));
       setForm((f) => ({
         ...f,
         description: d.description || f.description,
@@ -423,14 +475,14 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
         priceDisplay: d.priceDisplay || f.priceDisplay,
         priceMin: d.priceMin?.toString() || f.priceMin,
         priceMax: d.priceMax?.toString() || f.priceMax,
-        engine: d.engine || f.engine, power: d.power || f.power, torque: d.torque || f.torque,
-        mileage: d.mileage || f.mileage, topSpeed: d.topSpeed || f.topSpeed,
+        engine: str(d.engine) || f.engine, power: str(d.power) || f.power, torque: str(d.torque) || f.torque,
+        mileage: str(d.mileage) || f.mileage, topSpeed: str(d.topSpeed) || f.topSpeed,
         bodyType: d.bodyType || f.bodyType, segment: d.segment || f.segment,
-        batteryCapacity: d.batteryCapacity || f.batteryCapacity,
-        range: d.range || f.range, chargingTime: d.chargingTime || f.chargingTime,
-        motorPower: d.motorPower || f.motorPower, motorTorque: d.motorTorque || f.motorTorque,
+        batteryCapacity: str(d.batteryCapacity) || f.batteryCapacity,
+        range: str(d.range) || f.range, chargingTime: str(d.chargingTime) || f.chargingTime,
+        motorPower: str(d.motorPower) || f.motorPower, motorTorque: str(d.motorTorque) || f.motorTorque,
         videoUrl: d.videoUrl || f.videoUrl,
-        acceleration: d.acceleration || f.acceleration,
+        acceleration: str(d.acceleration) || f.acceleration,
       }));
       if (d.keyHighlights?.length) setKeyHighlights(d.keyHighlights);
       if (d.pros?.length) setPros(d.pros);
@@ -492,23 +544,30 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
       const vehicleId = saved.id;
       if (saved.slug && saved.slug !== form.slug) set("slug", saved.slug);
 
-      await Promise.all([
+      // Safety net: never save an empty gallery if a featured image exists — fall back to
+      // it so the vehicle page always has at least one image, regardless of how the admin
+      // got here (e.g. AI autofill set featuredImage without touching the gallery state).
+      const effectiveImages = images.length > 0 || !form.featuredImage
+        ? images
+        : [{ url: form.featuredImage, fileId: form.featuredFileId, type: "gallery" }];
+
+      const subResourceResults = await Promise.all([
         fetch(`/api/admin/vehicles/${vehicleId}/variants`, {
           method: "PUT", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ variants }),
-        }),
+        }).then((r) => ({ label: "Variants", ok: r.ok })).catch(() => ({ label: "Variants", ok: false })),
         fetch(`/api/admin/vehicles/${vehicleId}/colours`, {
           method: "PUT", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ colours }),
-        }),
+        }).then((r) => ({ label: "Colours", ok: r.ok })).catch(() => ({ label: "Colours", ok: false })),
         fetch(`/api/admin/vehicles/${vehicleId}/images`, {
           method: "PUT", headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ images }),
-        }),
+          body: JSON.stringify({ images: effectiveImages }),
+        }).then((r) => ({ label: "Images", ok: r.ok })).catch(() => ({ label: "Images", ok: false })),
         fetch(`/api/admin/vehicles/${vehicleId}/faqs`, {
           method: "PUT", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ faqs }),
-        }),
+        }).then((r) => ({ label: "FAQs", ok: r.ok })).catch(() => ({ label: "FAQs", ok: false })),
         fetch(`/api/admin/vehicles/${vehicleId}/features`, {
           method: "PUT", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
@@ -517,10 +576,15 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
               ...safety.map((s) => ({ ...s, category: "safety" })),
             ],
           }),
-        }),
+        }).then((r) => ({ label: "Features", ok: r.ok })).catch(() => ({ label: "Features", ok: false })),
       ]);
 
-      toast.success(isEdit ? "Vehicle updated!" : "Vehicle created!");
+      const failed = subResourceResults.filter((r) => !r.ok).map((r) => r.label);
+      if (failed.length > 0) {
+        toast.error(`Vehicle saved, but ${failed.join(", ")} failed to save — please try saving again.`);
+      } else {
+        toast.success(isEdit ? "Vehicle updated!" : "Vehicle created!");
+      }
       router.push("/admin/vehicles");
       router.refresh();
     } catch (e: any) { toast.error(e.message); }
@@ -528,27 +592,27 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
   }
 
   const completionItems = [
-    { label: "Name & Brand", done: !!(form.name && form.brandId) },
-    { label: "Category & Type", done: !!(form.categoryId && form.type) },
-    { label: "Price", done: !!(form.priceDisplay || form.priceMin) },
-    { label: "Description", done: !!(form.shortDescription && form.description) },
-    { label: "Images", done: images.length > 0 || !!form.featuredImage },
-    { label: "Variants", done: variants.length > 0 },
-    { label: "Colours", done: colours.length > 0 },
-    { label: "Features (5+)", done: features.length >= 5 },
-    { label: "Safety (3+)", done: safety.length >= 3 },
-    { label: "SEO", done: !!(seo.metaTitle && seo.metaDescription) },
+    { label: "Name & Brand", done: !!(form.name && form.brandId), sectionId: "sec-info" },
+    { label: "Category & Type", done: !!(form.categoryId && form.type), sectionId: "sec-info" },
+    { label: "Price", done: !!(form.priceDisplay || form.priceMin), sectionId: "sec-pricing" },
+    { label: "Description", done: !!(form.shortDescription && form.description), sectionId: "sec-content" },
+    { label: "Images", done: images.length > 0 || !!form.featuredImage, sectionId: "sec-media" },
+    { label: "Variants", done: variants.length > 0, sectionId: "sec-variants" },
+    { label: "Colours", done: colours.length > 0, sectionId: "sec-media" },
+    { label: "Features (5+)", done: features.length >= 5, sectionId: "sec-features" },
+    { label: "Safety (3+)", done: safety.length >= 3, sectionId: "sec-features" },
+    { label: "SEO", done: !!(seo.metaTitle && seo.metaDescription), sectionId: "sec-seo" },
   ];
   const completedCount = completionItems.filter((i) => i.done).length;
 
   return (
     <form onSubmit={handleSubmit}>
-      <div className="grid grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
         {/* ══════════════════════════════════════════
             LEFT — main content
         ══════════════════════════════════════════ */}
-        <div className="col-span-8 space-y-6">
+        <div className="lg:col-span-8 space-y-7 min-w-0">
 
           {/* Validation banner */}
           {validationErrors.length > 0 && (
@@ -566,9 +630,9 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           )}
 
           {/* ── SECTION 1: Vehicle Info ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
-              <SectionHeader icon={Car} title="Vehicle Information" description="Core identity — name, brand, type, category" />
+          <Card id="sec-info" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
+              <SectionHeader icon={Car} title="Vehicle Information" description="Core identity — name, brand, type, category" step={1} />
 
               <div className="space-y-4">
                 <div className="grid grid-cols-2 gap-4">
@@ -576,15 +640,15 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                     <Label className="text-xs font-medium text-gray-700">Vehicle Name *</Label>
                     <Input
                       value={form.name}
-                      onChange={(e) => { set("name", e.target.value); if (!form.slug) set("slug", genSlug(`${brandName} ${e.target.value}`)); }}
+                      onChange={(e) => handleNameChange(e.target.value)}
                       required placeholder="e.g. Nexon EV Max"
-                      className="h-9"
+                      className="h-10"
                     />
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Vehicle Type *</Label>
                     <Select value={form.type} onValueChange={(v) => set("type", v)}>
-                      <SelectTrigger className="h-9"><SelectValue /></SelectTrigger>
+                      <SelectTrigger className="h-10"><SelectValue /></SelectTrigger>
                       <SelectContent>
                         <SelectItem value="CAR">Car</SelectItem>
                         <SelectItem value="BIKE">Bike</SelectItem>
@@ -599,15 +663,15 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Brand *</Label>
-                    <Select value={form.brandId} onValueChange={(v) => set("brandId", v)}>
-                      <SelectTrigger className="h-9"><SelectValue placeholder="Select brand" /></SelectTrigger>
+                    <Select value={form.brandId} onValueChange={handleBrandChange}>
+                      <SelectTrigger className="h-10"><SelectValue placeholder="Select brand" /></SelectTrigger>
                       <SelectContent>{brands.map((b) => <SelectItem key={b.id} value={b.id}>{b.name}</SelectItem>)}</SelectContent>
                     </Select>
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Category *</Label>
                     <Select value={form.categoryId} onValueChange={(v) => set("categoryId", v)}>
-                      <SelectTrigger className="h-9"><SelectValue placeholder="Select category" /></SelectTrigger>
+                      <SelectTrigger className="h-10"><SelectValue placeholder="Select category" /></SelectTrigger>
                       <SelectContent>{filteredCategories.map((c) => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
                     </Select>
                   </div>
@@ -618,7 +682,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   <div className="flex gap-2">
                     <Input
                       value={form.slug}
-                      onChange={(e) => set("slug", e.target.value)}
+                      onChange={(e) => handleSlugChange(e.target.value)}
                       placeholder="auto-generated from name"
                       className="flex-1 font-mono text-sm h-9"
                     />
@@ -633,7 +697,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Body Type</Label>
                     <Select value={form.bodyType} onValueChange={(v) => set("bodyType", v)}>
-                      <SelectTrigger className="h-9"><SelectValue placeholder="Select" /></SelectTrigger>
+                      <SelectTrigger className="h-10"><SelectValue placeholder="Select" /></SelectTrigger>
                       <SelectContent>
                         {["SUV", "Sedan", "Hatchback", "MUV", "Crossover", "Convertible", "Pickup", "Van", "Minivan", "Cruiser", "Sports", "Naked", "Adventure", "Commuter"].map((t) => (
                           <SelectItem key={t} value={t}>{t}</SelectItem>
@@ -643,7 +707,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Segment</Label>
-                    <Input value={form.segment} onChange={(e) => set("segment", e.target.value)} placeholder="e.g. Premium SUV" className="h-9" />
+                    <Input value={form.segment} onChange={(e) => set("segment", e.target.value)} placeholder="e.g. Premium SUV" className="h-10" />
                   </div>
                 </div>
               </div>
@@ -651,32 +715,32 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 2: Pricing ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
-              <SectionHeader icon={DollarSign} title="Pricing" description="Price range and display text" />
+          <Card id="sec-pricing" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
+              <SectionHeader icon={DollarSign} title="Pricing" description="Price range and display text" step={2} />
               <div className="space-y-4">
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Price Display</Label>
-                  <Input value={form.priceDisplay} onChange={(e) => set("priceDisplay", e.target.value)} placeholder="e.g. ₹8.50 - ₹14.00 Lakh" className="h-9" />
+                  <Input value={form.priceDisplay} onChange={(e) => set("priceDisplay", e.target.value)} placeholder="e.g. ₹8.50 - ₹14.00 Lakh" className="h-10" />
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Min Price (Lakhs)</Label>
-                    <Input type="number" step="0.01" value={form.priceMin} onChange={(e) => set("priceMin", e.target.value)} placeholder="8.50" className="h-9" />
+                    <Input type="number" step="0.01" value={form.priceMin} onChange={(e) => set("priceMin", e.target.value)} placeholder="8.50" className="h-10" />
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Max Price (Lakhs)</Label>
-                    <Input type="number" step="0.01" value={form.priceMax} onChange={(e) => set("priceMax", e.target.value)} placeholder="14.00" className="h-9" />
+                    <Input type="number" step="0.01" value={form.priceMax} onChange={(e) => set("priceMax", e.target.value)} placeholder="14.00" className="h-10" />
                   </div>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Ex-Showroom (₹)</Label>
-                    <Input type="number" value={form.exShowroomPrice} onChange={(e) => set("exShowroomPrice", e.target.value)} className="h-9" />
+                    <Input type="number" value={form.exShowroomPrice} onChange={(e) => set("exShowroomPrice", e.target.value)} className="h-10" />
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">On-Road Price (₹)</Label>
-                    <Input type="number" value={form.onRoadPrice} onChange={(e) => set("onRoadPrice", e.target.value)} className="h-9" />
+                    <Input type="number" value={form.onRoadPrice} onChange={(e) => set("onRoadPrice", e.target.value)} className="h-10" />
                   </div>
                 </div>
               </div>
@@ -684,48 +748,48 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 3: Performance & Specs ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
-              <SectionHeader icon={Zap} title="Performance & Specs" description="Engine, power, drivetrain, mileage" />
+          <Card id="sec-specs" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
+              <SectionHeader icon={Zap} title="Performance & Specs" description="Engine, power, drivetrain, mileage" step={3} />
               <div className="grid grid-cols-3 gap-4">
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Engine</Label>
-                  <Input value={form.engine} onChange={(e) => set("engine", e.target.value)} placeholder="1.2L Turbo" className="h-9" />
+                  <Input value={form.engine} onChange={(e) => set("engine", e.target.value)} placeholder="1.2L Turbo" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Power</Label>
-                  <Input value={form.power} onChange={(e) => set("power", e.target.value)} placeholder="120 bhp" className="h-9" />
+                  <Input value={form.power} onChange={(e) => set("power", e.target.value)} placeholder="120 bhp" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Torque</Label>
-                  <Input value={form.torque} onChange={(e) => set("torque", e.target.value)} placeholder="170 Nm" className="h-9" />
+                  <Input value={form.torque} onChange={(e) => set("torque", e.target.value)} placeholder="170 Nm" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Mileage</Label>
-                  <Input value={form.mileage} onChange={(e) => set("mileage", e.target.value)} placeholder="18.4 kmpl" className="h-9" />
+                  <Input value={form.mileage} onChange={(e) => set("mileage", e.target.value)} placeholder="18.4 kmpl" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Top Speed</Label>
-                  <Input value={form.topSpeed} onChange={(e) => set("topSpeed", e.target.value)} placeholder="180 km/h" className="h-9" />
+                  <Input value={form.topSpeed} onChange={(e) => set("topSpeed", e.target.value)} placeholder="180 km/h" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">0–100 km/h</Label>
-                  <Input value={form.acceleration} onChange={(e) => set("acceleration", e.target.value)} placeholder="8.5 sec" className="h-9" />
+                  <Input value={form.acceleration} onChange={(e) => set("acceleration", e.target.value)} placeholder="8.5 sec" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Drivetrain</Label>
                   <Select value={form.drivetrainType} onValueChange={(v) => set("drivetrainType", v)}>
-                    <SelectTrigger className="h-9"><SelectValue placeholder="Select" /></SelectTrigger>
+                    <SelectTrigger className="h-10"><SelectValue placeholder="Select" /></SelectTrigger>
                     <SelectContent>{["FWD", "RWD", "AWD", "4WD"].map((d) => <SelectItem key={d} value={d}>{d}</SelectItem>)}</SelectContent>
                   </Select>
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Seating Capacity</Label>
-                  <Input type="number" value={form.seatingCapacity} onChange={(e) => set("seatingCapacity", e.target.value)} placeholder="5" className="h-9" />
+                  <Input type="number" value={form.seatingCapacity} onChange={(e) => set("seatingCapacity", e.target.value)} placeholder="5" className="h-10" />
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Vehicle Warranty</Label>
-                  <Input value={form.vehicleWarranty} onChange={(e) => set("vehicleWarranty", e.target.value)} placeholder="3 yrs / 1,00,000 km" className="h-9" />
+                  <Input value={form.vehicleWarranty} onChange={(e) => set("vehicleWarranty", e.target.value)} placeholder="3 yrs / 1,00,000 km" className="h-10" />
                 </div>
               </div>
 
@@ -736,35 +800,35 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   <div className="grid grid-cols-3 gap-4">
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Battery Capacity</Label>
-                      <Input value={form.batteryCapacity} onChange={(e) => set("batteryCapacity", e.target.value)} placeholder="40.5 kWh" className="h-9" />
+                      <Input value={form.batteryCapacity} onChange={(e) => set("batteryCapacity", e.target.value)} placeholder="40.5 kWh" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Driving Range</Label>
-                      <Input value={form.range} onChange={(e) => set("range", e.target.value)} placeholder="465 km (ARAI)" className="h-9" />
+                      <Input value={form.range} onChange={(e) => set("range", e.target.value)} placeholder="465 km (ARAI)" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Motor Power</Label>
-                      <Input value={form.motorPower} onChange={(e) => set("motorPower", e.target.value)} placeholder="143 PS" className="h-9" />
+                      <Input value={form.motorPower} onChange={(e) => set("motorPower", e.target.value)} placeholder="143 PS" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Motor Torque</Label>
-                      <Input value={form.motorTorque} onChange={(e) => set("motorTorque", e.target.value)} placeholder="250 Nm" className="h-9" />
+                      <Input value={form.motorTorque} onChange={(e) => set("motorTorque", e.target.value)} placeholder="250 Nm" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">AC Charging Time</Label>
-                      <Input value={form.acChargingTime} onChange={(e) => set("acChargingTime", e.target.value)} placeholder="8.8 hrs" className="h-9" />
+                      <Input value={form.acChargingTime} onChange={(e) => set("acChargingTime", e.target.value)} placeholder="8.8 hrs" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">DC Fast Charging</Label>
-                      <Input value={form.dcChargingTime} onChange={(e) => set("dcChargingTime", e.target.value)} placeholder="56 min (80%)" className="h-9" />
+                      <Input value={form.dcChargingTime} onChange={(e) => set("dcChargingTime", e.target.value)} placeholder="56 min (80%)" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Charging Port Type</Label>
-                      <Input value={form.chargingPortType} onChange={(e) => set("chargingPortType", e.target.value)} placeholder="CCS2 / CHAdeMO" className="h-9" />
+                      <Input value={form.chargingPortType} onChange={(e) => set("chargingPortType", e.target.value)} placeholder="CCS2 / CHAdeMO" className="h-10" />
                     </div>
                     <div className="space-y-1.5">
                       <Label className="text-xs font-medium text-gray-700">Battery Warranty</Label>
-                      <Input value={form.batteryWarranty} onChange={(e) => set("batteryWarranty", e.target.value)} placeholder="8 yrs / 1,60,000 km" className="h-9" />
+                      <Input value={form.batteryWarranty} onChange={(e) => set("batteryWarranty", e.target.value)} placeholder="8 yrs / 1,60,000 km" className="h-10" />
                     </div>
                     <div className="flex items-center gap-2 pt-5">
                       <Switch id="fastCharging" checked={form.fastCharging} onCheckedChange={(v) => set("fastCharging", v)} />
@@ -777,12 +841,13 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 4: Content ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
+          <Card id="sec-content" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
               <SectionHeader
                 icon={FileText}
                 title="Content"
                 description="Descriptions, highlights, pros & cons"
+                step={4}
                 action={
                   <Button type="button" variant="outline" size="sm" onClick={() => generateAI("description")} disabled={!!aiLoading} className="h-8 text-xs">
                     {aiLoading === "description" ? <Loader2 className="w-3 h-3 mr-1 animate-spin" /> : <Wand2 className="w-3 h-3 mr-1" />} AI Write
@@ -826,7 +891,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   <div className="space-y-2">
                     {keyHighlights.map((h, i) => (
                       <div key={i} className="flex gap-2">
-                        <Input value={h} onChange={(e) => setKeyHighlights((p) => p.map((x, j) => j === i ? e.target.value : x))} placeholder={`Highlight ${i + 1}`} className="h-8 text-sm" />
+                        <Input value={h} onChange={(e) => setKeyHighlights((p) => p.map((x, j) => j === i ? e.target.value : x))} placeholder={`Highlight ${i + 1}`} className="h-9 text-sm" />
                         <Button type="button" variant="ghost" size="sm" onClick={() => setKeyHighlights((p) => p.filter((_, j) => j !== i))} className="h-8 w-8 p-0"><X className="w-3.5 h-3.5" /></Button>
                       </div>
                     ))}
@@ -848,7 +913,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                     <div className="space-y-1.5">
                       {pros.map((p, i) => (
                         <div key={i} className="flex gap-1.5">
-                          <Input value={p} onChange={(e) => setPros((prev) => prev.map((x, j) => j === i ? e.target.value : x))} className="text-sm h-8" placeholder="e.g. Spacious boot" />
+                          <Input value={p} onChange={(e) => setPros((prev) => prev.map((x, j) => j === i ? e.target.value : x))} className="text-sm h-9" placeholder="e.g. Spacious boot" />
                           <Button type="button" variant="ghost" size="sm" onClick={() => setPros((prev) => prev.filter((_, j) => j !== i))} className="h-8 w-8 p-0"><X className="w-3 h-3" /></Button>
                         </div>
                       ))}
@@ -865,7 +930,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                     <div className="space-y-1.5">
                       {cons.map((c, i) => (
                         <div key={i} className="flex gap-1.5">
-                          <Input value={c} onChange={(e) => setCons((prev) => prev.map((x, j) => j === i ? e.target.value : x))} className="text-sm h-8" placeholder="e.g. Expensive on-road" />
+                          <Input value={c} onChange={(e) => setCons((prev) => prev.map((x, j) => j === i ? e.target.value : x))} className="text-sm h-9" placeholder="e.g. Expensive on-road" />
                           <Button type="button" variant="ghost" size="sm" onClick={() => setCons((prev) => prev.filter((_, j) => j !== i))} className="h-8 w-8 p-0"><X className="w-3 h-3" /></Button>
                         </div>
                       ))}
@@ -877,9 +942,9 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 5: Media ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
-              <SectionHeader icon={ImageIcon} title="Media" description="Featured image, gallery & colours" />
+          <Card id="sec-media" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
+              <SectionHeader icon={ImageIcon} title="Media" description="Featured image, gallery & colours" step={5} />
 
               {/* Featured Image */}
               <div className="mb-5">
@@ -899,7 +964,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                     <input type="file" accept="image/*" className="hidden" onChange={handleFeaturedImageUpload} disabled={uploading} />
                   </label>
                 )}
-                <Input placeholder="Or paste image URL" value={form.featuredImage} onChange={(e) => set("featuredImage", e.target.value)} className="h-8 text-sm" />
+                <Input placeholder="Or paste image URL" value={form.featuredImage} onChange={(e) => set("featuredImage", e.target.value)} onBlur={backfillGalleryFromFeatured} className="h-9 text-sm" />
               </div>
 
               <Separator className="my-5" />
@@ -907,12 +972,27 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
               {/* Gallery */}
               <div className="mb-5">
                 <Label className="text-xs font-semibold text-gray-700 uppercase tracking-wide block mb-2">Gallery Images</Label>
-                <label className="flex flex-col items-center gap-1.5 cursor-pointer border-2 border-dashed border-gray-200 rounded-xl px-6 py-6 hover:bg-gray-50 transition-colors mb-3">
+                <label className="flex flex-col items-center gap-1.5 cursor-pointer border-2 border-dashed border-gray-200 rounded-xl px-6 py-6 hover:bg-gray-50 transition-colors mb-2">
                   <ImageIcon className="w-7 h-7 text-gray-400" />
                   <span className="text-sm text-gray-500 font-medium">{uploading ? "Uploading…" : "Click to upload gallery images"}</span>
                   <span className="text-xs text-gray-400">Multiple files · JPG, PNG, WebP</span>
                   <input type="file" accept="image/*" multiple className="hidden" onChange={handleImageUpload} disabled={uploading} />
                 </label>
+                <div className="flex gap-2 mb-3">
+                  <Input
+                    placeholder="Or paste image URL"
+                    value={galleryUrlInput}
+                    onChange={(e) => setGalleryUrlInput(e.target.value)}
+                    onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); addGalleryImageByUrl(); } }}
+                    className="h-9 text-sm"
+                  />
+                  <Button type="button" variant="outline" size="sm" onClick={addGalleryImageByUrl} className="h-8 text-xs shrink-0">
+                    <Plus className="w-3 h-3 mr-1" /> Add
+                  </Button>
+                </div>
+                {images.length === 0 && form.featuredImage && (
+                  <p className="text-xs text-gray-400 mb-3">No gallery images yet — the featured image above will be used until you add some.</p>
+                )}
                 {images.length > 0 && (
                   <div className="grid grid-cols-5 gap-2">
                     {images.map((img, i) => (
@@ -953,23 +1033,20 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 6: Features & Safety ── */}
-          <div className="grid grid-cols-2 gap-6">
-            <Card className="shadow-sm">
-              <CardContent className="p-6">
-                <div className="flex items-start justify-between mb-4">
-                  <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center">
-                      <CheckCircle2 className="w-4 h-4 text-green-600" />
-                    </div>
-                    <div>
-                      <h3 className="text-sm font-semibold text-gray-900">Key Features <span className="text-gray-400 font-normal">(min 5)</span></h3>
-                      <p className="text-xs text-gray-500 mt-0.5">Comfort, infotainment, convenience</p>
-                    </div>
-                  </div>
-                  <Button type="button" variant="outline" size="sm" onClick={() => setFeatures((p) => [...p, { name: "", available: true }])} className="h-7 text-xs">
-                    <Plus className="w-3 h-3 mr-1" /> Add
-                  </Button>
-                </div>
+          <div id="sec-features" className="grid grid-cols-1 sm:grid-cols-2 gap-6 scroll-mt-16">
+            <Card className="border-gray-200 shadow-none rounded-2xl">
+              <CardContent className="p-7">
+                <SectionHeader
+                  icon={CheckCircle2}
+                  title={<>Key Features <span className="text-gray-400 font-normal text-xs">(min 5)</span></>}
+                  description="Comfort, infotainment, convenience"
+                  step={6}
+                  action={
+                    <Button type="button" variant="outline" size="sm" onClick={() => setFeatures((p) => [...p, { name: "", available: true }])} className="h-8 text-xs">
+                      <Plus className="w-3 h-3 mr-1" /> Add
+                    </Button>
+                  }
+                />
                 <div className="space-y-2">
                   {features.length === 0 && (
                     <p className="text-xs text-gray-400 text-center py-4">No features. Add manually or use AI Autofill.</p>
@@ -977,7 +1054,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   {features.map((f, i) => (
                     <div key={i} className="flex items-center gap-2">
                       <Switch checked={f.available} onCheckedChange={(v) => setFeatures((p) => p.map((x, j) => j === i ? { ...x, available: v } : x))} />
-                      <Input value={f.name} onChange={(e) => setFeatures((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. Sunroof, CarPlay" className="flex-1 text-xs h-8" />
+                      <Input value={f.name} onChange={(e) => setFeatures((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. Sunroof, CarPlay" className="flex-1 text-xs h-9" />
                       <Button type="button" variant="ghost" size="sm" onClick={() => setFeatures((p) => p.filter((_, j) => j !== i))} className="h-8 w-8 p-0"><X className="w-3 h-3 text-red-500" /></Button>
                     </div>
                   ))}
@@ -988,22 +1065,18 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
               </CardContent>
             </Card>
 
-            <Card className="shadow-sm">
-              <CardContent className="p-6">
-                <div className="flex items-start justify-between mb-4">
-                  <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center">
-                      <Shield className="w-4 h-4 text-blue-600" />
-                    </div>
-                    <div>
-                      <h3 className="text-sm font-semibold text-gray-900">Safety Features <span className="text-gray-400 font-normal">(min 3)</span></h3>
-                      <p className="text-xs text-gray-500 mt-0.5">ADAS, airbags, braking</p>
-                    </div>
-                  </div>
-                  <Button type="button" variant="outline" size="sm" onClick={() => setSafety((p) => [...p, { name: "", available: true }])} className="h-7 text-xs">
-                    <Plus className="w-3 h-3 mr-1" /> Add
-                  </Button>
-                </div>
+            <Card className="border-gray-200 shadow-none rounded-2xl">
+              <CardContent className="p-7">
+                <SectionHeader
+                  icon={Shield}
+                  title={<>Safety Features <span className="text-gray-400 font-normal text-xs">(min 3)</span></>}
+                  description="ADAS, airbags, braking"
+                  action={
+                    <Button type="button" variant="outline" size="sm" onClick={() => setSafety((p) => [...p, { name: "", available: true }])} className="h-8 text-xs">
+                      <Plus className="w-3 h-3 mr-1" /> Add
+                    </Button>
+                  }
+                />
                 <div className="space-y-2">
                   {safety.length === 0 && (
                     <p className="text-xs text-gray-400 text-center py-4">No safety features yet.</p>
@@ -1011,7 +1084,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   {safety.map((s, i) => (
                     <div key={i} className="flex items-center gap-2">
                       <Switch checked={s.available} onCheckedChange={(v) => setSafety((p) => p.map((x, j) => j === i ? { ...x, available: v } : x))} />
-                      <Input value={s.name} onChange={(e) => setSafety((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. 6 Airbags, ABS" className="flex-1 text-xs h-8" />
+                      <Input value={s.name} onChange={(e) => setSafety((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. 6 Airbags, ABS" className="flex-1 text-xs h-9" />
                       <Button type="button" variant="ghost" size="sm" onClick={() => setSafety((p) => p.filter((_, j) => j !== i))} className="h-8 w-8 p-0"><X className="w-3 h-3 text-red-500" /></Button>
                     </div>
                   ))}
@@ -1024,14 +1097,15 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </div>
 
           {/* ── SECTION 7: Variants ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
+          <Card id="sec-variants" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
               <SectionHeader
                 icon={Settings2}
                 title="Variants"
                 description="Trims, grades and their prices"
+                step={7}
                 action={
-                  <Button type="button" variant="outline" size="sm" onClick={() => setVariants((p) => [...p, { name: "", priceDisplay: "", fuelType: "", transmission: "" }])} className="h-8 text-xs">
+                  <Button type="button" variant="outline" size="sm" onClick={() => setVariants((p) => [...p, { name: "", priceDisplay: "", fuelType: "", transmission: "", mileage: "", range: "", engine: "", power: "", torque: "" }])} className="h-8 text-xs">
                     <Plus className="w-3 h-3 mr-1" /> Add Variant
                   </Button>
                 }
@@ -1047,11 +1121,11 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                     <div className="grid grid-cols-5 gap-3">
                       <div className="col-span-2 space-y-1">
                         <Label className="text-[11px] text-gray-500">Name *</Label>
-                        <Input value={v.name} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. Base, Top" className="h-8 text-sm" />
+                        <Input value={v.name} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, name: e.target.value } : x))} placeholder="e.g. Base, Top" className="h-9 text-sm" />
                       </div>
                       <div className="space-y-1">
                         <Label className="text-[11px] text-gray-500">Price</Label>
-                        <Input value={v.priceDisplay || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, priceDisplay: e.target.value } : x))} placeholder="₹9.50 L" className="h-8 text-sm" />
+                        <Input value={v.priceDisplay || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, priceDisplay: e.target.value } : x))} placeholder="₹9.50 L" className="h-9 text-sm" />
                       </div>
                       <div className="space-y-1">
                         <Label className="text-[11px] text-gray-500">Fuel</Label>
@@ -1068,6 +1142,28 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                         </Select>
                       </div>
                     </div>
+                    <div className="grid grid-cols-5 gap-3 mt-3">
+                      <div className="space-y-1">
+                        <Label className="text-[11px] text-gray-500">Engine</Label>
+                        <Input value={v.engine || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, engine: e.target.value } : x))} placeholder="1197cc" className="h-9 text-sm" />
+                      </div>
+                      <div className="space-y-1">
+                        <Label className="text-[11px] text-gray-500">Power</Label>
+                        <Input value={v.power || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, power: e.target.value } : x))} placeholder="88 PS" className="h-9 text-sm" />
+                      </div>
+                      <div className="space-y-1">
+                        <Label className="text-[11px] text-gray-500">Torque</Label>
+                        <Input value={v.torque || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, torque: e.target.value } : x))} placeholder="113 Nm" className="h-9 text-sm" />
+                      </div>
+                      <div className="space-y-1">
+                        <Label className="text-[11px] text-gray-500">Mileage</Label>
+                        <Input value={v.mileage || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, mileage: e.target.value } : x))} placeholder="20.5 km/l" className="h-9 text-sm" />
+                      </div>
+                      <div className="space-y-1">
+                        <Label className="text-[11px] text-gray-500">Range</Label>
+                        <Input value={v.range || ""} onChange={(e) => setVariants((p) => p.map((x, j) => j === i ? { ...x, range: e.target.value } : x))} placeholder="EV range" className="h-9 text-sm" />
+                      </div>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -1075,12 +1171,13 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 8: FAQs ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
+          <Card id="sec-faqs" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
               <SectionHeader
                 icon={HelpCircle}
                 title="FAQs"
                 description="Frequently asked questions"
+                step={8}
                 action={
                   <div className="flex gap-2">
                     <Button type="button" variant="outline" size="sm" onClick={() => generateAI("faqs")} disabled={!!aiLoading} className="h-8 text-xs">
@@ -1101,7 +1198,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                       <Button type="button" variant="ghost" size="sm" onClick={() => setFaqs((p) => p.filter((_, j) => j !== i))} className="h-7 w-7 p-0"><Trash2 className="w-3.5 h-3.5 text-red-500" /></Button>
                     </div>
                     <div className="space-y-2">
-                      <Input value={faq.question} onChange={(e) => setFaqs((p) => p.map((x, j) => j === i ? { ...x, question: e.target.value } : x))} placeholder="Question…" className="h-8 text-sm" />
+                      <Input value={faq.question} onChange={(e) => setFaqs((p) => p.map((x, j) => j === i ? { ...x, question: e.target.value } : x))} placeholder="Question…" className="h-9 text-sm" />
                       <Textarea value={faq.answer} onChange={(e) => setFaqs((p) => p.map((x, j) => j === i ? { ...x, answer: e.target.value } : x))} rows={2} placeholder="Answer…" className="text-sm resize-none" />
                     </div>
                   </div>
@@ -1111,12 +1208,13 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* ── SECTION 9: SEO ── */}
-          <Card className="shadow-sm">
-            <CardContent className="p-6">
+          <Card id="sec-seo" className="border-gray-200 shadow-none rounded-2xl scroll-mt-16">
+            <CardContent className="p-7">
               <SectionHeader
                 icon={Globe}
                 title="SEO"
                 description="Search & social appearance"
+                step={9}
                 action={
                   <div className="flex gap-2">
                     <Button type="button" variant="outline" size="sm" onClick={() => generateAI("seo_title")} disabled={!!aiLoading} className="h-8 text-xs">
@@ -1131,7 +1229,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
               <div className="space-y-4">
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Meta Title * <span className="text-gray-400">(50–60 chars)</span></Label>
-                  <Input value={seo.metaTitle} onChange={(e) => setSeoField("metaTitle", e.target.value)} placeholder={`${form.name} Price, Specs & Review | Walley`} maxLength={80} className="h-9" />
+                  <Input value={seo.metaTitle} onChange={(e) => setSeoField("metaTitle", e.target.value)} placeholder={`${form.name} Price, Specs & Review | Walley`} maxLength={80} className="h-10" />
                   <p className={`text-[11px] ${seo.metaTitle.length > 60 ? "text-amber-500" : "text-gray-400"}`}>{seo.metaTitle.length}/80</p>
                 </div>
                 <div className="space-y-1.5">
@@ -1142,11 +1240,11 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Meta Keywords</Label>
-                    <Input value={seo.metaKeywords} onChange={(e) => setSeoField("metaKeywords", e.target.value)} placeholder="keyword1, keyword2" className="h-9" />
+                    <Input value={seo.metaKeywords} onChange={(e) => setSeoField("metaKeywords", e.target.value)} placeholder="keyword1, keyword2" className="h-10" />
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Canonical URL</Label>
-                    <Input value={seo.canonicalUrl} onChange={(e) => setSeoField("canonicalUrl", e.target.value)} placeholder={`https://testdrivefirst.com/cars/${form.slug}`} className="h-9" />
+                    <Input value={seo.canonicalUrl} onChange={(e) => setSeoField("canonicalUrl", e.target.value)} placeholder={`https://testdrivefirst.com/cars/${form.slug}`} className="h-10" />
                   </div>
                 </div>
                 <Separator />
@@ -1154,16 +1252,16 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">OG Title</Label>
-                    <Input value={seo.ogTitle} onChange={(e) => setSeoField("ogTitle", e.target.value)} placeholder={seo.metaTitle || form.name} className="h-9" />
+                    <Input value={seo.ogTitle} onChange={(e) => setSeoField("ogTitle", e.target.value)} placeholder={seo.metaTitle || form.name} className="h-10" />
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">OG Description</Label>
-                    <Input value={seo.ogDescription} onChange={(e) => setSeoField("ogDescription", e.target.value)} className="h-9" />
+                    <Input value={seo.ogDescription} onChange={(e) => setSeoField("ogDescription", e.target.value)} className="h-10" />
                   </div>
                 </div>
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">OG Image <span className="text-gray-400">(1200×630px)</span></Label>
-                  <Input value={seo.ogImage} onChange={(e) => setSeoField("ogImage", e.target.value)} placeholder={form.featuredImage || "https://…"} className="h-9" />
+                  <Input value={seo.ogImage} onChange={(e) => setSeoField("ogImage", e.target.value)} placeholder={form.featuredImage || "https://…"} className="h-10" />
                 </div>
 
                 <Separator className="my-2" />
@@ -1189,7 +1287,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
         {/* ══════════════════════════════════════════
             RIGHT — sticky sidebar
         ══════════════════════════════════════════ */}
-        <div className="col-span-4 sticky top-6 space-y-4">
+        <div className="lg:col-span-4 lg:sticky lg:top-6 space-y-4">
 
           {/* Vehicle Card Preview */}
           <div>
@@ -1208,24 +1306,31 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
             />
           </div>
 
-          {/* Actions */}
-          <Card className="shadow-sm border-0 ring-1 ring-gray-200">
-            <CardContent className="p-5 space-y-2.5">
-              <Button type="submit" className="w-full h-10 bg-blue-600 hover:bg-blue-700 font-semibold" disabled={saving}>
-                {saving ? <Loader2 className="w-4 h-4 mr-2 animate-spin" /> : null}
-                {isEdit ? "Update Vehicle" : "Save as Draft"}
-              </Button>
-              {form.status !== "PUBLISHED" && (
-                <Button type="button" className="w-full h-10 bg-green-600 hover:bg-green-700 font-semibold" disabled={saving}
-                  onClick={(e) => { e.preventDefault(); handleSubmit(e as any, "PUBLISHED"); }}>
-                  <CheckCircle2 className="w-4 h-4 mr-2" /> Publish
-                </Button>
-              )}
-              {form.status === "PUBLISHED" && (
-                <Button type="button" variant="outline" className="w-full h-10 text-amber-600 border-amber-200 hover:bg-amber-50" disabled={saving}
-                  onClick={(e) => { e.preventDefault(); handleSubmit(e as any, "DRAFT"); }}>
-                  Unpublish to Draft
-                </Button>
+          {/* Actions — one clear primary action, everything else demoted */}
+          <Card className="border-gray-200 shadow-md rounded-2xl">
+            <CardContent className="p-5 space-y-2">
+              {form.status !== "PUBLISHED" ? (
+                <>
+                  <Button type="button" className="w-full h-11 bg-indigo-600 hover:bg-indigo-700 font-semibold" disabled={saving}
+                    onClick={(e) => { e.preventDefault(); handleSubmit(e as any, "PUBLISHED"); }}>
+                    {saving ? <Loader2 className="w-4 h-4 mr-2 animate-spin" /> : <CheckCircle2 className="w-4 h-4 mr-2" />}
+                    Publish
+                  </Button>
+                  <Button type="submit" variant="outline" className="w-full h-10 font-medium" disabled={saving}>
+                    {isEdit ? "Save Changes" : "Save as Draft"}
+                  </Button>
+                </>
+              ) : (
+                <>
+                  <Button type="submit" className="w-full h-11 bg-indigo-600 hover:bg-indigo-700 font-semibold" disabled={saving}>
+                    {saving ? <Loader2 className="w-4 h-4 mr-2 animate-spin" /> : null}
+                    Update Vehicle
+                  </Button>
+                  <Button type="button" variant="outline" className="w-full h-10 text-amber-600 border-amber-200 hover:bg-amber-50 font-medium" disabled={saving}
+                    onClick={(e) => { e.preventDefault(); handleSubmit(e as any, "DRAFT"); }}>
+                    Unpublish to Draft
+                  </Button>
+                </>
               )}
               <Button type="button" variant="ghost" className="w-full h-9 text-gray-500" onClick={() => router.back()} disabled={saving}>
                 Cancel
@@ -1239,15 +1344,15 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* AI Autofill */}
-          <Card className="shadow-sm border-violet-200 bg-gradient-to-b from-violet-50 to-white">
+          <Card className="rounded-2xl shadow-none border-l-4 border-l-violet-500">
             <CardContent className="p-5">
               <div className="flex items-center gap-2 mb-2">
-                <div className="w-7 h-7 rounded-lg bg-violet-600 flex items-center justify-center">
-                  <Sparkles className="w-3.5 h-3.5 text-white" />
+                <div className="w-7 h-7 rounded-lg bg-violet-50 flex items-center justify-center">
+                  <Sparkles className="w-3.5 h-3.5 text-violet-600" />
                 </div>
-                <p className="font-semibold text-violet-900 text-sm">AI Autofill</p>
+                <p className="font-semibold text-gray-900 text-sm">AI Autofill</p>
               </div>
-              <p className="text-xs text-violet-700 mb-3 leading-relaxed">Enter name + brand → auto-fill specs, content, features, FAQs & SEO in one shot.</p>
+              <p className="text-xs text-gray-500 mb-3 leading-relaxed">Enter name + brand → auto-fill specs, content, features, FAQs & SEO in one shot.</p>
               <Button type="button" onClick={autofillAll} disabled={autofilling || !form.name || !form.brandId} className="w-full bg-violet-600 hover:bg-violet-700 text-white h-9">
                 {autofilling ? <><Loader2 className="w-3.5 h-3.5 mr-2 animate-spin" /> Filling…</> : <><Sparkles className="w-3.5 h-3.5 mr-2" /> Autofill Everything</>}
               </Button>
@@ -1255,86 +1360,94 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
           </Card>
 
           {/* Status & Settings */}
-          <Card className="shadow-sm">
-            <CardContent className="p-5">
-              <p className="text-xs font-semibold text-gray-700 uppercase tracking-wide mb-3">Status & Settings</p>
-              <div className="space-y-3">
-                <div className="space-y-1.5">
-                  <Label className="text-xs text-gray-600">Status</Label>
-                  <Select value={form.status} onValueChange={(v) => set("status", v)}>
-                    <SelectTrigger className="h-9"><SelectValue /></SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="DRAFT">Draft</SelectItem>
-                      <SelectItem value="PUBLISHED">Published</SelectItem>
-                      <SelectItem value="ARCHIVED">Archived</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-                <div className="space-y-1.5">
-                  <Label className="text-xs text-gray-600">Availability</Label>
-                  <Select value={form.availabilityStatus} onValueChange={(v) => set("availabilityStatus", v)}>
-                    <SelectTrigger className="h-9"><SelectValue /></SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="available">Available</SelectItem>
-                      <SelectItem value="upcoming">Upcoming</SelectItem>
-                      <SelectItem value="discontinued">Discontinued</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-                <div className="space-y-1.5">
-                  <Label className="text-xs text-gray-600">Launch Date</Label>
-                  <Input type="date" value={form.launchDate} onChange={(e) => set("launchDate", e.target.value)} className="h-9" />
-                </div>
-                <div className="space-y-1.5">
-                  <Label className="text-xs text-gray-600">Video URL</Label>
-                  <Input value={form.videoUrl} onChange={(e) => set("videoUrl", e.target.value)} placeholder="YouTube URL" className="h-9 text-sm" />
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-
-          {/* Labels / Toggles */}
-          <Card className="shadow-sm">
-            <CardContent className="p-5">
-              <p className="text-xs font-semibold text-gray-700 uppercase tracking-wide mb-3">Labels</p>
-              <div className="space-y-3">
-                {[
-                  { key: "featured", label: "Featured", desc: "Show in featured section" },
-                  { key: "isPopular", label: "Popular", desc: "Show in popular listing" },
-                  { key: "isNew", label: "New Launch", desc: "New arrival badge" },
-                  { key: "isUpcoming", label: "Upcoming", desc: "Not yet launched" },
-                  { key: "isElectric", label: "Electric", desc: "Electric vehicle" },
-                ].map(({ key, label, desc }) => (
-                  <div key={key} className="flex items-center justify-between">
-                    <div>
-                      <p className="text-sm font-medium text-gray-800">{label}</p>
-                      <p className="text-[11px] text-gray-400">{desc}</p>
-                    </div>
-                    <Switch id={key} checked={(form as any)[key]} onCheckedChange={(v) => set(key, v)} />
+          <Card className="border-gray-200 shadow-none rounded-2xl">
+            <CardContent className="p-5 space-y-5">
+              <div>
+                <p className="text-xs font-semibold text-gray-700 uppercase tracking-wide mb-3">Publishing</p>
+                <div className="space-y-3">
+                  <div className="space-y-1.5">
+                    <Label className="text-xs text-gray-600">Status</Label>
+                    <Select value={form.status} onValueChange={(v) => set("status", v)}>
+                      <SelectTrigger className="h-10"><SelectValue /></SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="DRAFT">Draft</SelectItem>
+                        <SelectItem value="PUBLISHED">Published</SelectItem>
+                        <SelectItem value="ARCHIVED">Archived</SelectItem>
+                      </SelectContent>
+                    </Select>
                   </div>
-                ))}
+                  <div className="space-y-1.5">
+                    <Label className="text-xs text-gray-600">Availability</Label>
+                    <Select value={form.availabilityStatus} onValueChange={(v) => set("availabilityStatus", v)}>
+                      <SelectTrigger className="h-10"><SelectValue /></SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="available">Available</SelectItem>
+                        <SelectItem value="upcoming">Upcoming</SelectItem>
+                        <SelectItem value="discontinued">Discontinued</SelectItem>
+                      </SelectContent>
+                    </Select>
+                  </div>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="space-y-1.5">
+                      <Label className="text-xs text-gray-600">Launch Date</Label>
+                      <Input type="date" value={form.launchDate} onChange={(e) => set("launchDate", e.target.value)} className="h-10" />
+                    </div>
+                    <div className="space-y-1.5">
+                      <Label className="text-xs text-gray-600">Video URL</Label>
+                      <Input value={form.videoUrl} onChange={(e) => set("videoUrl", e.target.value)} placeholder="YouTube URL" className="h-10 text-sm" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <Separator />
+
+              <div>
+                <p className="text-xs font-semibold text-gray-700 uppercase tracking-wide mb-3">Labels</p>
+                <div className="space-y-3">
+                  {[
+                    { key: "featured", label: "Featured", desc: "Show in featured section" },
+                    { key: "isPopular", label: "Popular", desc: "Show in popular listing" },
+                    { key: "isNew", label: "New Launch", desc: "New arrival badge" },
+                    { key: "isUpcoming", label: "Upcoming", desc: "Not yet launched" },
+                    { key: "isElectric", label: "Electric", desc: "Electric vehicle" },
+                  ].map(({ key, label, desc }) => (
+                    <div key={key} className="flex items-center justify-between">
+                      <div>
+                        <p className="text-sm font-medium text-gray-800">{label}</p>
+                        <p className="text-[11px] text-gray-400">{desc}</p>
+                      </div>
+                      <Switch id={key} checked={(form as any)[key]} onCheckedChange={(v) => set(key, v)} />
+                    </div>
+                  ))}
+                </div>
               </div>
             </CardContent>
           </Card>
 
-          {/* Publish Checklist */}
-          <Card className="shadow-sm">
+          {/* Publish Checklist — doubles as section navigation, click any item to jump there */}
+          <Card className="border-gray-200 shadow-none rounded-2xl">
             <CardContent className="p-5">
               <div className="flex items-center justify-between mb-3">
                 <p className="text-xs font-semibold text-gray-700 uppercase tracking-wide">Publish Checklist</p>
-                <span className="text-xs font-bold text-blue-600">{completedCount}/{completionItems.length}</span>
+                <span className="text-xs font-bold text-indigo-600">{completedCount}/{completionItems.length}</span>
               </div>
               <div className="w-full bg-gray-100 rounded-full h-1.5 mb-3">
-                <div className="bg-blue-500 h-1.5 rounded-full transition-all" style={{ width: `${(completedCount / completionItems.length) * 100}%` }} />
+                <div className="bg-indigo-500 h-1.5 rounded-full transition-all" style={{ width: `${(completedCount / completionItems.length) * 100}%` }} />
               </div>
-              <div className="space-y-1.5">
-                {completionItems.map(({ label, done }) => (
-                  <div key={label} className="flex items-center gap-2">
+              <div className="space-y-1">
+                {completionItems.map(({ label, done, sectionId }) => (
+                  <button
+                    key={label}
+                    type="button"
+                    onClick={() => scrollToSection(sectionId)}
+                    className="flex items-center gap-2 w-full text-left px-1.5 py-1 rounded-lg hover:bg-gray-50 transition-colors"
+                  >
                     <div className={`w-4 h-4 rounded-full flex items-center justify-center shrink-0 ${done ? "bg-green-500" : "bg-gray-200"}`}>
                       {done && <CheckCircle2 className="w-2.5 h-2.5 text-white" />}
                     </div>
                     <span className={`text-xs ${done ? "text-gray-700" : "text-gray-400"}`}>{label}</span>
-                  </div>
+                  </button>
                 ))}
               </div>
             </CardContent>

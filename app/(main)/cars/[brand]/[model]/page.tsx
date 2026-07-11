@@ -59,6 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     keywords: seo?.metaKeywords || `${vehicle.brand.name} ${vehicle.name}, ${vehicle.name} price, ${vehicle.name} specifications`,
     ogImage: seo?.ogImage || vehicle.images[0]?.url || vehicle.featuredImage || undefined,
     canonicalPath: `/cars/${brand}/${model}`,
+    canonicalOverride: seo?.canonicalUrl,
   });
 }
 
@@ -97,6 +98,8 @@ export default async function CarDetailPage({ params }: Props) {
     ...(vehicle.faqs.length > 0 ? [faqJsonLd(
       vehicle.faqs.map(f => ({ question: f.question, answer: f.answer }))
     )] : []),
+    // Admin-authored custom JSON-LD (Seo.schema) — additive, alongside the standard schema above.
+    ...(vehicle.seo?.schema ? [vehicle.seo.schema] : []),
   ];
 
   return (

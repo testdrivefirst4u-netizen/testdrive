@@ -1,12 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
+import { toStringOrNull } from "@/lib/vehicle-fields";
+import { slugify } from "@/lib/slugify";
+import { pingIndexNow, vehicleTypeToPath } from "@/lib/indexnow";
 
-// Save SEO for a vehicle without hitting the unique-null conflict on brandId/newsId/blogId.
-// Prisma's create() writes null for every unset nullable field, and MongoDB unique indexes
-// treat null as a concrete value — only ONE document can have brandId=null.
-// Fix: use Prisma update when record exists (safe), and $runCommandRaw when it doesn't
-// (MongoDB native upsert only stores fields you explicitly provide).
+// Save SEO for a vehicle. The Seo model shares one collection across vehicles/brands/news/blogs
+// via 4 optional FKs, each unique but only ever one set per row — the underlying MongoDB
+// indexes are partial (see prisma/schema.prisma comment on Seo), so this upsert only conflicts
+// with another row that has the SAME vehicleId, not with brand/news/blog rows.
 async function saveSeo(vehicleId: string, seo: Record<string, any>) {
   const fields: Record<string, string> = {};
   for (const k of ["metaTitle", "metaDescription", "metaKeywords", "canonicalUrl", "ogTitle", "ogDescription", "ogImage"]) {
@@ -15,30 +17,10 @@ async function saveSeo(vehicleId: string, seo: Record<string, any>) {
   if (!Object.keys(fields).length) return;
 
   try {
-    const existing = await prisma.seo.findUnique({ where: { vehicleId } });
-    if (existing) {
-      // Safe Prisma update — only touches the fields we supply; brandId/newsId/blogId untouched
-      await prisma.seo.update({ where: { id: existing.id }, data: fields });
-      return;
-    }
-
-    // No existing record: use raw MongoDB so only vehicleId + seo fields are written.
-    // Prisma's create() writes null for every unset nullable field, and MongoDB unique
-    // indexes treat null as a value — only one document can have brandId=null.
-    const nowMs = Date.now().toString();
-    await prisma.$runCommandRaw({
-      update: "seo",
-      updates: [{
-        q: { vehicleId: { $oid: vehicleId } },
-        u: {
-          $set: { ...fields, updatedAt: { $date: { $numberLong: nowMs } } },
-          $setOnInsert: {
-            vehicleId: { $oid: vehicleId },
-            createdAt: { $date: { $numberLong: nowMs } },
-          },
-        },
-        upsert: true,
-      }],
+    await prisma.seo.upsert({
+      where: { vehicleId },
+      update: fields,
+      create: { vehicleId, ...fields },
     });
   } catch (e) {
     // SEO save failing should not block the vehicle save
@@ -78,7 +60,7 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
     const { id } = await params;
     const body = await req.json();
     const {
-      name, brandId, categoryId, type, description, shortDescription,
+      name, slug, brandId, categoryId, type, description, shortDescription,
       priceMin, priceMax, priceDisplay, exShowroomPrice, onRoadPrice,
       launchDate, isUpcoming, isPopular, isElectric, isNew,
       featured, availabilityStatus,
@@ -94,10 +76,16 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
 
     const seo = body.seo;
 
-    const vehicle = await prisma.vehicle.update({
+    // MongoDB Atlas free/shared tiers cap update pipelines at 50 stages, and Prisma's Mongo
+    // connector emits roughly one stage per nullable field it has to conditionally set/unset.
+    // This model has 50+ updatable fields, so a single update() call can exceed that cap
+    // ("Pipeline length greater than 50 not supported") — split into smaller sequential
+    // updates instead, each comfortably under the limit.
+    await prisma.vehicle.update({
       where: { id },
       data: {
         name, brandId, categoryId, type,
+        slug: slug ? slugify(slug) : undefined,
         description, shortDescription,
         priceMin: priceMin ? parseFloat(priceMin) : null,
         priceMax: priceMax ? parseFloat(priceMax) : null,
@@ -106,18 +94,35 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
         onRoadPrice: onRoadPrice ? parseFloat(onRoadPrice) : null,
         launchDate: launchDate ? new Date(launchDate) : null,
         isUpcoming: !!isUpcoming, isPopular: !!isPopular, isElectric: !!isElectric, isNew: !!isNew,
+      },
+    });
+
+    await prisma.vehicle.update({
+      where: { id },
+      data: {
         featured: !!featured,
         availabilityStatus: availabilityStatus || "available",
         featuredImage: featuredImage || null,
         featuredFileId: featuredFileId || null,
-        batteryCapacity, chargingTime, fastCharging: !!fastCharging, range, motorPower, motorTorque,
-        acChargingTime, dcChargingTime, chargingPortType,
-        bodyType, segment, mileage, topSpeed, engine, power, torque,
-        acceleration, drivetrainType,
+        batteryCapacity: toStringOrNull(batteryCapacity), chargingTime: toStringOrNull(chargingTime),
+        fastCharging: !!fastCharging, range: toStringOrNull(range),
+        motorPower: toStringOrNull(motorPower), motorTorque: toStringOrNull(motorTorque),
+        acChargingTime: toStringOrNull(acChargingTime), dcChargingTime: toStringOrNull(dcChargingTime),
+        chargingPortType: toStringOrNull(chargingPortType),
+        bodyType, segment,
+        mileage: toStringOrNull(mileage), topSpeed: toStringOrNull(topSpeed),
+      },
+    });
+
+    const vehicle = await prisma.vehicle.update({
+      where: { id },
+      data: {
+        engine: toStringOrNull(engine), power: toStringOrNull(power), torque: toStringOrNull(torque),
+        acceleration: toStringOrNull(acceleration), drivetrainType,
         seatingCapacity: seatingCapacity ? parseInt(seatingCapacity) : null,
         overview, keyHighlights, pros, cons,
         brochureUrl, brochureFileId, videoUrl,
-        vehicleWarranty, batteryWarranty,
+        vehicleWarranty: toStringOrNull(vehicleWarranty), batteryWarranty: toStringOrNull(batteryWarranty),
         status, sortOrder,
       },
     });
@@ -126,8 +131,16 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
       await saveSeo(id, seo);
     }
 
+    if (vehicle.status === "PUBLISHED") {
+      const brand = await prisma.brand.findUnique({ where: { id: vehicle.brandId }, select: { slug: true } });
+      if (brand) pingIndexNow([`/${vehicleTypeToPath(vehicle.type)}/${brand.slug}/${vehicle.slug}`]).catch(() => {});
+    }
+
     return NextResponse.json(vehicle);
-  } catch (e) {
+  } catch (e: any) {
+    if (e.code === "P2002" && e.meta?.target?.includes?.("slug")) {
+      return NextResponse.json({ error: "This slug is already used by another vehicle — please choose a different one." }, { status: 409 });
+    }
     console.error(e);
     return NextResponse.json({ error: "Failed to update vehicle" }, { status: 500 });
   }

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
 import { slugify } from "@/lib/slugify";
+import { pingIndexNow } from "@/lib/indexnow";
 
 export async function GET(req: NextRequest) {
   try {
@@ -58,6 +59,7 @@ export async function POST(req: NextRequest) {
         publishedAt: status === "PUBLISHED" ? (publishedAt ? new Date(publishedAt) : new Date()) : null,
       },
     });
+    if (news.status === "PUBLISHED") pingIndexNow([`/news/${news.slug}`]).catch(() => {});
     return NextResponse.json(news, { status: 201 });
   } catch (e: any) {
     if (e.code === "P2002") return NextResponse.json({ error: "Slug already exists" }, { status: 409 });

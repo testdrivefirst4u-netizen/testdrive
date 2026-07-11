@@ -1,4 +1,5 @@
 import nodemailer from "nodemailer";
+import { getSiteUrl } from "@/lib/site-url";
 
 const transporter = nodemailer.createTransport({
   service: "gmail",
@@ -77,7 +78,7 @@ export async function sendLeadEmail(lead: LeadEmailData) {
       <div class="row"><span class="label">Source</span><span class="val">${lead.source || "Offer Popup"}</span></div>
     </div>
     <div class="foot">
-      <p>This lead was captured via <strong>Walley</strong>. Log in to <a href="${process.env.NEXT_PUBLIC_SITE_URL}/admin/leads" style="color:#1d4ed8;">admin dashboard</a> to manage leads.</p>
+      <p>This lead was captured via <strong>Walley</strong>. Log in to <a href="${getSiteUrl()}/admin/leads" style="color:#1d4ed8;">admin dashboard</a> to manage leads.</p>
     </div>
   </div>
 </body>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { getSiteUrl } from "@/lib/site-url";
 
-const SITE_URL  = process.env.NEXT_PUBLIC_SITE_URL  || "https://testdrivefirst.com";
+const SITE_URL  = getSiteUrl();
 const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
 const LOGO_URL  = `${SITE_URL}/logo.png`;
 
@@ -16,6 +17,7 @@ export function buildMetadata({
   keywords,
   ogImage,
   canonicalPath,
+  canonicalOverride,
   type = "website",
   publishedAt,
   modifiedAt,
@@ -26,12 +28,18 @@ export function buildMetadata({
   keywords?: string;
   ogImage?: string;
   canonicalPath?: string;
+  // Admin-entered override (Seo.canonicalUrl) — takes precedence over the route-derived path.
+  // Accepts either a full URL or a bare path.
+  canonicalOverride?: string | null;
   type?: "website" | "article";
   publishedAt?: string | Date;
   modifiedAt?: string | Date;
   author?: string;
 }): Metadata {
-  const canonical  = canonicalPath ? `${SITE_URL}${canonicalPath}` : SITE_URL;
+  const override = canonicalOverride
+    ? (canonicalOverride.startsWith("http") ? canonicalOverride : `${SITE_URL}${canonicalOverride}`)
+    : null;
+  const canonical = override || (canonicalPath ? `${SITE_URL}${canonicalPath}` : SITE_URL);
   const imageEntry = ogImage ? [{ url: ogImage, width: 1200, height: 630, alt: title }] : [];
 
   return {
@@ -152,6 +160,19 @@ export function blogPostingJsonLd(post: {
     author:           { "@type": "Person", name: post.author || SITE_NAME },
     publisher:        PUBLISHER,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${post.slug}` },
+  };
+}
+
+export function itemListJsonLd(items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type":    "ItemList",
+    itemListElement: items.map((item, index) => ({
+      "@type":  "ListItem",
+      position: index + 1,
+      name:     item.name,
+      url:      `${SITE_URL}${item.url}`,
+    })),
   };
 }
 

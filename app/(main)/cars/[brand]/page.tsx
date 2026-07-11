@@ -1,0 +1,122 @@
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import Link from "next/link";
+import Image from "next/image";
+import { ChevronRight } from "lucide-react";
+import prisma from "@/lib/prisma";
+import { buildMetadata, breadcrumbJsonLd, itemListJsonLd } from "@/lib/seo";
+import { BrandVehicleCard } from "@/components/brand-vehicle-card";
+
+export const revalidate = 3600;
+
+interface Props { params: Promise<{ brand: string }> }
+
+export async function generateStaticParams() {
+  try {
+    const brands = await prisma.brand.findMany({ where: { status: "PUBLISHED" }, select: { slug: true } });
+    return brands.map((b) => ({ brand: b.slug }));
+  } catch {
+    return [];
+  }
+}
+
+async function getBrandWithVehicles(slug: string) {
+  const brand = await prisma.brand.findFirst({ where: { slug, status: "PUBLISHED" }, include: { seo: true } });
+  if (!brand) return null;
+
+  const vehicles = await prisma.vehicle.findMany({
+    where: { brandId: brand.id, status: "PUBLISHED", type: "CAR" },
+    include: {
+      category: { select: { name: true } },
+      images: { orderBy: { sortOrder: "asc" }, take: 1 },
+      variants: { where: { status: "PUBLISHED" }, orderBy: { sortOrder: "asc" }, take: 1 },
+    },
+    orderBy: [{ isPopular: "desc" }, { name: "asc" }],
+  });
+
+  return { brand, vehicles };
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { brand: brandSlug } = await params;
+  const data = await getBrandWithVehicles(brandSlug);
+  if (!data) return {};
+  const { brand, vehicles } = data;
+  const seo = brand.seo;
+
+  return buildMetadata({
+    title: seo?.metaTitle || `${brand.name} Cars — Price, Models & Specifications`,
+    description: seo?.metaDescription || brand.description || `Explore all ${brand.name} cars in India — ${vehicles.length} model${vehicles.length === 1 ? "" : "s"} with price, specifications, and features. Book a test drive today.`,
+    keywords: seo?.metaKeywords || `${brand.name} cars, ${brand.name} car price, ${brand.name} models India`,
+    ogImage: seo?.ogImage || brand.logo || undefined,
+    canonicalPath: `/cars/${brandSlug}`,
+    canonicalOverride: seo?.canonicalUrl,
+  });
+}
+
+export default async function CarBrandPage({ params }: Props) {
+  const { brand: brandSlug } = await params;
+  const data = await getBrandWithVehicles(brandSlug);
+  if (!data) notFound();
+  const { brand, vehicles } = data;
+
+  const jsonLd = [
+    breadcrumbJsonLd([
+      { name: "Home", url: "/" },
+      { name: "Cars", url: "/cars" },
+      { name: brand.name, url: `/cars/${brandSlug}` },
+    ]),
+    ...(vehicles.length > 0 ? [itemListJsonLd(
+      vehicles.map((v) => ({ name: `${brand.name} ${v.name}`, url: `/cars/${brandSlug}/${v.slug}` }))
+    )] : []),
+  ];
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <div className="min-h-screen bg-slate-50">
+        <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-blue-900 text-white py-10">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6">
+            <nav className="flex items-center gap-1.5 text-xs text-blue-300 mb-5">
+              <Link href="/" className="hover:text-white">Home</Link>
+              <ChevronRight className="w-3 h-3" />
+              <Link href="/cars" className="hover:text-white">Cars</Link>
+              <ChevronRight className="w-3 h-3" />
+              <span className="text-white">{brand.name}</span>
+            </nav>
+            <div className="flex items-center gap-4">
+              {brand.logo && (
+                <div className="relative w-16 h-16 bg-white rounded-2xl p-2 shrink-0">
+                  <Image src={brand.logo} alt={brand.name} fill className="object-contain p-1" />
+                </div>
+              )}
+              <div>
+                <h1 className="text-2xl sm:text-4xl font-extrabold mb-1">{brand.name} Cars</h1>
+                <p className="text-blue-200 text-sm">
+                  {vehicles.length} model{vehicles.length === 1 ? "" : "s"} available in India
+                </p>
+              </div>
+            </div>
+            {brand.description && (
+              <p className="text-blue-100 text-sm mt-5 max-w-3xl leading-relaxed">{brand.description}</p>
+            )}
+          </div>
+        </div>
+
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+          {vehicles.length === 0 ? (
+            <div className="text-center py-24 text-gray-400 border-2 border-dashed border-gray-200 rounded-3xl">
+              No {brand.name} models are currently listed.
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {vehicles.map((v) => (
+                <BrandVehicleCard key={v.slug} vehicle={v} href={`/cars/${brandSlug}/${v.slug}`} />
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}

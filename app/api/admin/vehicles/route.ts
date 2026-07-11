@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
 import { slugify } from "@/lib/slugify";
+import { toStringOrNull } from "@/lib/vehicle-fields";
+import { pingIndexNow, vehicleTypeToPath } from "@/lib/indexnow";
 
 export async function GET(req: NextRequest) {
   try {
@@ -88,14 +90,19 @@ export async function POST(req: NextRequest) {
       availabilityStatus: availabilityStatus || "available",
       featuredImage: featuredImage || null,
       featuredFileId: featuredFileId || null,
-      batteryCapacity, chargingTime, fastCharging: !!fastCharging, range, motorPower, motorTorque,
-      acChargingTime, dcChargingTime, chargingPortType,
-      bodyType, segment, mileage, topSpeed, engine, power, torque,
-      acceleration, drivetrainType,
+      batteryCapacity: toStringOrNull(batteryCapacity), chargingTime: toStringOrNull(chargingTime),
+      fastCharging: !!fastCharging, range: toStringOrNull(range),
+      motorPower: toStringOrNull(motorPower), motorTorque: toStringOrNull(motorTorque),
+      acChargingTime: toStringOrNull(acChargingTime), dcChargingTime: toStringOrNull(dcChargingTime),
+      chargingPortType: toStringOrNull(chargingPortType),
+      bodyType, segment,
+      mileage: toStringOrNull(mileage), topSpeed: toStringOrNull(topSpeed),
+      engine: toStringOrNull(engine), power: toStringOrNull(power), torque: toStringOrNull(torque),
+      acceleration: toStringOrNull(acceleration), drivetrainType,
       seatingCapacity: seatingCapacity ? parseInt(seatingCapacity) : null,
       overview, keyHighlights, pros, cons,
       brochureUrl, brochureFileId, videoUrl,
-      vehicleWarranty, batteryWarranty,
+      vehicleWarranty: toStringOrNull(vehicleWarranty), batteryWarranty: toStringOrNull(batteryWarranty),
       status: status || "DRAFT",
       sortOrder: sortOrder || 0,
     });
@@ -108,7 +115,7 @@ export async function POST(req: NextRequest) {
       try {
         vehicle = await prisma.vehicle.create({
           data: vehicleData(slug),
-          include: { brand: { select: { name: true } }, category: { select: { name: true } } },
+          include: { brand: { select: { name: true, slug: true } }, category: { select: { name: true } } },
         });
         break;
       } catch (e: any) {
@@ -124,25 +131,19 @@ export async function POST(req: NextRequest) {
       }
       if (Object.keys(seoFields).length) {
         try {
-          const nowMs = Date.now().toString();
-          await prisma.$runCommandRaw({
-            update: "seo",
-            updates: [{
-              q: { vehicleId: { $oid: vehicle.id } },
-              u: {
-                $set: { ...seoFields, updatedAt: { $date: { $numberLong: nowMs } } },
-                $setOnInsert: {
-                  vehicleId: { $oid: vehicle.id },
-                  createdAt: { $date: { $numberLong: nowMs } },
-                },
-              },
-              upsert: true,
-            }],
+          await prisma.seo.upsert({
+            where: { vehicleId: vehicle.id },
+            update: seoFields,
+            create: { vehicleId: vehicle.id, ...seoFields },
           });
         } catch (e) {
           console.error("SEO save error:", e);
         }
       }
+    }
+
+    if (vehicle.status === "PUBLISHED") {
+      pingIndexNow([`/${vehicleTypeToPath(vehicle.type)}/${vehicle.brand.slug}/${vehicle.slug}`]).catch(() => {});
     }
 
     return NextResponse.json(vehicle, { status: 201 });

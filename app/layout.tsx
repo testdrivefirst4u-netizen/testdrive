@@ -4,9 +4,9 @@ import { Plus_Jakarta_Sans } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { Toaster } from '@/components/ui/sonner';
+import { getSiteUrl } from '@/lib/site-url';
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://testdrivefirst.com';
+const SITE_URL = getSiteUrl();
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],

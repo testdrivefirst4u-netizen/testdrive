@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title:       post.seo?.metaTitle       ?? `${post.title} | Auto Blog`,
     description: post.seo?.metaDescription ?? post.excerpt ?? `Read: ${post.title}`,
     canonicalPath: `/blog/${slug}`,
+    canonicalOverride: post.seo?.canonicalUrl,
     ogImage:     post.seo?.ogImage ?? post.coverImage ?? undefined,
     type:        "article",
     publishedAt: post.publishedAt ?? post.createdAt,
@@ -71,6 +72,7 @@ export default async function BlogDetailPage({ params }: Props) {
       { name: "Blog", url: "/blog" },
       { name: post.title, url: `/blog/${slug}` },
     ]),
+    ...(post.seo?.schema ? [post.seo.schema] : []),
   ];
 
   return (

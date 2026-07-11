@@ -42,10 +42,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { brand, model } = await params;
   const vehicle = await getVehicle(brand, model);
   if (!vehicle) return {};
+  const seo = vehicle.seo;
   return buildMetadata({
-    title: vehicle.seo?.metaTitle || `${vehicle.brand.name} ${vehicle.name} Price, Specs & Mileage`,
-    description: vehicle.seo?.metaDescription || `${vehicle.brand.name} ${vehicle.name} - Check price, mileage, specifications and features.`,
+    title: seo?.metaTitle || `${vehicle.brand.name} ${vehicle.name} Price, Specs & Mileage`,
+    description: seo?.metaDescription || `${vehicle.brand.name} ${vehicle.name} - Check price, mileage, specifications and features.`,
+    keywords: seo?.metaKeywords || `${vehicle.brand.name} ${vehicle.name}, ${vehicle.name} price, ${vehicle.name} mileage`,
+    ogImage: seo?.ogImage || vehicle.images[0]?.url || vehicle.featuredImage || undefined,
     canonicalPath: `/bikes/${brand}/${model}`,
+    canonicalOverride: seo?.canonicalUrl,
   });
 }
 
@@ -79,6 +83,7 @@ export default async function BikeDetailPage({ params }: Props) {
       { name: vehicle.name,       url: `/bikes/${brand}/${model}` },
     ]),
     ...(vehicle.faqs.length > 0 ? [faqJsonLd(vehicle.faqs.map(f => ({ question: f.question, answer: f.answer })))] : []),
+    ...(vehicle.seo?.schema ? [vehicle.seo.schema] : []),
   ];
 
   return (

@@ -1,10 +1,6 @@
 import nodemailer from "nodemailer";
-
-// NEXT_PUBLIC_SITE_URL sometimes has a trailing slash — strip it so
-// `${getSiteUrl()}/path` never produces a double slash.
-export function getSiteUrl(): string {
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? "https://testdrivefirst.com").replace(/\/+$/, "");
-}
+import { getSiteUrl } from "@/lib/site-url";
+export { getSiteUrl };
 
 interface LeadNotifyParams {
   dealerEmail: string;
