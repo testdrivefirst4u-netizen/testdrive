@@ -1,13 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
-import Groq from "groq-sdk";
+import Anthropic from "@anthropic-ai/sdk";
 import prisma from "@/lib/prisma";
 
-async function getGroqClient() {
-  const setting = await prisma.setting.findUnique({ where: { key: "groq_api_key" } });
-  const apiKey = setting?.value || process.env.GROQ_API_KEY;
-  if (!apiKey) throw new Error("Groq API key not configured. Add it in AI Settings.");
-  return new Groq({ apiKey });
+async function getAnthropicClient() {
+  const setting = await prisma.setting.findUnique({ where: { key: "anthropic_api_key" } });
+  const apiKey = setting?.value || process.env.ANTHROPIC_API_KEY;
+  if (!apiKey) throw new Error("Anthropic API key not configured. Add it in AI Settings.");
+  return new Anthropic({ apiKey });
 }
 
 const SYSTEM_PROMPT =
@@ -124,21 +124,26 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Invalid field" }, { status: 400 });
     }
 
-    const client = await getGroqClient();
+    const client = await getAnthropicClient();
     const prompt = prompts[field](data);
+    const isAutofill = field === "autofill";
 
-    const completion = await client.chat.completions.create({
-      model: "llama-3.3-70b-versatile",
-      messages: [
-        { role: "system", content: SYSTEM_PROMPT },
-        { role: "user", content: prompt },
-      ],
-      temperature: 0.7,
-      max_tokens: field === "autofill" ? 4000 : 600,
-      ...(field === "autofill" ? { response_format: { type: "json_object" } } : {}),
+    const message = await client.messages.create({
+      model: "claude-opus-4-8",
+      max_tokens: isAutofill ? 8000 : 1024,
+      system: SYSTEM_PROMPT,
+      // Autofill generates many interdependent fields at once (specs, variants, FAQs,
+      // SEO) in one shot — adaptive thinking helps keep them consistent with each other.
+      ...(isAutofill ? { thinking: { type: "adaptive" as const } } : {}),
+      messages: [{ role: "user", content: prompt }],
     });
 
-    const raw = completion.choices[0]?.message?.content?.trim() || "";
+    if (message.stop_reason === "refusal") {
+      return NextResponse.json({ error: "AI declined to generate this content. Try rephrasing your request." }, { status: 422 });
+    }
+
+    const textBlock = message.content.find((b) => b.type === "text");
+    const raw = (textBlock && "text" in textBlock ? textBlock.text : "").trim();
 
     const jsonFields = ["pros", "cons", "highlights", "faqs", "autofill"];
     if (jsonFields.includes(field)) {

@@ -27,7 +27,7 @@ export default function AISettingsPage() {
   const [testResult, setTestResult] = useState<"success" | "error" | null>(null);
 
   useEffect(() => {
-    fetch("/api/admin/settings?key=groq_api_key")
+    fetch("/api/admin/settings?key=anthropic_api_key")
       .then((r) => r.json())
       .then((d) => { if (d.value) setApiKey(d.value); })
       .catch(() => {});
@@ -39,7 +39,7 @@ export default function AISettingsPage() {
       const res = await fetch("/api/admin/settings", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key: "groq_api_key", value: apiKey, label: "Groq API Key", group: "ai", type: "string" }),
+        body: JSON.stringify({ key: "anthropic_api_key", value: apiKey, label: "Anthropic API Key", group: "ai", type: "string" }),
       });
       if (!res.ok) throw new Error("Failed to save");
       toast.success("API key saved");
@@ -59,7 +59,7 @@ export default function AISettingsPage() {
       await fetch("/api/admin/settings", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key: "groq_api_key", value: apiKey, label: "Groq API Key", group: "ai", type: "string" }),
+        body: JSON.stringify({ key: "anthropic_api_key", value: apiKey, label: "Anthropic API Key", group: "ai", type: "string" }),
       });
 
       const res = await fetch("/api/ai/generate", {
@@ -69,15 +69,15 @@ export default function AISettingsPage() {
       });
       if (res.ok) {
         setTestResult("success");
-        toast.success("Groq connection successful!");
+        toast.success("Claude connection successful!");
       } else {
         const err = await res.json().catch(() => ({}));
         setTestResult("error");
-        toast.error(err.error || "Gemini connection failed");
+        toast.error(err.error || "Claude connection failed");
       }
     } catch {
       setTestResult("error");
-      toast.error("Gemini connection failed");
+      toast.error("Claude connection failed");
     } finally {
       setTesting(false);
     }
@@ -87,7 +87,7 @@ export default function AISettingsPage() {
     <div className="space-y-6 max-w-2xl">
       <div>
         <h1 className="text-2xl font-bold">AI Settings</h1>
-        <p className="text-sm text-gray-500 mt-1">Configure Groq AI for fast, free content generation</p>
+        <p className="text-sm text-gray-500 mt-1">Configure Claude (Anthropic) for vehicle content generation</p>
       </div>
 
       <Card>
@@ -97,21 +97,21 @@ export default function AISettingsPage() {
               <BrainCircuit className="w-6 h-6 text-orange-600" />
             </div>
             <div>
-              <CardTitle>Groq Configuration</CardTitle>
-              <CardDescription>Connect your Groq API key — completely free, no credit card needed</CardDescription>
+              <CardTitle>Claude Configuration</CardTitle>
+              <CardDescription>Connect your Anthropic API key</CardDescription>
             </div>
           </div>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="space-y-2">
-            <Label>Groq API Key</Label>
+            <Label>Anthropic API Key</Label>
             <div className="flex gap-2">
               <div className="relative flex-1">
                 <Input
                   type={show ? "text" : "password"}
                   value={apiKey}
                   onChange={(e) => setApiKey(e.target.value)}
-                  placeholder="gsk_..."
+                  placeholder="sk-ant-..."
                   className="pr-10 font-mono text-sm"
                 />
                 <button type="button" onClick={() => setShow(!show)} className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
@@ -120,11 +120,11 @@ export default function AISettingsPage() {
               </div>
             </div>
             <p className="text-xs text-gray-500">
-              Get your free API key from{" "}
-              <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">
-                console.groq.com/keys
+              Get your API key from{" "}
+              <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">
+                console.anthropic.com/settings/keys
               </a>{" "}
-              — sign up free, key starts with <span className="font-mono">gsk_</span>, uses Llama 3.3 70B model
+              — key starts with <span className="font-mono">sk-ant-</span>, uses Claude Opus
             </p>
           </div>
 
