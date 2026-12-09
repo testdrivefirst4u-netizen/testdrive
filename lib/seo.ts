@@ -5,6 +5,23 @@ const SITE_URL  = getSiteUrl();
 const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
 const LOGO_URL  = `${SITE_URL}/images/logo.png`;
 
+/**
+ * WhatsApp, Facebook, LinkedIn and X don't render AVIF/WebP previews. For ImageKit images, ask for a
+ * 1200x630 JPEG (padded on white, so cut-out car shots aren't cropped). Other URLs pass through.
+ */
+export function socialImage(url: string): string {
+  const m = url.match(/^(https:\/\/ik\.imagekit\.io\/[^/]+)\/(?:tr:([^/]+)\/)?(.+)$/);
+  if (!m) return url;
+  const [, base, existing, path] = m;
+  return `${base}/tr:${existing ? existing + ":" : ""}w-1200,h-630,cm-pad_resize,bg-FFFFFF,f-jpg,q-80/${path}`;
+}
+
+/** House bylines are an Organization in schema.org, not a Person. */
+function authorEntity(name?: string | null) {
+  if (!name || /testdrivefirst|editorial|team|desk/i.test(name)) return { "@type": "Organization", name: name || SITE_NAME, url: SITE_URL };
+  return { "@type": "Person", name };
+}
+
 const PUBLISHER = {
   "@type": "Organization",
   name: SITE_NAME,
@@ -40,7 +57,7 @@ export function buildMetadata({
     ? (canonicalOverride.startsWith("http") ? canonicalOverride : `${SITE_URL}${canonicalOverride}`)
     : null;
   const canonical = override || (canonicalPath ? `${SITE_URL}${canonicalPath}` : SITE_URL);
-  const image = ogImage || "/opengraph-image";
+  const image = ogImage ? socialImage(ogImage) : "/opengraph-image";
   const imageEntry = [{ url: image, alt: title }];
   // `absolute` stops the root layout's "%s | SiteName" template from adding a second suffix;
   // titles that already carry a "| Brand" suffix are used as-is.
@@ -50,7 +67,7 @@ export function buildMetadata({
     title: { absolute: fullTitle },
     description,
     keywords,
-    alternates: { canonical },
+    alternates: { canonical, types: { "application/rss+xml": [{ url: `${SITE_URL}/feed.xml`, title: `${SITE_NAME} — latest articles` }] } },
     openGraph: {
       title,
       description,
@@ -134,11 +151,11 @@ export function newsArticleJsonLd(article: {
     "@type":          "NewsArticle",
     headline:         article.title,
     description:      article.description || "",
-    image:            article.coverImage || `${SITE_URL}/opengraph-image`,
+    image:            article.coverImage ? socialImage(article.coverImage) : `${SITE_URL}/opengraph-image`,
     url:              `${SITE_URL}/news/${article.slug}`,
     datePublished:    article.publishedAt ? new Date(article.publishedAt).toISOString() : undefined,
     dateModified:     article.updatedAt   ? new Date(article.updatedAt).toISOString()   : undefined,
-    author:           { "@type": "Person", name: article.author || SITE_NAME },
+    author:           authorEntity(article.author),
     publisher:        PUBLISHER,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/news/${article.slug}` },
   };
@@ -158,11 +175,11 @@ export function blogPostingJsonLd(post: {
     "@type":          "BlogPosting",
     headline:         post.title,
     description:      post.description || "",
-    image:            post.coverImage || `${SITE_URL}/opengraph-image`,
+    image:            post.coverImage ? socialImage(post.coverImage) : `${SITE_URL}/opengraph-image`,
     url:              `${SITE_URL}/blog/${post.slug}`,
     datePublished:    post.publishedAt ? new Date(post.publishedAt).toISOString() : undefined,
     dateModified:     post.updatedAt   ? new Date(post.updatedAt).toISOString()   : undefined,
-    author:           { "@type": "Person", name: post.author || SITE_NAME },
+    author:           authorEntity(post.author),
     publisher:        PUBLISHER,
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${post.slug}` },
   };

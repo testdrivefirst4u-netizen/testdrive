@@ -63,7 +63,7 @@ export async function POST(req: NextRequest) {
     });
     // Live now -> refresh pages and tell search engines. Scheduled -> the publish-scheduled cron does it at publishedAt.
     if (news.status === "PUBLISHED" && !isScheduled(news)) {
-      revalidatePath(`/news/${news.slug}`); revalidatePath("/news"); revalidatePath("/sitemap.xml");
+      revalidatePath(`/news/${news.slug}`); revalidatePath("/news"); revalidatePath("/sitemap.xml"); revalidatePath("/feed.xml");
       pingIndexNow([`/news/${news.slug}`]).catch(() => {});
       await prisma.news.update({ where: { id: news.id }, data: { indexedAt: new Date() } }).catch(() => {});
     }

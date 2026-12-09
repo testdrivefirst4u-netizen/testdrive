@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = await getArticle(slug);
   if (!article) return {};
   return buildMetadata({
-    title:       article.seo?.metaTitle       ?? `${article.title} | Auto News`,
+    title:       article.seo?.metaTitle       ?? `${article.title}`,
     description: article.seo?.metaDescription ?? article.excerpt ?? `Read the latest: ${article.title}`,
     canonicalPath: `/news/${slug}`,
     canonicalOverride: article.seo?.canonicalUrl,

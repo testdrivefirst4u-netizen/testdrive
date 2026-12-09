@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   description:
     "Compare on-road prices, specs and reviews for new cars, bikes and EVs in India. Book a free test drive, find dealers and calculate EMI.",
   metadataBase: new URL(SITE_URL),
+  alternates: { types: { 'application/rss+xml': [{ url: '/feed.xml', title: 'TestDriveFirst — latest articles' }] } },
   keywords: [
     'new cars india',
     'buy cars online',

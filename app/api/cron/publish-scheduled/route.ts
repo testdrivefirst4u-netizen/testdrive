@@ -27,6 +27,7 @@ export async function GET(req: NextRequest) {
   if (blogs.length) { revalidatePath("/blog"); revalidatePath("/reviews"); }
   if (news.length) { revalidatePath("/news"); revalidatePath("/news-sitemap.xml"); }
   revalidatePath("/sitemap.xml");
+  revalidatePath("/feed.xml");
   revalidatePath("/");
 
   await pingIndexNow(urls);

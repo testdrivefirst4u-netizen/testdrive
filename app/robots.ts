@@ -54,14 +54,14 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
       return {
         // Admin-entered rules ADD to the defaults; they can never remove them.
         rules: buildRules(Array.from(new Set([...DEFAULT_DISALLOW, ...disallow]))),
-        sitemap: sitemap ? [sitemap, `${SITE_URL}/news-sitemap.xml`] : [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`],
+        sitemap: sitemap ? [sitemap, `${SITE_URL}/news-sitemap.xml`, `${SITE_URL}/feed.xml`] : [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`, `${SITE_URL}/feed.xml`],
       };
     }
   } catch {}
 
   return {
     rules: buildRules(DEFAULT_DISALLOW),
-    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`],
+    sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`, `${SITE_URL}/feed.xml`],
     host: SITE_URL,
   };
 }

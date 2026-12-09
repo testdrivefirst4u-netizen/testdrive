@@ -52,7 +52,7 @@ export async function POST(req: NextRequest) {
     });
     // Live now -> refresh pages and tell search engines. Scheduled -> the publish-scheduled cron does it at publishedAt.
     if (blog.status === "PUBLISHED" && !isScheduled(blog)) {
-      revalidatePath(`/blog/${blog.slug}`); revalidatePath("/blog"); revalidatePath("/sitemap.xml");
+      revalidatePath(`/blog/${blog.slug}`); revalidatePath("/blog"); revalidatePath("/sitemap.xml"); revalidatePath("/feed.xml");
       pingIndexNow([`/blog/${blog.slug}`]).catch(() => {});
       await prisma.blog.update({ where: { id: blog.id }, data: { indexedAt: new Date() } }).catch(() => {});
     }
