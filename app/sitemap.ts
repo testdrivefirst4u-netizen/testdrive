@@ -31,6 +31,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           images:   { select: { url: true }, orderBy: { sortOrder: "asc" }, take: 20 },
           updatedAt: true,
           isPopular: true,
+          priceMin: true,
+          availabilityStatus: true,
         },
       }),
       prisma.news.findMany({
@@ -59,6 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ["/cars",                  "daily",   0.9],
     ["/bikes",                 "daily",   0.9],
     ["/ev",                    "daily",   0.9],
+    ["/hyderabad",             "daily",   0.9],
     ["/commercial",            "daily",   0.8],
     ["/new-car-launches",      "daily",   0.8],
     ["/news",                  "hourly",  0.85],
@@ -111,6 +114,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ...(gallery.length ? { images: gallery } : {}),
     };
   });
+
+  /* ── Hyderabad on-road price pages (local search: "<model> on road price hyderabad") ── */
+  const cityPages: MetadataRoute.Sitemap = vehicles
+    .filter(v => ["CAR", "EV", "BIKE", "SCOOTER"].includes(v.type) && (v.priceMin ?? 0) > 0 && v.availabilityStatus !== "discontinued")
+    .map(v => ({
+      url:             `${SITE_URL}/${typeToSlug(v.type)}/${v.brand.slug}/${v.slug}/on-road-price-hyderabad`,
+      lastModified:    v.updatedAt,
+      changeFrequency: "weekly" as const,
+      priority:        v.isPopular ? 0.8 : 0.7,
+    }));
 
   /* ── Brand pages (real, unique per-brand listing pages — only for buckets that have one) ── */
   const brandPageBuckets = new Set(["cars", "bikes", "ev"]);
@@ -190,6 +203,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...staticPages,
     ...vehiclePages,
+    ...cityPages,
     ...brandPages,
     ...comparePages,
     ...newsPages,

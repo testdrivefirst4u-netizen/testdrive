@@ -1426,6 +1426,14 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   Lakh
                 </p>
               )}
+              {['car', 'bike', 'scooter', 'ev'].includes(vehicleType) && vehicle.availabilityStatus !== 'discontinued' && !!vehicle.priceMin && (
+                <Link
+                  href={`${categoryPath}/${vehicle.brand.slug}/${vehicle.slug}/on-road-price-hyderabad`}
+                  className='mt-2 inline-flex items-center gap-1 text-xs font-semibold text-blue-700 hover:underline'
+                >
+                  <MapPin className='w-3.5 h-3.5' /> On-road price in Hyderabad
+                </Link>
+              )}
 
               <div className='space-y-2 mt-5'>
                 <Button

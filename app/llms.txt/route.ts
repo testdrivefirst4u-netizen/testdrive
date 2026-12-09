@@ -42,6 +42,16 @@ mileage/range, features, and dealer-sourced test-drive booking.
 - [New Launches](${SITE_URL}/new-car-launches): Recently launched and upcoming vehicles.
 - [Compare Vehicles](${SITE_URL}/compare): Side-by-side spec and price comparison.
 
+## Hyderabad (on-road prices)
+
+${SITE_NAME} is based in Hyderabad, Telangana, and publishes an on-road price page in Hyderabad for every
+new car, bike, scooter and EV it lists, with variant-wise prices that include Telangana life tax
+(13-21% for cars, 9-18% for two-wheelers, 0% for EVs until 31 Dec 2026), registration, road safety
+cess and insurance. Free test drives in Hyderabad are booked through local dealers.
+
+- [All on-road prices in Hyderabad](${SITE_URL}/hyderabad): Every model with its Hyderabad on-road price.
+- Per-model page pattern: ${SITE_URL}/cars/<brand>/<model>/on-road-price-hyderabad (also /bikes/... and /ev/...).
+
 ## Tools
 
 - [Book a Test Drive](${SITE_URL}/test-drive): Schedule a test drive through a local dealer.
@@ -65,6 +75,7 @@ mileage/range, features, and dealer-sourced test-drive booking.
 ## Machine-readable references
 
 - [Sitemap](${SITE_URL}/sitemap.xml): Full list of indexable URLs, updated every 12 hours.
+- [RSS feed](${SITE_URL}/feed.xml): Latest articles and news.
 - [Robots](${SITE_URL}/robots.txt): Crawler access rules.
 `;
 

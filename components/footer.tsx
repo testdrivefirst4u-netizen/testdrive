@@ -39,6 +39,7 @@ const QUICK_LINKS = [
 ];
 
 const SERVICES_LINKS = [
+  { icon: MapPin, label: 'On-Road Price Hyderabad', href: '/hyderabad' },
   { icon: Calculator, label: 'EMI Calculator', href: '/emi-calculator' },
   { icon: Shield, label: 'Car Insurance', href: '/insurance' },
   { icon: MapPin, label: 'Find Dealers', href: '/dealers' },
