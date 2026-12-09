@@ -1,0 +1,1663 @@
+{
+ "startedAt": "2026-12-09T07:05:08.126Z",
+ "created": {
+  "images": [
+   "6b18fda663e6e638cda38ea8",
+   "6b18fda863e6e638cda38ea9",
+   "6b18fdaa63e6e638cda38eaa",
+   "6b18fdac63e6e638cda38eab",
+   "6b18fdad63e6e638cda38eac",
+   "6b18fdaf63e6e638cda38ead",
+   "6b18fdb163e6e638cda38eae",
+   "6b18fdb263e6e638cda38eaf",
+   "6b18fdb463e6e638cda38eb0",
+   "6b18fdb663e6e638cda38eb1",
+   "6b18fdb763e6e638cda38eb2",
+   "6b18fdb963e6e638cda38eb3",
+   "6b18fdbe63e6e638cda38eb4",
+   "6b18fdc063e6e638cda38eb5",
+   "6b18fdc263e6e638cda38eb6",
+   "6b18fdc463e6e638cda38eb7",
+   "6b18fdc563e6e638cda38eb8",
+   "6b18fdc763e6e638cda38eb9",
+   "6b18fdc963e6e638cda38eba",
+   "6b18fdca63e6e638cda38ebb",
+   "6b18fdcc63e6e638cda38ebc",
+   "6b18fdce63e6e638cda38ebd",
+   "6b18fdd063e6e638cda38ebe",
+   "6b18fdd263e6e638cda38ebf",
+   "6b18fdd563e6e638cda38ec0",
+   "6b18fdd763e6e638cda38ec1",
+   "6b18fdd963e6e638cda38ec2",
+   "6b18fdda63e6e638cda38ec3",
+   "6b18fddc63e6e638cda38ec4",
+   "6b18fddd63e6e638cda38ec5",
+   "6b18fddf63e6e638cda38ec6",
+   "6b18fde163e6e638cda38ec7",
+   "6b18fde363e6e638cda38ec8",
+   "6b18fde863e6e638cda38ec9",
+   "6b18fde963e6e638cda38eca",
+   "6b18fdeb63e6e638cda38ecb",
+   "6b18fdec63e6e638cda38ecc",
+   "6b18fdee63e6e638cda38ecd",
+   "6b18fdf063e6e638cda38ece",
+   "6b18fdf163e6e638cda38ecf",
+   "6b18fdf363e6e638cda38ed0",
+   "6b18fdf463e6e638cda38ed1",
+   "6b18fdf663e6e638cda38ed2",
+   "6b18fdf863e6e638cda38ed3",
+   "6b18fe0063e6e638cda38ed4",
+   "6b18fe0263e6e638cda38ed5",
+   "6b18fe0463e6e638cda38ed6",
+   "6b18fe0563e6e638cda38ed7",
+   "6b18fe0763e6e638cda38ed8",
+   "6b18fe0963e6e638cda38ed9",
+   "6b18fe0a63e6e638cda38eda",
+   "6b18fe0c63e6e638cda38edb",
+   "6b18fe0e63e6e638cda38edc",
+   "6b18fe1063e6e638cda38edd",
+   "6b18fe1163e6e638cda38ede",
+   "6b18fe1363e6e638cda38edf",
+   "6b18fe2b63e6e638cda38ee0",
+   "6b18fe2d63e6e638cda38ee1",
+   "6b18fe2e63e6e638cda38ee2",
+   "6b18fe3063e6e638cda38ee3",
+   "6b18fe3163e6e638cda38ee4",
+   "6b18fe3363e6e638cda38ee5",
+   "6b18fe3563e6e638cda38ee6",
+   "6b18fe3663e6e638cda38ee7",
+   "6b18fe3863e6e638cda38ee8",
+   "6b18fe3a63e6e638cda38ee9",
+   "6b18fe3b63e6e638cda38eea",
+   "6b18fe5163e6e638cda38eeb",
+   "6b18fe5363e6e638cda38eec",
+   "6b18fe5563e6e638cda38eed",
+   "6b18fe5663e6e638cda38eee",
+   "6b18fe5863e6e638cda38eef",
+   "6b18fe5a63e6e638cda38ef0",
+   "6b18fe5b63e6e638cda38ef1",
+   "6b18fe5d63e6e638cda38ef2",
+   "6b18fe5f63e6e638cda38ef3",
+   "6b18fe6063e6e638cda38ef4",
+   "6b18fe6263e6e638cda38ef5",
+   "6b18fe6463e6e638cda38ef6",
+   "6b18fe6663e6e638cda38ef7",
+   "6b18fe6863e6e638cda38ef8",
+   "6b18fe6963e6e638cda38ef9",
+   "6b18fe6b63e6e638cda38efa",
+   "6b18fe6c63e6e638cda38efb",
+   "6b18fe6e63e6e638cda38efc",
+   "6b18fe6f63e6e638cda38efd",
+   "6b18fe7163e6e638cda38efe",
+   "6b18fe7363e6e638cda38eff",
+   "6b18fe7463e6e638cda38f00",
+   "6b18fe7663e6e638cda38f01",
+   "6b18fe8a63e6e638cda38f02",
+   "6b18fe8b63e6e638cda38f03",
+   "6b18fe8d63e6e638cda38f04",
+   "6b18fe8e63e6e638cda38f05",
+   "6b18fe9063e6e638cda38f06",
+   "6b18fe9163e6e638cda38f07",
+   "6b18fe9363e6e638cda38f08",
+   "6b18fe9463e6e638cda38f09",
+   "6b18fe9663e6e638cda38f0a",
+   "6b18fe9763e6e638cda38f0b",
+   "6b18fe9963e6e638cda38f0c",
+   "6b18fe9a63e6e638cda38f0d"
+  ],
+  "colours": [],
+  "variants": [],
+  "specGroups": [],
+  "specValues": [],
+  "specItems": []
+ },
+ "updated": [
+  {
+   "model": "vehicle",
+   "id": "6b17e42544fb82401541c7e3",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5b36bfc231be922d049",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5b36bfc231be922d04a",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42544fb82401541c7e1",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5b76bfc231be922d063",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42544fb82401541c7e2",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5bb6bfc231be922d085",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5bb6bfc231be922d086",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42a44fb82401541c81b",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5be6bfc231be922d0a3",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5be6bfc231be922d0a4",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5be6bfc231be922d0a5",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5bf6bfc231be922d0a6",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42a44fb82401541c81c",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0b9",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0ba",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0bb",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0bc",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0bd",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0be",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c16bfc231be922d0bf",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c0",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c1",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c2",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c3",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c4",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c26bfc231be922d0c5",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42444fb82401541c7df",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c46bfc231be922d0d8",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c46bfc231be922d0d9",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0da",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0db",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0dc",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0dd",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0de",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0df",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0e0",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0e1",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0e2",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5c56bfc231be922d0e3",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42544fb82401541c7e4",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42b44fb82401541c81d",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d113",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d114",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d115",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d116",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d117",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d118",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d119",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d11a",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cb6bfc231be922d11b",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cc6bfc231be922d11c",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18e5cc6bfc231be922d11d",
+   "before": {
+    "hexCode": null,
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b17e42b44fb82401541c81e",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7362551af9e0f0591f",
+   "before": {
+    "hexCode": "#42BEB4",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7362551af9e0f05920",
+   "before": {
+    "hexCode": "#E2302A",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7362551af9e0f05921",
+   "before": {
+    "hexCode": "#D7DEA8",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7362551af9e0f05922",
+   "before": {
+    "hexCode": "#8B8B8B",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05923",
+   "before": {
+    "hexCode": "#FFFFFF",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05924",
+   "before": {
+    "hexCode": "#231F20",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05925",
+   "before": {
+    "hexCode": "#231F20",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05926",
+   "before": {
+    "hexCode": "#00B7D2",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05927",
+   "before": {
+    "hexCode": "#D7D7D7",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05928",
+   "before": {
+    "hexCode": "#EBCA54",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f05929",
+   "before": {
+    "hexCode": "#7B9D82",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f0592a",
+   "before": {
+    "hexCode": "#DDCCAF",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f0592b",
+   "before": {
+    "hexCode": "#E2302A",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f0592c",
+   "before": {
+    "hexCode": "#255497",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7462551af9e0f0592d",
+   "before": {
+    "hexCode": "#79797C",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7562551af9e0f0592e",
+   "before": {
+    "hexCode": "#255497",
+    "imageUrl": null
+   }
+  },
+  {
+   "model": "colour",
+   "id": "6b18cf7562551af9e0f0592f",
+   "before": {
+    "hexCode": "#79797C",
+    "imageUrl": null
+   }
+  }
+ ],
+ "imagekitFileIds": [
+  "6b18fda4ead997d09ade0f34",
+  "6b18fda6ead997d09ade2984",
+  "6b18fda8ead997d09ade3aa5",
+  "6b18fdaaead997d09ade4515",
+  "6b18fdabead997d09ade516b",
+  "6b18fdadead997d09ade62b1",
+  "6b18fdaeead997d09ade7b76",
+  "6b18fdb0ead997d09ade94a7",
+  "6b18fdb2ead997d09adea65c",
+  "6b18fdb4ead997d09adec466",
+  "6b18fdb5ead997d09adee044",
+  "6b18fdb7ead997d09adef1c2",
+  "6b18fdb9ead997d09adf0d2e",
+  "6b18fdbbead997d09adf1d2b",
+  "6b18fdbcead997d09adf2df7",
+  "6b18fdbeead997d09adf4b2c",
+  "6b18fdc0ead997d09adf61dc",
+  "6b18fdc1ead997d09adf78b7",
+  "6b18fdc3ead997d09adf89ce",
+  "6b18fdc5ead997d09adf96dd",
+  "6b18fdc6ead997d09adfacec",
+  "6b18fdc8ead997d09adfb9c2",
+  "6b18fdcaead997d09adfd12d",
+  "6b18fdccead997d09adfe96d",
+  "6b18fdceead997d09ae00a79",
+  "6b18fdcfead997d09ae02b07",
+  "6b18fdd1ead997d09ae03f55",
+  "6b18fdd3ead997d09ae04e95",
+  "6b18fdd5ead997d09ae063e8",
+  "6b18fdd7ead997d09ae0744b",
+  "6b18fdd8ead997d09ae089b4",
+  "6b18fddaead997d09ae096c5",
+  "6b18fddcead997d09ae0aae1",
+  "6b18fdddead997d09ae0bd2c",
+  "6b18fddfead997d09ae0c821",
+  "6b18fde0ead997d09ae0d940",
+  "6b18fde2ead997d09ae0eb33",
+  "6b18fde4ead997d09ae0fc29",
+  "6b18fde5ead997d09ae1076d",
+  "6b18fde7ead997d09ae118b1",
+  "6b18fde9ead997d09ae1316f",
+  "6b18fdeaead997d09ae14552",
+  "6b18fdecead997d09ae150fb",
+  "6b18fdeeead997d09ae15e55",
+  "6b18fdefead997d09ae17464",
+  "6b18fdf1ead997d09ae183a3",
+  "6b18fdf2ead997d09ae195dd",
+  "6b18fdf4ead997d09ae1a3cd",
+  "6b18fdf6ead997d09ae1afb5",
+  "6b18fdf7ead997d09ae1c015",
+  "6b18fdf9ead997d09ae1cb07",
+  "6b18fdfbead997d09ae1d84b",
+  "6b18fdfcead997d09ae1e4e8",
+  "6b18fdfeead997d09ae1f256",
+  "6b18fe00ead997d09ae20760",
+  "6b18fe02ead997d09ae216fc",
+  "6b18fe03ead997d09ae22ed5",
+  "6b18fe05ead997d09ae23e30",
+  "6b18fe07ead997d09ae24f1f",
+  "6b18fe08ead997d09ae25cf8",
+  "6b18fe0aead997d09ae26ed8",
+  "6b18fe0cead997d09ae27ad0",
+  "6b18fe0dead997d09ae287f3",
+  "6b18fe0fead997d09ae299a9",
+  "6b18fe11ead997d09ae2a80c",
+  "6b18fe13ead997d09ae2c5ed",
+  "6b18fe14ead997d09ae2ec15",
+  "6b18fe16ead997d09ae301a6",
+  "6b18fe18ead997d09ae31430",
+  "6b18fe1aead997d09ae32834",
+  "6b18fe1bead997d09ae336d0",
+  "6b18fe1dead997d09ae3487b",
+  "6b18fe1fead997d09ae35cb6",
+  "6b18fe20ead997d09ae37400",
+  "6b18fe22ead997d09ae39696",
+  "6b18fe24ead997d09ae3a1c2",
+  "6b18fe25ead997d09ae3b270",
+  "6b18fe27ead997d09ae3bb1d",
+  "6b18fe29ead997d09ae3ced2",
+  "6b18fe2bead997d09ae3e391",
+  "6b18fe2cead997d09ae3f051",
+  "6b18fe2eead997d09ae3fc08",
+  "6b18fe2fead997d09ae40fd6",
+  "6b18fe31ead997d09ae42aa7",
+  "6b18fe33ead997d09ae44656",
+  "6b18fe34ead997d09ae46534",
+  "6b18fe36ead997d09ae476f1",
+  "6b18fe38ead997d09ae485b6",
+  "6b18fe39ead997d09ae494ab",
+  "6b18fe3bead997d09ae4a05d",
+  "6b18fe3cead997d09ae4b099",
+  "6b18fe3eead997d09ae4c379",
+  "6b18fe3fead997d09ae4d338",
+  "6b18fe41ead997d09ae4e198",
+  "6b18fe43ead997d09ae4effe",
+  "6b18fe44ead997d09ae50467",
+  "6b18fe46ead997d09ae5142a",
+  "6b18fe47ead997d09ae5247b",
+  "6b18fe49ead997d09ae52f02",
+  "6b18fe4bead997d09ae54810",
+  "6b18fe4dead997d09ae5646a",
+  "6b18fe4fead997d09ae58528",
+  "6b18fe51ead997d09ae5ae30",
+  "6b18fe53ead997d09ae5d585",
+  "6b18fe54ead997d09ae5e77a",
+  "6b18fe56ead997d09ae5fcee",
+  "6b18fe58ead997d09ae61337",
+  "6b18fe59ead997d09ae62c67",
+  "6b18fe5bead997d09ae63e6d",
+  "6b18fe5dead997d09ae65617",
+  "6b18fe5eead997d09ae66d27",
+  "6b18fe60ead997d09ae68313",
+  "6b18fe62ead997d09ae6a250",
+  "6b18fe64ead997d09ae6b7e1",
+  "6b18fe66ead997d09ae6c9cb",
+  "6b18fe67ead997d09ae6e91e",
+  "6b18fe69ead997d09ae70a71",
+  "6b18fe6aead997d09ae71af1",
+  "6b18fe6cead997d09ae72f30",
+  "6b18fe6dead997d09ae73eb0",
+  "6b18fe6fead997d09ae75241",
+  "6b18fe70ead997d09ae7706c",
+  "6b18fe72ead997d09ae79a0c",
+  "6b18fe74ead997d09ae7b446",
+  "6b18fe75ead997d09ae7c1be",
+  "6b18fe77ead997d09ae7d7a1",
+  "6b18fe79ead997d09ae7ffe4",
+  "6b18fe7aead997d09ae81cc4",
+  "6b18fe7cead997d09ae8344c",
+  "6b18fe7dead997d09ae84e5b",
+  "6b18fe7fead997d09ae86fa9",
+  "6b18fe81ead997d09ae88baf",
+  "6b18fe82ead997d09ae8ad3d",
+  "6b18fe84ead997d09ae8c083",
+  "6b18fe86ead997d09ae8d2e7",
+  "6b18fe87ead997d09ae8e8db",
+  "6b18fe89ead997d09ae8fc42",
+  "6b18fe8bead997d09ae9135c",
+  "6b18fe8cead997d09ae92025",
+  "6b18fe8eead997d09ae933a1",
+  "6b18fe8fead997d09ae947b9",
+  "6b18fe91ead997d09ae95834",
+  "6b18fe92ead997d09ae97836",
+  "6b18fe94ead997d09ae99760",
+  "6b18fe95ead997d09ae9a9a4",
+  "6b18fe96ead997d09ae9c292",
+  "6b18fe98ead997d09ae9d1cb",
+  "6b18fe99ead997d09ae9eade",
+  "6b18fe9bead997d09aea014d",
+  "6b18fe9cead997d09aea11ec",
+  "6b18fe9eead997d09aea22a1",
+  "6b18fea0ead997d09aea38d1",
+  "6b18fea1ead997d09aea4a0a",
+  "6b18fea2ead997d09aea6387",
+  "6b18fea4ead997d09aea73d9",
+  "6b18fea5ead997d09aea8a39",
+  "6b18fea7ead997d09aea96cb",
+  "6b18fea8ead997d09aeaabef",
+  "6b18feaaead997d09aeac672",
+  "6b18feacead997d09aeadfaf",
+  "6b18feadead997d09aeaf105",
+  "6b18feafead997d09aeb0b9e",
+  "6b18feb0ead997d09aeb2590",
+  "6b18feb2ead997d09aeb38b2"
+ ],
+ "provenance": [
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-1_j5JprSGGU.webp",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/red-bike.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-2_iBTNBOnHQ.webp",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/black-bike.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-3_DePW4QtYBz.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/crafted_bike.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-4_7k_oJkRK04.jpg",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/TVS-Apache-RR310-Wallpaper-2.jpg"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-5_fzFdf8n1A.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_slider_headlamps.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-6_fB6FT34Ghc.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_tail_light.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-7_IUDR373cP.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/wind_advance_aerodynamics.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-8_iEmAz47AA.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/wind_slider_gillvents.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-exterior-9_VChbWtnqVW.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/power_racier_exhaust.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-interior-10_7lsrZFi_R.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_slider_race_computer_new.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-gallery-11_h3Zm3cDPye.webp",
+   "source": "https://www.tvsmotor.com/-/media/rr310_new_images/agility_slider_sporty_ergonomics.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-gallery-12_x_Lg3PZPPD.webp",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/live/Racing-Origin-Trellis-Frame.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-titanium-black_pQu2zfY-R7.webp",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/black-bike.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rr-310/tvs-apache-rr-310-racing-red_frfnumYBh.webp",
+   "source": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/red-bike.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-1_06lC3dkQ9.png",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Price/160-4V-Red-Bike.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-2_wtzh_LGbU.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Price/TVS-Apache-Series-Home-Page_160-4v_Price-750x536.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-3_Lbty0H81s.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Concept/TVS-Apache-Series-Home-Page_160-4v_Concept-750x536.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-4_3_LkbD3eJl.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_LED-TSLs_Feature-678x581.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-5_O1Qn4jPq8t.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_USD_Feature-678x581.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-6_gq4rueA5C.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Exhaust_Feature-678x581.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-exterior-7_TwELLYQbS.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Rim_Feature-678x581.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-interior-8_hLsPfapOvT.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/U552/04092025/TVS-Apache-RTR-160-4v-for-old-website_Feature_TFT-Cluster-678-X-581.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-gallery-9_igYTn35FLT.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Engine_Feature-678x581-59.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-gallery-10_lsryllPfgD.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages-Webp/RTR-160-4V/Desktop/Website-Creative---V1_RTR-160-4V---571-x-615-pix-Desktop-Actual-Size.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-gallery-11_jr5hfCauBc.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/apache_160_2v_new_addition/oct24/TVS-Apache-RTR-160-4v-for-old-website_Gallery-570-X-615-28.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-gallery-12_jd_BZGvluK.webp",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/apache_160_2v_new_addition/oct24/TVS-Apache-RTR-160-4v-for-old-website_Gallery-570-X-615-34.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-160-4v",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-160-4v/tvs-apache-rtr-160-4v-racing-red_5pSZAcG4s.png",
+   "source": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Price/160-4V-Red-Bike.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-1_cFfMSl5m3.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/4.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-2_kL519LldV4.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/1.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-3_GT3-0vyHsh.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/22.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-4_wUAFHkyHn.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/FuryYellow/4.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-5_WQiTdNxgku.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/FieryRed/4.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-6_j1-9rAwnT.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/SepangBlue/4.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-exterior-7_riDtZVJWn3.jpg",
+   "source": "https://www.tvsmotor.com/-/media/u400-launch/FinalImages/Style/Desktop/1037x573-Design-Philosphy.jpg"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-gallery-8_TxHBoiZLVb.webp",
+   "source": "https://www.tvsmotor.com/-/media/U712/BTO/BTO_SECTION-IMAGE_-1037x573.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-gallery-9_Bcbn2E7IqF.webp",
+   "source": "https://www.tvsmotor.com/-/media/U712/powertofreestyler/slipperclutch_1037_574.webp"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-black_486WSb0AC.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/4.png"
+  },
+  {
+   "vehicle": "tvs-apache-rtr-310",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-apache-rtr-310/tvs-apache-rtr-310-yellow_n3_Php4J-d.png",
+   "source": "https://www.tvsmotor.com/-/media/U712/360_v2/FuryYellow/4.png"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-1_4P-CtRF2T.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-2_JNU4GRW3DC.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image1.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-3_1XHLzP7_my.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image22.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-4_-ntxeCgZdc.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Galactic-Copper-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-5_-DoATryyTT.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Starlight-Blue-Gloss/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-6_hXp_hl2Pe5.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/StardustBlack-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-7_vIgfZJQX0.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Safety/Disc-Brake/800x490-copy_com.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-8_p5Oa9rbnYN.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Safety/Metal-maxx/Metal-Maxx-800x490_com.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-exterior-9_HyOB899A1O.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Comfort/Alloy-Wheels/800x490-copy_com.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-interior-10_GtaE6bTFej.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Convenience/Mobile-Charger/USB-Charging_800x490.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-gallery-11_2_J4sXKxkF.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Convenience/All-in-One-Lock/800x490-copy_com.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-dawn-blue-matte_yOEzr6hHL.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-galactic-copper-matte_5xe9bC1h5T.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Galactic-Copper-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-starlight-blue-gloss_G-4Sqbm-wk.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Starlight-Blue-Gloss/image4.webp"
+  },
+  {
+   "vehicle": "tvs-jupiter",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-jupiter/tvs-jupiter-stardust-black-matte_ZIAvm5Q4X.webp",
+   "source": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/StardustBlack-Matte/image4.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-1_1gkXpJNAR.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-2_hr_ISwilfT.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/4.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-3_FkKXvPXFmy.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Revised-360-red/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-4_NDQoTfYLP.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Blaze-Blue-XP/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-5_NpBNvVAvp5.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Rush-Green/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-6_sck_c2qGYD.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/Iron-Man/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-7_lzURoqv3nT.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/XT-variant/360/W897x504px/XT_W897x504px-N01.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-8_XcOBYGbTwU.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Spiti-White/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-9_fEaB68rvIj.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Xp-black/W897x504px/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-10_GUaSulhV7.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/nardo-grey/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-11_YCyjnHdQZ.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Inferno-Red/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-exterior-12_sN0dU7BxXZ.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/lightning-gray/Thor_W897x504px-01N.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-midnight-black_dYFHyj9iYO.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-spiti-white_QM5vHLeoG.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Spiti-White/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-nardo-grey_vCeMrRW74.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/nardo-grey/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-blaze-blue_u9NL87jW9z.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Blaze-Blue-XP/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-race-red_rl64JaklfE.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Revised-360-red/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-dark-black_xb4PZ___R.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Xp-black/W897x504px/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-inferno-red_lttoaepC6.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Inferno-Red/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-drift-blue_yv0njE4Nbo.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Drift-Blue/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-rush-green_zPYbRuWvbk.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Rush-Green/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-stealth-black_X9Bvme2Em5.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/stealth-black/Black-Panther_W897x504px-01N.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-lightning-gray_k1K7IS1pi5.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/lightning-gray/Thor_W897x504px-01N.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-iron-man_I-YSHHq-0f.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/Iron-Man/1.webp"
+  },
+  {
+   "vehicle": "tvs-ntorq-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ntorq-125/tvs-ntorq-125-neon_jMTLz1Ao0I.webp",
+   "source": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/XT-variant/360/W897x504px/XT_W897x504px-N01.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-1_VGm_0dgsxa.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-2_ABw6c7Dx5V.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/1.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-3_zNur2ftckR.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Striking-Red/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-4_z3bsHHcQZZ.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/MetallicBlue/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-5_mrRLuR05S.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/IGO-black-Corrected/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-6_32ytUOi8ft.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/iGO-Raider/iGO-Raider/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-7_TNKKln2mw6.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Deadpool/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-8__DOrUcQ0e.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Iron-Man/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-9_Cx27gpwG7B.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Color-New-images/Split-Seat/OneDrive_1_21-3-2025/Blazing-blue/Blue/Webp/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-exterior-10_tfi32B1Ge9.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/RevisedRaider360Images/DISC/MG-Disk/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-gallery-11_2DLacXrT0.webp",
+   "source": "https://www.tvsmotor.com/-/media/tvs-raider/optemized/wicked-gallery/TVS-Raider-ABS-SSE_Deadpool_667x447.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-nitro-green_PLHBnepcp8.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-striking-red_it_5IKaWw.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Striking-Red/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-metallic-blue_kUUJiBfl1.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/MetallicBlue/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-doomsday_zqYRSHpEIY.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Doomsday/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-deadpool_H3-E9ipqpL.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Deadpool/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-wolverine_t2DAO1aEgO.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Wolverine/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-black-panther_zrrex7mwu.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Black-Panther/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-iron-man_65i5bybzxE.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Iron-Man/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-nardo-grey_Abr36EvviC.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/iGO-Raider/iGO-Raider/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-wicked-black_zESqZNcz-8.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/IGO-black-Corrected/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-blazing-blue_k5nfvhdLrW.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Color-New-images/Split-Seat/OneDrive_1_21-3-2025/Blazing-blue/Blue/Webp/2.webp"
+  },
+  {
+   "vehicle": "tvs-raider-125",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-raider-125/tvs-raider-125-mercury-grey_IPh6fiuhI4.webp",
+   "source": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/RevisedRaider360Images/DISC/MG-Disk/2.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-exterior-1_4WXolWmva.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/New-Images-Dots/Configuarator/Configurator-1.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-exterior-2_A-b3tHprFh.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-01.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-3_rCirfB1RC3.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-02.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-4_DOEyKayn6.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-03.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-5_lTi9erhEz3.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-05.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-6_eVp4dIaX7.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-06.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-7_AtDLGJl1ax.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-07.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-8_ASsj6v84Hf.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-10.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-9_X8eXd7RRL.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-02.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-10_9sbjDducbd.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-03.webp"
+  },
+  {
+   "vehicle": "tvs-ronin",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-ronin/tvs-ronin-gallery-11_BPV0HrLdM.webp",
+   "source": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-04.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-1_giznlRSRE.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/PearlWhite-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-2_92bl2bLIt3.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white01.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-3_xH-j-j8i5V.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white02.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-4_lhIR20ad_.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white04.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-5_te_CbZChsZ.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Titanium-Grey-Matte/TitaniumGreyMatte-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-6_Aza4cbMbn.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Starlight-Blue-Glossy/StarlightBlue-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-7_F3TEsCiueM.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Royal-Wine/purple_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-8_zYt9BBeKp-.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Harlequin-Blue/blue_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-9_k52Whi04HG.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Copper-Brown/3-kw-copper-brown-03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-10_rhu6EGb4J.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Walnut-Brown/WalnutBrown-angle-iqube34.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-11_S-Wx9wV2kz.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Aurora-Green/angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-exterior-12_s4OB4tx2OM.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Mercury-Grey-New/dark_grey_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-pearl-white_8EI07wF3sv.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/PearlWhite-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-walnut-brown_I_OxN8DIvY.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Walnut-Brown/WalnutBrown-angle-iqube34.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-titanium-grey_1Yrmzpdh3C.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Titanium-Grey-Glossy/TitaniumGreyGlossy-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-copper-brown-beige_CgxgHfDAb.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Copper-Brown/3-kw-copper-brown-03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-starlight-blue-beige_6wbXM5COyu.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Star-Light-Blue/3-kw-starlight-blue-03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-aurora-green_IvyD7AeDce.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Aurora-Green/angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-magnifecence-purple-biege_WC-ZMcXGO.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Royal-Wine/purple_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-harlequin-blue-beige_nitGvtBgPV.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Harlequin-Blue/blue_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-mercury-grey_B5QilSZgME.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Mercury-Grey-New/dark_grey_03.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-titanium-grey-matte_mR4INSG-yE.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Titanium-Grey-Matte/TitaniumGreyMatte-angle.webp"
+  },
+  {
+   "vehicle": "tvs-iqube",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tvs-iqube/tvs-iqube-starlight-blue-glossy_YIj4Gf4vLg.webp",
+   "source": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Starlight-Blue-Glossy/StarlightBlue-angle.webp"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-1_v1_YwCXrGO.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-2_DHFAk-DsK.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/00.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-3_ejBNS69GL.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/08.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-4_U4tKsBkV81.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/hazelnut/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-5_J7PI1JrfQR.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/red/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-6_NY7fEzE-W.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/green/green/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-7_gy-lrCOPhZ.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3502-360/3502-grey/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-8_Zi6NG-pY3L.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/white/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-9_ZDjNI2Y7-V.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/teal/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-10_9J998cJsbf.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/yellow/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-11_fxms8skvLx.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/azureblue/blue/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-exterior-12_ts33JNb5BW.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/limeyellow/yellow/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-ocean-teal-matte_qXmLbB5FJ.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/teal/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-racing-red_476ODCCsDe.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/red/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-misty-yellow_Ydm3EPKnac.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/yellow/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-moon-light-silver_JTEiiGCqMa.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/silver/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-classic-white_DlvG78L8qv.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/white/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-glossy-active-black_dMtlEytjfP.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/black/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-brooklyn-black_Qb9VBWcOs.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-azure-blue_8qpyHwVQEK.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/azureblue/blue/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-cyber-white_5_LfRHpsDT.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/cyberwhite/white/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-lime-yellow_ozX59x8Jmy.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/limeyellow/yellow/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-pista-green_d7G6lKDTpX.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/green/green/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-hazel-nut_VmjeCVyzh.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/hazelnut/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-scarlet-red_RUQBK9yRl.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/red/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-indigo-metallic_Tvcdq273s.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/blue/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-matte-coarse-grey_HHEWtj59t8.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3502-360/3502-grey/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-indigo-blue_fgJpj4Vdmj.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/blue/02.png"
+  },
+  {
+   "vehicle": "bajaj-chetak",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/bajaj-chetak/bajaj-chetak-matt-grey_-Vn6sR5of.webp",
+   "source": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/grey/02.png"
+  }
+ ]
+}

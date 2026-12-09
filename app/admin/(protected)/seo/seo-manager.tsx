@@ -406,7 +406,7 @@ export function SeoManager({ vehicles, news, blogs, brands, globalSettings }: Pr
                   <span className="mr-1.5">🤖</span>Robots.txt Content
                 </label>
                 <textarea
-                  value={gForm["seo_robots_txt"] || "User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\n\nSitemap: https://testdrivefirst.com/sitemap.xml"}
+                  value={gForm["seo_robots_txt"] || "User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\n\nSitemap: https://www.testdrivefirst.com/sitemap.xml"}
                   onChange={e => setGForm({ ...gForm, seo_robots_txt: e.target.value })}
                   rows={8}
                   className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-xs font-mono focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-100 resize-none"
@@ -494,7 +494,7 @@ export function SeoManager({ vehicles, news, blogs, brands, globalSettings }: Pr
               {/* Canonical URL */}
               <Field label="Canonical URL" sub="optional override">
                 <input value={form.canonicalUrl ?? ""} onChange={e => setForm(p => ({ ...p, canonicalUrl: e.target.value }))}
-                  placeholder="https://testdrivefirst.com/…" className="input" />
+                  placeholder="https://www.testdrivefirst.com/…" className="input" />
               </Field>
 
               {/* OG section */}

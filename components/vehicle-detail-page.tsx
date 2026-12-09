@@ -910,16 +910,15 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
           <div className='lg:col-span-2 space-y-5'>
             {/* Gallery */}
             <div className='bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm'>
-              <div className='relative h-64 sm:h-80 md:h-[400px] bg-slate-50'>
+              <div className='relative h-64 sm:h-80 md:h-[440px] bg-gradient-to-b from-slate-50 to-slate-100'>
                 <Image
                   src={mainImage}
                   alt={vehicle.name}
                   fill
                   priority
-                  className='object-cover'
+                  className='object-contain'
                   sizes='(max-width: 1024px) 100vw, 66vw'
                 />
-                <div className='absolute inset-0 bg-gradient-to-t from-black/30 to-transparent' />
 
                 {/* Badges */}
                 <div className='absolute top-3 left-3 flex gap-1.5 flex-wrap'>

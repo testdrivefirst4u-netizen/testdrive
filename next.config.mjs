@@ -3,6 +3,8 @@ const nextConfig = {
   serverExternalPackages: ["@prisma/client", "bcryptjs"],
 
   images: {
+    loader: "custom",
+    loaderFile: "./lib/image-loader.ts",
     remotePatterns: [
       { protocol: "https", hostname: "ik.imagekit.io" },
       { protocol: "https", hostname: "imagekit.io" },

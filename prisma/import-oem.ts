@@ -8,6 +8,7 @@
 //   npx tsx --env-file .env prisma/import-oem.ts --apply --only hyundai,kia
 //   npx tsx --env-file .env prisma/import-oem.ts --rollback prisma/data/oem/import-log-<stamp>.json
 import { readFileSync, readdirSync, writeFileSync } from "fs";
+import { execFileSync } from "child_process";
 import { PrismaClient } from "@prisma/client";
 import ImageKit from "imagekit";
 
@@ -60,19 +61,32 @@ const HEX = /^#[0-9a-f]{6}$/i;
 
 const stats = { vehicles: 0, notFound: 0, images: 0, imageFails: 0, colours: 0, colourUpdates: 0, variants: 0, variantUpdates: 0, specValues: 0, priceUpdates: 0 };
 
+// Identify an image by its magic bytes: some OEM CDNs (TVS, Bajaj Chetak) send application/octet-stream.
+function sniffImage(b: Buffer): string | null {
+  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return "jpg";
+  if (b.subarray(0, 4).toString("hex") === "89504e47") return "png";
+  if (b.subarray(0, 4).toString() === "RIFF" && b.subarray(8, 12).toString() === "WEBP") return "webp";
+  const brand = b.subarray(4, 12).toString();
+  if (brand === "ftypavif" || brand === "ftypavis") return "avif";
+  if (b.subarray(0, 3).toString() === "GIF") return "gif";
+  return null;
+}
+
 async function fetchImage(url: string, referer?: string): Promise<{ buf: Buffer; ext: string } | null> {
+  let buf: Buffer | null = null;
   try {
     const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "image/avif,image/webp,image/*,*/*;q=0.8", ...(referer ? { Referer: referer } : {}) }, signal: AbortSignal.timeout(30000) });
-    if (!res.ok) return null;
-    const type = res.headers.get("content-type") ?? "";
-    if (!type.startsWith("image/")) return null;
-    const buf = Buffer.from(await res.arrayBuffer());
-    if (buf.length < 2048 || buf.length > MAX_IMAGE_BYTES) return null; // skip pixels/placeholders and huge files
-    const ext = ({ "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/avif": "avif", "image/gif": "gif" } as Record<string, string>)[type.split(";")[0]] ?? "jpg";
-    return { buf, ext };
-  } catch {
-    return null;
+    if (res.ok) buf = Buffer.from(await res.arrayBuffer());
+  } catch { /* fall through to curl */ }
+  if (!buf) {
+    // Some OEM sites (e.g. tvsmotor.com) reject Node's fetch but serve curl.
+    try {
+      buf = execFileSync("curl", ["-sL", "--fail", "--max-time", "30", "-A", UA, ...(referer ? ["-e", referer] : []), url], { maxBuffer: MAX_IMAGE_BYTES + 1024 });
+    } catch { return null; }
   }
+  if (buf.length < 2048 || buf.length > MAX_IMAGE_BYTES) return null; // skip pixels/placeholders and huge files
+  const ext = sniffImage(buf);
+  return ext ? { buf, ext } : null;
 }
 
 async function rehost(url: string, slug: string, name: string, brand: string, log: Log, referer?: string): Promise<{ url: string; fileId: string } | null> {

@@ -1,0 +1,1229 @@
+[
+ {
+  "action": "delete",
+  "id": "6b18dd5c6bfc231be922c068",
+  "vehicle": "citroen-c3",
+  "before": {
+   "id": "6b18dd5c6bfc231be922c068",
+   "vehicleId": "6b17e41a44fb82401541c774",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/citroen-c3/citroen-c3-gallery-11_y2fJ0uzYGW.webp",
+   "fileId": "6b18dd5aead997d09a0d7ca5",
+   "alt": "Citroën C3X",
+   "caption": null,
+   "type": "gallery",
+   "sortOrder": 10,
+   "createdAt": "2026-12-09T04:47:24.427Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d0bc62551af9e0f05b4b",
+  "vehicle": "force-urbania",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/force-urbania/force-urbania-exterior-3_zRVJMMflQT.jpg"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d0bf62551af9e0f05b4d",
+  "vehicle": "force-urbania",
+  "before": {
+   "id": "6b18d0bf62551af9e0f05b4d",
+   "vehicleId": "6b17e42d44fb82401541c83a",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/force-urbania/force-urbania-exterior-5_PRDzYHOee.jpg",
+   "fileId": "6b18d0bcead997d09ac63d9b",
+   "alt": "Force Urbania exterior",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 4,
+   "createdAt": "2026-12-09T03:53:35.055Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d0c562551af9e0f05b51",
+  "vehicle": "force-urbania",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/force-urbania/force-urbania-interior-9_uQCO7ZSNV.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18de1b6bfc231be922c20a",
+  "vehicle": "honda-amaze",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-amaze/honda-amaze-interior-8_F5hoN03RW.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18de1d6bfc231be922c20b",
+  "vehicle": "honda-amaze",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-amaze/honda-amaze-interior-9_v5hN4aoqMK.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18de216bfc231be922c20e",
+  "vehicle": "honda-amaze",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-amaze/honda-amaze-interior-12_LIMpdNk8y.jpg"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18de3b6bfc231be922c249",
+  "vehicle": "honda-cb350-h-ness",
+  "before": {
+   "id": "6b18de3b6bfc231be922c249",
+   "vehicleId": "6b17e42444fb82401541c7dc",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-cb350-h-ness/honda-cb350-h-ness-gallery-9_DaMqobOCbV.png",
+   "fileId": "6b18de39ead997d09a10bc6c",
+   "alt": "Honda CB350 H'ness – Assist Slipper Clutch",
+   "caption": null,
+   "type": "gallery",
+   "sortOrder": 8,
+   "createdAt": "2026-12-09T04:51:07.509Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18dec56bfc231be922c33f",
+  "vehicle": "honda-elevate",
+  "before": {
+   "id": "6b18dec56bfc231be922c33f",
+   "vehicleId": "6b17e41744fb82401541c75b",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-elevate/honda-elevate-interior-12_RwEw4KsRE.jpg",
+   "fileId": "6b18dec3ead997d09a12cfc1",
+   "alt": "Honda Elevate rear cabin",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 11,
+   "createdAt": "2026-12-09T04:53:25.514Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18df496bfc231be922c416",
+  "vehicle": "honda-unicorn",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-unicorn/honda-unicorn-gallery-7_sAgnHWsQe.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18df4c6bfc231be922c418",
+  "vehicle": "honda-unicorn",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-unicorn/honda-unicorn-gallery-9_ynjQxTk7Z.png"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e0c66bfc231be922c7b4",
+  "vehicle": "jeep-grand-cherokee",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jeep-grand-cherokee/jeep-grand-cherokee-exterior-2_fpWsSbThn_.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e0c76bfc231be922c7b5",
+  "vehicle": "jeep-grand-cherokee",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jeep-grand-cherokee/jeep-grand-cherokee-exterior-3_sM-RTXBkVw.jpg"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e0d56bfc231be922c7bb",
+  "vehicle": "jeep-grand-cherokee",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jeep-grand-cherokee/jeep-grand-cherokee-gallery-9_Z0112hV4T.jpg"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e1d46bfc231be922c96e",
+  "vehicle": "kia-seltos",
+  "before": {
+   "id": "6b18e1d46bfc231be922c96e",
+   "vehicleId": "6b17e41644fb82401541c748",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/kia-seltos/kia-seltos-interior-10_VLr6mM8O5.avif",
+   "fileId": "6b18e1d2ead997d09a24bddf",
+   "alt": "Kia Seltos Bose Premium Sound System with 8 Speakers",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T05:06:28.878Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2196bfc231be922c9f0",
+  "vehicle": "kia-syros",
+  "before": {
+   "id": "6b18e2196bfc231be922c9f0",
+   "vehicleId": "6b17e41544fb82401541c747",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/kia-syros/kia-syros-interior-9_hWdp72swC.avif",
+   "fileId": "6b18e217ead997d09a25df35",
+   "alt": "Kia Syros SUV with Electric Parking Brake with Auto Hold",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 8,
+   "createdAt": "2026-12-09T05:07:37.968Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d22162551af9e0f05d2f",
+  "vehicle": "ktm-390-adventure",
+  "before": {
+   "id": "6b18d22162551af9e0f05d2f",
+   "vehicleId": "6b17e42944fb82401541c80a",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/ktm-390-adventure/ktm-390-adventure-exterior-1_6z9YXtAb-.webp",
+   "fileId": "6b18d21fead997d09acb6323",
+   "alt": "KTM 390 ADVENTURE in Arctic Flare",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 0,
+   "createdAt": "2026-12-09T03:59:29.988Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d22462551af9e0f05d30",
+  "vehicle": "ktm-390-adventure",
+  "before": {
+   "id": "6b18d22462551af9e0f05d30",
+   "vehicleId": "6b17e42944fb82401541c80a",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/ktm-390-adventure/ktm-390-adventure-exterior-2_4TyuBOBXw.webp",
+   "fileId": "6b18d221ead997d09acb6889",
+   "alt": "KTM 390 ADVENTURE in Ebony Black",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T03:59:32.268Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d23d62551af9e0f05d69",
+  "vehicle": "ktm-rc-390",
+  "before": {
+   "id": "6b18d23d62551af9e0f05d69",
+   "vehicleId": "6b17e42944fb82401541c809",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/ktm-rc-390/ktm-rc-390-exterior-1_iLsCkwqDv.webp",
+   "fileId": "6b18d23bead997d09acbc941",
+   "alt": "KTM RC 390 in Blue",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 0,
+   "createdAt": "2026-12-09T03:59:57.845Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d24062551af9e0f05d6a",
+  "vehicle": "ktm-rc-390",
+  "before": {
+   "id": "6b18d24062551af9e0f05d6a",
+   "vehicleId": "6b17e42944fb82401541c809",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/ktm-rc-390/ktm-rc-390-exterior-2_ts6InT8lN.webp",
+   "fileId": "6b18d23dead997d09acbcf45",
+   "alt": "KTM RC 390 in Orange",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T04:00:00.061Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d31a62551af9e0f05f47",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-exterior-2_--1NsKmjN.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d31d62551af9e0f05f49",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d31d62551af9e0f05f49",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-exterior-4_Zl-62baFd.webp",
+   "fileId": "6b18d31bead997d09ad58528",
+   "alt": "Mahindra BE 6 - Decals",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 3,
+   "createdAt": "2026-12-09T04:03:41.520Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d32162551af9e0f05f4c",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d32162551af9e0f05f4c",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-interior-7_bsagtZc2a.webp",
+   "fileId": "6b18d31fead997d09ad59afa",
+   "alt": "Mahindra BE 6 - Dynamic Dashboard 3Screen",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 6,
+   "createdAt": "2026-12-09T04:03:45.557Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d32462551af9e0f05f4e",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d32462551af9e0f05f4e",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-interior-9_Y6sUVYGXo.webp",
+   "fileId": "6b18d321ead997d09ad5adab",
+   "alt": "Mahindra BE 6 - Private Audio SecondRow",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 8,
+   "createdAt": "2026-12-09T04:03:48.252Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d32562551af9e0f05f4f",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d32562551af9e0f05f4f",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-interior-10_FgAwOrtRdC.webp",
+   "fileId": "6b18d323ead997d09ad5b2e4",
+   "alt": "Mahindra BE 6 - FE Cockpit view",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T04:03:49.659Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d32762551af9e0f05f50",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d32762551af9e0f05f50",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-interior-11_P-WuJEQiX.webp",
+   "fileId": "6b18d324ead997d09ad5c1a8",
+   "alt": "Mahindra BE 6 - Ambient Light",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 10,
+   "createdAt": "2026-12-09T04:03:51.091Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d32862551af9e0f05f51",
+  "vehicle": "mahindra-be-6",
+  "before": {
+   "id": "6b18d32862551af9e0f05f51",
+   "vehicleId": "6b17e42044fb82401541c7b1",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-be-6/mahindra-be-6-interior-12_w66Wmdbsl.webp",
+   "fileId": "6b18d326ead997d09ad5c8c8",
+   "alt": "Mahindra BE 6 - HarmanKardonAudio",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 11,
+   "createdAt": "2026-12-09T04:03:52.502Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d2b962551af9e0f05e6c",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "id": "6b18d2b962551af9e0f05e6c",
+   "vehicleId": "6b17e41544fb82401541c743",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-2_oZuRjQykT.webp",
+   "fileId": "6b18d2b6ead997d09ad348ef",
+   "alt": "Mahindra Scorpio Classic - Latest Gen Braking System",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T04:02:01.077Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2ba62551af9e0f05e6d",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-3_fHE4MWsi5.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2bb62551af9e0f05e6e",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-4_3_aMclX7G.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d2bd62551af9e0f05e6f",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "id": "6b18d2bd62551af9e0f05e6f",
+   "vehicleId": "6b17e41544fb82401541c743",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-5_80REEgFsM.webp",
+   "fileId": "6b18d2baead997d09ad362f2",
+   "alt": "Mahindra Scorpio Classic - Daytime Running Lamps",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 4,
+   "createdAt": "2026-12-09T04:02:05.106Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2be62551af9e0f05e70",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-6_dj2rfp_Pl.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2bf62551af9e0f05e71",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-7_SDQkMkJJT.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2c162551af9e0f05e72",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-8_p0h4WP-cW1.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d2c462551af9e0f05e74",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "id": "6b18d2c462551af9e0f05e74",
+   "vehicleId": "6b17e41544fb82401541c743",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-10_d0U6PNGu8.webp",
+   "fileId": "6b18d2c1ead997d09ad38d7b",
+   "alt": "Mahindra Scorpio Classic - Intellipark",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T04:02:12.267Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d2c562551af9e0f05e75",
+  "vehicle": "mahindra-scorpio-classic",
+  "before": {
+   "id": "6b18d2c562551af9e0f05e75",
+   "vehicleId": "6b17e41544fb82401541c743",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-classic/mahindra-scorpio-classic-exterior-11_WHPB-rw54H.webp",
+   "fileId": "6b18d2c3ead997d09ad394ed",
+   "alt": "Mahindra Scorpio Classic - Micro Hybrid Technology",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 10,
+   "createdAt": "2026-12-09T04:02:13.609Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d2d062551af9e0f05e97",
+  "vehicle": "mahindra-scorpio-n",
+  "before": {
+   "id": "6b18d2d062551af9e0f05e97",
+   "vehicleId": "6b17e41544fb82401541c744",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-scorpio-n/mahindra-scorpio-n-exterior-2_HKJ8wqRrj.webp",
+   "fileId": "6b18d2ceead997d09ad3d3d0",
+   "alt": "Mahindra Scorpio N - Diamond Cut AlloyWheel",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T04:02:24.992Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34162551af9e0f05f96",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34162551af9e0f05f96",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-2_1PV4TP45-.webp",
+   "fileId": "6b18d33fead997d09ad62130",
+   "alt": "Mahindra XEV 9e - Blu Velluto and Oceanic Blue0",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T04:04:17.833Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34362551af9e0f05f97",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34362551af9e0f05f97",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-3_TBTewRrLj.webp",
+   "fileId": "6b18d340ead997d09ad62d01",
+   "alt": "Mahindra XEV 9e - Secure 360 Pro",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 2,
+   "createdAt": "2026-12-09T04:04:19.204Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34462551af9e0f05f98",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34462551af9e0f05f98",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-4_7e5jssIE7.webp",
+   "fileId": "6b18d342ead997d09ad633c7",
+   "alt": "Mahindra XEV 9e - Intelligent Adaptive Suspension",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 3,
+   "createdAt": "2026-12-09T04:04:20.604Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34662551af9e0f05f99",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34662551af9e0f05f99",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-5_32JhLYBrH.webp",
+   "fileId": "6b18d343ead997d09ad63b0e",
+   "alt": "Mahindra XEV 9e - HandsFree Park",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 4,
+   "createdAt": "2026-12-09T04:04:22.133Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34762551af9e0f05f9a",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34762551af9e0f05f9a",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-6_a96veNljY.webp",
+   "fileId": "6b18d345ead997d09ad6421e",
+   "alt": "Mahindra XEV 9e - 540 Camera",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 5,
+   "createdAt": "2026-12-09T04:04:23.528Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d34862551af9e0f05f9b",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-exterior-7_hupVhMc1I-.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d34b62551af9e0f05f9d",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-interior-9_k0RYgOH5Y.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34d62551af9e0f05f9e",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34d62551af9e0f05f9e",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-interior-10_pjJpwz0bzw.webp",
+   "fileId": "6b18d34aead997d09ad6663d",
+   "alt": "Mahindra XEV 9e - Lounge Deck",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T04:04:29.390Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d34e62551af9e0f05f9f",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "id": "6b18d34e62551af9e0f05f9f",
+   "vehicleId": "6b17e42044fb82401541c7b2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-interior-11_yQ32xXMRN.webp",
+   "fileId": "6b18d34cead997d09ad66ca1",
+   "alt": "Mahindra XEV 9e - Boss Mode",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 10,
+   "createdAt": "2026-12-09T04:04:30.853Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d35062551af9e0f05fa0",
+  "vehicle": "mahindra-xev-9e",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xev-9e/mahindra-xev-9e-interior-12__mfKa7xiW.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d2f962551af9e0f05ef0",
+  "vehicle": "mahindra-xuv-3xo",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xuv-3xo/mahindra-xuv-3xo-gallery-12_x8E8MF_qo.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18f01b27d5b6fa50d346c2",
+  "vehicle": "mahindra-xuv-7xo",
+  "before": {
+   "id": "6b18f01b27d5b6fa50d346c2",
+   "vehicleId": "6b18ec833c36f183ce019c1f",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xuv-7xo/mahindra-xuv-7xo-interior-7_tVRNYhu4B.webp",
+   "fileId": "6b18f019ead997d09a76d81b",
+   "alt": "Mahindra XUV 7XO coast-to-coast triple screens",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 6,
+   "createdAt": "2026-12-09T06:07:23.802Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18f02227d5b6fa50d346c7",
+  "vehicle": "mahindra-xuv-7xo",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-xuv-7xo/mahindra-xuv-7xo-interior-12_askkMmwJC.webp"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d4d962551af9e0f061d6",
+  "vehicle": "maruti-suzuki-fronx",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-fronx/maruti-suzuki-fronx-interior-3_N4o5Izs2M.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d4dd62551af9e0f061d7",
+  "vehicle": "maruti-suzuki-fronx",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-fronx/maruti-suzuki-fronx-interior-4_q4lMCi3hO.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d4de62551af9e0f061d8",
+  "vehicle": "maruti-suzuki-fronx",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-fronx/maruti-suzuki-fronx-interior-5_iAIf9ZJ4Y.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d4e062551af9e0f061d9",
+  "vehicle": "maruti-suzuki-fronx",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-fronx/maruti-suzuki-fronx-gallery-6_GwMa4bwR-.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d4e262551af9e0f061da",
+  "vehicle": "maruti-suzuki-fronx",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-fronx/maruti-suzuki-fronx-gallery-7_OFbFZb-PK.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d50262551af9e0f06210",
+  "vehicle": "maruti-suzuki-grand-vitara",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-grand-vitara/maruti-suzuki-grand-vitara-interior-3_OESgXN0Q1.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d50462551af9e0f06211",
+  "vehicle": "maruti-suzuki-grand-vitara",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-grand-vitara/maruti-suzuki-grand-vitara-interior-4_VH3X0W5d7.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d50562551af9e0f06212",
+  "vehicle": "maruti-suzuki-grand-vitara",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-grand-vitara/maruti-suzuki-grand-vitara-interior-5_osZTQpyt9.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d50762551af9e0f06213",
+  "vehicle": "maruti-suzuki-grand-vitara",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-grand-vitara/maruti-suzuki-grand-vitara-gallery-6_Wz-tYqYbkL.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d50962551af9e0f06214",
+  "vehicle": "maruti-suzuki-grand-vitara",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-grand-vitara/maruti-suzuki-grand-vitara-gallery-7_oOcKYFW3f.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d52b62551af9e0f06251",
+  "vehicle": "maruti-suzuki-invicto",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-invicto/maruti-suzuki-invicto-interior-3_jCv9WyRNF.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d52e62551af9e0f06252",
+  "vehicle": "maruti-suzuki-invicto",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-invicto/maruti-suzuki-invicto-interior-4_KKE70Feah.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d53162551af9e0f06253",
+  "vehicle": "maruti-suzuki-invicto",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-invicto/maruti-suzuki-invicto-interior-5_A-5pEhWLg.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d53362551af9e0f06254",
+  "vehicle": "maruti-suzuki-invicto",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-invicto/maruti-suzuki-invicto-gallery-6_vJQx45pSx.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d53562551af9e0f06255",
+  "vehicle": "maruti-suzuki-invicto",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-invicto/maruti-suzuki-invicto-gallery-7_77z8Xu01d.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d54962551af9e0f06281",
+  "vehicle": "maruti-suzuki-jimny",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-jimny/maruti-suzuki-jimny-gallery-3_N3saqLXSL.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d54a62551af9e0f06282",
+  "vehicle": "maruti-suzuki-jimny",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-jimny/maruti-suzuki-jimny-gallery-4_lbiVLmzvX.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d62162551af9e0f063c7",
+  "vehicle": "maruti-suzuki-xl6",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-xl6/maruti-suzuki-xl6-interior-2_ohnMXQgY11.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d62362551af9e0f063c8",
+  "vehicle": "maruti-suzuki-xl6",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-xl6/maruti-suzuki-xl6-interior-3_Lwk5TGuXEL.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d62662551af9e0f063c9",
+  "vehicle": "maruti-suzuki-xl6",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/maruti-suzuki-xl6/maruti-suzuki-xl6-gallery-4_vQErbVoZW.avif"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2506bfc231be922ca4a",
+  "vehicle": "mercedes-benz-eqs-suv",
+  "before": {
+   "id": "6b18e2506bfc231be922ca4a",
+   "vehicleId": "6b17e42244fb82401541c7c2",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-eqs-suv/mercedes-benz-eqs-suv-interior-4_irI-Onbeld.avif",
+   "fileId": "6b18e24eead997d09a26f443",
+   "alt": "EQS Sound personalisation",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 3,
+   "createdAt": "2026-12-09T05:08:32.571Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e27c6bfc231be922ca9b",
+  "vehicle": "mercedes-benz-glc",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-glc/mercedes-benz-glc-interior-3_ymqA3qHJm.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2806bfc231be922ca9e",
+  "vehicle": "mercedes-benz-glc",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-glc/mercedes-benz-glc-interior-6_6Qn64_sOK.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2826bfc231be922ca9f",
+  "vehicle": "mercedes-benz-glc",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-glc/mercedes-benz-glc-interior-7_h1HAmkd_R.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2876bfc231be922caa3",
+  "vehicle": "mercedes-benz-glc",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-glc/mercedes-benz-glc-gallery-11_m9rTgJNmD.avif"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2936bfc231be922cabd",
+  "vehicle": "mercedes-benz-gle",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-gle/mercedes-benz-gle-interior-5_W1YJWytbP9.avif"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2956bfc231be922cabe",
+  "vehicle": "mercedes-benz-gle",
+  "before": {
+   "id": "6b18e2956bfc231be922cabe",
+   "vehicleId": "6b17e41b44fb82401541c783",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-gle/mercedes-benz-gle-interior-6_Y7z_SZDw_I.avif",
+   "fileId": "6b18e293ead997d09a2840a0",
+   "alt": "GLE Smartphone integration with Android Auto™ and Apple CarPlay™",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 5,
+   "createdAt": "2026-12-09T05:09:41.360Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2aa6bfc231be922cade",
+  "vehicle": "mercedes-benz-gls",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-gls/mercedes-benz-gls-interior-6__81WG1nqr.avif"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2ab6bfc231be922cadf",
+  "vehicle": "mercedes-benz-gls",
+  "before": {
+   "id": "6b18e2ab6bfc231be922cadf",
+   "vehicleId": "6b17e41b44fb82401541c784",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mercedes-benz-gls/mercedes-benz-gls-interior-7_l5zZALRpB1.avif",
+   "fileId": "6b18e2a9ead997d09a288f62",
+   "alt": "GLS SMARTPHONE INTEGRATIONS PACKET",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 6,
+   "createdAt": "2026-12-09T05:10:03.769Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18d69c62551af9e0f06464",
+  "vehicle": "mg-comet-ev",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-comet-ev/mg-comet-ev-interior-5_LRo5imQvZ.webp"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d6e662551af9e0f064e7",
+  "vehicle": "mg-windsor-ev",
+  "before": {
+   "id": "6b18d6e662551af9e0f064e7",
+   "vehicleId": "6b17e42044fb82401541c7b7",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-windsor-ev/mg-windsor-ev-interior-6_5VhCRA6nO.webp",
+   "fileId": "6b18d6e4ead997d09ae47555",
+   "alt": "MG Windsor EV interior with black quilted seats and floating touchscreen, side view",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 5,
+   "createdAt": "2026-12-09T04:19:50.690Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2ce6bfc231be922cb1d",
+  "vehicle": "nissan-magnite",
+  "before": {
+   "id": "6b18e2ce6bfc231be922cb1d",
+   "vehicleId": "6b17e41944fb82401541c771",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/nissan-magnite/nissan-magnite-exterior-2_40_S9PwMK.jpg",
+   "fileId": "6b18e2ccead997d09a295e75",
+   "alt": "Nissan Magnite Front Cross View Exterior & Front seating view interior",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 1,
+   "createdAt": "2026-12-09T05:10:38.998Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e2d96bfc231be922cb25",
+  "vehicle": "nissan-magnite",
+  "before": {
+   "id": "6b18e2d96bfc231be922cb25",
+   "vehicleId": "6b17e41944fb82401541c771",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/nissan-magnite/nissan-magnite-interior-10_WAGveo1z1.jpg",
+   "fileId": "6b18e2d7ead997d09a298955",
+   "alt": "Nissan Magnite interior",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T05:10:49.916Z"
+  }
+ },
+ {
+  "action": "trim",
+  "id": "6b18e2e46bfc231be922cb6c",
+  "vehicle": "nissan-x-trail",
+  "before": {
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/nissan-x-trail/nissan-x-trail-exterior-1_07eUAh_Pvj.jpg"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18e3206bfc231be922cbe4",
+  "vehicle": "renault-kwid",
+  "before": {
+   "id": "6b18e3206bfc231be922cbe4",
+   "vehicleId": "6b17e41944fb82401541c76d",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/renault-kwid/renault-kwid-exterior-4_J8dQMp5-_l.jpg",
+   "fileId": "6b18e31dead997d09a2adbb7",
+   "alt": "Renault Kwid",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 3,
+   "createdAt": "2026-12-09T05:12:00.030Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18d8d662551af9e0f068f2",
+  "vehicle": "tata-nexon",
+  "before": {
+   "id": "6b18d8d662551af9e0f068f2",
+   "vehicleId": "6b17e41444fb82401541c738",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/tata-nexon/tata-nexon-gallery-11_rh0q26vIy.jpg",
+   "fileId": "6b18d8d4ead997d09aeb1d3b",
+   "alt": "Tata Nexon - 6 Airbags",
+   "caption": null,
+   "type": "gallery",
+   "sortOrder": 10,
+   "createdAt": "2026-12-09T04:28:06.972Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18f06f27d5b6fa50d34777",
+  "vehicle": "volkswagen-tayron",
+  "before": {
+   "id": "6b18f06f27d5b6fa50d34777",
+   "vehicleId": "6b18ec843c36f183ce019c22",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/volkswagen-tayron/volkswagen-tayron-exterior-4_E6w0e-hewM.webp",
+   "fileId": "6b18f06dead997d09a79fdef",
+   "alt": "Volkswagen Tayron illuminated logo",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 3,
+   "createdAt": "2026-12-09T06:08:47.615Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18f07827d5b6fa50d3477d",
+  "vehicle": "volkswagen-tayron",
+  "before": {
+   "id": "6b18f07827d5b6fa50d3477d",
+   "vehicleId": "6b18ec843c36f183ce019c22",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/volkswagen-tayron/volkswagen-tayron-interior-10_Hh2jpvkpzN.webp",
+   "fileId": "6b18f076ead997d09a7a60f5",
+   "alt": "Volkswagen Tayron panoramic sunroof",
+   "caption": null,
+   "type": "interior",
+   "sortOrder": 9,
+   "createdAt": "2026-12-09T06:08:56.253Z"
+  }
+ },
+ {
+  "action": "delete",
+  "id": "6b18dfd0d6be907aabc14466",
+  "vehicle": "volvo-xc90",
+  "before": {
+   "id": "6b18dfd0d6be907aabc14466",
+   "vehicleId": "6b17e41d44fb82401541c798",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/volvo-xc90/volvo-xc90-exterior-7_ae1CNqEv1G.jpg",
+   "fileId": "6b18dfceead997d09a1747bf",
+   "alt": "Rear view of the Volvo XC90 with the trunk open in a white studio environment.",
+   "caption": null,
+   "type": "exterior",
+   "sortOrder": 6,
+   "createdAt": "2026-12-09T04:57:52.782Z"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mahindra-bolero-maxx-pik-up",
+  "before": {
+   "cover": {
+    "id": "6b18d36262551af9e0f05fe3",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d36562551af9e0f05fe5",
+    "sortOrder": 2
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-bolero-maxx-pik-up/mahindra-bolero-maxx-pik-up-exterior-1_ChsujaxoF.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mahindra-bolero-pik-up",
+  "before": {
+   "cover": {
+    "id": "6b18d35962551af9e0f05fc9",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d35a62551af9e0f05fca",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mahindra-bolero-pik-up/mahindra-bolero-pik-up-exterior-1_yEGpr9IbK.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mg-astor",
+  "before": {
+   "cover": {
+    "id": "6b18d67462551af9e0f06430",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d67662551af9e0f06431",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-astor/mg-astor-exterior-1_sU6zEs7ou.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mg-comet-ev",
+  "before": {
+   "cover": {
+    "id": "6b18d69662551af9e0f06460",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d69862551af9e0f06461",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-comet-ev/mg-comet-ev-exterior-1_e7SyFbfKh.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mg-hector",
+  "before": {
+   "cover": {
+    "id": "6b18d6aa62551af9e0f06485",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d6ab62551af9e0f06486",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-hector/mg-hector-exterior-1_lRQ-OKbXw.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mg-m9",
+  "before": {
+   "cover": {
+    "id": "6b18d6ca62551af9e0f064c1",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d6ce62551af9e0f064c3",
+    "sortOrder": 2
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-m9/mg-m9-exterior-1_8K9Tz9cDm.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "mg-zs-ev",
+  "before": {
+   "cover": {
+    "id": "6b18d70062551af9e0f06519",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18d70362551af9e0f0651a",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mg-zs-ev/mg-zs-ev-exterior-1_8A6WnjANS.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "porsche-911",
+  "before": {
+   "cover": {
+    "id": "6b18def9d6be907aabc1434a",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18defbd6be907aabc1434b",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/porsche-911/porsche-911-exterior-1_isbExz6gK.avif"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "porsche-macan",
+  "before": {
+   "cover": {
+    "id": "6b18df38d6be907aabc14392",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18df3ad6be907aabc14393",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/porsche-macan/porsche-macan-exterior-1_o33I5x2zQS.avif"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "porsche-macan-electric",
+  "before": {
+   "cover": {
+    "id": "6b18df57d6be907aabc143ae",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18df59d6be907aabc143af",
+    "sortOrder": 1
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/porsche-macan-electric/porsche-macan-electric-exterior-1_gNEY2W4WOu.avif"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "porsche-taycan",
+  "before": {
+   "cover": {
+    "id": "6b18df71d6be907aabc143cf",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18df76d6be907aabc143d1",
+    "sortOrder": 2
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/porsche-taycan/porsche-taycan-exterior-1_Ta81VxZOD5.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "volvo-ex30",
+  "before": {
+   "cover": {
+    "id": "6b18dfa1d6be907aabc14416",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18dfaad6be907aabc1441c",
+    "sortOrder": 6
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/volvo-ex30/volvo-ex30-exterior-1_hNGFX0VFN7.webp"
+  }
+ },
+ {
+  "action": "swapCover",
+  "vehicle": "volvo-xc60",
+  "before": {
+   "cover": {
+    "id": "6b18dfb4d6be907aabc1443a",
+    "sortOrder": 0
+   },
+   "pick": {
+    "id": "6b18dfbed6be907aabc14441",
+    "sortOrder": 7
+   },
+   "featuredImage": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/volvo-xc60/volvo-xc60-exterior-1__xfLSnOgI.webp"
+  }
+ }
+]

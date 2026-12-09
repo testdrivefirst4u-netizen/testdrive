@@ -87,10 +87,10 @@ async function fetchBrands() {
     ]);
 
     return {
-      cars:       cars.map(toItem),
-      bikes:      bikes.map(toItem),
-      electric:   electric.map(toItem),
-      commercial: commercial.map(toItem),
+      cars:       cars.map((b) => toItem(b)),
+      bikes:      bikes.map((b) => toItem(b)),
+      electric:   electric.map((b) => toItem(b)),
+      commercial: commercial.map((b) => toItem(b)),
     };
   } catch {
     return { cars: [], bikes: [], electric: [], commercial: [] };

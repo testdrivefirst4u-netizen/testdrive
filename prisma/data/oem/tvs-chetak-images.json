@@ -1,0 +1,956 @@
+{
+  "brand": "tvs-chetak-images",
+  "oemSite": "multiple",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "tvs-apache-rr-310",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/rr-310",
+      "notes": "No front three-quarter studio shot on the official page; first image is a studio side profile. Colour images are full-bike side profiles.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/red-bike.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 Racing Red side profile",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/black-bike.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 Titanium Black side profile",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/crafted_bike.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 studio side view",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/TVS-Apache-RR310-Wallpaper-2.jpg",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 wallpaper",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_slider_headlamps.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 headlamps",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_tail_light.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 tail light",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/wind_advance_aerodynamics.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 aerodynamics",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/wind_slider_gillvents.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 gill vents",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/power_racier_exhaust.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RR 310 exhaust",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/agility_slider_sporty_ergonomics.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RR 310 sporty ergonomics",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/live/Racing-Origin-Trellis-Frame.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RR 310 trellis frame",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/rr310_new_images/impose_slider_race_computer_new.webp",
+          "type": "interior",
+          "alt": "TVS Apache RR 310 instrument cluster",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Titanium Black",
+          "imageUrl": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/black-bike.webp"
+        },
+        {
+          "name": "Racing Red",
+          "imageUrl": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/red-bike.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-apache-rtr-160-4v",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v",
+      "notes": "Only Racing Red has a full-bike colour image; the other paint swatches on the page are fuel-tank renders only (excluded). The Black/Red, Black/Neon, Black/White, White/Blue, White/Red entries in tvs.json are helmet colours (they link to the helmet shop), not bike colours.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Price/160-4V-Red-Bike.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V Racing Red front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Price/TVS-Apache-Series-Home-Page_160-4v_Price-750x536.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Concept/TVS-Apache-Series-Home-Page_160-4v_Concept-750x536.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V concept",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_LED-TSLs_Feature-678x581.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V LED lamps",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_USD_Feature-678x581.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V USD fork",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Exhaust_Feature-678x581.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V exhaust",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Rim_Feature-678x581.webp",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 160 4V alloy wheel",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/ApacheRTRSeries/Features/TVS-Apache-Series-Home-Page_160-4v_Engine_Feature-678x581-59.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 160 4V engine",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/U552/04092025/TVS-Apache-RTR-160-4v-for-old-website_Feature_TFT-Cluster-678-X-581.webp",
+          "type": "interior",
+          "alt": "TVS Apache RTR 160 4V TFT cluster",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages-Webp/RTR-160-4V/Desktop/Website-Creative---V1_RTR-160-4V---571-x-615-pix-Desktop-Actual-Size.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 160 4V gallery",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/apache_160_2v_new_addition/oct24/TVS-Apache-RTR-160-4v-for-old-website_Gallery-570-X-615-28.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 160 4V gallery",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/apache_160_2v_new_addition/oct24/TVS-Apache-RTR-160-4v-for-old-website_Gallery-570-X-615-34.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 160 4V gallery",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Racing Red",
+          "imageUrl": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Price/160-4V-Red-Bike.png"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-apache-rtr-310",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310",
+      "notes": "Studio images are frames of the official 360-degree viewer (CGI renders, 640x570). Frame 4 = front three-quarter.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/4.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Arsenal Black front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/1.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Arsenal Black side profile",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/22.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Arsenal Black rear three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/FuryYellow/4.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Fury Yellow front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/FieryRed/4.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Fiery Red front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/360_v2/SepangBlue/4.png",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 Sepang Blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/u400-launch/FinalImages/Style/Desktop/1037x573-Design-Philosphy.jpg",
+          "type": "exterior",
+          "alt": "TVS Apache RTR 310 design",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/BTO/BTO_SECTION-IMAGE_-1037x573.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 310 built to order",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/U712/powertofreestyler/slipperclutch_1037_574.webp",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 310 slipper clutch",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black",
+          "imageUrl": "https://www.tvsmotor.com/-/media/U712/360_v2/ArsenalBlack/4.png"
+        },
+        {
+          "name": "Yellow",
+          "imageUrl": "https://www.tvsmotor.com/-/media/U712/360_v2/FuryYellow/4.png"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-jupiter",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect",
+      "notes": "Studio images are frames of the official 360-degree viewer (800x533). image4 = front three-quarter.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image4.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Dawn Blue Matte front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image1.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Dawn Blue Matte side profile",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image22.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Dawn Blue Matte",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Galactic-Copper-Matte/image4.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Galactic Copper Matte front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Starlight-Blue-Gloss/image4.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Starlight Blue Gloss front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/StardustBlack-Matte/image4.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter Stardust Black Matte front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Safety/Disc-Brake/800x490-copy_com.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter disc brake",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Safety/Metal-maxx/Metal-Maxx-800x490_com.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter metal body",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Comfort/Alloy-Wheels/800x490-copy_com.webp",
+          "type": "exterior",
+          "alt": "TVS Jupiter alloy wheels",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Convenience/Mobile-Charger/USB-Charging_800x490.webp",
+          "type": "interior",
+          "alt": "TVS Jupiter USB charging",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Variantsfeatures/Convenience/All-in-One-Lock/800x490-copy_com.webp",
+          "type": "gallery",
+          "alt": "TVS Jupiter all-in-one lock",
+          "sourcePage": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Dawn Blue Matte",
+          "imageUrl": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Dawn-Blue-Matte/image4.webp"
+        },
+        {
+          "name": "Galactic Copper Matte",
+          "imageUrl": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Galactic-Copper-Matte/image4.webp"
+        },
+        {
+          "name": "Starlight Blue Gloss",
+          "imageUrl": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/Starlight-Blue-Gloss/image4.webp"
+        },
+        {
+          "name": "Stardust Black Matte",
+          "imageUrl": "https://www.tvsmotor.com/tvs-jupiter/-/media/TVS-Jupiter-110/SXC-Disc/Colors/360/sxcdisc/StardustBlack-Matte/image4.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-ntorq-125",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125",
+      "notes": "Studio images are frame 1 (front three-quarter) of each colour in the official 360-degree viewer (897x504).",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Midnight Black front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/4.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Midnight Black side profile",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Revised-360-red/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Race XP Race Red front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Blaze-Blue-XP/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Race XP Blaze Blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Rush-Green/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Race Edition Rush Green front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/Iron-Man/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Super Squad Iron Man front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/XT-variant/360/W897x504px/XT_W897x504px-N01.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 XT Neon front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Spiti-White/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Spiti White front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Xp-black/W897x504px/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Race XP Dark Black front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/nardo-grey/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Nardo Grey front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Inferno-Red/1.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Race Edition Inferno Red front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        },
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/lightning-gray/Thor_W897x504px-01N.webp",
+          "type": "exterior",
+          "alt": "TVS NTorq 125 Super Squad Lightning Gray front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Midnight Black",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Midnight-Black/1.webp"
+        },
+        {
+          "name": "Spiti White",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/Spiti-White/1.webp"
+        },
+        {
+          "name": "Nardo Grey",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/125-Base/Variant360/nardo-grey/1.webp"
+        },
+        {
+          "name": "Blaze Blue",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Blaze-Blue-XP/1.webp"
+        },
+        {
+          "name": "Race red",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Revised-360-red/1.webp"
+        },
+        {
+          "name": "Dark Black",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Xp/Variant360/Xp-black/W897x504px/1.webp"
+        },
+        {
+          "name": "Inferno Red",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Inferno-Red/1.webp"
+        },
+        {
+          "name": "Drift Blue",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Drift-Blue/1.webp"
+        },
+        {
+          "name": "Rush Green",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Race-Edition/Variant-Section/Rush-Green/1.webp"
+        },
+        {
+          "name": "Stealth Black",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/stealth-black/Black-Panther_W897x504px-01N.webp"
+        },
+        {
+          "name": "Lightning Gray",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/lightning-gray/Thor_W897x504px-01N.webp"
+        },
+        {
+          "name": "Iron Man",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/Super-Squad/360New/Iron-Man/1.webp"
+        },
+        {
+          "name": "Neon",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/commuter-app/Tvs-u577/XT-variant/360/W897x504px/XT_W897x504px-N01.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-raider-125",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-raider",
+      "notes": "Studio images are frame 2 (front three-quarter) of each colour in the official 360-degree viewer (~770x480).",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Nitro Green front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/1.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Nitro Green side profile",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Striking-Red/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Striking Red front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/MetallicBlue/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Metallic Blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/IGO-black-Corrected/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Wicked Black front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/iGO-Raider/iGO-Raider/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Nardo Grey front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Deadpool/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Super Squad Deadpool front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Iron-Man/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Super Squad Iron Man front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Color-New-images/Split-Seat/OneDrive_1_21-3-2025/Blazing-blue/Blue/Webp/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Blazing Blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/RevisedRaider360Images/DISC/MG-Disk/2.webp",
+          "type": "exterior",
+          "alt": "TVS Raider 125 Mercury Grey front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/tvs-raider/optemized/wicked-gallery/TVS-Raider-ABS-SSE_Deadpool_667x447.webp",
+          "type": "gallery",
+          "alt": "TVS Raider 125 Deadpool edition",
+          "sourcePage": "https://www.tvsmotor.com/tvs-raider"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Nitro Green",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Nitro-Green/2.webp"
+        },
+        {
+          "name": "Striking Red",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/Striking-Red/2.webp"
+        },
+        {
+          "name": "Metallic Blue",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SXC-DD/MetallicBlue/2.webp"
+        },
+        {
+          "name": "Doomsday",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Doomsday/2.webp"
+        },
+        {
+          "name": "Deadpool",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Deadpool/2.webp"
+        },
+        {
+          "name": "Wolverine",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/Wolverine/2.webp"
+        },
+        {
+          "name": "Black Panther",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Black-Panther/2.webp"
+        },
+        {
+          "name": "Iron Man",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-raider/SSE/SSE-Webpp/Iron-Man/2.webp"
+        },
+        {
+          "name": "Nardo Grey",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/iGO-Raider/iGO-Raider/2.webp"
+        },
+        {
+          "name": "Wicked Black",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Raider-360/360-new/IGO-black-Corrected/2.webp"
+        },
+        {
+          "name": "Blazing Blue",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/Color-New-images/Split-Seat/OneDrive_1_21-3-2025/Blazing-blue/Blue/Webp/2.webp"
+        },
+        {
+          "name": "Mercury Grey",
+          "imageUrl": "https://www.tvsmotor.com/tvs-raider/-/media/Brand-Pages-Webp/Raider/RevisedRaider360Images/DISC/MG-Disk/2.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tvs-ronin",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-ronin",
+      "notes": "No plain front three-quarter studio shot found; first image is a studio side profile (fitted with touring accessories) from the configurator. Large per-colour studio images are not offered (price-table colour images are 318px wide), so no colour images. Lifestyle/hero banners skipped (people or large text).",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/New-Images-Dots/Configuarator/Configurator-1.webp",
+          "type": "exterior",
+          "alt": "TVS Ronin studio side profile with accessories",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/configurator"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-01.webp",
+          "type": "exterior",
+          "alt": "TVS Ronin headlamp",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-02.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-03.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-05.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-06.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-07.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/ronin-new-variant/Features-Sec-2/Features-Sec-2-873x708-10.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-02.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-03.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        },
+        {
+          "url": "https://www.tvsmotor.com/tvs-ronin/-/media/RoninNewImages/Desktop/Desktop/Features/TVS-Ronin-Website-adapts_Features_Sec-2-873-x-708-04.webp",
+          "type": "gallery",
+          "alt": "TVS Ronin detail",
+          "sourcePage": "https://www.tvsmotor.com/tvs-ronin/features"
+        }
+      ],
+      "colours": []
+    },
+    {
+      "slug": "tvs-iqube",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube",
+      "notes": "Colour images are the official per-colour angle (front three-quarter) studio shots (870x680) from the variant/colour tabs.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/PearlWhite-angle.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Pearl White front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white01.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Pearl White right side",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white02.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Pearl White front",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/pearl_white04.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Pearl White rear",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Titanium-Grey-Matte/TitaniumGreyMatte-angle.webp",
+          "type": "exterior",
+          "alt": "TVS iQube ST Titanium Grey Matte front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Starlight-Blue-Glossy/StarlightBlue-angle.webp",
+          "type": "exterior",
+          "alt": "TVS iQube ST Starlight Blue Glossy front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Royal-Wine/purple_03.webp",
+          "type": "exterior",
+          "alt": "TVS iQube S purple front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Harlequin-Blue/blue_03.webp",
+          "type": "exterior",
+          "alt": "TVS iQube S Harlequin Blue front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Copper-Brown/3-kw-copper-brown-03.webp",
+          "type": "exterior",
+          "alt": "TVS iQube 3.0 kWh Copper Brown front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Walnut-Brown/WalnutBrown-angle-iqube34.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Walnut Brown front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Aurora-Green/angle.webp",
+          "type": "exterior",
+          "alt": "TVS iQube Aurora Green front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        },
+        {
+          "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Mercury-Grey-New/dark_grey_03.webp",
+          "type": "exterior",
+          "alt": "TVS iQube S Mercury Grey front three-quarter",
+          "sourcePage": "https://www.tvsmotor.com/electric-scooters/tvs-iqube"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl White",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Pearl-White/PearlWhite-angle.webp"
+        },
+        {
+          "name": "Walnut Brown",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Walnut-Brown/WalnutBrown-angle-iqube34.webp"
+        },
+        {
+          "name": "Titanium Grey",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Titanium-Grey-Glossy/TitaniumGreyGlossy-angle.webp"
+        },
+        {
+          "name": "Copper Brown Beige",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Copper-Brown/3-kw-copper-brown-03.webp"
+        },
+        {
+          "name": "Starlight Blue Beige",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-3-0-KW/Color-Images/Star-Light-Blue/3-kw-starlight-blue-03.webp"
+        },
+        {
+          "name": "Aurora Green",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube/Color_Images/Aurora-Green/angle.webp"
+        },
+        {
+          "name": "Magnifecence Purple Biege",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Royal-Wine/purple_03.webp"
+        },
+        {
+          "name": "Harlequin Blue Beige",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Harlequin-Blue/blue_03.webp"
+        },
+        {
+          "name": "Mercury Grey",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-S/Color_Images/Mercury-Grey-New/dark_grey_03.webp"
+        },
+        {
+          "name": "Titanium Grey Matte",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Titanium-Grey-Matte/TitaniumGreyMatte-angle.webp"
+        },
+        {
+          "name": "Starlight Blue Glossy",
+          "imageUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/-/media/Vehicles/Feature/Iqube/Variant/TVS-iQube-ST/Color_Images/Starlight-Blue-Glossy/StarlightBlue-angle.webp"
+        }
+      ]
+    },
+    {
+      "slug": "bajaj-chetak",
+      "found": true,
+      "sourceUrl": "https://www.chetak.com/series-35/chetak-c3501",
+      "notes": "Images are frames of the official 360-degree viewers on chetak.com variant pages (C2501, C3001, C3501, C3502, C3503), served from cdn.bajajauto.com. Files are named .png but are WebP by magic bytes. Frame 02 = front three-quarter, 00 = side profile.",
+      "images": [
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Brooklyn Black front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/00.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Brooklyn Black side profile",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/08.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Brooklyn Black",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/hazelnut/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Hazel Nut front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/red/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Scarlet Red front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/green/green/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3501 Pista Green front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3502-360/3502-grey/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3502 Matte Coarse Grey front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3502"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/white/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3503 Cyber White front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-35/chetak-c3503"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/teal/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C2501 Ocean Teal Matte front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-25/chetak-c2501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/yellow/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C2501 Misty Yellow front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-25/chetak-c2501"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/azureblue/blue/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3001 Azure Blue front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-30/chetak-c3001"
+        },
+        {
+          "url": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/limeyellow/yellow/02.png",
+          "type": "exterior",
+          "alt": "Bajaj Chetak C3001 Lime Yellow front three-quarter",
+          "sourcePage": "https://www.chetak.com/series-30/chetak-c3001"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ocean Teal Matte",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/teal/02.png"
+        },
+        {
+          "name": "Racing Red",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/red/02.png"
+        },
+        {
+          "name": "Misty Yellow",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/yellow/02.png"
+        },
+        {
+          "name": "Moon Light Silver",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/silver/02.png"
+        },
+        {
+          "name": "Classic White",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/white/02.png"
+        },
+        {
+          "name": "Glossy Active Black",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-c2501/16-axis/black/02.png"
+        },
+        {
+          "name": "Brooklyn Black",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/black/02.png"
+        },
+        {
+          "name": "Azure Blue",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/azureblue/blue/02.png"
+        },
+        {
+          "name": "Cyber White",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/cyberwhite/white/02.png"
+        },
+        {
+          "name": "Lime Yellow",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3001/360/limeyellow/yellow/02.png"
+        },
+        {
+          "name": "Pista Green",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/green/green/02.png"
+        },
+        {
+          "name": "Hazel Nut",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/hazelnut/02.png"
+        },
+        {
+          "name": "Scarlet Red",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/red/02.png"
+        },
+        {
+          "name": "Indigo Metallic",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3501-360/360-images/blue/02.png"
+        },
+        {
+          "name": "Matte Coarse Grey",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3502-360/3502-grey/02.png"
+        },
+        {
+          "name": "INDIGO BLUE",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/blue/02.png"
+        },
+        {
+          "name": "MATT GREY",
+          "imageUrl": "https://cdn.bajajauto.com/-/media/chetakv2/chetak-3503-360/grey/02.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "ashok-leyland": {
+    "url": "https://www.ashokleyland.com/pwa/img/FE/Ashok-Leyland-Brand-Logo.svg",
+    "format": "svg",
+    "sourcePage": "https://www.ashokleyland.com/in/en",
+    "onWhite": true,
+    "note": "Header logo, blue (#0089cf)."
+  },
+  "ather": {
+    "url": "https://media.atherenergy.com/Ather-logo-black.svg",
+    "format": "svg",
+    "sourcePage": "https://www.atherenergy.com/",
+    "onWhite": true,
+    "note": "Black header wordmark. atherenergy.com returns 403 to Node fetch; curl works. The image CDN works with both."
+  },
+  "bmw": {
+    "url": "https://www.bmw.in/content/dam/bmw/common/images/logo-icons/BMW/BMW_Grey-Colour_RGB.svg.asset.1756199978277.svg",
+    "format": "svg",
+    "sourcePage": "https://www.bmw.in/en/index.html",
+    "onWhite": true,
+    "note": "Full-colour BMW roundel with grey ring. The site also has a white version, which was avoided."
+  },
+  "byd": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/byd.svg",
+    "format": "svg",
+    "sourcePage": "https://www.byd.com/in",
+    "onWhite": true,
+    "note": "Local copy. BYD India (bydautoindia.com/images/logo.png, 100x37) and byd.com/in (https://www.byd.com/static_material/byd/overseas/public-icon/logo.svg) offer only white versions. This file is the byd.com/in header SVG with the fill changed from #fff to #000. Not an original asset. The red oval logo on bydglobal.com (https://www.bydglobal.com/material/group-official-website/common/logo.png, 118x72) is an official colour alternative."
+  },
+  "bajaj": {
+    "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/d7fea34821da4ee49ad2TopNavBlue",
+    "format": "svg",
+    "sourcePage": "https://www.bajajauto.com/",
+    "onWhite": true,
+    "note": "Blue header logo (#005DAC) from the Bajaj Sitecore DAM. The URL has no file extension but is served as image/svg+xml. The default header uses the white variant (...e25f80c390ad47c3TopNavWhite)."
+  },
+  "citroen": {
+    "url": "https://www.citroen.in/content/dam/citroen/master/b2c/home/logo/logo858x558.PNG",
+    "format": "png",
+    "sourcePage": "https://www.citroen.in/",
+    "onWhite": true,
+    "note": "Dark grey stacked chevrons and CITROËN wordmark, 858x558, transparent background. This is the header logo from the page config."
+  },
+  "force": {
+    "url": "https://www.forcemotors.com/wp-content/uploads/2025/03/force-blue-logo.svg",
+    "format": "svg",
+    "sourcePage": "https://www.forcemotors.com/",
+    "onWhite": true,
+    "note": "Blue and dark logo. Avoid force-motors-logo.png, which is white."
+  },
+  "hero-motocorp": {
+    "url": "https://www.heromotocorp.com/content/dam/hero-aem-website/brand/logo/logo.svg",
+    "format": "svg",
+    "sourcePage": "https://www.heromotocorp.com/en-in.html",
+    "onWhite": true,
+    "note": "Header logo: red wordmark with a red and black mark."
+  },
+  "honda": {
+    "url": "https://www.hondacarindia.com/assets/images/new/H-Mark_2026_BLACK.png",
+    "format": "png",
+    "sourcePage": "https://www.hondacarindia.com/",
+    "onWhite": true,
+    "note": "2026 Honda H-mark in black, 1920x1920, from the site header component. The image has a lot of padding."
+  },
+  "jawa": {
+    "url": "https://www.jawayezdimotorcycles.com/cdn/shop/files/Artboard_7.png?v=1756799585",
+    "format": "png",
+    "sourcePage": "https://www.jawayezdimotorcycles.com/pages/jawa",
+    "onWhite": true,
+    "note": "Red oval JAWA emblem, 584x193 with side padding. jawamotorcycles.com now redirects to the combined jawayezdimotorcycles.com."
+  },
+  "jeep": {
+    "url": "https://www.jeep-india.com/content/dam/cross-regional/global/Social-Share-Image/logo-jeep-black.png",
+    "format": "png",
+    "sourcePage": "https://www.jeep-india.com/",
+    "onWhite": true,
+    "note": "Black Jeep wordmark, but small (174x70). The header version (.../global/header/logo-jeep.png) is the same size."
+  },
+  "ktm": {
+    "url": "https://www.ktm.com/content/dam/websites/ktm-com/language-masters/en/logo/37860_KTM_LogoPodium_orange_RGB.jpg",
+    "format": "jpg",
+    "sourcePage": "https://www.ktm.com/en-int.html",
+    "onWhite": true,
+    "note": "Official KTM podium logo: black KTM on an orange block, 1417x1276. ktmindia.com redirects to ktm.com/en-in, whose header uses an 80x80 WebP of the same mark (https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-61153-logo), so the larger global header JPG was used."
+  },
+  "land-rover": {
+    "url": "https://www.landrover.in/content/dam/lrdx/logo/lrdx-brand-logo-dark.svg",
+    "format": "svg",
+    "sourcePage": "https://www.landrover.in/index.html",
+    "onWhite": true,
+    "note": "Dark header logo (#0C121C)."
+  },
+  "lexus": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/lexus.svg",
+    "format": "svg",
+    "sourcePage": "https://www.lexusindia.co.in/",
+    "onWhite": true,
+    "note": "Inline header SVG (LEXUS wordmark and EXPERIENCE AMAZING line) with currentColor replaced by black. Raster fallback: the black L-emblem favicon at https://www.lexusindia.co.in/wp-content/themes/lexus/assets/img/lexus_favicon.png (512x512)."
+  },
+  "mg": {
+    "url": "https://mgmotor.scene7.com/is/image/mgmotor/hd-logo-dsc-065?wid=480&fmt=png-alpha",
+    "format": "webp",
+    "sourcePage": "https://www.mgmotor.co.in/",
+    "onWhite": true,
+    "note": "Black MG octagon from the Scene7 image server used by the site header. It is served as WebP even with fmt=png-alpha. The logo is left-aligned with empty space on the right. The site's SVG (icon-mg-logo.svg) is white only."
+  },
+  "mahindra": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/mahindra.svg",
+    "format": "svg",
+    "sourcePage": "https://auto.mahindra.com/",
+    "onWhite": true,
+    "note": "Inline sprite symbol #icon-mahindraRise (black \"Mahindra Rise\" header logo). The sprite also has a white variant (#icon-mahindraRiseDark)."
+  },
+  "mercedes-benz": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/mercedes-benz.svg",
+    "format": "svg",
+    "sourcePage": "https://www.mercedes-benz.co.in/",
+    "onWhite": true,
+    "note": "Local copy. The header star SVG (https://assets.oneweb.mercedes-benz.com/plugin/hp-assets/latest/images/brands/mercedes-benz/logo.svg) is white only, so the star fill was changed to #000. Not an original asset. An official black wordmark with no recolouring exists: https://assets.oneweb.mercedes-benz.com/plugin/hp-assets/latest/images/brands/mercedes-benz/logo_padded.svg."
+  },
+  "mini": {
+    "url": "https://www.mini.in/etc.clientlibs/settings/wcm/designs/minidigital-white/images/logo/resources/mini-logo.svg",
+    "format": "svg",
+    "sourcePage": "https://www.mini.in/en_IN/home.html",
+    "onWhite": true,
+    "note": "MINI wings header logo. It has no fill set, so it renders black."
+  },
+  "nissan": {
+    "url": "https://www.nissan.in/etc/designs/nissan_next_v4/26.11.42.NISSAN-12/common-assets/img/logo/logo.png",
+    "format": "png",
+    "sourcePage": "https://www.nissan.in/",
+    "onWhite": true,
+    "note": "Black Nissan badge, 200x200. The site SVG (nissan-next-logo.svg) is white, so it was avoided."
+  },
+  "ola-electric": {
+    "url": "https://cdn.olaelectric.com/sites/evdp/pages/home/dark_black_logo.svg",
+    "format": "svg",
+    "sourcePage": "https://www.olaelectric.com/",
+    "onWhite": true,
+    "note": "Black Ola logo. Avoid white_logo.svg and ola-logo-13042023.svg, which are white."
+  },
+  "porsche": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/porsche.svg",
+    "format": "svg",
+    "sourcePage": "https://www.porsche.com/india/",
+    "onWhite": true,
+    "note": "Inline header PORSCHE wordmark (porsche.com/india redirects to /middle-east/_india_/), with an explicit black fill added. For the crest, the official crest image is only 90x120: https://cdn.ui.porsche.com/porsche-design-system/crest/porsche-crest.19b4292@3x.webp."
+  },
+  "renault": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/renault.svg",
+    "format": "svg",
+    "sourcePage": "https://www.renault.co.in/",
+    "onWhite": true,
+    "note": "Inline header Renault diamond SVG, black. Raster fallback: https://www.renault.co.in/renault/apple-icon-180x180.png?ck=8."
+  },
+  "royal-enfield": {
+    "url": "https://www.royalenfield.com/content/dam/RE-Platform-Revamp/re-revamp-commons/logo.webp",
+    "format": "png",
+    "sourcePage": "https://www.royalenfield.com/in/en/home/",
+    "onWhite": true,
+    "note": "Red ROYAL ENFIELD wordmark, 1288x182. The .webp URL is content-negotiated: it returns PNG for Accept */* and AVIF if the browser advertises AVIF."
+  },
+  "skoda": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/skoda.svg",
+    "format": "svg",
+    "sourcePage": "https://www.skoda-auto.co.in/",
+    "onWhite": true,
+    "note": "Inline header SKODA wordmark (Logo.horizontal), with an explicit black fill added."
+  },
+  "suzuki": {
+    "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/images/website/logo.jpg",
+    "format": "jpg",
+    "sourcePage": "https://www.suzukimotorcycle.co.in/",
+    "onWhite": true,
+    "note": "Red S emblem and blue SUZUKI wordmark, 224x81. The file is named .jpg. Node gets JPEG and curl got PNG, so the CDN negotiates the format."
+  },
+  "tvs": {
+    "url": "https://www.tvsmotor.com/-/media/Feature/Header/TVSLogo-hr.svg",
+    "format": "svg",
+    "sourcePage": "https://www.tvsmotor.com/",
+    "onWhite": true,
+    "note": "Header logo: TVS blue (#183883) and red (#E62D38). tvsmotor.com returns 403 to Node fetch (bot filter); curl gets 200 image/svg+xml."
+  },
+  "toyota": {
+    "url": "https://static3.toyotabharat.com/images/toyota-logo-main-136x24.svg",
+    "format": "svg",
+    "sourcePage": "https://www.toyotabharat.com/common/header.html",
+    "onWhite": true,
+    "note": "Red Toyota emblem and wordmark (#EB0A1E). The header is loaded from /common/header.html."
+  },
+  "volkswagen": {
+    "url": "https://www.volkswagen.co.in/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/img/vw-logo-2x.png",
+    "format": "png",
+    "sourcePage": "https://www.volkswagen.co.in/en.html",
+    "onWhite": true,
+    "note": "VW roundel in dark blue, 325x325. Black SVG alternative: .../statics/favicons/vw_bw.svg."
+  },
+  "volvo": {
+    "url": "https://www.volvocars.com/static/shared/images/volvo-spread-wordmark.svg",
+    "format": "svg",
+    "sourcePage": "https://www.volvocars.com/in/",
+    "onWhite": true,
+    "note": "Header spread VOLVO wordmark. It renders black by default; the white variant shows only via the #dark fragment. curl gets an Akamai 403, but Node fetch and browsers get 200."
+  },
+  "yamaha": {
+    "url": "https://www.yamaha-motor-india.com/theme/v4/images/yamaha_logo-black.webp?v=5",
+    "format": "webp",
+    "sourcePage": "https://www.yamaha-motor-india.com/",
+    "onWhite": true,
+    "note": "Red tuning-fork emblem and YAMAHA wordmark with the black \"Revs Your Heart\" tagline, 400x137."
+  },
+  "yezdi": {
+    "url": "https://www.jawayezdimotorcycles.com/cdn/shop/files/Frame_1321317647.png",
+    "format": "png",
+    "sourcePage": "https://www.jawayezdimotorcycles.com/pages/yezdi",
+    "onWhite": true,
+    "note": "Metallic grey \"yezdi\" wordmark, 490x185, from the Yezdi brand page. The header logo there (Artboard_7_copy.png) is white only. yezdi.com redirects to the combined jawayezdimotorcycles.com."
+  }
+}

@@ -1244,7 +1244,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
                   </div>
                   <div className="space-y-1.5">
                     <Label className="text-xs font-medium text-gray-700">Canonical URL</Label>
-                    <Input value={seo.canonicalUrl} onChange={(e) => setSeoField("canonicalUrl", e.target.value)} placeholder={`https://testdrivefirst.com/cars/${form.slug}`} className="h-10" />
+                    <Input value={seo.canonicalUrl} onChange={(e) => setSeoField("canonicalUrl", e.target.value)} placeholder={`https://www.testdrivefirst.com/cars/${form.slug}`} className="h-10" />
                   </div>
                 </div>
                 <Separator />
