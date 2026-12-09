@@ -39,6 +39,10 @@ export const metadata: Metadata = {
   ],
   verification: {
     google: 'vFDOzY1WkTooCOTiNBPjkjeR9TYX_ps_YXZFQos9g7o',
+    // Bing Webmaster Tools meta-tag verification (optional; importing from Google Search Console also works)
+    ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { other: { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
+      : {}),
   },
   openGraph: {
     type: 'website',
