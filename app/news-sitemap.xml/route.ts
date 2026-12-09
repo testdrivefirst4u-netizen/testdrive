@@ -24,7 +24,7 @@ export async function GET() {
       where: {
         status: "PUBLISHED",
         OR: [
-          { publishedAt: { gte: since } },
+          { publishedAt: { gte: since, lte: new Date() } },
           { AND: [{ publishedAt: null }, { createdAt: { gte: since } }] },
         ],
       },

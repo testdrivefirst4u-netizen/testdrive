@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ChevronRight, Clock, ArrowRight, BookOpen, TrendingUp } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
+import { livePostWhere } from "@/lib/content";
 
 export const metadata: Metadata = buildMetadata({
   title: "Auto Blog — Car Buying Guides, Tips & Advice | TestDriveFirst",
@@ -15,7 +16,7 @@ const CATEGORIES = ["All", "Buying Guide", "EV", "Maintenance", "Finance", "Revi
 
 export default async function BlogPage() {
   const dbPosts = await prisma.blog.findMany({
-    where: { status: "PUBLISHED" },
+    where: livePostWhere(),
     orderBy: { publishedAt: "desc" },
     take: 12,
     select: { title: true, slug: true, excerpt: true, author: true, coverImage: true, publishedAt: true, tags: true },

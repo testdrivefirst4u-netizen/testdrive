@@ -1,10 +1,11 @@
 import prisma from "@/lib/prisma";
 import { NewsTabs, type NewsGroups } from "@/components/home/NewsTabs";
+import { livePostWhere } from "@/lib/content";
 
 async function getGroupedNews(): Promise<NewsGroups> {
   try {
     const articles = await prisma.news.findMany({
-      where: { status: "PUBLISHED" },
+      where: livePostWhere(),
       take: 18,
       orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
       select: {

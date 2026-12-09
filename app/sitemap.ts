@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import prisma from "@/lib/prisma";
 import { getSiteUrl } from "@/lib/site-url";
+import { livePostWhere } from "@/lib/content";
 
 const SITE_URL = getSiteUrl();
 
@@ -33,13 +34,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         },
       }),
       prisma.news.findMany({
-        where:   { status: "PUBLISHED" },
+        where:   livePostWhere(),
         select:  { slug: true, title: true, coverImage: true, updatedAt: true, publishedAt: true },
         orderBy: { publishedAt: "desc" },
         take:    5000,
       }),
       prisma.blog.findMany({
-        where:   { status: "PUBLISHED" },
+        where:   livePostWhere(),
         select:  { slug: true, title: true, coverImage: true, updatedAt: true, publishedAt: true },
         orderBy: { publishedAt: "desc" },
         take:    5000,

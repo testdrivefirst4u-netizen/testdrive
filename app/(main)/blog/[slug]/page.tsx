@@ -6,12 +6,13 @@ import Link from "next/link";
 import { Calendar, User, Eye, ArrowLeft, Tag, Clock, ArrowRight, BookOpen } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata, blogPostingJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { livePostWhere } from "@/lib/content";
 
 interface Props { params: Promise<{ slug: string }> }
 
 async function getPost(slug: string) {
   return prisma.blog.findFirst({
-    where: { slug, status: "PUBLISHED" },
+    where: { slug, ...livePostWhere() },
     include: { seo: true },
   }).catch(() => null);
 }
@@ -49,7 +50,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
 
   const related = await prisma.blog.findMany({
-    where: { status: "PUBLISHED", id: { not: post.id } },
+    where: { ...livePostWhere(), id: { not: post.id } },
     orderBy: { publishedAt: "desc" },
     take: 3,
     select: { id: true, title: true, slug: true, coverImage: true, author: true, publishedAt: true, createdAt: true },

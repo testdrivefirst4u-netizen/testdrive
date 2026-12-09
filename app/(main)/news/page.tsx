@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/breadcrumb";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
+import { livePostWhere } from "@/lib/content";
 
 export const metadata: Metadata = buildMetadata({
   title: "Latest Car News, Reviews & Updates in India",
@@ -19,7 +20,7 @@ export const metadata: Metadata = buildMetadata({
 async function getNews() {
   try {
     return await prisma.news.findMany({
-      where: { status: "PUBLISHED" },
+      where: livePostWhere(),
       orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
       select: {
         id: true, title: true, slug: true, excerpt: true,

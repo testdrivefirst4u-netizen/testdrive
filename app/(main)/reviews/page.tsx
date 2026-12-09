@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ChevronRight, ArrowRight, Gauge } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
+import { livePostWhere } from "@/lib/content";
 
 export const revalidate = 300;
 
@@ -15,7 +16,7 @@ export const metadata: Metadata = buildMetadata({
 export default async function ReviewsPage() {
   // Only real, published review posts from the CMS — no hard-coded reviews or ratings.
   const reviews = await prisma.blog.findMany({
-    where: { status: "PUBLISHED", type: "review" },
+    where: { ...livePostWhere(), type: "review" },
     orderBy: { publishedAt: "desc" },
     take: 24,
     select: { title: true, slug: true, excerpt: true, author: true, coverImage: true, publishedAt: true },

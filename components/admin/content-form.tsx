@@ -26,6 +26,7 @@ interface ContentData {
   tags?: string[];
   type?: string;
   status?: string;
+  publishedAt?: string | Date | null;
   seo?: {
     metaTitle?: string | null;
     metaDescription?: string | null;
@@ -45,6 +46,11 @@ interface Props {
   typeOptions?: string[];
 }
 
+function toLocalInput(d: Date) {
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+
 export function ContentForm({ data, apiPath, listPath, contentType, typeOptions }: Props) {
   const router = useRouter();
   const isEdit = !!data?.id;
@@ -58,6 +64,8 @@ export function ContentForm({ data, apiPath, listPath, contentType, typeOptions 
     author: data?.author || "",
     type: data?.type || (contentType === "news" ? "news" : "article"),
     status: data?.status || "DRAFT",
+    // datetime-local value in the admin's own timezone
+    publishedAt: data?.publishedAt ? toLocalInput(new Date(data.publishedAt)) : "",
   });
 
   const [seo, setSeo] = useState({
@@ -146,7 +154,7 @@ export function ContentForm({ data, apiPath, listPath, contentType, typeOptions 
       const res = await fetch(url, {
         method,
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, tags, seo }),
+        body: JSON.stringify({ ...form, publishedAt: form.publishedAt ? new Date(form.publishedAt).toISOString() : null, tags, seo }),
       });
       if (!res.ok) {
         const err = await res.json();
@@ -289,6 +297,22 @@ export function ContentForm({ data, apiPath, listPath, contentType, typeOptions 
                   </SelectContent>
                 </Select>
               </div>
+              {form.status === "PUBLISHED" && (
+                <div className="space-y-2">
+                  <Label>Publish date &amp; time</Label>
+                  <input
+                    type="datetime-local"
+                    value={form.publishedAt}
+                    onChange={(e) => set("publishedAt", e.target.value)}
+                    className="h-10 w-64 rounded-md border border-input bg-background px-3 text-sm"
+                  />
+                  <p className="text-xs text-muted-foreground">
+                    {form.publishedAt && new Date(form.publishedAt).getTime() > Date.now()
+                      ? "Scheduled: hidden until this time, then published and submitted to search engines automatically."
+                      : "Leave empty to publish now. Pick a future time to schedule."}
+                  </p>
+                </div>
+              )}
             </CardContent>
           </Card>
         </TabsContent>

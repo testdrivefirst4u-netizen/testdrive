@@ -3,6 +3,8 @@ import { auth } from "@/lib/auth";
 import prisma from "@/lib/prisma";
 import { slugify } from "@/lib/slugify";
 import { pingIndexNow } from "@/lib/indexnow";
+import { revalidatePath } from "next/cache";
+import { isScheduled, resolvePublishedAt } from "@/lib/content";
 
 export async function GET(req: NextRequest) {
   try {
@@ -56,10 +58,15 @@ export async function POST(req: NextRequest) {
         tags: tags || [], vehicleId, brandId,
         type: type || "news",
         status: status || "DRAFT",
-        publishedAt: status === "PUBLISHED" ? (publishedAt ? new Date(publishedAt) : new Date()) : null,
+        publishedAt: resolvePublishedAt(status, publishedAt),
       },
     });
-    if (news.status === "PUBLISHED") pingIndexNow([`/news/${news.slug}`]).catch(() => {});
+    // Live now -> refresh pages and tell search engines. Scheduled -> the publish-scheduled cron does it at publishedAt.
+    if (news.status === "PUBLISHED" && !isScheduled(news)) {
+      revalidatePath(`/news/${news.slug}`); revalidatePath("/news"); revalidatePath("/sitemap.xml");
+      pingIndexNow([`/news/${news.slug}`]).catch(() => {});
+      await prisma.news.update({ where: { id: news.id }, data: { indexedAt: new Date() } }).catch(() => {});
+    }
     return NextResponse.json(news, { status: 201 });
   } catch (e: any) {
     if (e.code === "P2002") return NextResponse.json({ error: "Slug already exists" }, { status: 409 });

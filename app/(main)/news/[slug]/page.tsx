@@ -6,12 +6,13 @@ import Link from "next/link";
 import { Calendar, User, Eye, ArrowLeft, Tag, Clock, ArrowRight, Newspaper } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata, newsArticleJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { livePostWhere } from "@/lib/content";
 
 interface Props { params: Promise<{ slug: string }> }
 
 async function getArticle(slug: string) {
   return prisma.news.findFirst({
-    where: { slug, status: "PUBLISHED" },
+    where: { slug, ...livePostWhere() },
     include: { seo: true },
   }).catch(() => null);
 }
@@ -49,7 +50,7 @@ export default async function NewsDetailPage({ params }: Props) {
 
 
   const related = await prisma.news.findMany({
-    where: { status: "PUBLISHED", id: { not: article.id } },
+    where: { ...livePostWhere(), id: { not: article.id } },
     orderBy: { publishedAt: "desc" },
     take: 3,
     select: { id: true, title: true, slug: true, coverImage: true, author: true, publishedAt: true, createdAt: true, type: true },

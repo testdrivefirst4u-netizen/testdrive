@@ -383,6 +383,7 @@ model News {
   type        String        @default("news")
   status      PublishStatus @default(DRAFT)
   publishedAt DateTime?
+  indexedAt   DateTime? // when search engines were pinged for this post (set by publish-scheduled cron / admin save)
   viewCount   Int           @default(0)
   createdAt   DateTime      @default(now())
   updatedAt   DateTime      @updatedAt
@@ -406,6 +407,7 @@ model Blog {
   vehicleId   String?
   status      PublishStatus @default(DRAFT)
   publishedAt DateTime?
+  indexedAt   DateTime? // when search engines were pinged for this post (set by publish-scheduled cron / admin save)
   viewCount   Int           @default(0)
   createdAt   DateTime      @default(now())
   updatedAt   DateTime      @updatedAt
