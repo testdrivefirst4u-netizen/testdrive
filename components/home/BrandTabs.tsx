@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronRight, Car, Bike, PlugZap, Truck, TrendingUp } from "lucide-react";
+import { ChevronRight, Car, Bike, PlugZap, Truck } from "lucide-react";
 
 export interface BrandItem {
   id: string;
@@ -69,140 +69,118 @@ const TABS = [
 
 type TabKey = "cars" | "bikes" | "electric" | "commercial";
 
-function BrandCard({
-  brand,
-  href,
-  rank,
-}: {
-  brand: BrandItem;
-  href: string;
-  rank: number;
-}) {
+const VISIBLE = 12; // divisible by 2, 3, 4 and 6 so the collapsed grid always ends on a full row
+
+function BrandCard({ brand, href }: { brand: BrandItem; href: string }) {
   return (
     <Link
       href={href}
-      className="group relative flex flex-col items-center gap-2.5 bg-white border border-slate-100 rounded-2xl px-3 pt-4 pb-3.5 hover:border-blue-200 hover:shadow-md transition-all duration-200 cursor-pointer"
+      className="group flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white px-3 py-2.5 transition-all duration-200 hover:border-blue-300 hover:shadow-md hover:shadow-blue-900/5"
     >
-      {/* Trending badge — top 3 */}
-      {rank < 3 && (
-        <span className="absolute top-2 right-2 flex items-center gap-0.5 bg-amber-50 border border-amber-200 text-amber-600 text-[8px] font-black px-1.5 py-0.5 rounded-full leading-none">
-          <TrendingUp className="w-2.5 h-2.5" />
-        </span>
-      )}
-
-      {/* Logo */}
-      <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden group-hover:border-blue-100 group-hover:bg-blue-50/40 transition-all duration-200 shadow-sm">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center">
         {brand.logo ? (
           <Image
             src={brand.logo}
-            alt={brand.name}
-            width={48}
-            height={48}
-            className="object-contain group-hover:scale-110 transition-transform duration-200"
+            alt={`${brand.name} logo`}
+            width={40}
+            height={40}
+            className="max-h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-110"
           />
         ) : (
-          <span className="text-blue-700 font-extrabold text-xl group-hover:scale-110 transition-transform duration-200">
+          <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50 text-base font-extrabold text-blue-700">
             {brand.name[0]}
           </span>
         )}
-      </div>
-
-      {/* Name + count */}
-      <div className="text-center min-w-0">
-        <p className="font-bold text-slate-800 text-xs group-hover:text-blue-700 transition-colors leading-tight truncate max-w-[80px]">
+      </span>
+      <span className="min-w-0">
+        <span className="block truncate text-sm font-semibold leading-tight text-slate-800 group-hover:text-blue-700">
           {brand.name}
-        </p>
+        </span>
         {brand.count > 0 && (
-          <p className="text-[10px] text-slate-400 mt-0.5 leading-none">
+          <span className="mt-0.5 block text-xs leading-none text-slate-400">
             {brand.count} model{brand.count !== 1 ? "s" : ""}
-          </p>
+          </span>
         )}
-      </div>
+      </span>
     </Link>
   );
 }
 
 export function BrandTabs({ cars, bikes, electric, commercial }: Props) {
   const [active, setActive] = useState<TabKey>("cars");
+  const [expanded, setExpanded] = useState(false);
 
   const data: Record<TabKey, BrandItem[]> = { cars, bikes, electric, commercial };
   const tab = TABS.find((t) => t.key === active)!;
-  const brands = data[active];
+  // Biggest line-ups first; ties alphabetical.
+  const brands = [...data[active]].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+  const shown = expanded ? brands : brands.slice(0, VISIBLE);
+  const hidden = brands.length - shown.length;
 
   return (
-    <section className="py-10 sm:py-12 bg-white border-b border-slate-100">
+    <section className="py-10 bg-white border-b border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
-
-        {/* Header row */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        {/* Header: title, tabs and view-all on one row */}
+        <div className="mb-5 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="section-eyebrow mb-1">{tab.eyebrow}</p>
-            <h2 className="section-title">All {tab.label} Brands</h2>
+            <h2 className="section-title">Browse by Brand</h2>
           </div>
-          <Link
-            href={tab.viewAll}
-            className="flex items-center gap-1 text-blue-700 font-semibold text-sm hover:gap-2 transition-all group self-start sm:self-auto"
-          >
-            View All
-            <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-          </Link>
-        </div>
 
-        {/* Category tabs */}
-        <div className="flex gap-1.5 mb-6 overflow-x-auto no-scrollbar pb-0.5">
-          {TABS.map((t) => {
-            const isActive = t.key === active;
-            return (
-              <button
-                key={t.key}
-                onClick={() => setActive(t.key)}
-                className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold shrink-0 transition-all duration-200 ${
-                  isActive ? t.activeBg : `bg-slate-50 border border-slate-100 ${t.inactiveBg}`
-                }`}
-              >
-                <t.icon className={`w-4 h-4 ${isActive ? "text-white" : ""}`} />
-                {t.label}
-                <span className={`text-[10px] font-black px-1.5 py-0.5 rounded-full leading-none ${
-                  isActive
-                    ? "bg-white/20 text-white"
-                    : "bg-slate-100 text-slate-500"
-                }`}>
-                  {data[t.key].length}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Brand grid */}
-        {brands.length === 0 ? (
-          <div className="py-16 text-center text-slate-400">
-            <p className="text-sm font-medium">No {tab.label.toLowerCase()} brands yet</p>
-          </div>
-        ) : (
-          <div className="grid grid-cols-4 xs:grid-cols-5 sm:grid-cols-6 md:grid-cols-7 lg:grid-cols-8 xl:grid-cols-10 gap-2 sm:gap-3">
-            {brands.map((brand, idx) => (
-              <BrandCard
-                key={brand.id}
-                brand={brand}
-                href={`${tab.viewAll}?brand=${brand.slug}`}
-                rank={idx}
-              />
-            ))}
-
-            {/* View All card */}
+          <div className="flex items-center gap-3">
+            <div className="flex min-w-0 gap-1 overflow-x-auto no-scrollbar rounded-xl bg-slate-100 p-1">
+              {TABS.map((t) => {
+                const isActive = t.key === active;
+                return (
+                  <button
+                    key={t.key}
+                    onClick={() => { setActive(t.key); setExpanded(false); }}
+                    aria-pressed={isActive}
+                    className={`flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-semibold transition-all ${
+                      isActive ? "bg-white text-slate-900 shadow-sm" : "text-slate-500 hover:text-slate-800"
+                    }`}
+                  >
+                    <t.icon className={`h-4 w-4 ${isActive ? "text-blue-700" : ""}`} />
+                    {t.label}
+                    <span className="text-xs font-medium text-slate-400">{data[t.key].length}</span>
+                  </button>
+                );
+              })}
+            </div>
             <Link
               href={tab.viewAll}
-              className="flex flex-col items-center justify-center gap-2.5 bg-gradient-to-br from-blue-50 to-slate-100 border border-blue-100 hover:border-blue-300 rounded-2xl px-3 pt-4 pb-3.5 transition-all duration-200 hover:shadow-md group"
+              className="group hidden shrink-0 items-center gap-1 text-sm font-semibold text-blue-700 sm:flex"
             >
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-blue-700 flex items-center justify-center shadow-md shadow-blue-500/20 group-hover:scale-110 transition-transform duration-200">
-                <ChevronRight className="w-6 h-6 text-white" />
-              </div>
-              <p className="text-[10px] sm:text-xs font-bold text-blue-700 text-center leading-tight">
-                View All
-              </p>
+              View all
+              <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>
+        </div>
+
+        {brands.length === 0 ? (
+          <p className="py-10 text-center text-sm font-medium text-slate-400">No {tab.label.toLowerCase()} brands yet</p>
+        ) : (
+          <>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 md:grid-cols-4 xl:grid-cols-6">
+              {shown.map((brand) => (
+                <BrandCard key={brand.id} brand={brand} href={`${tab.viewAll}?brand=${brand.slug}`} />
+              ))}
+            </div>
+
+            <div className="mt-4 flex items-center justify-center gap-4">
+              {brands.length > VISIBLE && (
+                <button
+                  onClick={() => setExpanded((e) => !e)}
+                  className="rounded-full border border-slate-200 px-4 py-1.5 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-300 hover:text-blue-700"
+                >
+                  {expanded ? "Show fewer" : `Show all ${brands.length} brands (+${hidden})`}
+                </button>
+              )}
+              <Link href={tab.viewAll} className="text-sm font-semibold text-blue-700 sm:hidden">
+                View all {tab.label.toLowerCase()} →
+              </Link>
+            </div>
+          </>
         )}
       </div>
     </section>
