@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import prisma from "@/lib/prisma";
 import { pingIndexNow } from "@/lib/indexnow";
+import { livePostWhere, notIndexedWhere } from "@/lib/content";
 
 // Takes scheduled blog/news posts live: for every PUBLISHED post whose publishedAt has passed and
 // that search engines haven't been told about yet, refresh the cached pages/sitemaps and ping
@@ -14,7 +15,7 @@ export async function GET(req: NextRequest) {
   }
 
   const now = new Date();
-  const due = { status: "PUBLISHED" as const, indexedAt: null, OR: [{ publishedAt: null }, { publishedAt: { lte: now } }] };
+  const due = { AND: [livePostWhere(), notIndexedWhere] };
   const [blogs, news] = await Promise.all([
     prisma.blog.findMany({ where: due, select: { id: true, slug: true }, take: 200 }),
     prisma.news.findMany({ where: due, select: { id: true, slug: true }, take: 200 }),

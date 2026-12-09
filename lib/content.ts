@@ -4,7 +4,8 @@
 export function livePostWhere() {
   return {
     status: "PUBLISHED" as const,
-    OR: [{ publishedAt: null }, { publishedAt: { lte: new Date() } }],
+    // MongoDB: `null` does not match a missing field, so test isSet as well.
+    OR: [{ publishedAt: null }, { publishedAt: { isSet: false } }, { publishedAt: { lte: new Date() } }],
   };
 }
 
@@ -21,3 +22,6 @@ export function resolvePublishedAt(status: string | undefined, requested: unknow
   }
   return existing ?? new Date();
 }
+
+/** Not yet announced to search engines (field null or never set). */
+export const notIndexedWhere = { OR: [{ indexedAt: null }, { indexedAt: { isSet: false } }] };

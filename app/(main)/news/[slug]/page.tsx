@@ -10,6 +10,19 @@ import { livePostWhere } from "@/lib/content";
 
 interface Props { params: Promise<{ slug: string }> }
 
+// ISR: known posts are pre-rendered and refreshed every 10 minutes (publish/edit also revalidates
+// immediately). Being ISR rather than fully dynamic lets unknown or scheduled slugs return a real 404.
+export const revalidate = 600;
+
+export async function generateStaticParams() {
+  try {
+    const posts = await prisma.news.findMany({ where: livePostWhere(), select: { slug: true }, orderBy: { publishedAt: "desc" }, take: 200 });
+    return posts.map((p) => ({ slug: p.slug }));
+  } catch {
+    return [];
+  }
+}
+
 async function getArticle(slug: string) {
   return prisma.news.findFirst({
     where: { slug, ...livePostWhere() },
