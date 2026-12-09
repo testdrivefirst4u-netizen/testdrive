@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { formatPrice } from "@/lib/price";
 import {
   ChevronLeft, ChevronRight,
   Zap, Star,
@@ -213,7 +214,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                       {v.name}
                     </h3>
                     <p className="text-lg font-bold text-blue-700 mb-3">
-                      {v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh` : "Price on request")}
+                      {v.priceDisplay || (formatPrice(v.priceMin) || "Price on request")}
                     </p>
 
                     {/* Spec grid */}

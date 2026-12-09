@@ -270,7 +270,7 @@ const EMI_TENURES = [
 ];
 
 function calcEMIDetails(priceMin: number, downPct: number, rate: number, tenure: number) {
-  const price = priceMin * 100000;
+  const price = priceMin; // stored in rupees
   const down = Math.round(price * downPct / 100);
   const loan = price - down;
   const r = rate / 12 / 100;

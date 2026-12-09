@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { Search, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import { formatPrice } from "@/lib/price";
 
 type Result = {
   id: string; name: string; slug: string; type: string;
@@ -164,7 +165,7 @@ export function SearchDropdown() {
                         <div className="flex-1 min-w-0">
                           <p className="text-sm font-semibold text-slate-900 truncate">{r.name}</p>
                           <p className="text-xs text-slate-400 truncate">
-                            {r.brand.name} · {r.priceDisplay || (r.priceMin ? `₹${r.priceMin} Lakh` : "Price TBD")}
+                            {r.brand.name} · {r.priceDisplay || (formatPrice(r.priceMin) || "Price TBD")}
                           </p>
                         </div>
                         <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full flex-shrink-0 ${tl.cls}`}>

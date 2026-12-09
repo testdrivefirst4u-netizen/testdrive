@@ -7,6 +7,7 @@ import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
 import { CompareClientSection, type CompareVehicle } from "@/components/compare/CompareClientSection";
+import { formatPrice } from "@/lib/price";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
@@ -132,7 +133,7 @@ export default async function BikeCompareDetailPage({ params }: { params: Promis
     ],
   };
 
-  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh*` : "Price TBD");
+  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `${formatPrice(v.priceMin)}*` : "Price TBD");
 
   return (
     <div className="min-h-screen bg-slate-50">

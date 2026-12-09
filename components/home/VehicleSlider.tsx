@@ -3,6 +3,7 @@
 import { useRef, useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { formatPrice } from "@/lib/price";
 import {
   ChevronLeft, ChevronRight,
   Zap, Star, Droplets, Wind, Gauge, BatteryCharging, Settings2,
@@ -56,7 +57,7 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
   const href      = `/${typeToPath(v.type)}/${v.brand.slug}/${v.slug}`;
   const isEV      = v.isElectric || v.type === "EV";
   const isUpcoming = v.availabilityStatus === "upcoming" || v.isUpcoming;
-  const priceStr  = v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh` : "");
+  const priceStr  = v.priceDisplay || formatPrice(v.priceMin);
 
   const [wishlisted, setWishlisted] = useState(false);
   const { add, remove, has, canAdd } = useCompare();

@@ -5,6 +5,7 @@ import {
 } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import { formatPrice } from "@/lib/price";
 import {
   Search, X, Mic, MicOff, Clock, TrendingUp, Car,
   ChevronRight, Zap,
@@ -386,7 +387,7 @@ export function SmartSearch({
                           <div className="flex-1 min-w-0">
                             <p className="text-sm font-semibold text-slate-900 truncate">{r.name}</p>
                             <p className="text-xs text-slate-400 truncate">
-                              {r.brand.name} · {r.priceDisplay || (r.priceMin ? `₹${r.priceMin} Lakh` : "Price TBD")}
+                              {r.brand.name} · {r.priceDisplay || (formatPrice(r.priceMin) || "Price TBD")}
                             </p>
                           </div>
                           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full flex-shrink-0 ${tl.cls}`}>

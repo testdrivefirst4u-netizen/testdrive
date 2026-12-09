@@ -7,6 +7,7 @@ import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
 import { CompareClientSection, type CompareVehicle } from "@/components/compare/CompareClientSection";
+import { formatPrice } from "@/lib/price";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
@@ -202,7 +203,7 @@ export default async function CarCompareDetailPage({ params }: { params: Promise
     url: `${SITE_URL}/cars/${v.brand.slug}/${v.slug}`,
     image: v.images[0]?.url,
     offers: v.priceMin
-      ? { "@type": "Offer", priceCurrency: "INR", price: String(Math.round(v.priceMin * 100000)), availability: "https://schema.org/InStock" }
+      ? { "@type": "Offer", priceCurrency: "INR", price: String(Math.round(v.priceMin)), availability: "https://schema.org/InStock" }
       : undefined,
   }));
 
@@ -220,7 +221,7 @@ export default async function CarCompareDetailPage({ params }: { params: Promise
 
   function buildFAQs(vs: CompareVehicle[]): Array<{ q: string; a: string }> {
     const n = vs.map((v) => `${v.brand.name} ${v.name}`);
-    const p = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh*` : "TBD");
+    const p = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `${formatPrice(v.priceMin)}*` : "TBD");
     const faqs: Array<{ q: string; a: string }> = [];
 
     faqs.push({
@@ -229,11 +230,11 @@ export default async function CarCompareDetailPage({ params }: { params: Promise
     });
 
     if (vs[0].priceMin && vs[1].priceMin) {
-      const diff = Math.abs(vs[0].priceMin - vs[1].priceMin).toFixed(2);
+      const diff = formatPrice(Math.abs(vs[0].priceMin - vs[1].priceMin));
       const cheaper = vs[0].priceMin <= vs[1].priceMin ? n[0] : n[1];
       faqs.push({
         q: `What is the price difference between ${vs[0].name} and ${vs[1].name}?`,
-        a: `${cheaper} is ₹${diff} Lakh cheaper. ${n[0]} starts at ${p(vs[0])} while ${n[1]} starts at ${p(vs[1])} (ex-showroom). On-road prices vary by city.`,
+        a: `${cheaper} is ${diff} cheaper. ${n[0]} starts at ${p(vs[0])} while ${n[1]} starts at ${p(vs[1])} (ex-showroom). On-road prices vary by city.`,
       });
     }
 
@@ -289,7 +290,7 @@ export default async function CarCompareDetailPage({ params }: { params: Promise
     })),
   };
 
-  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh*` : "Price TBD");
+  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `${formatPrice(v.priceMin)}*` : "Price TBD");
 
   return (
     <div className="min-h-screen bg-slate-50">

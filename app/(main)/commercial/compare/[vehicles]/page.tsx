@@ -7,6 +7,7 @@ import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
 import { CompareClientSection, type CompareVehicle } from "@/components/compare/CompareClientSection";
+import { formatPrice } from "@/lib/price";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
@@ -111,7 +112,7 @@ export default async function CommercialCompareDetailPage({ params }: { params: 
 
   const compareUrl = `${SITE_URL}/commercial/compare/${slug}`;
   const names = vehicles.map((v) => `${v.brand.name} ${v.name}`);
-  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh*` : "Price TBD");
+  const price = (v: CompareVehicle) => v.priceDisplay || (v.priceMin ? `${formatPrice(v.priceMin)}*` : "Price TBD");
 
   const breadcrumbSchema = {
     "@context": "https://schema.org", "@type": "BreadcrumbList",

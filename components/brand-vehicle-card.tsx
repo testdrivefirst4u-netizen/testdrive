@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Zap, Star, Droplets, Wind, Gauge, BatteryCharging, Settings2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { formatPrice } from "@/lib/price";
 
 // A server-renderable equivalent of components/car-grid.tsx's vehicle card — that
 // component fetches client-side, so nothing in it is ever in the initial server HTML.
@@ -77,7 +78,7 @@ export function BrandVehicleCard({ vehicle, href }: { vehicle: BrandCardVehicle;
           {v.name}
         </h3>
         <p className="text-lg font-bold text-blue-700 mb-3">
-          {v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh` : "Price on request")}
+          {v.priceDisplay || (formatPrice(v.priceMin) || "Price on request")}
         </p>
 
         <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-500 mb-4">
