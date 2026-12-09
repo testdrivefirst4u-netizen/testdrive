@@ -3,7 +3,7 @@ import prisma from "@/lib/prisma";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
+const SITE_NAME = "TestDriveFirst"; // fixed brand: the old NEXT_PUBLIC_SITE_NAME env value is stale
 
 // Google News sitemap (https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap).
 // Distinct from sitemap.xml: uses the <news:news> namespace, and by convention only lists

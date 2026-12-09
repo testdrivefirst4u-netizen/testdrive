@@ -5,7 +5,7 @@ export const alt = "New cars, bikes and EVs in India — prices, comparisons and
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
+const SITE_NAME = "TestDriveFirst"; // fixed brand: the old NEXT_PUBLIC_SITE_NAME env value is stale
 
 export default function OpengraphImage() {
   return new ImageResponse(

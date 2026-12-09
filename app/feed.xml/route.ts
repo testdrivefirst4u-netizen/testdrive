@@ -4,7 +4,7 @@ import { livePostWhere } from "@/lib/content";
 import { socialImage } from "@/lib/seo";
 
 const SITE_URL = getSiteUrl();
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
+const SITE_NAME = "TestDriveFirst"; // fixed brand: the old NEXT_PUBLIC_SITE_NAME env value is stale
 
 // RSS 2.0 feed of the latest live blog + news posts. Feed readers subscribe to it, and both
 // Google Search Console and Bing Webmaster Tools accept it as a sitemap — feeds are re-fetched

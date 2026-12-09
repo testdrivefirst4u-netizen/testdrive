@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL  = getSiteUrl();
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
+const SITE_NAME = "TestDriveFirst"; // fixed brand: the old NEXT_PUBLIC_SITE_NAME env value is stale
 const LOGO_URL  = `${SITE_URL}/images/logo.png`;
 
 /**

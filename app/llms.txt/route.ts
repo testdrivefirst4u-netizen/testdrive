@@ -3,7 +3,7 @@ import prisma from "@/lib/prisma";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL  = getSiteUrl();
-const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
+const SITE_NAME = "TestDriveFirst"; // fixed brand: the old NEXT_PUBLIC_SITE_NAME env value is stale
 
 export const revalidate = 43200; // 12h, matches sitemap.ts
 
