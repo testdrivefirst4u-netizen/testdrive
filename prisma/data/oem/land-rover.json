@@ -1,0 +1,787 @@
+{
+  "brand": "land-rover",
+  "oemSite": "https://www.landrover.in/index.html",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "land-rover-defender",
+      "found": true,
+      "sourceUrl": "https://www.landrover.in/defender/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted. Variants cover Defender 110, 130 and OCTA as listed in the price list (Defender 90 not in price list). Features from the Defender 110 specifications page.",
+      "images": [
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_108_HERO?wid=1920",
+          "type": "exterior",
+          "alt": "Defender driving on snowy off-road",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/Def%20OCTA%201%20MOB?wid=1920",
+          "type": "exterior",
+          "alt": "Side view of Defender parked",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_073_HERO_ALT?wid=1920",
+          "type": "exterior",
+          "alt": "Defender driving in the desert",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/Def%20130%201%20MOB?wid=1920",
+          "type": "exterior",
+          "alt": "Side view of Defender parked",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_060_HERO?wid=1920",
+          "type": "exterior",
+          "alt": "Defender parked in forest",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/Def%20110%201%20MOB?wid=1920",
+          "type": "exterior",
+          "alt": "Side view of Defender parked",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_045?wid=1920",
+          "type": "exterior",
+          "alt": "Defender parked on Road",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/Def%2090%201%20MOB?wid=1920",
+          "type": "exterior",
+          "alt": "Side view of Defender parked",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/221024_NAMIBIA_L663_UK_HOB_Brand_Test?wid=1920",
+          "type": "exterior",
+          "alt": "Defender in Sand",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_137?wid=1920",
+          "type": "exterior",
+          "alt": "Defender back view",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L663GL_303103707_deftskok-3?wid=1920",
+          "type": "exterior",
+          "alt": "Defender OCTA in a field",
+          "sourcePage": "https://www.landrover.in/defender/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L66326GL_303104383_036?wid=1920",
+          "type": "exterior",
+          "alt": "Defender saling in water",
+          "sourcePage": "https://www.landrover.in/defender/defender-110/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Defender 110 2.0 l Petrol X-Dynamic HSE (26MY)",
+          "priceExShowroom": 9900000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        },
+        {
+          "name": "Defender 110 3.0 l Diesel X-Dynamic HSE (26MY)",
+          "priceExShowroom": 11800000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "Defender 110 3.0 l Petrol X-Dynamic HSE (26MY)",
+          "priceExShowroom": 11800000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "Defender 130 3.0 l Diesel X-Dynamic HSE (26MY)",
+          "priceExShowroom": 14600000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "Defender 130 3.0 l Diesel X (26MY)",
+          "priceExShowroom": 15600000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "Defender OCTA 4.4 l Petrol (26MY)",
+          "priceExShowroom": 24190000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "Defender OCTA Black 4.4 l Petrol (26MY)",
+          "priceExShowroom": 26190000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ABS": "Anti-lock Braking System (ABS)",
+          "Rear Camera": "3D Surround Camera"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Adaptive Cruise Control",
+          "Keyless Entry": "Keyless Entry",
+          "Power Seats": "14-way heated and cooled electric memory front seats",
+          "Ventilated Seats": "Heated and cooled front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "33.27 cm (13.1\")",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto (subject to availability)",
+          "Speakers": "Meridian Sound System / Meridian Surround Sound System",
+          "Instrument Cluster": "Interactive Driver Display"
+        }
+      }
+    },
+    {
+      "slug": "land-rover-discovery-sport",
+      "found": true,
+      "sourceUrl": "https://www.landrover.in/discovery/discovery-sport/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted.",
+      "images": [
+        {
+          "url": "https://www.landrover.in/content/dam/lrdx/global/l550/26my/L55026GL_303104697_005.jpg.res/JLRHASH70B9CEA0BD6DF3633FB2508E7DCFE36C05EBE859/L55026GL_303104697_005.jpg",
+          "type": "exterior",
+          "alt": "Discovery parked",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://www.landrover.in/content/dam/lrdx/global/l550/26my/L55026GL_303104697_006_DX.jpg.res/JLRHASH8760176EA9FF2FD77FF9C9675092F11DCB594014/L55026GL_303104697_006_DX.jpg",
+          "type": "exterior",
+          "alt": "Discovery sports backside view",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55026GL_303104697_007?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery driving on mountain road",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55024GL_303101775_037?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery driving in forest off road",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55026GL_303105376_Accessories_FRONT_PROFILE_MOSAIC_CROP?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery front profile with luggage on carrier",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55026GL_303104697_010?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery sports parked on beach",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55026GL_303104697_013?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery Sport front view",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55026GL_303105376_Accessories_FRONT_PROFILE?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery front profile with luggage on carrier",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55024GL_303101775_004?wid=1920",
+          "type": "exterior",
+          "alt": "Discovery Sport front grille",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L462_23MY_1002_PR_303103966?wid=1920",
+          "type": "exterior",
+          "alt": "Discover adventure in style",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55024GL_303101775_030?wid=1920",
+          "type": "interior",
+          "alt": "Discovery Sport infotainment mode",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55024GL_303101775_001?wid=1920",
+          "type": "interior",
+          "alt": "Discovery sport interior dashboard and infotainment system.",
+          "sourcePage": "https://www.landrover.in/discovery/discovery-sport/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "2.0 l Petrol Metropolitan Edition (P250 Petrol Mild Hybrid, 26MY)",
+          "priceExShowroom": 6590000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        },
+        {
+          "name": "2.0 l Diesel Metropolitan Edition (D200 Diesel Mild Hybrid, 26MY)",
+          "priceExShowroom": 6590000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ABS": "Anti-lock Braking System (ABS)",
+          "Electronic Stability Control": "Dynamic Stability Control (DSC)",
+          "Traction Control": "Electronic Traction Control (ETC)",
+          "Rear Camera": "3D Surround Camera",
+          "ISOFIX": "Rear ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Fixed panoramic roof",
+          "Climate Control": "Two-zone Climate Control with second row vents",
+          "Ventilated Seats": "Heated and cooled front seats",
+          "Cruise Control": "Cruise Control and Speed Limiter",
+          "Keyless Entry": "Keyless Entry",
+          "Power Seats": "14-way electric seats with driver memory"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "28.96 cm (11.4\")",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto (subject to availability)",
+          "Speakers": "Meridian Surround Sound System",
+          "Connected Car Tech": "Pivi Pro (Connected)",
+          "Instrument Cluster": "Interactive Driver Display"
+        },
+        "Dimensions": {
+          "Seating Capacity": "5+2 (manual third row seats)"
+        }
+      }
+    },
+    {
+      "slug": "land-rover-range-rover",
+      "found": true,
+      "sourceUrl": "https://www.rangerover.com/en-in/range-rover/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted. Range Rover models are presented on rangerover.com/en-in (linked from landrover.in navigation).",
+      "images": [
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46025GL_303103153_001?wid=1920",
+          "type": "exterior",
+          "alt": "Back view of Range Rover",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L460_22MY_181_GLHD?wid=1920",
+          "type": "exterior",
+          "alt": "New Range Rover off-road capability",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L460_22MY_054_GLHD_DX?wid=1920",
+          "type": "exterior",
+          "alt": "The New Range Rover driving along a coastal road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l460/22my/int/L460_22MY_SV_007_GLHD_DX.jpg.res/JLRHASHE7D474586C4FFAD3F66A73219044780BB9FF5B78/L460_22MY_SV_007_GLHD_DX.jpg",
+          "type": "exterior",
+          "alt": "Range Rover SV in white driving in seaside background",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l460/22my/int/L460_22MY_055_GLHD_DX.jpg.res/JLRHASHD8A0B9BE8DA1611B59F21EA9BA370F6ED94D106F/L460_22MY_055_GLHD_DX.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Side View",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/local/it/L460_22MY_054_GLHD_DX.jpg.res/JLRHASH5E5A56EE9574E497FE95E7649A3A4D8D4151C50D/L460_22MY_054_GLHD_DX.jpg",
+          "type": "exterior",
+          "alt": "The New Range Rover driving along a coastal road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L460_22MY_029_GLHD_FULL?wid=1920",
+          "type": "interior",
+          "alt": "New Range Rover rear passenger seats",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46024GL_303101569_003_CROP?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover interior dashboard and infotainment system.",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46025GL_303103153_015?wid=1920",
+          "type": "interior",
+          "alt": "Infosystem display of ranger rover",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46025GL_303103153_009?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Interior",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "4.4 l Petrol SWB Autobiography (27MY)",
+          "priceExShowroom": 28000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SWB SV (27MY)",
+          "priceExShowroom": 33500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SWB SV Black (27MY)",
+          "priceExShowroom": 33500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SWB SV Ultra (27MY)",
+          "priceExShowroom": 36500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol LWB Autobiography (27MY)",
+          "priceExShowroom": 29500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol LWB Autobiography 7 Seats (27MY)",
+          "priceExShowroom": 30000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol LWB SV (27MY)",
+          "priceExShowroom": 35000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol LWB SV Black (27MY)",
+          "priceExShowroom": 35000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol LWB SV Ultra (27MY)",
+          "priceExShowroom": 38000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "3.0 l Diesel LWB HSE (26MY)",
+          "priceExShowroom": 24000000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "3.0 l Petrol LWB Autobiography (26MY)",
+          "priceExShowroom": 26500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ISOFIX": "Rear ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Sliding panoramic roof",
+          "Climate Control": "Four-zone Climate Control / Four-zone Climate Control Plus",
+          "Ventilated Seats": "Heated and ventilated/cooled front seats",
+          "Keyless Entry": "Keyless Entry",
+          "Cruise Control": "Adaptive Off-Road Cruise Control",
+          "Power Seats": "20-way / 24-way electric front seats"
+        },
+        "Infotainment": {
+          "Speakers": "Meridian 3D Surround Sound System / Meridian Signature Sound System"
+        }
+      }
+    },
+    {
+      "slug": "land-rover-range-rover-evoque",
+      "found": true,
+      "sourceUrl": "https://www.rangerover.com/en-in/range-rover-evoque/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted.",
+      "images": [
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l551/26my/int/L55126GL_303103981_001.jpg.res/JLRHASHB4AD05FC3694BFC89033B1E2EAC38AF7F6A621BB/L55126GL_303103981_001.jpg",
+          "type": "exterior",
+          "alt": "Side view of Range Rover Evoque",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l551/24my/int/L55124GL_303101952_090_ALT_CROP.jpg.res/JLRHASHE2207B0363A812880A04D23EDB64F250BDD792B9/L55124GL_303101952_090_ALT_CROP.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Evoque parked 3/4th side view",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l551/24my/int/L55124GL_303101952_039_ALT_CROP.jpg.res/JLRHASH2F1F1FC4E2E89518C6B9884A32AD6810769A6A6D/L55124GL_303101952_039_ALT_CROP.jpg",
+          "type": "exterior",
+          "alt": "Side view of the Range Rover Evoque",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l551/26-75my/L55126_75GL_303105238_042.jpg.res/JLRHASHCE88A2411408E3C16C0B855218F40E066717B3A2/L55126_75GL_303105238_042.jpg",
+          "type": "interior",
+          "alt": "Infosystem display of ranger rover evoque",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55124GL_303101952_029?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Evoque infotainment system",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55124GL_303101952_009_ALT?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Evoque infotainment system",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L55124GL_303101952_035?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Evoque infotainment system",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-evoque/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "2.0 l Petrol Autobiography (26.75MY)",
+          "priceExShowroom": 6490000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        },
+        {
+          "name": "2.0 l Diesel Autobiography (26.75MY)",
+          "priceExShowroom": 6490000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ABS": "Anti-lock Braking System (ABS)",
+          "Rear Camera": "3D Surround Camera",
+          "ISOFIX": "Rear ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Sliding panoramic roof",
+          "Climate Control": "Two-zone Climate Control with second row vents",
+          "Ventilated Seats": "Heated and cooled front seats",
+          "Cruise Control": "Cruise Control and Speed Limiter",
+          "Keyless Entry": "Keyless Entry"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "28.96 cm (11.4\")",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto",
+          "Speakers": "Meridian Surround Sound System",
+          "Connected Car Tech": "Pivi Pro (Connected)"
+        }
+      }
+    },
+    {
+      "slug": "land-rover-range-rover-sport",
+      "found": true,
+      "sourceUrl": "https://www.rangerover.com/en-in/range-rover-sport/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted.",
+      "images": [
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l461/25my/int/L46125GL_303103802_STEALTH_OOH_002_SEARCH.jpg.res/JLRHASH0DE715132E43C87F4BCC95879407E2BE81A35EF9/L46125GL_303103802_STEALTH_OOH_002_SEARCH.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Sports parked on plain ground",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l461/23my/int/L461_23MY_032_GLHD_BORASCO-GREY.jpg.res/JLRHASH6F18C0886C6C74207B1C23F78E80131794CA81C1/L461_23MY_032_GLHD_BORASCO-GREY.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Sport Borasco grey running under bridge",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l461/25my/int/L46125GL_303103802_STEALTH_007_DX_CROP.jpg.res/JLRHASH8DEEC6E563506BFE3D365BE43BDDD0C739614A85/L46125GL_303103802_STEALTH_007_DX_CROP.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Sports drifting on sand dust road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l461/25my/int/L46125GL_303103154_072.jpg.res/JLRHASH2B1DAF915C19BD4096C9594B127C64E068AE01AA/L46125GL_303103154_072.jpg",
+          "type": "exterior",
+          "alt": "Side view of Range Rover Sport",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l461/25my/int/L46125GL_303103154_044.jpg.res/JLRHASH91069C66505CEAF0141751FC91F7A884A37FB5C8/L46125GL_303103154_044.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Sport is shown from a rear perspective as it drives along a curved, two-lane road flanked by a rocky hillside.",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103802_STEALTH_001_DX?wid=1920",
+          "type": "exterior",
+          "alt": "Range Rover Sports driving on the road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103802_STEALTH_004_CROP?wid=1920",
+          "type": "exterior",
+          "alt": "Range Rover Sports front view running on a road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103802_STEALTH_007_DX_CROP?wid=1920",
+          "type": "exterior",
+          "alt": "Range Rover Sports drifting on sand dust road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103802_STEALTH_008_DX_ALTjpg?wid=1920",
+          "type": "exterior",
+          "alt": "Range Rover Sports Drifting Over Sand Dust Road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103154_006_CROP?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Sport steering wheel",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L46125GL_303103154_060?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover sports infotainment display.",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L461_SV_SH028_HOME_SV_01?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Sport interior dashboard and infotainment system.",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-sport/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "4.4 l Petrol Autobiography (27MY)",
+          "priceExShowroom": 18000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol Twenty Edition (27MY)",
+          "priceExShowroom": 19000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SV (26MY)",
+          "priceExShowroom": 20500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SV Black (26MY)",
+          "priceExShowroom": 22000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "4.4 l Petrol SV Carbon (26MY)",
+          "priceExShowroom": 23500000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "4.4 l"
+        },
+        {
+          "name": "3.0 l Petrol HSE (26MY)",
+          "priceExShowroom": 14300000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "3.0 l Diesel HSE (26MY)",
+          "priceExShowroom": 14300000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "3.0 l Petrol Autobiography (26MY)",
+          "priceExShowroom": 16000000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        },
+        {
+          "name": "3.0 l Diesel Autobiography (26MY)",
+          "priceExShowroom": 16000000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "3.0 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ABS": "Anti-lock Braking System (ABS)",
+          "ISOFIX": "Rear ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Four-zone Climate Control / Four-zone Climate Control Plus",
+          "Keyless Entry": "Keyless Entry",
+          "Cruise Control": "Adaptive Off-Road Cruise Control",
+          "Ventilated Seats": "Heated and ventilated/cooled front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "33.27 cm (13.1\")",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto",
+          "Speakers": "Meridian 3D Surround Sound System / Meridian Signature Sound System",
+          "Connected Car Tech": "Pivi Pro"
+        }
+      }
+    },
+    {
+      "slug": "land-rover-range-rover-velar",
+      "found": true,
+      "sourceUrl": "https://www.rangerover.com/en-in/range-rover-velar/index.html",
+      "notes": "Prices: official JLR India ex-showroom price list PDF (effective 1 July 2026) linked as \"VIEW PRICING\" from landrover.in (https://www.findmeasuv.in/pricing_pdf/land-rover-vehicles-price-in-india.pdf). Feature specs from the India \"models and specifications\" page; numeric technical data is only loaded client-side in a modal and was not extracted.",
+      "images": [
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l560/26my/L56026GL_303103980_035.jpg.res/JLRHASH177524E39287E3F321383260ECEA46C54194FC98/L56026GL_303103980_035.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Velar outside of glass house",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L56026GL_303103980_031?wid=1920",
+          "type": "exterior",
+          "alt": "Range Rover Velar Driving Over Dust Road",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l560/26my/L56026GL_303103980_027.jpg.res/JLRHASHF408EC0FD017F7F9CCB3F4B499018F4C4C2B8117/L56026GL_303103980_027.jpg",
+          "type": "exterior",
+          "alt": "Range Rover Velar Front View",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l560/26my/L56026GL_303103980_014.jpg.res/JLRHASH7423F75202AEA119EE91B66DF8B1E7EB48CCB176/L56026GL_303103980_014.jpg",
+          "type": "exterior",
+          "alt": "Top side view of Range Rover Velar",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://www.rangerover.com/content/dam/lrdx/global/l560/26-75my/int/L56026_75GL_303104383_024.jpg.res/JLRHASHD3B8A63E9F0731F16711D556DF601010A907254F/L56026_75GL_303104383_024.jpg",
+          "type": "interior",
+          "alt": "Infosystem display of ranger rover velar",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L56026_75GL_303104383_044?wid=1920",
+          "type": "interior",
+          "alt": "Infosystem display of ranger rover velar",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L56025GL_303103135_001?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover Velar infotainment touch screen display",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        },
+        {
+          "url": "https://jlr.scene7.com/is/image/jlr/L56026_75GL_303104383_028?wid=1920",
+          "type": "interior",
+          "alt": "Range Rover velar speed and map display",
+          "sourcePage": "https://www.rangerover.com/en-in/range-rover-velar/index.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "2.0 l Petrol Autobiography (26.75MY)",
+          "priceExShowroom": 8850000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        },
+        {
+          "name": "2.0 l Diesel Autobiography (26.75MY)",
+          "priceExShowroom": 8850000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "2.0 l"
+        }
+      ],
+      "specs": {
+        "Safety": {
+          "ABS": "Anti-lock Braking System (ABS)",
+          "Rear Camera": "3D Surround Camera"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Sliding panoramic roof",
+          "Climate Control": "Four-zone Climate Control",
+          "Ventilated Seats": "Heated and cooled front seats",
+          "Cruise Control": "Cruise Control and Speed Limiter"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "28.96 cm (11.4\")",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto",
+          "Speakers": "Meridian 3D Surround Sound System",
+          "Connected Car Tech": "Pivi Pro (Connected)"
+        }
+      }
+    }
+  ]
+}

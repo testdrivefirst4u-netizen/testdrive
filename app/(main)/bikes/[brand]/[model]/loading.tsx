@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -12,7 +12,7 @@ export default function Loading() {
 
       <div className="grid lg:grid-cols-[1fr_400px] gap-8">
         <div className="space-y-6">
-          <div className="relative bg-white rounded-3xl border border-gray-100 overflow-hidden">
+          <div className="relative bg-white rounded-3xl border border-slate-100 overflow-hidden">
             <S c="h-72 sm:h-96 w-full rounded-none" />
             <div className="flex gap-2 p-4">
               {Array.from({ length: 5 }).map((_, i) => (
@@ -30,7 +30,7 @@ export default function Loading() {
             <S c="h-5 w-1/2" />
           </div>
 
-          <div className="bg-white rounded-2xl border border-gray-100 p-4 space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-100 p-4 space-y-3">
             <S c="h-5 w-28" />
             <div className="flex gap-2 flex-wrap">
               {Array.from({ length: 4 }).map((_, i) => <S key={i} c="h-9 w-32 rounded-xl" />)}
@@ -38,9 +38,9 @@ export default function Loading() {
           </div>
 
           {Array.from({ length: 3 }).map((_, gi) => (
-            <div key={gi} className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
-              <div className="px-5 py-4 border-b border-gray-100"><S c="h-5 w-36" /></div>
-              <div className="divide-y divide-gray-50">
+            <div key={gi} className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
+              <div className="px-5 py-4 border-b border-slate-100"><S c="h-5 w-36" /></div>
+              <div className="divide-y divide-slate-50">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <div key={i} className="flex items-center justify-between px-5 py-3.5">
                     <S c="h-3.5 w-32" /><S c="h-3.5 w-28" />
@@ -52,7 +52,7 @@ export default function Loading() {
         </div>
 
         <div className="space-y-5">
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-4 sticky top-4">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-4 sticky top-4">
             <div className="space-y-1">
               <S c="h-3.5 w-24" />
               <S c="h-8 w-40" />
@@ -64,7 +64,7 @@ export default function Loading() {
             <S c="h-11 w-full rounded-xl" />
           </div>
 
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-3">
             <S c="h-4 w-24" />
             <div className="flex gap-2 flex-wrap">
               {Array.from({ length: 6 }).map((_, i) => <S key={i} c="h-8 w-8 rounded-full" />)}

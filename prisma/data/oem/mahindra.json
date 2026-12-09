@@ -1,0 +1,2862 @@
+{
+  "brand": "mahindra",
+  "oemSite": "https://auto.mahindra.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "mahindra-thar",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/thar/THRN.html",
+      "notes": "Site markets it as \"Thar OG\" (3-door). Specs from the official variant specification page https://auto.mahindra.com/suv/thar-og-axt-diesel/THRNM111518121678.html. Prices are ex-showroom as listed on the model page.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw676f4f57/images/THRN/hires/ZXT_ArtemisSilver_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Thar in Artemis Silver",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw7fa75778/THRN-W511/Exterior/Website-images02-09.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 09",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwd927ecf5/THRN-W511/Exterior/Website-images02-10.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 10",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3d3083fc/THRN-W511/Exterior/Website-images02-11.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 11",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwad92c032/THRN-W511/Exterior/Website-images02-12.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 12",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw266248d3/THRN-W511/Exterior/Website-images02-14.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 14",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw6b810d0e/THRN-W511/Exterior/Website-images02-15.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar - Website images02 15",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw6605feab/THRN-W511/Interior/1-RQT-Handrest.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar - 1 RQT Handrest",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw962045ad/THRN-W511/Interior/2-Wireless-Charger.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar - 2 Wireless Charger",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw7425260d/THRN-W511/Interior/3-Leatherette-Seats.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar - 3 Leatherette Seats",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw0e8c7a7a/THRN-W511/Interior/4-Rear-AC-Vents.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar - 4 Rear AC Vents",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw41848cdc/THRN-W511/Interior/5-Static-Adventure-2.0.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar - 5 Static Adventure 2.0",
+          "sourcePage": "https://auto.mahindra.com/suv/thar/THRN.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Artemis Silver",
+          "hex": "#30363F",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw676f4f57/images/THRN/hires/ZXT_ArtemisSilver_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Jeans Blue",
+          "hex": "#071F35",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw6d519494/images/THRN/hires/ZXT_JeansBlue_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Tango Red",
+          "hex": "#970211",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw896d4a05/images/THRN/hires/ZXT_TangoRed_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwb36235d5/images/THRN/hires/ZXT_GalaxyGrey_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Battleship Grey",
+          "hex": "#768390",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8327e178/images/THRN/hires/ZXT_BattleshipGrey_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw4c10b333/images/THRN/hires/ZXT_EverestWhite_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwe2b71145/images/THRN/hires/ZXT_StealthBlack_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw33b75185/images/THRN/hires/ZXT_DeepForest_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "AXT DIESEL 2WD",
+          "priceExShowroom": 1032000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "LXT DIESEL 4WD",
+          "priceExShowroom": 1799500,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "LXT PETROL 4WD",
+          "priceExShowroom": 1722500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "LXT DIESEL 2WD",
+          "priceExShowroom": 1649000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "LXT DIESEL 4WD",
+          "priceExShowroom": 1642500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "LXT PETROL 4WD",
+          "priceExShowroom": 1559500,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "LXT PETROL 2WD",
+          "priceExShowroom": 1476500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "LXT DIESEL 2WD",
+          "priceExShowroom": 1299000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "ZXT DIESEL 4WD",
+          "priceExShowroom": 1899000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "ZXT PETROL 4WD",
+          "priceExShowroom": 1775000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "ZXT DIESEL 4WD",
+          "priceExShowroom": 1749000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "ZXT DIESEL 2WD",
+          "priceExShowroom": 1749000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "ZXT PETROL 4WD",
+          "priceExShowroom": 1660000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "ZXT PETROL 2WD",
+          "priceExShowroom": 1609000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "ZXT DIESEL 2WD",
+          "priceExShowroom": 1399000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1497 cc (D117 CRDe diesel) / 2184 cc (2.2 L mHawk diesel) / 1997 cc (2.0 L mStallion turbo petrol)",
+          "Max Power": "87.2 kW @ 3500 r/min (1.5 D) / 111.9 kW @ 3750 r/min (2.2 D) / 119 kW @ 5000 r/min (2.0 P)",
+          "Max Torque": "300 Nm @ 1750-2500 r/min (1.5 D) / 330 Nm @ 1500-3000 r/min (2.2 D) / 330 Nm @ 1500-3000 r/min (2.0 P)",
+          "Transmission": "6-Speed Manual / 6-Speed Torque Converter Automatic",
+          "Fuel Type": "Diesel / Petrol",
+          "Drivetrain": "RWD / 4WD (Manual Shift Part-Time 4WD with High & Low Reduction Gear)"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1870 mm",
+          "Height": "1855 mm",
+          "Wheelbase": "2450 mm",
+          "Ground Clearance": "232 mm",
+          "Fuel Tank Capacity": "55 L (diesel) / 50 L (2.0 L mStallion)",
+          "Seating Capacity": "4",
+          "Tyre Size": "255/65 R18 / 255/60 R19 (ZXT)"
+        },
+        "Safety": {
+          "Airbags": "Dual airbags; 4 additional HPTS side airbags on ZXT",
+          "ABS": "ABS with EBD & Brake Assist",
+          "Electronic Stability Control": "ESP with Roll-over Mitigation",
+          "Rear Camera": "ZXT only",
+          "ISOFIX": "ISOFIX child seat mounts on rear seats"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "LXT, ZXT",
+          "Keyless Entry": "Remote keyless entry",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm HD (LXT, ZXT)",
+          "Apple CarPlay / Android Auto": "Android Auto (wired/wireless), Apple CarPlay (wired) - LXT, ZXT",
+          "Speakers": "4 speakers + 2 tweeters (LXT, ZXT)",
+          "Instrument Cluster": "MID display (monochrome AXT, coloured LXT/ZXT)"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-thar-roxx",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html",
+      "notes": "Specs from the official Thar ROXX brochure PDF (https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw5da6a3f8/thar-roxx/THAR-ROXX-Brochure-Vertical-3rd.pdf); features vary by variant.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw2e020505/images/TH5D/hires/AX7L_DeepForest_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Thar Roxx in Deep Forest",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwc8dc2dab/thar-roxx/Exterior/desktop/new/320x380-Front-Grille.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar Roxx - Front Grille",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw9ceb7377/thar-roxx/Exterior/desktop/new/320x380-C-shaped-Headlamps.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar Roxx - C shaped Headlamps",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwe8fec035/thar-roxx/Exterior/desktop/new/320x380-Dual-Tone-Metal-Roof.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Thar Roxx - Dual Tone Metal Roof",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw47acaeb8/thar-roxx/Interior/desktop/320x380-dark-interior.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - dark interior",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwd259eed9/thar-roxx/Interior/desktop/new/320x380-Quiet-luxury.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - Quiet luxury",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwbe44d026/thar-roxx/Interior/desktop/new/Infotainment-&-Cluster-320x380.png",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - Infotainment & Cluster",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwf886dc4e/thar-roxx/Interior/desktop/new/320x380-Panoramic_Sunroof-new.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - Panoramic Sunroof",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwa0731584/thar-roxx/Interior/desktop/new/HarmanKardon_320x380-new.png",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - HarmanKardon",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw2227c2cd/thar-roxx/Interior/desktop/new/Alexa-Adrenox320x380.png",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - Alexa Adrenox320x380",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3b92dd4c/thar-roxx/Interior/desktop/new/320x380-Level-2-ADAS.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - Level 2 ADAS",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw8ea841fb/thar-roxx/Interior/desktop/new/320x380-SVS-360.jpg",
+          "type": "interior",
+          "alt": "Mahindra Thar Roxx - SVS 360",
+          "sourcePage": "https://auto.mahindra.com/suv/thar-roxx/TH5D.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw2e020505/images/TH5D/hires/AX7L_DeepForest_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Burnt Sienna",
+          "hex": "#45241A",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwe5fbea3d/images/TH5D/hires/AX7L_BurntSienna_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Nebula Blue",
+          "hex": "#07132A",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw80789913/images/TH5D/hires/AX7L_NebulaBlue_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Battleship Grey",
+          "hex": "#768390",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw365b0853/images/TH5D/hires/AX7L_BattleshipGrey_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Tango Red",
+          "hex": "#C20D0E",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw88fba8e2/images/TH5D/hires/AX7L_TangoRed_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw703e2a53/images/TH5D/hires/AX7L_StealthBlack_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Citrine Yellow",
+          "hex": "#BAA21B",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwb224ce64/images/TH5D/hires/AX7_StarEdn_1366x443_CitrineYellow.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw6571f9e8/images/TH5D/hires/AX7L_EverestWhite_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "MX1 D MT 2WD",
+          "priceExShowroom": 1423000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX1 P MT 2WD",
+          "priceExShowroom": 1252000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX3 D AT 2WD",
+          "priceExShowroom": 1794000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "MX3 D MT 2WD",
+          "priceExShowroom": 1639000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX3 P AT 2WD",
+          "priceExShowroom": 1539000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX3L D MT 2WD",
+          "priceExShowroom": 1740000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX5 D MT 4WD",
+          "priceExShowroom": 1956000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX5 D MT 4WD MOCHA INTRS",
+          "priceExShowroom": 1956000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX5 D AT 2WD",
+          "priceExShowroom": 1865000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "MX5 P AT 2WD",
+          "priceExShowroom": 1815000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "MX5 D MT 2WD",
+          "priceExShowroom": 1707000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX5 P MT 2WD",
+          "priceExShowroom": 1664000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX5L D AT 4WD",
+          "priceExShowroom": 2167000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX5L D AT 4WD MOCHA INTRS",
+          "priceExShowroom": 2167000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX5L D AT 2WD",
+          "priceExShowroom": 1941000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L D AT 4WD",
+          "priceExShowroom": 2352500,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L D AT 4WD MOCHA INTRS",
+          "priceExShowroom": 2352500,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L D MT 4WD MOCHA INTRS",
+          "priceExShowroom": 2212000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7L D MT 4WD",
+          "priceExShowroom": 2212000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7L D AT 2WD",
+          "priceExShowroom": 2083000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L D AT 2WD MOCHA INTRS",
+          "priceExShowroom": 2083000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L P AT 2WD MOCHA INTRS",
+          "priceExShowroom": 1999500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L P AT 2WD",
+          "priceExShowroom": 1999500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7L D MT 2WD",
+          "priceExShowroom": 1957000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7L D MT 2WD MOCHA INTRS",
+          "priceExShowroom": 1957000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "STAR EDN DIESEL 2WD",
+          "priceExShowroom": 1948000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "STAR EDN PETROL 2WD",
+          "priceExShowroom": 1898000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "STAR EDN DIESEL 2WD",
+          "priceExShowroom": 1797000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.0 L mStallion TGDi petrol / 2.2 L mHawk diesel",
+          "Max Power": "Petrol: 119 kW @ 5000 r/min (MT), 130 kW @ 5000 r/min (AT); Diesel: 111.9 kW @ 3750 r/min, 128.6 kW @ 3500 r/min",
+          "Max Torque": "Petrol: 330 Nm @ 1500-3000 r/min (MT), 380 Nm @ 1750-3000 r/min (AT); Diesel: 330 Nm @ 1500-3000 r/min, 400 Nm @ 1750-2750 r/min",
+          "Transmission": "6-Speed Manual / 6-Speed Torque Converter Automatic",
+          "Fuel Type": "Petrol / Diesel",
+          "Drivetrain": "RWD / 4x4 (Manual Shift Part-Time 4x4 with High & Low Reduction Gear, diesel)"
+        },
+        "Dimensions": {
+          "Length": "4428 mm",
+          "Width": "1870 mm",
+          "Height": "1923 mm",
+          "Wheelbase": "2850 mm",
+          "Fuel Tank Capacity": "57 L",
+          "Seating Capacity": "5",
+          "Tyre Size": "255/65 R18 / 255/60 R19"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "Electronic Stability Control": "ESP (all variants)",
+          "ADAS": "Level 2 ADAS suite (select variants)",
+          "Rear Camera": "360 degree camera (select variants)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Single pane / Panoramic (Skyroof), variant dependent",
+          "Ventilated Seats": "Front ventilated seats (select variants)",
+          "Power Seats": "6-way powered driver seat (select variants)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto / Apple CarPlay",
+          "Speakers": "9-speaker Harman Kardon (select variants)"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-bolero",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/bolero/BOL.html",
+      "notes": "Feature specs taken from the top variant (B8) specification page; dimensions/engine common across variants.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw9bf83765/images/BOL/hires/B8_Stealth_Black_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Bolero in Stealth Black",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dweddc9969/Bolero/exterior/new-1/Desktop/Bold-New-Grille.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero - Bold Grille",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw1312de74/Bolero/exterior/new-1/Desktop/Diamond-Cut-Alloy-Wheels.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero - Diamond Cut Alloy Wheels",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwade7334d/Bolero/exterior/new-1/Desktop/Fog-Lamps.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero - Fog Lamps",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw13f9d871/Bolero/exterior/new-1/Desktop/New-Stealth-Black-Colour.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero - Stealth Black Colour",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwca8ca229/Bolero/interior/new-1/Desktop/17.8-cm-Touchscreen-Infotainment-System.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero - 17.8 cm Touchscreen Infotainment System",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw0102163c/Bolero/interior/new-1/Desktop/Leatherette-upholstery.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero - Leatherette upholstery",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw175e70be/Bolero/interior/new-1/Desktop/USB-C-type-charging-port.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero - USB C type charging port",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw2be6cc5e/Bolero/interior/new-1/Desktop/Built-in-Bottle-Holders.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero - Built in Bottle Holders",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero/BOL.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw9bf83765/images/BOL/hires/B8_Stealth_Black_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Diamond White",
+          "hex": "#E3DFD0",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwef286e0f/images/BOL/hires/B8_Diamond_White_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Dsat Silver",
+          "hex": "#4E4E51",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8e8775f8/images/BOL/hires/B8_Dsat_Silver_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Rockey Beige",
+          "hex": "#242612",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8944ff50/images/BOL/hires/B8_Rockey_Beige_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "B4 DIESEL",
+          "priceExShowroom": 856999,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "B6 DIESEL",
+          "priceExShowroom": 937000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "B6 OPT DIESEL",
+          "priceExShowroom": 969000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "B8 DIESEL",
+          "priceExShowroom": 998999,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "55.9 kW @ 3600 r/min",
+          "Max Torque": "210 Nm @ 1600 - 2200 r/min",
+          "Transmission": "Manual",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1745 mm",
+          "Height": "1880 mm",
+          "Wheelbase": "2680 mm",
+          "Fuel Tank Capacity": "60 L",
+          "Tyre Size": "215/75 R15",
+          "Seating Capacity": "7"
+        },
+        "Safety": {
+          "Airbags": "2",
+          "ABS": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "6.9\"",
+          "Speakers": "4",
+          "Instrument Cluster": "Digital"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-bolero-neo",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/bolero-neo/NEO.html",
+      "notes": "Feature specs taken from the top variant (N10 OPT) specification page.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw58759e71/images/NEO/hires/N11_Jeans_Blue_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo in Jeans Blue Dt",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw809b6bc1/NEO/Exterior/Desktop/Dark-Metallic-Grey-R16-Alloy-Wheels.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo - Dark Metallic Grey R16 Alloy Wheels",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3e8fadfe/NEO/Exterior/Desktop/Dual-tone-Color-Option.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo - Dual tone Color Option",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwbd4d62de/NEO/Exterior/Desktop/Sporty-headlamps-with-DRLs.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo - Sporty headlamps with DRLs",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwb4cdcbbc/NEO/Exterior/Desktop/Fog-Lamps.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo - Fog Lamps",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw74c50d25/NEO/Exterior/Desktop/Muscular-Side-Step.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Neo - Muscular Side Step",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw1932c759/NEO/interiorandexterior/interior/new/Leatherette-Upholstery.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero Neo - Leatherette Upholstery",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwce90377a/NEO/interiorandexterior/interior/new/Rear-View-Camera.jpg",
+          "type": "interior",
+          "alt": "Mahindra Bolero Neo - Rear View Camera",
+          "sourcePage": "https://auto.mahindra.com/suv/bolero-neo/NEO.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Jeans Blue Dt",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw58759e71/images/NEO/hires/N11_Jeans_Blue_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw43729440/images/NEO/hires/N11_Stealth_Black_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Diamond White",
+          "hex": "#E3DFD0"
+        },
+        {
+          "name": "Jeans Blue",
+          "hex": "#071F35",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw5770d0c0/images/NEO/hires/N10_Opt_Jeans_Blue.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White Dt",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw3a9400c0/images/NEO/hires/N11_Everest_White_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#BAB9B9",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw3a9400c0/images/NEO/hires/N11_Everest_White_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "N4 DIESEL",
+          "priceExShowroom": 906000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "N8 DIESEL",
+          "priceExShowroom": 969000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "N10 (R) DIESEL",
+          "priceExShowroom": 999898,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "N10 OPT DIESEL",
+          "priceExShowroom": 1085000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "N11 DIESEL",
+          "priceExShowroom": 1039000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1493 cc",
+          "Max Power": "73.5 kW @ 3750 r/min",
+          "Max Torque": "260 Nm @ 1750 - 2250 r/min",
+          "Transmission": "Manual",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1795 mm",
+          "Height": "1817 mm",
+          "Wheelbase": "2680 mm",
+          "Boot Space": "384 litre",
+          "Fuel Tank Capacity": "50 L",
+          "Tyre Size": "215/75 R15",
+          "Seating Capacity": "7"
+        },
+        "Safety": {
+          "Airbags": "2",
+          "ABS": "Yes (with EBD)",
+          "Rear Camera": "Rear View Camera",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.8 cm",
+          "Speakers": "4"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-scorpio-classic",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html",
+      "notes": "Feature specs taken from the top variant (Classic S11) specification page.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8a0e9f57/images/SCRC/hires/S11_GalaxyGrey_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic in Galaxy Grey",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwa28a7355/SCRC/exterior/new/desktop/Latest-Gen-Braking-System-.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Latest Gen Braking System",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw455718f3/SCRC/exterior/new/desktop/Scorpio-Embossed-Side-Cladding.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Scorpio Embossed Side Cladding",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw061c2781/SCRC/exterior/new/desktop/Muscular-43.18-cm-Alloy-Wheels.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Muscular 43.18 cm Alloy Wheels",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwbad1fcfd/SCRC/exterior/new/desktop/Daytime-Running-Lamps.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Daytime Running Lamps",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw332b9c71/SCRC/exterior/new/desktop/Projector-Headlamps-&-LED-Eyebrows.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Projector Headlamps & LED Eyebrows",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw31030d1e/SCRC/exterior/new/desktop/Follow-me-home-Headlamps.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Follow me home Headlamps",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwd0917760/SCRC/exterior/new/desktop/Panic-Break-Indication.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Panic Break Indication",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw89ccfc65/SCRC/exterior/new/desktop/Advanced-Static-Bending-Tech.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Advanced Static Bending Tech",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwfc6d735b/SCRC/exterior/new/desktop/Intellipark.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Intellipark",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw231ac1fd/SCRC/exterior/new/desktop/Micro-Hybrid-Technology-.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio Classic - Micro Hybrid Technology",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwed992e9a/SCRC/interior/new/desktop/6-Speed-Cable-Shift-Transmission.png",
+          "type": "interior",
+          "alt": "Mahindra Scorpio Classic - 6 Speed Cable Shift Transmission",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-classic/SCRC.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Galaxy Grey",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8a0e9f57/images/SCRC/hires/S11_GalaxyGrey_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Diamond White",
+          "hex": "#FFFFFF"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw723b4af1/images/SCRC/hires/S11_StealthBlack_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw224ea0b6/images/SCRC/hires/S11_EverestWhite_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "CLASSIC S DIESEL",
+          "priceExShowroom": 1390900,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CLASSIC S DIESEL",
+          "priceExShowroom": 1343200,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CLASSIC S11 DIESEL",
+          "priceExShowroom": 1748400,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2184 cc",
+          "Max Power": "97 kW @ 3750 r/min",
+          "Max Torque": "300 Nm @ 1600-2800 r/min",
+          "Transmission": "Manual",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "4456 mm",
+          "Width": "1820 mm",
+          "Height": "1995 mm",
+          "Wheelbase": "2680 mm",
+          "Fuel Tank Capacity": "60 L",
+          "Tyre Size": "235/65 R17",
+          "Seating Capacity": "9 / 7SF / 7CC"
+        },
+        "Safety": {
+          "ABS": "Yes",
+          "Electronic Stability Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic",
+          "Cruise Control": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm",
+          "Navigation": "Yes (with live traffic)"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-scorpio-n",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/scorpio-n/SCN.html",
+      "notes": "Feature specs taken from the top variant (Z8L Diesel 4WD) specification page; engine figures shown are for that variant.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw5c71cebc/images/SCN/hires/Z8L/Z8L_Oceanic_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N in Oceanic",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwbda69e22/z112/exteriors/Desktop_Diamond_Cut_AlloyWheel.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Diamond Cut AlloyWheel",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw054aa7dc/z112/exteriors/Desktop_Tall_Stacked_LED_Lamp.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Tall Stacked LED Lamp",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwc511e474/z112/exteriors/Desktop_Rear_View_Camera.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Rear View Camera",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw39844d6d/z112/exteriors/Desktop_Projector_Fogglamp.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Projector Fogglamp",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw6a524c4f/z112/exteriors/Desktop_Signature_Dual_Barrel_Headlamps.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Signature Dual Barrel Headlamps",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw8e8ed750/z112/exteriors/Desktop_Exterior-Chrome-Talon-Grille.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Exterior Chrome Talon Grille",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwadb1190b/z112/exteriors/Desktop_Tinted_Glass.png",
+          "type": "exterior",
+          "alt": "Mahindra Scorpio N - Tinted Glass",
+          "sourcePage": "https://auto.mahindra.com/suv/scorpio-n/SCN.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Oceanic",
+          "hex": "#062943",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw5c71cebc/images/SCN/hires/Z8L/Z8L_Oceanic_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc174f769/images/SCN/hires/Z8L/Z8L_DeepForest_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#BAB9B9",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw83f6fe9a/images/SCN/hires/Z8L/Z8L_EverestWhite_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw2d704326/images/SCN/hires/Z8L/Z8L_StealthBlack_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwf51a2d6b/images/SCN/hires/Z8L/Z8L_GalaxyGrey_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Z2 DIESEL (E)",
+          "priceExShowroom": 1418999,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z2 PETROL (E)",
+          "priceExShowroom": 1369000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z4 DIESEL 4WD (E)",
+          "priceExShowroom": 1802499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z4 DIESEL AT",
+          "priceExShowroom": 1768437,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z4 PETROL AT",
+          "priceExShowroom": 1715693,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z4 DIESEL (E)",
+          "priceExShowroom": 1611784,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z4 PETROL (E)",
+          "priceExShowroom": 1556692,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z6 DIESEL 2WD",
+          "priceExShowroom": 1882348,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z6 DIESEL 2WD",
+          "priceExShowroom": 1717214,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8S DIESEL 2WD",
+          "priceExShowroom": 1998996,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8S PETROL 2WD",
+          "priceExShowroom": 1926433,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8S DIESEL 2WD",
+          "priceExShowroom": 1889161,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8S PETROL 2WD",
+          "priceExShowroom": 1778833,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8 DIESEL 2WD",
+          "priceExShowroom": 2140837,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8 DIESEL 2WD",
+          "priceExShowroom": 1986062,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8T DIESEL 4WD",
+          "priceExShowroom": 2439249,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8T DIESEL 4WD",
+          "priceExShowroom": 2286249,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8T DIESEL 2WD",
+          "priceExShowroom": 2235146,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8T PETROL 2WD",
+          "priceExShowroom": 2184818,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8T DIESEL 2WD",
+          "priceExShowroom": 2065000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8T PETROL 2WD",
+          "priceExShowroom": 2037848,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8L DIESEL 4WD",
+          "priceExShowroom": 2549000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8L DIESEL 4WD",
+          "priceExShowroom": 2425145,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8L DIESEL 2WD",
+          "priceExShowroom": 2399499,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8L DIESEL 2WD",
+          "priceExShowroom": 2358999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8L PETROL 2WD",
+          "priceExShowroom": 2305399,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8L PETROL 2WD",
+          "priceExShowroom": 2287186,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Z8L DIESEL 2WD",
+          "priceExShowroom": 2246794,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8L DIESEL 2WD",
+          "priceExShowroom": 2199000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8L PETROL 2WD",
+          "priceExShowroom": 2168699,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "Z8L PETROL 2WD",
+          "priceExShowroom": 2131387,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "128.6 kW @ 3500 r/min (mHawk diesel, Z8L)",
+          "Max Torque": "370 Nm @ 1500-3000 r/min (MT) / 400 Nm @ 1750-2750 r/min (AT) (mHawk diesel, Z8L)",
+          "Transmission": "Manual / Automatic",
+          "Fuel Type": "Diesel / Petrol",
+          "Drivetrain": "2WD / 4WD (4WD on variants marked 4WD)"
+        },
+        "Dimensions": {
+          "Length": "4662 mm",
+          "Width": "1917 mm",
+          "Height": "1857 mm",
+          "Wheelbase": "2750 mm",
+          "Fuel Tank Capacity": "57 L",
+          "Tyre Size": "255/60 R18",
+          "Seating Capacity": "7 / 6"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Forward Collision Warning, Lane Keep Assist, Lane Departure Warning, Adaptive Cruise Control, Traffic Sign Recognition, High Beam Assist, Auto Emergency Braking (Vehicle, Pedestrians, Bicyclists), Smart Pilot Assist",
+          "Rear Camera": "540 View Camera",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Skyroof",
+          "Climate Control": "Automatic",
+          "Cruise Control": "Adaptive",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes",
+          "Power Seats": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "12.3 inch 31.2 cm",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "12",
+          "Instrument Cluster": "Digital, 26.03 cm",
+          "Navigation": "Yes (with live traffic)",
+          "Connected Car Tech": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-xuv-3xo",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html",
+      "notes": "Feature specs taken from the top variant (AX7 L TGDi Petrol) specification page; engine figures shown are for that variant.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw7b9a007e/images/X3XO/hires/AX5L_DuneBeige_1366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra XUV 3XO in Dune Beige",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw2fd0729a/X3XO/interiorExterior/desktop/Immersive-Audio-Waves-desk.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Immersive Audio Waves",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw4b7cdb9d/X3XO/interiorExterior/desktop/Dashboard-desktop.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Dashboard",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwe310927c/X3XO/interiorExterior/desktop/Second-Row-Seat-desktop.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Second Row Seat",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw26a81eb6/X3XO/interiorExterior/desktop/EPB-desk.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - EPB",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw2e3e35ef/X3XO/interiorExterior/desktop/DualZoneClimateControl-desktop.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - DualZoneClimateControl",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw4cd99760/X3XO/interiorExterior/desktop/Leg-room-desktop.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Leg room",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwad3026f7/X3XO/interiorExterior/desktop/Infinity-Tail-Lamps-Des-New.png",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Infinity Tail Lamps Des",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwee6f71d3/X3XO/interiorExterior/desktop/Untitled-4_0006_Dead_Side_Driver.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Untitled 4 0006 Dead Side Driver",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwcd58929b/X3XO/interiorExterior/desktop/Untitled-4_0009_Alloy.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Untitled 4 0009 Alloy",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw469fbedf/X3XO/interiorExterior/desktop/Untitled-4_0008_Dead_Front.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 3XO - Untitled 4 0008 Dead Front",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw2ba9289d/X3XO/keyhighlights/005-Panoramic-Sunroof-desktop.png",
+          "type": "gallery",
+          "alt": "Mahindra XUV 3XO - 005 Panoramic Sunroof",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv3xo/X3XO.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Dune Beige",
+          "hex": "#907B61",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw7b9a007e/images/X3XO/hires/AX5L_DuneBeige_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw06c3ccc1/images/X3XO/hires/AX5L_DeepForest_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Citrine Yellow",
+          "hex": "#BAA21B",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw0d6dd80c/images/X3XO/hires/AX5L_CitrineYellow_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Deep Forest Grey",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc1add46b/images/X3XO/hires/AX7L_DeepForest_GG_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Dune Beige Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwec6ae72e/images/X3XO/hires/AX7L_DuneBeige_SB_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Citrine Yellow Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwe545db7a/images/X3XO/hires/AX7L_CitrineYellow_SB_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa7da6b81/images/X3XO/hires/AX5L_GalaxyGrey_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Nebula Blue",
+          "hex": "#07132A",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw2a7d82dd/images/X3XO/hires/AX5L_NebulaBlue_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Tango Red",
+          "hex": "#970211",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw4f41d370/images/X3XO/hires/AX5L_TangoRed_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw1b03c2ed/images/X3XO/hires/AX5L_EverestWhite_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw77b8d021/images/X3XO/hires/AX7L_StealthBlack_GG_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw7e0b6748/images/X3XO/hires/AX7L_GalaxyGrey_SB_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black Grey"
+        },
+        {
+          "name": "Tango Red Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw4f2fe59f/images/X3XO/hires/AX7L_TangoRed_SB_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Jeans Blue Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwb28aab11/images/X3XO/hires/CNG/REVX-EO/REVX-EO_JeansBlue_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Nebula Blue Grey",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw4143cb87/images/X3XO/hires/AX7L_NebulaBlue_GG_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White Black",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwe369d488/images/X3XO/hires/AX7L_EverestWhite_SB_1366x443.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Jeans Blue",
+          "hex": "#071F35",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw93d931aa/images/X3XO/hires/CNG/MX-Edge/MX-Edge_JeansBlue_1366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "MX1 PETROL",
+          "priceExShowroom": 779000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX2 DIESEL",
+          "priceExShowroom": 936000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MX EDGE CNG",
+          "priceExShowroom": 999000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX M PETROL",
+          "priceExShowroom": 859400,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX M (O) PETROL",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "REVX M (O) PETROL",
+          "priceExShowroom": 909000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX EDGE PETROL",
+          "priceExShowroom": 1059000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "REVX EDGE DIESEL",
+          "priceExShowroom": 1059000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX EDGE PETROL",
+          "priceExShowroom": 939000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX EDGE (O) DIESEL",
+          "priceExShowroom": 1191000,
+          "fuelType": "Diesel",
+          "transmission": "Autoshift+"
+        },
+        {
+          "name": "REVX EDGE (O) PETROL",
+          "priceExShowroom": 1109000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "REVX EDGE (O) DIESEL",
+          "priceExShowroom": 1109000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX EDGE (O) CNG",
+          "priceExShowroom": 1079000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX EDGE (O) PETROL",
+          "priceExShowroom": 989000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX A PETROL",
+          "priceExShowroom": 1239500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "REVX A CNG",
+          "priceExShowroom": 1227000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "REVX A PETROL",
+          "priceExShowroom": 1127500,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX5 DIESEL",
+          "priceExShowroom": 1219500,
+          "fuelType": "Diesel",
+          "transmission": "Autoshift+"
+        },
+        {
+          "name": "AX5 PETROL",
+          "priceExShowroom": 1188000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX5 DIESEL",
+          "priceExShowroom": 1139500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX5 CNG",
+          "priceExShowroom": 1119000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX5 PETROL",
+          "priceExShowroom": 999900,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX5 L TGDI PETROL",
+          "priceExShowroom": 1327500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX5 L TGDI PETROL",
+          "priceExShowroom": 1202500,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7 DIESEL",
+          "priceExShowroom": 1379500,
+          "fuelType": "Diesel",
+          "transmission": "Autoshift+"
+        },
+        {
+          "name": "AX7 TGDI PETROL",
+          "priceExShowroom": 1334000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7 DIESEL",
+          "priceExShowroom": 1303500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7 TGDI PETROL",
+          "priceExShowroom": 1219500,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7 L TGDI PETROL",
+          "priceExShowroom": 1503500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "AX7 L DIESEL",
+          "priceExShowroom": 1407500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "AX7 L TGDI PETROL",
+          "priceExShowroom": 1332500,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc (1.2 TGDi turbo petrol, AX7 L)",
+          "Max Power": "96 kW @ 5000 r/min (1.2 TGDi, AX7 L)",
+          "Max Torque": "230 Nm @ 1500-3750 r/min (1.2 TGDi, AX7 L)",
+          "Transmission": "Manual / Automatic / Autoshift+",
+          "Fuel Type": "Petrol / Diesel / CNG",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "3990 mm",
+          "Width": "1821 mm",
+          "Height": "1647 mm (with ski rack)",
+          "Wheelbase": "2600 mm",
+          "Boot Space": "364L",
+          "Fuel Tank Capacity": "42L",
+          "Tyre Size": "215/55 R17",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Forward Collision Warning, Lane Keep Assist, Lane Departure Warning, Adaptive Cruise Control, Traffic Sign Recognition, Blind Spot Monitor, Adaptive High Beam Assist",
+          "Rear Camera": "360 View Camera",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic",
+          "Climate Control": "Automatic",
+          "Cruise Control": "Adaptive",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03cm",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "7",
+          "Instrument Cluster": "Digital, 10.25-inch",
+          "Navigation": "Yes (with live traffic)",
+          "Connected Car Tech": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-be-6",
+      "found": true,
+      "sourceUrl": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html",
+      "notes": "Now sold as \"BE 6 SPORTEQ\" (BE 6 URL redirects). Specs from the model page structured data (schema.org Vehicle). Variant prices are ex-showroom with and without the 11.2 kW charger.",
+      "images": [
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwadac77bf/images/BE6/hires/Pack_One/Pack_One_StealthBlack_1366x600.png?sw=1366&sh=600",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 in Stealth Black",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwbce95952/BE6_SPORTEQ/KEY_HIGHLIGHTS/Drift_01_vertical.jpg",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 - Drift 01 vertical",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw60f0be03/BE6_SPORTEQ/KEY_HIGHLIGHTS/BE6_Sporteq_Drift.jpg",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 - BE6 Sporteq Drift",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw4645e0ce/BE6_SPORTEQ/BE6FE/Decals_Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 - Decals",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwdfc37227/BE6_SPORTEQ/BE6FE/R20_Alloywheel_Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 - R20 Alloywheel",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwded44f5b/BE6_SPORTEQ/KEY_HIGHLIGHTS/DC_Charging_Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra BE 6 - DC Charging",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwc4d0d7ed/BE6_SPORTEQ/KEY_HIGHLIGHTS/Dynamic_Dashboard_3Screen_Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - Dynamic Dashboard 3Screen",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwe9aa5e47/BE6_SPORTEQ/KEY_HIGHLIGHTS/LE_Cockpit_View_Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - LE Cockpit View",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw0ced3e29/BE6_SPORTEQ/KEY_HIGHLIGHTS/Private_Audio_SecondRow_Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - Private Audio SecondRow",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw2eb92025/BE6_SPORTEQ/BE6FE/FE_Cockpit_view_Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - FE Cockpit view",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwaa11074f/BE6_SPORTEQ/KEY_HIGHLIGHTS/Ambient_Light_Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - Ambient Light",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwa6e3d0cb/BE6_SPORTEQ/KEY_HIGHLIGHTS/HarmanKardonAudio_wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra BE 6 - HarmanKardonAudio",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/be6sporteq.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwadac77bf/images/BE6/hires/Pack_One/Pack_One_StealthBlack_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Desert Myst",
+          "hex": "#C0BEB7",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw0bda2b93/images/BE6/hires/Pack_One/Pack_One_DesertMyst_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw4a38aa11/images/BE6/hires/Pack_One/Pack_One_DeepForest_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Tango Red",
+          "hex": "#970211",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwa39f7762/images/BE6/hires/Pack_One/Pack_One_TangoRed_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwf3a955bd/images/BE6/hires/Pack_One/Pack_One_EverestWhite_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Firestorm Orange",
+          "hex": "#F2745E",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw85804f22/images/BE6/hires/Pack_One/Pack_One_FirestromeOrange_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Ruby Velvet",
+          "hex": "#2D0406",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwf12afece/images/BE6/hires/Pack_Two/Pack_Two_RubyVelvet_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Everest White-Satin",
+          "hex": "#CFCDCD",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwed333dd0/images/BE6/hires/FE_Four/FE_Four_EverestWhite_Satin_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Stealth Black-Satin",
+          "hex": "#060505",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw08e2c41a/images/BE6/hires/FE_Three/FE_Three_StealthBlack_Satin_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Rosso Impulso",
+          "hex": "#970211",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw3618ec49/images/BE6/hires/FE_Three/FE_Three_RussoImpulso_Satin_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Firestorm Orange-Sat",
+          "hex": "#F2745E",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwde7f5ca8/images/BE6/hires/FE_Three/FE_Three_FirestromeOrange_Satin_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Graphite Storm",
+          "hex": "#4E535D",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw9982a14c/images/BE6/hires/LE/LE_GalaxyGrey_1366x600.png?sw=1366&sh=600"
+        }
+      ],
+      "variants": [
+        {
+          "name": "BE 6 SPORTEQ One 59 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2020000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ One 59 kWh (No Charger)",
+          "priceExShowroom": 1945000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Two 59 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2170000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Two 59 kWh (No Charger)",
+          "priceExShowroom": 2095000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three 70 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2370000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "651 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three 70 kWh (No Charger)",
+          "priceExShowroom": 2295000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "651 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three 59 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2270000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three 59 kWh (No Charger)",
+          "priceExShowroom": 2195000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "573 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three+ 79 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2570000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three+ 79 kWh (No Charger)",
+          "priceExShowroom": 2495000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three+ 70 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2470000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "651 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Three+ 70 kWh (No Charger)",
+          "priceExShowroom": 2395000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "651 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Four 79 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2770000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Four 79 kWh (No Charger)",
+          "priceExShowroom": 2695000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ FE 79 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2520000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ FE 79 kWh (No Charger)",
+          "priceExShowroom": 2445000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ FE Four 79 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2770000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ FE Four 79 kWh (No Charger)",
+          "priceExShowroom": 2695000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Launch Edition 79 kWh (11.2 kW Charger)",
+          "priceExShowroom": 2770000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        },
+        {
+          "name": "BE 6 SPORTEQ Launch Edition 79 kWh (No Charger)",
+          "priceExShowroom": 2695000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "range": "708 km (MIDC P1 + P2)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "Automatic (single speed)",
+          "Fuel Type": "Electric",
+          "Drivetrain": "RWD"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "59 kWh / 70 kWh / 79 kWh",
+          "Claimed Range": "573 km (59 kWh), 651 km (70 kWh), 708 km (79 kWh) MIDC P1 + P2",
+          "DC Fast Charging Time": "20 mins to 80% SOC with 140 kW DC Charger (59 kWh Battery Pack), 20 mins with 160 kW DC Charger (70 kWh Battery Pack), 20 mins with 180 kW DC Charger (79 kWh Battery Pack)",
+          "AC Charging Time": "59 kWh: 6h (11.2kW) / 8.7h (7.2kW); 70 kWh: 7h / 10.2h; 79 kWh: 8h / 11.7h (0-100% SOC)",
+          "Motor Power": "170 kW (59 kWh), 180 kW (70 kWh), 210 kW (79 kWh)",
+          "Motor Torque": "380 Nm"
+        },
+        "Dimensions": {
+          "Length": "4371 mm",
+          "Width": "1907 mm",
+          "Height": "1627 mm",
+          "Wheelbase": "2775 mm",
+          "Ground Clearance": "207 mm unladen (222 mm at battery)",
+          "Boot Space": "455 litres (VDA ISO V211) + 45 litres frunk",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6 (7 on FOUR/Launch Edition/FE FOUR with knee airbag)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Yes",
+          "ISOFIX": "Yes",
+          "Rear Camera": "540-degree camera"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic",
+          "Ventilated Seats": "Ventilated front seats",
+          "Power Seats": "Electrically adjustable front seats",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "16-speaker Harman Kardon (1400 W) with Dolby Atmos",
+          "Connected Car Tech": "5G connectivity, connected car suite, Me4U app and OTA updates"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-xev-9e",
+      "found": true,
+      "sourceUrl": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html",
+      "notes": "Site markets the current XEV 9e range as \"XEV 9e STILUXE\" (the page states it replaces the existing XEV 9e line-up). Spec PDF and brochure are image-only; specs limited to figures stated in page text. Some colour selections return the same render on the site, so imageUrl is only kept where it matches the colour.",
+      "images": [
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwe0cf7e9a/images/XEV9E/hires/Pack4/Pack4_OceanicBlue_Matte_1366x600.png?sw=1366&sh=600",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e in Oceanic Blue",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw21c10063/XEVD/Blu-Velluto-and-Oceanic-Blue0-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - Blu Velluto and Oceanic Blue0",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw4383496f/XEVD/Secure-360-Pro-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - Secure 360 Pro",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwec5e9b9c/XEVD/Intelligent-Adaptive-Suspension-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - Intelligent Adaptive Suspension",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw2c3743e2/XEVD/HandsFree-Park-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - HandsFree Park",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwda4f1d05/XEVD/540-Camera-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - 540 Camera",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw57879d96/XEVD/Performance-Wide.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XEV 9e - Performance",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwa41fe2b4/XEVD/Racing-Tan-and-Black-Interiors-Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra XEV 9e - Racing Tan and Black Interiors",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw65eb408f/XEVD/Skyroof-2-wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra XEV 9e - Skyroof 2",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw40482abe/XEVD/Lounge-Deck-Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra XEV 9e - Lounge Deck",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dwa4cfa966/XEVD/Boss-Mode-Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra XEV 9e - Boss Mode",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        },
+        {
+          "url": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Library-Sites-eSUVSharedLibrary/default/dw58f99611/XEVD/Second-row-Ventilated-Seats-Wide.jpg",
+          "type": "interior",
+          "alt": "Mahindra XEV 9e - Second row Ventilated Seats",
+          "sourcePage": "https://www.mahindraelectricsuv.com/esuv/xev9e-stiluxe.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Blu Velluto",
+          "hex": "#2C3D4F"
+        },
+        {
+          "name": "Graphite Storm-Satin",
+          "hex": "#4E535D"
+        },
+        {
+          "name": "Oceanic Blue",
+          "hex": "#142030",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwe0cf7e9a/images/XEV9E/hires/Pack4/Pack4_OceanicBlue_Matte_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Ruby Velvet",
+          "hex": "#2D0406"
+        },
+        {
+          "name": "Tango Red",
+          "hex": "#970211"
+        },
+        {
+          "name": "Desert Myst",
+          "hex": "#C0BEB7",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dwb6bd7ea4/images/XEV9E/hires/Pack4/Pack4_DesertMyst_1366x600.png?sw=1366&sh=600"
+        },
+        {
+          "name": "Everest White",
+          "hex": "#CFCDCD"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505"
+        },
+        {
+          "name": "Deep Forest",
+          "hex": "#282D22",
+          "imageUrl": "https://www.mahindraelectricsuv.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-esuv-product-catalog/default/dw4d70e9a7/images/XEV9E/hires/Pack1/Pack1_DeepForest_1366x600.png?sw=1366&sh=600"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XEV 9e One 79kWh (11.2 kW Charger)",
+          "priceExShowroom": 2460000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e One 79kWh (No Charger)",
+          "priceExShowroom": 2385000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e One 70kWh (11.2 kW Charger)",
+          "priceExShowroom": 2350000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e One 70kWh (No Charger)",
+          "priceExShowroom": 2275000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Two 79kWh (11.2 kW Charger)",
+          "priceExShowroom": 2735000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Two 79kWh (No Charger)",
+          "priceExShowroom": 2660000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Two 70kWh (11.2 kW Charger)",
+          "priceExShowroom": 2625000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Two 70kWh (No Charger)",
+          "priceExShowroom": 2550000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Three 79kWh (11.2 kW Charger)",
+          "priceExShowroom": 2930000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Three 79kWh (No Charger)",
+          "priceExShowroom": 2855000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Three 70kWh (11.2 kW Charger)",
+          "priceExShowroom": 2820000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Three 70kWh (No Charger)",
+          "priceExShowroom": 2745000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Four 79kWh (11.2 kW Charger)",
+          "priceExShowroom": 3120000,
+          "fuelType": "Electric"
+        },
+        {
+          "name": "XEV 9e Four 79kWh (No Charger)",
+          "priceExShowroom": 3045000,
+          "fuelType": "Electric"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric",
+          "Drivetrain": "RWD"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "70 kWh / 79 kWh",
+          "Motor Power": "180 kW (70 kWh) / 210 kW (79 kWh)",
+          "DC Fast Charging Time": "20% to 80% in 20 minutes"
+        },
+        "Dimensions": {
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "ADAS": "L2+ ADAS",
+          "Rear Camera": "540-degree camera"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Second-row ventilated seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "Three 31.24 cm displays",
+          "Speakers": "16-speaker Harman Kardon with Dolby Atmos"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-bolero-pik-up",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/pick-up-trucks/bolero-pik-up/PUP.html",
+      "notes": "Spec sheet/brochure PDFs are image-only; specs limited to figures stated on the model page and its structured data.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw43b21d88/images/PUP/hires/26_01_PIK-UP_Desktop%20_1366x443_OUTDOOR.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Pik-Up in White",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/bolero-pik-up/PUP.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwb2283f54/Pik-up/keyhighlights/Tough-&-Rugged.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Pik-Up - Tough & Rugged",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/bolero-pik-up/PUP.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3bb168bf/Pik-up/keyhighlights/Comfort-like-never-before.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Pik-Up - Comfort like never before",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/bolero-pik-up/PUP.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw56bfc3d1/Pik-up/keyhighlights/Powerful-m2Di-engine-02.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero Pik-Up - Powerful m2Di engine 02",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/bolero-pik-up/PUP.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#E3DFD0",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw43b21d88/images/PUP/hires/26_01_PIK-UP_Desktop%20_1366x443_OUTDOOR.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "PIK-UP FB PS AC",
+          "priceExShowroom": 1042500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB PS",
+          "priceExShowroom": 1017500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB MS",
+          "priceExShowroom": 1009749,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB 1.3 AC DIESEL",
+          "priceExShowroom": 985700,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB 1.3 DIESEL",
+          "priceExShowroom": 962800,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB MS CBC",
+          "priceExShowroom": 959499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP FB 1.3 MS DIESEL",
+          "priceExShowroom": 956200,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP 4WD AC",
+          "priceExShowroom": 1048500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP 4WD",
+          "priceExShowroom": 1019500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP 4WD CBC",
+          "priceExShowroom": 995499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP 4WD DIESEL",
+          "priceExShowroom": 958000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "PIK-UP CBC 4WD DIESEL",
+          "priceExShowroom": 935100,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "59.7 kW",
+          "Max Torque": "220 Nm",
+          "Transmission": "5-speed Manual",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "2WD / 4WD"
+        },
+        "Dimensions": {
+          "Wheelbase": "3014 mm",
+          "Tyre Size": "7R15"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-bolero-maxx-pik-up",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html",
+      "notes": "Sold as two ranges: MaXX City (https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html) and MaXX HD (https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html); variants from both. HD engine/payload figures from the official HD brochure PDF; City figures from the model page.",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw9b809732/images/MAXX/hires/Gallery%20and%20colour_Studio%201366x443.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City in White",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw82aa3ee3/images/MXHD/hires/24-08-AUTO-MAXX-PIK-UP-12205524-MK-WEBSITE-ADAPT_Studio-1366X443.jpg?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD in White",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw0a930e00/MAXX/Key-Highlight/Key-Highlights-1.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City - Key Highlights 1",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw98450a83/MAXX/Key-Highlight/Key-Highlights_2.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City - Key Highlights 2",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw91c08156/MAXX/Key-Highlight/Key-Highlights_3.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City - Key Highlights 3",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw32fc63f0/MAXX/Key-Highlight/Key-Highlights_4.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City - Key Highlights 4",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dwa1a066e0/MAXX/Key-Highlight/Key-Highlights_5.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up City - Key Highlights 5",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-city/MAXX.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw01e6d825/Maxx-HD/key-highlight/Bolero-HD-Key-Highlights-568x406-1.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD - Bolero HD Key Highlights 1",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw0e76b6d7/Maxx-HD/key-highlight/Bolero-HD-Key-Highlights-568x406-3.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD - Bolero HD Key Highlights 3",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3060b017/Maxx-HD/key-highlight/Key-Highlights-3.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD - Key Highlights 3",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw3a15c08d/Maxx-HD/key-highlight/Bolero-HD-Key-Highlights-568x406-2.png",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD - Bolero HD Key Highlights 2",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-amc-Library/default/dw5895d68e/Maxx-HD/key-highlight/24-08-AUTO-MAXX-PIK-UP-12205524-MK-WEBSITE-ADAPT-Con-Material-568X406-B.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Bolero MaXX Pik-Up HD - 24 08 AUTO MAXX PIK UP 12205524 MK WEBSITE ADAPT Con Material B",
+          "sourcePage": "https://auto.mahindra.com/pick-up-trucks/maxx-hd/MXHD.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#E3DFD0",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw9b809732/images/MAXX/hires/Gallery%20and%20colour_Studio%201366x443.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "CITY 1.5 LX DIESEL",
+          "priceExShowroom": 852000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.4 LX DIESEL",
+          "priceExShowroom": 852000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY LX CNG",
+          "priceExShowroom": 846499,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.5 LXCBC (Cowl Body Chassis) DIESEL",
+          "priceExShowroom": 842000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.4 LXCBC (Cowl Body Chassis) DIESEL",
+          "priceExShowroom": 842000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.3 LX DIESEL",
+          "priceExShowroom": 820500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.3 LXCBC (Cowl Body Chassis) DIESEL",
+          "priceExShowroom": 811499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.5 MXI DIESEL",
+          "priceExShowroom": 879000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.4 MXI DIESEL",
+          "priceExShowroom": 879000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.3 MXI DIESEL",
+          "priceExShowroom": 851499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXXCITY 1.3 SXI AC DIESEL",
+          "priceExShowroom": 846500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXXCITY 1.4 VXI AC DIESEL",
+          "priceExShowroom": 890999,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXXCITY 1.5 VXI AC DIESEL",
+          "priceExShowroom": 890999,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXXCITY 1.3 VXI AC DIESEL",
+          "priceExShowroom": 866501,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "CITY 1.4 T VXI DIESEL",
+          "priceExShowroom": 820499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD LX CNG",
+          "priceExShowroom": 1022499,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L LX DIESEL",
+          "priceExShowroom": 1015000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7L LX DIESEL",
+          "priceExShowroom": 1011500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7 LX DIESEL",
+          "priceExShowroom": 986499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L LX CBC DIESEL",
+          "priceExShowroom": 981800,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.3 LX DIESEL",
+          "priceExShowroom": 976499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7 LX CBC DIESEL",
+          "priceExShowroom": 962500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7L MXI DIESEL",
+          "priceExShowroom": 1042499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L MXI DIESEL",
+          "priceExShowroom": 1038800,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7 MXI DIESEL",
+          "priceExShowroom": 1019500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L SX DIESEL",
+          "priceExShowroom": 1091499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L SX CBC DIESEL",
+          "priceExShowroom": 1058499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7L SXI AC DIESEL",
+          "priceExShowroom": 1044499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 2.0L VXI AC DIESEL",
+          "priceExShowroom": 1121499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXXHD 1.9L VXI CNG",
+          "priceExShowroom": 1096500,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.7 VXI AC DIESEL",
+          "priceExShowroom": 1037499,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "MAXX HD 1.3 VXI AC DIESEL",
+          "priceExShowroom": 1028500,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2523 cc (m2Di 4 cylinder, HD)",
+          "Max Power": "59.7 kW @ 3200 r/min (HD)",
+          "Max Torque": "City: 200 Nm; HD: 220 Nm @ 1400-2200 r/min",
+          "Transmission": "5 speed Synchromesh (Manual)",
+          "Fuel Type": "Diesel / CNG",
+          "Mileage": "17.2 km/l (City)"
+        },
+        "Dimensions": {
+          "Wheelbase": "City: 3265 mm; HD: 3290 mm",
+          "Payload Capacity": "City: 1500 kg; HD: up to 2005 kg",
+          "Gross Vehicle Weight": "HD: 2970-3895 kg (by variant)",
+          "Fuel Tank Capacity": "60 L (HD)",
+          "Seating Capacity": "D+2",
+          "Tyre Size": "HD: 7 R16 LT / 7R15 LT",
+          "Length": "HD: 5345 mm / 5060 mm",
+          "Width": "HD: 1800 mm",
+          "Height": "HD: 1950 mm / 1895 mm"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "AC + Heater on SXi/VXi"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "iMAXX technology (vehicle tracking, geo-fencing, route planning, vehicle health)"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-jeeto",
+      "found": true,
+      "sourceUrl": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo",
+      "notes": "Mahindra commercial site (Mahindra Last Mile Mobility) page for the Jeeto Strong Diesel Cargo, linked from auto.mahindra.com. Site shows only a price range (Rs. 5.28-5.65 Lakh) with no per-variant breakdown, so no variants recorded. Page also states carrying capacity 750 kg in its FAQ; payload below is the figure in the spec highlights.",
+      "images": [
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/gallery/jeetored-new.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/gallery/jeetored2.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/gallery/jeeto_white_gallery.png",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/gallery/jeeto_4white_gallery-new.png",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/silder/delivery-van/overview-image.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/silder/delivery-van/jeetoredpro1.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        },
+        {
+          "url": "https://mahindralastmilemobility.com/assets/front/images/jeeto-diesel-cargo-new/silder/delivery-van/jeetoredpro3.png",
+          "type": "exterior",
+          "alt": "Mahindra Jeeto Strong Diesel Cargo",
+          "sourcePage": "https://mahindralastmilemobility.com/jeeto-strong-diesel-cargo"
+        }
+      ],
+      "colours": [],
+      "variants": [],
+      "specs": {
+        "Performance": {
+          "Max Power": "11.94 kW",
+          "Max Torque": "42 Nm",
+          "Fuel Type": "Diesel",
+          "Mileage": "32 km/l*"
+        },
+        "Dimensions": {
+          "Wheelbase": "2500 mm",
+          "Fuel Tank Capacity": "10.5 litres",
+          "Payload Capacity": "815 kg"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-supro",
+      "found": true,
+      "sourceUrl": "https://www.mahindrasupromaxitruck.com/supro-maxitruck.aspx",
+      "notes": "Official Supro site (mahindrasupromaxitruck.com, linked from auto.mahindra.com); data for the Supro Profit Truck Maxi (Maxitruck). No prices or variant price list published on the site; steering note says LX manual, VX & ZX power.",
+      "images": [
+        {
+          "url": "https://www.mahindrasupromaxitruck.com/images/gallery/photos/gallery_image_05.jpg",
+          "type": "exterior",
+          "alt": "Mahindra Supro Heavy Duty Truck",
+          "sourcePage": "https://www.mahindrasupromaxitruck.com/supro-maxitruck.aspx"
+        },
+        {
+          "url": "https://www.mahindrasupromaxitruck.com/images/gallery/photos/gallery_image_06.jpg",
+          "type": "interior",
+          "alt": "Mahindra Supro Maxi Truck dashboard",
+          "sourcePage": "https://www.mahindrasupromaxitruck.com/supro-maxitruck.aspx"
+        },
+        {
+          "url": "https://www.mahindrasupromaxitruck.com/images/gallery/photos/gallery_image_07.jpg",
+          "type": "interior",
+          "alt": "Mahindra Supro Maxi Truck seats",
+          "sourcePage": "https://www.mahindrasupromaxitruck.com/supro-maxitruck.aspx"
+        },
+        {
+          "url": "https://www.mahindrasupromaxitruck.com/images/gallery/photos/gallery_image_08.jpg",
+          "type": "interior",
+          "alt": "Mahindra Supro Maxi Truck dashboard",
+          "sourcePage": "https://www.mahindrasupromaxitruck.com/supro-maxitruck.aspx"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Crimson Red",
+          "imageUrl": "https://www.mahindrasupromaxitruck.com/images/new-profittruck/product-range/maxitruck/colors/metallic-red.png"
+        },
+        {
+          "name": "Diamond White",
+          "imageUrl": "https://www.mahindrasupromaxitruck.com/images/new-profittruck/product-range/maxitruck/colors/diamond-white.png"
+        },
+        {
+          "name": "Lakeside Brown",
+          "imageUrl": "https://www.mahindrasupromaxitruck.com/images/new-profittruck/product-range/maxitruck/colors/deep-warm-brown.png"
+        }
+      ],
+      "variants": [],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "909 cc (2-cylinder direct injection diesel)",
+          "Max Power": "35 kW @ 3600 r/min",
+          "Max Torque": "100 Nm @ 1600-3000 r/min",
+          "Transmission": "5-Forward and 1-Reverse (Manual)",
+          "Fuel Type": "Diesel",
+          "Mileage": "21.94 km/l",
+          "Top Speed": "80 km/h"
+        },
+        "Dimensions": {
+          "Length": "4148 mm",
+          "Width": "1540 mm",
+          "Height": "1915 mm",
+          "Wheelbase": "2050 mm",
+          "Ground Clearance": "196 mm",
+          "Fuel Tank Capacity": "33 litres",
+          "Payload Capacity": "1050 kg",
+          "Seating Capacity": "D + 1",
+          "Tyre Size": "155/80 R14-8PR"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "AC optional"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-xuv700",
+      "found": false,
+      "sourceUrl": "https://auto.mahindra.com/suv/xuv700/X700.html",
+      "notes": "not listed on OEM India site: the XUV700 URL now redirects to the XUV 7XO page (https://auto.mahindra.com/suv/xuv-7xo.html), which is a different model name; not substituted.",
+      "images": [],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    }
+  ]
+}

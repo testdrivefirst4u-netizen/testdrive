@@ -84,7 +84,7 @@ const CATEGORY_DATA = {
     ],
     placeholder: "Search Tata Nexon, Hyundai Creta...",
     headline: "Cars",
-    sub: "Compare prices, specs & reviews across 500+ models",
+    sub: "Compare prices, specs & reviews of new cars",
   },
   BIKE: {
     label: "Bikes",
@@ -111,7 +111,7 @@ const CATEGORY_DATA = {
     ],
     placeholder: "Search Royal Enfield, TVS Apache...",
     headline: "Bikes",
-    sub: "Explore 300+ bikes & scooters - commuters to superbikes",
+    sub: "Explore bikes & scooters - commuters to superbikes",
   },
   EV: {
     label: "Electric",
@@ -138,7 +138,7 @@ const CATEGORY_DATA = {
     ],
     placeholder: "Search Tata Nexon EV, MG Windsor...",
     headline: "Electric",
-    sub: "Electric cars, bikes & scooters - 100+ models in India",
+    sub: "Electric cars, bikes & scooters available in India",
   },
   COMMERCIAL: {
     label: "Commercial",
@@ -175,10 +175,10 @@ const TABS = [
 ];
 
 const STATS = [
-  { Icon: Car,    value: "500+", label: "Models"  },
-  { Icon: Award,  value: "50+",  label: "Brands"  },
-  { Icon: Users,  value: "1M+",  label: "Users"   },
-  { Icon: Shield, value: "500+", label: "Dealers" },
+  { Icon: Car,    value: "Compare", label: "prices & specs"     },
+  { Icon: Award,  value: "Explore", label: "top brands"         },
+  { Icon: Users,  value: "Book",    label: "a test drive"       },
+  { Icon: Shield, value: "Find",    label: "authorised dealers" },
 ];
 
 const HEADLINE_MAIN: Record<SearchCategory, string> = {
@@ -307,7 +307,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
             {/* Eyebrow */}
             <div className="inline-flex items-center gap-2 bg-white/[0.07] border border-white/10 text-white/65 rounded-full px-3.5 py-1.5 text-[11px] font-semibold">
               <Zap className="w-3 h-3 fill-blue-400 text-blue-400 shrink-0" />
-              India&apos;s Most Trusted Auto Platform &middot; 2026
+              Compare &middot; Research &middot; Test Drive
             </div>
 
             {/* Headline */}
@@ -335,7 +335,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
                         : "bg-white/[0.07] text-white/65 hover:bg-white/[0.13] border border-white/10"
                     }`}
                   >
-                    <tab.Icon className={`w-3.5 h-3.5 ${active ? "text-blue-600" : "text-white/50"}`} />
+                    <tab.Icon className={`w-3.5 h-3.5 ${active ? "text-blue-700" : "text-white/50"}`} />
                     {tab.label}
                   </button>
                 );
@@ -358,7 +358,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
                 </div>
                 <button
                   onClick={() => router.push(data.path)}
-                  className="h-10 px-3 sm:px-5 bg-blue-700 hover:bg-blue-600 active:bg-blue-800 text-white font-bold text-sm rounded-xl shrink-0 flex items-center gap-1.5 transition-all hover:shadow-lg hover:shadow-blue-500/40 active:scale-95"
+                  className="h-10 px-3 sm:px-5 bg-blue-700 hover:bg-blue-800 active:bg-blue-800 text-white font-bold text-sm rounded-xl shrink-0 flex items-center gap-1.5 transition-all hover:shadow-lg hover:shadow-blue-500/40 active:scale-95"
                 >
                   <span className="hidden xs:inline">Search</span>
                   <ArrowRight className="w-4 h-4" />
@@ -367,13 +367,13 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
 
               {/* Budget pills */}
               <div className="px-3 sm:px-3.5 pb-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-                <span className="text-[9px] font-black text-gray-400 uppercase tracking-widest shrink-0">Budget</span>
-                <span className="w-px h-3 bg-gray-200 shrink-0" />
+                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest shrink-0">Budget</span>
+                <span className="w-px h-3 bg-slate-200 shrink-0" />
                 {data.budgets.map((b) => (
                   <button
                     key={b.href}
                     onClick={() => router.push(b.href)}
-                    className="text-[10px] sm:text-[11px] text-blue-700 font-bold bg-blue-50 hover:bg-blue-600 hover:text-white border border-blue-100 hover:border-blue-600 px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
+                    className="text-[10px] sm:text-[11px] text-blue-700 font-bold bg-blue-50 hover:bg-blue-800 hover:text-white border border-blue-100 hover:border-blue-700 px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
                   >
                     {b.label}
                   </button>
@@ -381,24 +381,24 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
               </div>
 
               {/* Brands + quick links */}
-              <div className="border-t border-gray-100 px-3 sm:px-3.5 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-                <span className="text-[9px] font-black text-gray-400 uppercase tracking-widest shrink-0">Brand</span>
-                <span className="w-px h-3 bg-gray-200 shrink-0" />
+              <div className="border-t border-slate-100 px-3 sm:px-3.5 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest shrink-0">Brand</span>
+                <span className="w-px h-3 bg-slate-200 shrink-0" />
                 {data.brands.map((b) => (
                   <Link
                     key={b.slug}
                     href={`${data.path}?brand=${b.slug}`}
-                    className="text-[10px] sm:text-[11px] text-slate-600 hover:text-blue-700 font-semibold bg-slate-50 hover:bg-blue-50 border border-gray-100 hover:border-blue-200 px-2 sm:px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
+                    className="text-[10px] sm:text-[11px] text-slate-600 hover:text-blue-800 font-semibold bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-200 px-2 sm:px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
                   >
                     {b.label}
                   </Link>
                 ))}
-                <span className="w-px h-3 bg-gray-200 shrink-0 ml-1" />
+                <span className="w-px h-3 bg-slate-200 shrink-0 ml-1" />
                 {data.quickLinks.slice(0, 2).map((l) => (
                   <Link
                     key={l.href}
                     href={l.href}
-                    className="text-[10px] sm:text-[11px] text-blue-600 hover:text-blue-800 font-semibold flex items-center gap-0.5 whitespace-nowrap shrink-0 transition-colors"
+                    className="text-[10px] sm:text-[11px] text-blue-700 hover:text-blue-800 font-semibold flex items-center gap-0.5 whitespace-nowrap shrink-0 transition-colors"
                   >
                     {l.label}
                     <ChevronRight className="w-2.5 h-2.5" />
@@ -474,7 +474,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
                   
                     <Link
                       href={CATEGORY_DATA[slide.cat].path}
-                      className="flex items-center justify-center gap-2 w-full bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm rounded-xl py-2.5 transition-all hover:shadow-lg hover:shadow-blue-500/30 active:scale-[0.98]"
+                      className="flex items-center justify-center gap-2 w-full bg-blue-700 hover:bg-blue-500 text-white font-bold text-sm rounded-xl py-2.5 transition-all hover:shadow-lg hover:shadow-blue-500/30 active:scale-[0.98]"
                     >
                       Browse {CATEGORY_DATA[slide.cat].label}
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -482,7 +482,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
                   </div>
 
               
-                  <div className="absolute -top-3 -left-4 bg-white rounded-2xl px-3 py-2 shadow-xl shadow-black/20 flex items-center gap-2 border border-gray-100">
+                  <div className="absolute -top-3 -left-4 bg-white rounded-2xl px-3 py-2 shadow-xl shadow-black/20 flex items-center gap-2 border border-slate-100">
                     <div className="flex">
                       {[1, 2, 3, 4, 5].map((n) => (
                         <Star key={n} className="w-3 h-3 text-amber-400 fill-amber-400" />

@@ -1,7 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
+import { auth } from "@/lib/auth";
+import { hasRole, ADMIN_ROLES } from "@/lib/roles";
+
+async function forbidden() {
+  const session = await auth();
+  return !session || !hasRole(session, ADMIN_ROLES);
+}
 
 export async function GET(req: NextRequest) {
+  if (await forbidden()) return NextResponse.json({ error: "Forbidden" }, { status: 403 });
   const { searchParams } = new URL(req.url);
   const status = searchParams.get("status") ?? undefined;
   const q      = searchParams.get("q") ?? undefined;

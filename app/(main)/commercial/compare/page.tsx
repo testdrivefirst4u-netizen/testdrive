@@ -41,7 +41,7 @@ function PairCard({ a, b }: { a: { name: string; slug: string; priceDisplay: str
   const price = (v: typeof a) => v.priceDisplay || (v.priceMin ? `₹${v.priceMin}L` : "TBD");
   return (
     <Link href={`/commercial/compare/${a.slug}-vs-${b.slug}`}
-      className="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-blue-200 transition-all group block">
+      className="bg-white border border-slate-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-blue-200 transition-all group block">
       <div className="relative flex gap-2 bg-slate-50 p-3">
         <div className="flex-1 relative h-16 bg-white rounded-lg overflow-hidden shadow-sm">
           <Image src={a.images[0]?.url || "/placeholder.svg"} alt={a.name} fill className="object-contain p-1" sizes="100px" />
@@ -56,7 +56,7 @@ function PairCard({ a, b }: { a: { name: string; slug: string; priceDisplay: str
           <div><p className="font-bold text-[11px] text-slate-900 truncate">{a.name}</p><p className="text-[10px] text-blue-700 font-semibold">{price(a)}</p></div>
           <div className="text-right"><p className="font-bold text-[11px] text-slate-900 truncate">{b.name}</p><p className="text-[10px] text-blue-700 font-semibold">{price(b)}</p></div>
         </div>
-        <p className="text-center text-[10px] text-blue-600 font-semibold group-hover:underline">Compare →</p>
+        <p className="text-center text-[10px] text-blue-700 font-semibold group-hover:underline">Compare →</p>
       </div>
     </Link>
   );
@@ -93,7 +93,7 @@ export default async function CommercialComparePage() {
         {pairs.length >= 2 && (
           <div>
             <div className="flex items-center gap-2 mb-5">
-              <TrendingUp className="w-4 h-4 text-blue-600" />
+              <TrendingUp className="w-4 h-4 text-blue-700" />
               <h2 className="text-lg font-bold text-slate-900">Popular Commercial Comparisons</h2>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">

@@ -1229,7 +1229,7 @@ export function VehicleForm({ vehicle, brands, categories }: Props) {
               <div className="space-y-4">
                 <div className="space-y-1.5">
                   <Label className="text-xs font-medium text-gray-700">Meta Title * <span className="text-gray-400">(50–60 chars)</span></Label>
-                  <Input value={seo.metaTitle} onChange={(e) => setSeoField("metaTitle", e.target.value)} placeholder={`${form.name} Price, Specs & Review | Walley`} maxLength={80} className="h-10" />
+                  <Input value={seo.metaTitle} onChange={(e) => setSeoField("metaTitle", e.target.value)} placeholder={`${form.name} Price, Specs & Review | TestDriveFirst`} maxLength={80} className="h-10" />
                   <p className={`text-[11px] ${seo.metaTitle.length > 60 ? "text-amber-500" : "text-gray-400"}`}>{seo.metaTitle.length}/80</p>
                 </div>
                 <div className="space-y-1.5">

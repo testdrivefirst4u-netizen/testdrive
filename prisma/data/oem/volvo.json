@@ -1,0 +1,552 @@
+{
+  "brand": "volvo",
+  "oemSite": "https://www.volvocars.com/in/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "volvo-ec40",
+      "found": true,
+      "sourceUrl": "https://www.volvocars.com/in/cars/ec40-electric/",
+      "notes": "Price is the \"from\" ex-showroom figure for the EC40 Ultra equipment level shown on the official model and specifications pages. Specs from https://www.volvocars.com/in/cars/ec40-electric/specifications/.",
+      "images": [
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt34365c86c4850d63/6a25db419cd2853b303260c8/my27ec40-modelIntroHero-1x1.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view showcasing the exquisite front of the of a Volvo EC40 Pure electric in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltb96c12d25f89a9a6/6a4e0bb4e0efc53ddb399231/1753105514_Volvo_Image_Resizing_3_4x5-12.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the fully electric Volvo EC40.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltbc3d166906e46a8c/685bfc33947f7946d851f0fc/Exterior-bento-front-4x5-EC40.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view of the Volvo EC40 Electric in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt21a06fa55477ac3d/685bfc5f97b579ca8737e855/Exterior-bento-rear-4x5-EC40.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo EC40 Electric in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt08d61e612f1f1616/6a50749d05448362904a4bab/1753105514_Volvo_Image_Resizing_4x5-20.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front half of the Volvo EC40 in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt2a49cc44cb8490c6/6a5def4548f4004683877669/my26_ec40_ext_side_left_4x5.jpeg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the Volvo EC40 Electric with open hood, doors, and trunk in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltcd9611ea891d37fc/685bfcedd7fa84ec6c3df84c/my26_ec40_ext_tip_front_4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Top-down view of the Volvo EC40 showcasing its roof in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt2dc8a34e6a159893/685bfd08945814b713d92ac3/Exterior-bento-rear-open-4x5-EC40.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo EC40 with the trunk open in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltceafecb99f3b2009/6a4b2ad68975325486acad6a/1753105514_Volvo_Image_Resizing_4x5-07.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Interior of the Volvo EC40 with the steering wheel and central touchscreen display.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltc2d1e7cdc438f28b/6a4f7d3019f7cd7c964b3396/EC40-in-16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Close-up of the front seat upholstery in the Volvo EC40.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt1c44ced7a3a8a04d/691721b22e6c247d10eee774/my26_ec40_int_isolated_dashboard_16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Interior view of the Volvo EC40 dashboard, including steering wheel and touchscreen.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ec40-electric/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Vapour Grey",
+          "hex": "#7B8082"
+        },
+        {
+          "name": "Crystal White",
+          "hex": "#F2F2F2"
+        },
+        {
+          "name": "Onyx Black",
+          "hex": "#2D2926"
+        },
+        {
+          "name": "Denim Blue",
+          "hex": "#4F5A78"
+        },
+        {
+          "name": "Sand Dune",
+          "hex": "#EFE9DD"
+        }
+      ],
+      "variants": [
+        {
+          "name": "EC40 Ultra Twin Motor",
+          "priceExShowroom": 5900000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "300 kW / 408 hp",
+          "torque": "670 Nm",
+          "mileage": null,
+          "range": "Up to 551 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "300 kW / 408 hp",
+          "Max Torque": "670 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric",
+          "Top Speed": "180 km/h",
+          "Drivetrain": "AWD",
+          "Emission Standard": "Euro6e"
+        },
+        "Dimensions": {
+          "Length": "4,440 mm",
+          "Width": "1,873 mm",
+          "Height": "1,591 mm",
+          "Wheelbase": "2,702 mm",
+          "Boot Space": "480 l (max, second row up)",
+          "Kerb Weight": "2,185 kg (mass in running order)",
+          "Seating Capacity": "5",
+          "Gross Vehicle Weight": "2,620 kg"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "82 kWh (nominal)",
+          "Claimed Range": "Up to 551 km",
+          "DC Fast Charging Time": "28 min, 10-80% (DC 200kW)",
+          "AC Charging Time": "8 h, 0-100% (3-phase 16A)"
+        }
+      }
+    },
+    {
+      "slug": "volvo-ex30",
+      "found": true,
+      "sourceUrl": "https://www.volvocars.com/in/cars/ex30-electric/",
+      "notes": "Price is the \"from\" ex-showroom figure for the EX30 Ultra equipment level shown on the official model and specifications pages. Specs from https://www.volvocars.com/in/cars/ex30-electric/specifications/.",
+      "images": [
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt23f44481ef7a08ea/694150c2a1438c37f7c24042/my27ex30Gallery03-4-5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view showcasing the exquisite front of the of a Volvo EX30 Electric on a paved driveway.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltde9818be78326bf4/6acf54fd03574750b6857d15/Exterior-bento-front-4x5-EX30-India.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view of the fully electric Volvo EX30.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltce0a0acbd0a4c677/6acf54fd0357475eb6857d11/Exterior-bento-rear-4x5-EX30-India.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the fully electric Volvo EX30.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltc31f20ee1dfe6d0e/6acf54fdbe5fb334a21c15c7/my27_ex30_ext_side_left_open_4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the fully electric Volvo EX30 with open hood, doors, and trunk.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt1a0d38f969dece38/694150b26cee2519f751b989/my27ex30-bento05-4-5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Top-down view of the Volvo EX30 showcasing its panoramic roof.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltbb29bf6ffae01764/6acf54fdc9270563adbad96e/Exterior-bento-rear-open-4x5-EX30-India.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo EX30 with the trunk open showcasing cargo area.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt0bf63a9183a00751/6accc342ab794540a8097a46/my27_ex30_ext_side_left_open_16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the Volvo EX30 electric with open hood, doors, and trunk in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt4e6d3c3e1e9fa1bd/694150c1c519a82892f45483/my27ex30Gallery02-4-5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Central touchscreen displaying navigation and part of the drivers seat in the Volvo EX30 Electric.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt2cf986425bc48bf0/69450d046cee2526f651c7c0/my27_ex30_int_isolated_seat_side_16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Close-up of the front seat upholstery Harvest in the Volvo EX30.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt4486560a1ee587a4/69428e136cee25abe551bdfd/my27ex30Interior-bento-01-16-9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Interior view of the Volvo EX30 dashboard, including steering wheel and touchscreen.",
+          "sourcePage": "https://www.volvocars.com/in/cars/ex30-electric/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Crystal White",
+          "hex": "#F2F2F2"
+        },
+        {
+          "name": "Cloud Blue",
+          "hex": "#C8D4E1"
+        },
+        {
+          "name": "Onyx Black",
+          "hex": "#2D2926"
+        },
+        {
+          "name": "Vapour Grey",
+          "hex": "#7B8082"
+        },
+        {
+          "name": "Sand Dune",
+          "hex": "#EFE9DD"
+        }
+      ],
+      "variants": [
+        {
+          "name": "EX30 Ultra P5 Long Range Electric",
+          "priceExShowroom": 4100000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "200 kW / 272 hp",
+          "torque": "343 Nm",
+          "mileage": null,
+          "range": "Up to 475 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "200 kW / 272 hp",
+          "Max Torque": "343 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric",
+          "Top Speed": "180 km/h",
+          "Drivetrain": "RWD"
+        },
+        "Dimensions": {
+          "Length": "4,233 mm",
+          "Width": "1,838 mm",
+          "Height": "1,550 mm",
+          "Wheelbase": "2,650 mm",
+          "Boot Space": "400 l (max, second row up)",
+          "Kerb Weight": "1,850 kg (mass in running order)",
+          "Seating Capacity": "5"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "69 kWh (nominal)",
+          "Claimed Range": "Up to 475 km",
+          "DC Fast Charging Time": "27 min, 10-80% (DC 175kW)",
+          "AC Charging Time": "8 h, 0-100% (3-phase 16A)"
+        }
+      }
+    },
+    {
+      "slug": "volvo-ex40",
+      "found": false,
+      "notes": "not listed on OEM India site"
+    },
+    {
+      "slug": "volvo-xc60",
+      "found": true,
+      "sourceUrl": "https://www.volvocars.com/in/cars/xc60/",
+      "notes": "Price is the \"from\" ex-showroom figure for the XC60 Ultra equipment level shown on the official model and specifications pages. Specs from https://www.volvocars.com/in/cars/xc60/specifications/. The page notes images depict the XC60 dark edition while India offers the bright edition.",
+      "images": [
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blte40f98f18a2a3fea/68d3bb0f87f3da301fa76313/xc60-exterior-studio-gallery-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "The grille and Volvo Iron Mark of a Volvo XC60 mild-hybrid SUV.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt9e0e51130fbd5ddf/68d3d4d18009108de7ff9377/xc60-exterior-bento1-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view of the Volvo XC60 midsize mild-hybrid SUV in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltff1c3d4501eb31a0/68d3d4d0800910e666ff9373/xc60-exterior-bento21-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo XC60 midsize mild-hybrid SUV in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltd25f40f88a2e5f0c/68d3d4d08da277696c7d298e/xc60-exterior-bento22-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front half of the Volvo XC60 midsize mild hybrid SUV in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt72eac7371ad79db5/68d3d4d089198c246768e79f/xc60-exterior-bento3-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "The Volvo XC60 midsize mild hybrid SUV in a white studio environment with all doors open.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt719e88b528cad0da/68d3d4d18da277809f7d2992/xc60-exterior-bento41-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Bird’s-eye view of the Volvo XC60 midsize mild-hybrid SUV in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt211e78eed15bc1c6/68d3d4d19c3909c8128d9d64/xc60-exterior-bento42-4x5-india.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "The open rear load compartment the Volvo XC60 midsize mild hybrid SUV in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt572d13891a5de64c/6792c80b4174adaeb0835181/Spotlight_Hero_Specifications-16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the Volvo XC60 with open hood, doors, and trunk in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltf65e777b296a810c/67b451f9a2c9e76f5f06804d/xc60-fuel-spotlighthero-4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "The cockpit of the Volvo XC60 midsize mild hybrid SUV.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt87f38fb36a54be1b/6a844e133d80b8458ca8d286/1753105562_Volvo_XC60_Image_re-size_4x3-06_(3).jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Close-up of the front seat upholstery in the Volvo XC60.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt23439e64d9c00605/67926b624174ad0a90835054/Bento_1-16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Interior view of the Volvo XC60 dashboard, including steering wheel and touchscreen.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc60/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Crystal White",
+          "hex": "#F2F2F2"
+        },
+        {
+          "name": "Onyx Black",
+          "hex": "#2D2926"
+        },
+        {
+          "name": "Denim Blue",
+          "hex": "#4F5A78"
+        },
+        {
+          "name": "Bright Dusk",
+          "hex": "#E1DCD8"
+        },
+        {
+          "name": "Mulberry Red",
+          "hex": "#624446"
+        },
+        {
+          "name": "Vapour Grey",
+          "hex": "#7B8082"
+        },
+        {
+          "name": "Forest Lake",
+          "hex": "#5A6363"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XC60 Ultra B5 AWD Mild hybrid",
+          "priceExShowroom": 7090000,
+          "fuelType": "Petrol (mild hybrid)",
+          "transmission": "Automatic",
+          "engine": "B5 AWD Mild hybrid",
+          "power": "184 kW / 250 hp",
+          "torque": "360 Nm",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "184 kW / 250 hp",
+          "Max Torque": "360 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Petrol (48V mild hybrid)",
+          "Top Speed": "180 km/h",
+          "Drivetrain": "AWD",
+          "Emission Standard": "Euro6e",
+          "Mileage": "7.750 l/100km (WLTP combined)"
+        },
+        "Dimensions": {
+          "Length": "4,708 mm",
+          "Width": "1,902 mm",
+          "Height": "1,655 mm",
+          "Wheelbase": "2,865 mm",
+          "Boot Space": "613 l (max, second row up)",
+          "Fuel Tank Capacity": "71 l",
+          "Kerb Weight": "1,900 kg (mass in running order)",
+          "Seating Capacity": "5",
+          "Gross Vehicle Weight": "2,450 kg"
+        }
+      }
+    },
+    {
+      "slug": "volvo-xc90",
+      "found": true,
+      "sourceUrl": "https://www.volvocars.com/in/cars/xc90/",
+      "notes": "Price is the \"from\" ex-showroom figure for the XC90 Ultra equipment level shown on the official model and specifications pages. Specs from https://www.volvocars.com/in/cars/xc90/specifications/.",
+      "images": [
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltc0e0dce4a6883852/6a25db4026465c746823507e/my26xc90-modelIntroHero-1x1.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view showcasing the exquisite front of the of a Volvo XC90 in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltddba35a6985cb109/6878ec17715092ea4b75863c/Exterior-bento-front-4x5-XC90-PHEV.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front view of the Volvo XC90 in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blte296a00168c6f2a0/6878edb6f3798844ba16d861/Exterior-bento-rear-4x5-XC90-MHEV.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo XC90 in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt27737a1b460fd883/6878ede63b28f4e53661534d/my26_xc90_ext_side_rim_close_up_mhev_4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Front half of the Volvo XC90 in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt67bba178b5120a20/6878ee0d46b6508664ab8193/my26_xc90_ext_side_left_open_mhev_4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the Volvo XC90 with open hood, doors, and trunk in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltdc98d152b933323b/6878ee2d46b65076feab8195/my26_xc90_ext_tip_front_mhev_4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Top-down view of the Volvo XC90 showcasing its roof in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt70f93d1600ef9e0d/6878ee54cfeb169445200f15/Exterior-bento-rear-open-4x5-XC90-MHEV.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Rear view of the Volvo XC90 with the trunk open in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/bltbc34448532e67d63/6878edfff3798816f116d867/my26_xc90_ext_side_left_open_mhev_16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "exterior",
+          "alt": "Side view of the Volvo XC90 with open hood, doors, and trunk in a white studio environment.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blta98621c0ab6f1f42/67f01abcc1cb2b4e9bfc555b/interior-gallery-1-4x5.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "The cockpit of the Volvo XC90",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt88468d163eb13f18/69174515559c1fc49c113be1/my26_xc90_int_isolated_seat_side_16x9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Close-up of the front seat upholstery in the Volvo XC90.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        },
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt41804ccac63b02c7/685b9e702f51360652e0905f/xc90-fuel-interior-bento-row1-item1-16x9_16X9.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "type": "interior",
+          "alt": "Interior view of the Volvo XC90 dashboard, including steering wheel and touchscreen.",
+          "sourcePage": "https://www.volvocars.com/in/cars/xc90/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Crystal White",
+          "hex": "#F2F2F2"
+        },
+        {
+          "name": "Onyx Black",
+          "hex": "#2D2926"
+        },
+        {
+          "name": "Denim Blue",
+          "hex": "#4F5A78"
+        },
+        {
+          "name": "Bright Dusk",
+          "hex": "#E1DCD8"
+        },
+        {
+          "name": "Mulberry Red",
+          "hex": "#624446"
+        },
+        {
+          "name": "Vapour Grey",
+          "hex": "#7B8082"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XC90 Ultra B5 AWD Mild hybrid",
+          "priceExShowroom": 9880000,
+          "fuelType": "Petrol (mild hybrid)",
+          "transmission": "Automatic",
+          "engine": "B5 AWD Mild hybrid",
+          "power": "184 kW / 250 hp",
+          "torque": "360 Nm",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "184 kW / 250 hp",
+          "Max Torque": "360 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Petrol (48V mild hybrid)",
+          "Top Speed": "180 km/h",
+          "Drivetrain": "AWD",
+          "Emission Standard": "Euro6e",
+          "Mileage": "8.072 l/100km (WLTP combined)"
+        },
+        "Dimensions": {
+          "Length": "4,953 mm",
+          "Width": "1,931 mm",
+          "Height": "1,771 mm",
+          "Wheelbase": "2,984 mm",
+          "Boot Space": "1,007 l (max, second row up)",
+          "Fuel Tank Capacity": "71 l",
+          "Kerb Weight": "2,080 kg (mass in running order)",
+          "Seating Capacity": "7",
+          "Gross Vehicle Weight": "2,790 kg"
+        }
+      }
+    }
+  ]
+}

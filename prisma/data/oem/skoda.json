@@ -1,0 +1,796 @@
+{
+  "brand": "skoda",
+  "oemSite": "https://www.skoda-auto.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "skoda-kodiaq",
+      "found": true,
+      "sourceUrl": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq",
+      "notes": "Variant list, images and specs from the model page (range list, highlights and FAQ). Starting ex-showroom price shown: ₹36,99,000. No colour swatches or full spec table on the page; brochure download is behind a lead form.",
+      "images": [
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/16d5b964-c565-4ae1-9124-6457e5ceff58/35c7d5e847282aa56f07f730fc69dcd9/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "exterior",
+          "alt": "Skoda Kodiaq Lounge Variant SUV",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/07ad9e93-fec1-4c9a-be47-2c99390b631d/c8a9735d75b6ff4d2ff27a24bea3faa0/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "exterior",
+          "alt": "Skoda Kodiaq Sportline Variant SUV",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/37bb533f-cf67-46e3-96e0-564ac6676fac/9cb32c06a1e0d6301cbd00404dea6587/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/423149b1-fd51-4e82-b02b-50ba7f664700/1972bb053d8e61b4814b1f9f495c5651/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/261a9385-ab06-430f-9ff5-295b2060a2b7/242814ac639a73298289eebea5feb508/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/8db944e1-06a7-4710-a30c-f649efb7b869/555f0a1da340298ac48659fe614398db/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/64ed14b3-f5e8-4e28-8c98-ec22e54a2d92/4380be19f852e04987d043f5852c6044/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/1b3b0105-14e5-43be-aab0-9facd1a7dbed/53604a60ae2d45b2f084c5c4044c5aad/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kodiaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kodiaq/kodiaq"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Lounge 2.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "150 kW"
+        },
+        {
+          "name": "Sportline 2.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "150 kW"
+        },
+        {
+          "name": "Selection L&K 2.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "150 kW"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.0 TSI",
+          "Max Power": "150 kW",
+          "Transmission": "Automatic 7-Speed DSG",
+          "Fuel Type": "Petrol",
+          "Drivetrain": "4x4"
+        },
+        "Dimensions": {
+          "Length": "4,758 mm",
+          "Width": "1,864 mm",
+          "Height": "1,679 mm",
+          "Wheelbase": "2,791 mm",
+          "Ground Clearance": "155 mm (fully laden)",
+          "Boot Space": "281 L (all three rows) / 786 L (third row folded) / 1,976 L (both rear rows folded)",
+          "Seating Capacity": "5 (Lounge) / 7 (Sportline, Selection L&K)"
+        },
+        "Safety": {
+          "Airbags": "Up to 9",
+          "ABS": "ABS",
+          "Electronic Stability Control": "ESC",
+          "ADAS": "Side Assist, Front Assist, Exit Warning, Lane Assist (Sportline, Selection L&K)",
+          "Rear Camera": "360 Degree Area View Camera (Sportline, Selection L&K)"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Front ventilated and massage seats (Selection L&K)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "32.77 cm",
+          "Speakers": "Canton",
+          "Instrument Cluster": "26.03 cm Virtual Cockpit"
+        }
+      }
+    },
+    {
+      "slug": "skoda-kushaq",
+      "found": true,
+      "sourceUrl": "https://www.skoda-auto.co.in/models/kushaq/kushaq",
+      "notes": "Variant list, images and specs from the model page (range list, highlights and FAQ). Starting ex-showroom price shown: ₹10,69,000. No colour swatches or full spec table on the page; brochure download is behind a lead form.",
+      "images": [
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/7658180a-1b09-4fa9-9589-1bdec62794fa/49c8797f5aecdeb1d921fb193a7ed906/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/eb7585ed-f2b4-4882-950a-8391434b329b/3c2b65f266e6e3e52eabab076048544e/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/a3903efa-1431-42ee-a9c9-37885c4a39ad/53d1dd81e2d73abaf299f1fe92360e19/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/ddda2787-5090-483c-9837-f9c5042037d4/97402edb601aff311af78870ff1a6cf3/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/d6103e68-7d7f-4064-840a-445d5aa5464f/99e63143415bec5458372ca60ed6718b/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/e8dae618-a112-45d4-8917-588361fb661e/109ccd2fa7416252aa024b2b904b084a/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/28e2b504-db68-43e0-9bb6-49f2390560a9/508ef95c4f0783702007971b2b4f5a7e/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/bb519033-461c-4a94-8982-a80aa34176a1/e0399e38907d5c283d3289cc070ecc18/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/65c90711-e287-433c-87dc-d43f0b05aedd/891177c2ee08380deb8503d33d37b91e/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/c1a05670-9b70-45c0-9023-1c3f45588000/cb9cee2c039fb761dd585b307c5f4133/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/64ed14b3-f5e8-4e28-8c98-ec22e54a2d92/4380be19f852e04987d043f5852c6044/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/1b3b0105-14e5-43be-aab0-9facd1a7dbed/53604a60ae2d45b2f084c5c4044c5aad/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kushaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kushaq/kushaq"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Carbon Steel"
+        },
+        {
+          "name": "Lava Blue"
+        },
+        {
+          "name": "Deep Black"
+        },
+        {
+          "name": "Candy White"
+        },
+        {
+          "name": "Brilliant Silver"
+        },
+        {
+          "name": "Cherry Red"
+        },
+        {
+          "name": "Shimla Green"
+        },
+        {
+          "name": "Steel Grey"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Classic+ 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Classic+ 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.5 TSI DSG",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DSG)"
+        },
+        {
+          "name": "Prestige 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.5 TSI DSG",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DSG)"
+        },
+        {
+          "name": "Monte Carlo 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Monte Carlo 1.5 TSI DSG",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DSG)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1.0 TSI / 1.5 TSI",
+          "Max Power": "85 kW (1.0 TSI)",
+          "Transmission": "Manual 6-speed / Automatic 8-Speed Torque Converter (1.0 TSI); Automatic 7-speed DSG (1.5 TSI)",
+          "Fuel Type": "Petrol"
+        },
+        "Safety": {
+          "Airbags": "6 (standard)",
+          "NCAP Rating": "5-star Global NCAP"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric sunroof standard; panoramic sunroof on Prestige and Monte Carlo"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Instrument Cluster": "26.03 cm digital cockpit",
+          "Navigation": "Turn-by-turn navigation in digital cockpit"
+        }
+      }
+    },
+    {
+      "slug": "skoda-kylaq",
+      "found": true,
+      "sourceUrl": "https://www.skoda-auto.co.in/models/kylaq/kylaq",
+      "notes": "Variants and ex-showroom prices from the official pricelist page (/models/kylaq/kylaq/pricelist-table), recorded as listed (some MT/AT prices on that page look inconsistent). Images and specs from the model page, engine page and technical-specs page.",
+      "images": [
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/48d683e9-97fc-46b6-84b2-1d5ae77e7d2d/2e697b08c51dab2a5e380f0bbce1b60d/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "exterior",
+          "alt": "Skoda Kylaq Classic SUV",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/28907fe4-b3b1-42c5-a8f5-a0a513e74d99/21e913872bcf0caede9e5eb396a2a643/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/168cec84-b5e9-4e50-87c8-548f2f946791/28562a7e23517b263a35714000619ccf/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/37b2e6de-a3f3-4dbd-ba18-a13881888ff6/041e902d405ba559642fada1145b6189/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/718a7e80-9b60-4acf-8566-5ae32ecfe21f/8a05e8eed37ed1496da071fc75012213/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/4a973cdd-3897-4285-a0c8-43b104cf650f/fa03ba7e5b5070a66749d2ffe6df7cfd/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/0042ed0c-5795-45fd-a85e-305f8a22f0fa/0c59347497105155d759048931a42fa4/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/428211d8-d594-48e4-a331-f502b918bbd3/a5e51b8bc9a6b6a466d5487d0486c5bf/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/70f2d4c0-9bb8-4346-8a96-0e8b40b9ec5b/c7df52805eeebaf5cc336672e5ca8baa/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/4a62604d-9aa7-44e7-aef3-2bb4e7dde8a9/95e3909b4679846b1e60776e337be5d3/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/64ed14b3-f5e8-4e28-8c98-ec22e54a2d92/4380be19f852e04987d043f5852c6044/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/1b3b0105-14e5-43be-aab0-9facd1a7dbed/53604a60ae2d45b2f084c5c4044c5aad/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Kylaq",
+          "sourcePage": "https://www.skoda-auto.co.in/models/kylaq/kylaq"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Classic 1.0 TSI MT",
+          "priceExShowroom": 759000,
+          "fuelType": "Petrol",
+          "transmission": "Manual 6-Speed",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Classic+ 1.0 TSI MT",
+          "priceExShowroom": 759000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI MT",
+          "priceExShowroom": 909900,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature+ 1.0 TSI MT",
+          "priceExShowroom": 1044000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI MT",
+          "priceExShowroom": 1132000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Classic+ 1.0 TSI AT",
+          "priceExShowroom": 1299000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic 6-Speed Torque Converter",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI AT",
+          "priceExShowroom": 1009900,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Tiptronic",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature+ 1.0 TSI AT",
+          "priceExShowroom": 1144000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Tiptronic",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI AT",
+          "priceExShowroom": 1232000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Tiptronic",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.0 TSI AT",
+          "priceExShowroom": 1299000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Tiptronic",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige+ 1.0 TSI AT",
+          "priceExShowroom": 1299000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Tiptronic",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.0 TSI MT",
+          "priceExShowroom": 1199000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige+ 1.0 TSI MT",
+          "priceExShowroom": 1199000,
+          "fuelType": "Petrol",
+          "transmission": "6-speed Manual",
+          "engine": "1.0 TSI",
+          "power": "85 kW"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1.0 TSI",
+          "Max Power": "85 kW (115 PS)",
+          "Max Torque": "178 Nm",
+          "Transmission": "Manual 6-Speed / Automatic 6-Speed Torque Converter",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Boot Space": "446 L (1,265 L with rear seats down)",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "NCAP Rating": "5-star BNCAP",
+          "ISOFIX": "Isofix and Top Tether anchorage points (second-row outboard seats)",
+          "Traction Control": "ASR (traction control)"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Ventilated front seats (driver and co-driver)",
+          "Cruise Control": "Cruise Control",
+          "Power Seats": "Electrically adjustable seats"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay and Android Auto"
+        }
+      }
+    },
+    {
+      "slug": "skoda-octavia-rs",
+      "found": true,
+      "sourceUrl": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs",
+      "notes": "Variant list, images and specs from the model page (range list, highlights and FAQ). Starting ex-showroom price shown: ₹56,69,000. No colour swatches or full spec table on the page; brochure download is behind a lead form.",
+      "images": [
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/dabcd284-9b62-44bc-b506-42a386ef36b2/36beaef6e9601e9ffc2ea39dfe35f33b/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Octavia RS",
+          "sourcePage": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/93d05464-4c52-4328-a84f-c9e474e2a18a/359cff39ea68fcab513b898e4c45ef5a/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Octavia RS",
+          "sourcePage": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/fb7e9aef-17c2-42fe-9b21-6b034e728eb9/132a9c29b0ac9ae16aeaa48fb95d2e14/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Octavia RS",
+          "sourcePage": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/095c79d0-e278-4c96-bd7c-41c52de63ab8/159bb5dd86a0bcf6966588e749af8dfb/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Octavia RS",
+          "sourcePage": "https://www.skoda-auto.co.in/models/octavia-rs/octavia-rs"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mamba Green"
+        },
+        {
+          "name": "Magic Black"
+        },
+        {
+          "name": "Velvet Red"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Octavia RS 2.0 TSI DSG",
+          "priceExShowroom": 5669000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (7-speed DSG)",
+          "power": "195 kW",
+          "torque": "370 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.0 TSI",
+          "Max Power": "195 kW (265 PS)",
+          "Max Torque": "370 Nm",
+          "Transmission": "Automatic 7-Speed DSG",
+          "Fuel Type": "Petrol",
+          "Top Speed": "250 km/h (electronically limited)",
+          "Drivetrain": "Front Wheel Drive (FWD)"
+        },
+        "Safety": {
+          "Airbags": "10",
+          "Electronic Stability Control": "ESC",
+          "ADAS": "Adaptive Cruise Control, Front Assist, Lane Assist, Blind Spot Detection",
+          "Rear Camera": "360° Area View Camera"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Three-zone Climatronic",
+          "Cruise Control": "Adaptive Cruise Control",
+          "Power Seats": "Heated power-adjustable front sports seats with memory and massage"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "32.77 cm",
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay, Wireless Android Auto",
+          "Speakers": "CANTON 675W sound system",
+          "Instrument Cluster": "Virtual Cockpit; Head-Up Display"
+        }
+      }
+    },
+    {
+      "slug": "skoda-slavia",
+      "found": true,
+      "sourceUrl": "https://www.skoda-auto.co.in/models/slavia/slavia",
+      "notes": "Variant list, images and specs from the model page (range list, highlights and FAQ). Starting ex-showroom price shown: ₹9,99,900. No colour swatches or full spec table on the page; brochure download is behind a lead form.",
+      "images": [
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/f30a5c78-369b-4f2e-95e9-862ad7610639/e18e08637c9d4efd42b81f0e4ff89f36/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/f883c8f7-6fee-471c-ad13-49f4428f0309/58354dcf862b61fc4d5cd41e9ecf5cfb/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/dfa51895-23eb-4826-bb53-abda370f6501/deaca51441be09fcc40881d0dcc8f140/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "exterior",
+          "alt": "Škoda Slavia Classic 1.0 MT",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/3cb50721-5b62-42f9-8dc9-431f80a07d0e/b811951861bf4c59f661e13d9fda0fde/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "exterior",
+          "alt": "Škoda Slavia Classic+ 1.0 MT/AT",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/a2d4ed2d-91ff-46ec-9282-abc42ef17094/0fb4e9f008ba6c92f769d8e883ee0cdd/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/0187aeb5-f236-4553-9212-5c040146ebb8/838c7c0ead73d70517240e44c9b92b3c/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/44968515-f45b-47ee-b566-1fbe8af38b4b/6cfb8bd446eebfaefbf06fd417bee8b1/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/16a75ead-e666-4659-904f-d5da3e6e5707/51900116b1c66ccc1145701d36587788/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/a15fce60-3144-415f-80a7-94e954288ee6/dda041bad545fd2391e30b8da0cb30b8/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/7d77c860-4cb8-4bb9-982a-2de2410bae28/b6e9f478b5cfe44007715ad554895894/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/018ffe68-bef3-4521-8d87-b0ed2c3a1a99/e3ea6434809830d920d79c4cb80203b7/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        },
+        {
+          "url": "https://cdn.skoda-auto.com/images/sites/enin-v2/613a7ce1-0852-4279-8cc1-4a873b97c861/4380be19f852e04987d043f5852c6044/ModelCharacterGalleryModule/7632a1f0aa516594d6a0e94356eefae7250acf63669750b30971a08237c5496b/Default_bp1920_1.webp",
+          "type": "gallery",
+          "alt": "Škoda Slavia",
+          "sourcePage": "https://www.skoda-auto.co.in/models/slavia/slavia"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Classic 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Classic+ 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Classic+ 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Signature 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Sportline 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.0 TSI MT",
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Prestige 1.5 TSI DSG",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DSG)",
+          "power": "110 kW"
+        },
+        {
+          "name": "Monte Carlo 1.0 TSI AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "power": "85 kW"
+        },
+        {
+          "name": "Monte Carlo 1.5 TSI DSG",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DSG)",
+          "power": "110 kW"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1.0 TSI / 1.5 TSI",
+          "Max Power": "85 kW (1.0 TSI) / 110 kW (1.5 TSI)",
+          "Transmission": "6-speed manual, 8-speed torque converter automatic (1.0 TSI); 7-speed DSG (1.5 TSI)",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Ground Clearance": "179 mm",
+          "Boot Space": "521 L"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "NCAP Rating": "5-star Global NCAP",
+          "Rear Camera": "360 area view camera (selected variants)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric sunroof with anti-pinch (selected variants)",
+          "Ventilated Seats": "Ventilated front seats (selected variants)",
+          "Power Seats": "Electrically adjustable front seats (selected variants)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm",
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay and Android Auto",
+          "Connected Car Tech": "Inbuilt connectivity with AI Assistant powered by Google Cloud",
+          "Instrument Cluster": "26.03 cm virtual cockpit",
+          "Navigation": "Turn-by-turn navigation"
+        }
+      }
+    }
+  ]
+}

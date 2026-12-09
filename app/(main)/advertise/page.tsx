@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarChart3, ChevronRight, CheckCircle2, Users, Megaphone, Globe, ArrowRight, Mail, Phone, TrendingUp } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Advertise With Walley — Reach 1M+ Car Buyers | Broaddcast",
-  description: "Reach over 1 million monthly car buyers on Walley. Display ads, native listings, sponsored content, and dealer partnerships.",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "Advertise With TestDriveFirst",
+  description: "Reach vehicle buyers researching their next purchase on TestDriveFirst. Display ads, sponsored listings, native content and dealer partnerships.",
+  canonicalPath: "/advertise",
+});
 
 const PLANS = [
   {
@@ -37,13 +39,6 @@ const PLANS = [
   },
 ];
 
-const STATS = [
-  { value: "1M+", label: "Monthly Visitors" },
-  { value: "35%", label: "Purchase Intent" },
-  { value: "4.2min", label: "Avg. Session Time" },
-  { value: "68%", label: "Mobile Users" },
-];
-
 const AD_FORMATS = [
   { Icon: BarChart3, title: "Display Banners", desc: "High-impact banner placements on homepage, listing pages, and car detail pages." },
   { Icon: TrendingUp, title: "Sponsored Listings", desc: "Feature your inventory at the top of search results with a sponsored badge." },
@@ -65,10 +60,10 @@ export default function AdvertisePage() {
             <Megaphone className="w-7 h-7 text-blue-200" />
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold mb-4 leading-tight">
-            Reach 1 Million<br />Car Buyers Monthly
+            Reach Vehicle Buyers<br />While They Research
           </h1>
           <p className="text-blue-200 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">
-            Walley connects your brand with high-intent vehicle buyers across India. From display ads to dealer partnerships, we have a format for every budget.
+            TestDriveFirst connects your brand with high-intent vehicle buyers across India. From display ads to dealer partnerships, we have a format for every budget.
           </p>
           <a href="mailto:advertise@broaddcast.com"
             className="inline-flex items-center gap-2 h-12 px-8 bg-white text-blue-800 hover:bg-blue-50 font-bold text-sm rounded-xl transition-all shadow-lg">
@@ -77,33 +72,21 @@ export default function AdvertisePage() {
         </div>
       </div>
 
-      {/* Stats */}
-      <div className="bg-slate-50 border-b border-gray-100">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
-          {STATS.map((s) => (
-            <div key={s.label}>
-              <p className="text-3xl font-extrabold text-blue-700">{s.value}</p>
-              <p className="text-xs text-gray-500 mt-1">{s.label}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-
       {/* Ad formats */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-16">
         <div className="text-center mb-10">
-          <p className="text-xs font-black uppercase tracking-widest text-blue-600 mb-2">Ad Formats</p>
-          <h2 className="text-2xl font-bold text-gray-900">Advertising Solutions</h2>
+          <p className="text-xs font-black uppercase tracking-widest text-blue-700 mb-2">Ad Formats</p>
+          <h2 className="text-2xl font-bold text-slate-900">Advertising Solutions</h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-16">
           {AD_FORMATS.map(({ Icon, title, desc }) => (
-            <div key={title} className="flex items-start gap-4 bg-slate-50 rounded-2xl p-6 border border-gray-100">
+            <div key={title} className="flex items-start gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100">
               <div className="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
                 <Icon className="w-5 h-5 text-blue-700" />
               </div>
               <div>
-                <p className="font-bold text-gray-900 mb-1.5">{title}</p>
-                <p className="text-sm text-gray-500 leading-relaxed">{desc}</p>
+                <p className="font-bold text-slate-900 mb-1.5">{title}</p>
+                <p className="text-sm text-slate-500 leading-relaxed">{desc}</p>
               </div>
             </div>
           ))}
@@ -111,31 +94,31 @@ export default function AdvertisePage() {
 
         {/* Pricing */}
         <div className="text-center mb-10">
-          <p className="text-xs font-black uppercase tracking-widest text-blue-600 mb-2">Packages</p>
-          <h2 className="text-2xl font-bold text-gray-900">Simple, Transparent Pricing</h2>
+          <p className="text-xs font-black uppercase tracking-widest text-blue-700 mb-2">Packages</p>
+          <h2 className="text-2xl font-bold text-slate-900">Simple, Transparent Pricing</h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-16">
           {PLANS.map((p) => (
-            <div key={p.name} className={`rounded-2xl border overflow-hidden ${p.highlight ? "border-blue-600 shadow-lg shadow-blue-100" : "border-gray-200"}`}>
+            <div key={p.name} className={`rounded-2xl border overflow-hidden ${p.highlight ? "border-blue-700 shadow-lg shadow-blue-100" : "border-slate-200"}`}>
               {p.highlight && <div className="bg-blue-700 text-white text-center text-xs font-bold py-1.5 tracking-wider uppercase">Most Popular</div>}
               <div className={`p-6 ${p.highlight ? "bg-blue-50" : "bg-white"}`}>
-                <p className="font-bold text-gray-500 text-xs uppercase tracking-wider mb-1">{p.name}</p>
+                <p className="font-bold text-slate-500 text-xs uppercase tracking-wider mb-1">{p.name}</p>
                 <div className="flex items-baseline gap-1 mb-1">
-                  <p className="text-3xl font-extrabold text-gray-900">{p.price}</p>
-                  <p className="text-gray-400 text-sm">{p.period}</p>
+                  <p className="text-3xl font-extrabold text-slate-900">{p.price}</p>
+                  <p className="text-slate-400 text-sm">{p.period}</p>
                 </div>
-                <p className="text-xs text-gray-500 mb-5">{p.desc}</p>
+                <p className="text-xs text-slate-500 mb-5">{p.desc}</p>
                 <ul className="space-y-2.5 mb-6">
                   {p.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2 text-sm text-gray-600">
-                      <CheckCircle2 className={`w-4 h-4 flex-shrink-0 mt-0.5 ${p.highlight ? "text-blue-600" : "text-green-500"}`} />
+                    <li key={f} className="flex items-start gap-2 text-sm text-slate-600">
+                      <CheckCircle2 className={`w-4 h-4 flex-shrink-0 mt-0.5 ${p.highlight ? "text-blue-700" : "text-green-500"}`} />
                       {f}
                     </li>
                   ))}
                 </ul>
                 <a href="mailto:advertise@broaddcast.com"
                   className={`block w-full h-11 font-bold text-sm rounded-xl transition-all flex items-center justify-center gap-2 ${
-                    p.highlight ? "bg-blue-700 hover:bg-blue-600 text-white" : "border-2 border-gray-200 hover:border-blue-400 text-gray-700"
+                    p.highlight ? "bg-blue-700 hover:bg-blue-800 text-white" : "border-2 border-slate-200 hover:border-blue-400 text-slate-700"
                   }`}>
                   {p.cta} <ArrowRight className="w-4 h-4" />
                 </a>
@@ -146,50 +129,35 @@ export default function AdvertisePage() {
 
         {/* Audience */}
         <div className="bg-gradient-to-r from-blue-700 to-indigo-800 rounded-3xl p-8 text-white mb-10">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 items-center">
-            <div>
-              <p className="text-blue-200 text-xs uppercase tracking-widest font-bold mb-3">Our Audience</p>
-              <h3 className="text-2xl font-extrabold mb-3">High-Intent, Purchase-Ready Buyers</h3>
-              <p className="text-blue-200 text-sm leading-relaxed">
-                Walley users are actively researching their next vehicle purchase. 35% plan to buy within 3 months. Reach them when it matters most.
-              </p>
-            </div>
-            <div className="grid grid-cols-2 gap-3">
-              {[
-                { label: "Age 25–44", value: "71%" },
-                { label: "Tier 1 Cities", value: "58%" },
-                { label: "First-time Buyers", value: "44%" },
-                { label: "Monthly HHI ₹50k+", value: "63%" },
-              ].map(({ label, value }) => (
-                <div key={label} className="bg-white/10 rounded-2xl p-4 text-center">
-                  <p className="text-2xl font-extrabold">{value}</p>
-                  <p className="text-blue-200 text-xs mt-0.5">{label}</p>
-                </div>
-              ))}
-            </div>
+          <div>
+            <p className="text-blue-200 text-xs uppercase tracking-widest font-bold mb-3">Our Audience</p>
+            <h3 className="text-2xl font-extrabold mb-3">Buyers Researching Their Next Vehicle</h3>
+            <p className="text-blue-200 text-sm leading-relaxed">
+              TestDriveFirst visitors come to compare prices and specs, calculate EMI and book test drives. Reach them while they are making their decision. Ask for our media kit for current audience data.
+            </p>
           </div>
         </div>
 
         {/* Contact */}
-        <div className="bg-slate-50 rounded-2xl border border-gray-100 p-7 flex flex-col sm:flex-row items-center justify-between gap-5">
+        <div className="bg-slate-50 rounded-2xl border border-slate-100 p-7 flex flex-col sm:flex-row items-center justify-between gap-5">
           <div>
-            <p className="font-bold text-gray-900 mb-1">Ready to advertise?</p>
-            <p className="text-sm text-gray-500">Our partnerships team will get back to you within 24 hours.</p>
+            <p className="font-bold text-slate-900 mb-1">Ready to advertise?</p>
+            <p className="text-sm text-slate-500">Our partnerships team will get back to you within 24 hours.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
             <a href="mailto:advertise@broaddcast.com"
-              className="flex items-center gap-2 h-11 px-5 bg-blue-700 hover:bg-blue-600 text-white font-bold text-sm rounded-xl transition-all">
+              className="flex items-center gap-2 h-11 px-5 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm rounded-xl transition-all">
               <Mail className="w-4 h-4" /> Email Us
             </a>
-            <a href="tel:18001234567"
-              className="flex items-center gap-2 h-11 px-5 border-2 border-gray-200 hover:border-blue-400 text-gray-700 font-bold text-sm rounded-xl transition-all">
-              <Phone className="w-4 h-4" /> Call Sales
+            <a href="/contact"
+              className="flex items-center gap-2 h-11 px-5 border-2 border-slate-200 hover:border-blue-400 text-slate-700 font-bold text-sm rounded-xl transition-all">
+              <Phone className="w-4 h-4" /> Contact Sales
             </a>
           </div>
         </div>
 
         <div className="mt-6 text-center">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-slate-400">
             Part of <Link href="/about" className="text-blue-500 hover:underline">Broaddcast Technologies</Link> ·
             {" "}<Link href="/contact" className="text-blue-500 hover:underline">General Enquiries</Link>
           </p>

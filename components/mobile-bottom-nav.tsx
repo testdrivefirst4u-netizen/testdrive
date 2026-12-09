@@ -16,7 +16,7 @@ export function MobileBottomNav() {
   const path = usePathname();
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white/95 backdrop-blur-sm border-t border-gray-100 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+    <nav className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white/95 backdrop-blur-sm border-t border-slate-100 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
       <div className="flex items-center justify-around h-16 px-1">
         {NAV.map(({ href, label, icon: Icon }) => {
           const active = href === "/" ? path === "/" : path.startsWith(href);
@@ -29,20 +29,20 @@ export function MobileBottomNav() {
               <div
                 className={`w-9 h-9 rounded-xl flex items-center justify-center transition-all duration-200 ${
                   active
-                    ? "bg-blue-600 shadow-lg shadow-blue-200"
-                    : "group-hover:bg-gray-100"
+                    ? "bg-blue-700 shadow-lg shadow-blue-200"
+                    : "group-hover:bg-slate-100"
                 }`}
               >
                 <Icon
                   className={`w-4.5 h-4.5 transition-colors ${
-                    active ? "text-white" : "text-gray-400 group-hover:text-gray-700"
+                    active ? "text-white" : "text-slate-400 group-hover:text-slate-700"
                   }`}
                   style={{ width: "18px", height: "18px" }}
                 />
               </div>
               <span
                 className={`text-[10px] font-semibold transition-colors ${
-                  active ? "text-blue-600" : "text-gray-400"
+                  active ? "text-blue-700" : "text-slate-400"
                 }`}
               >
                 {label}

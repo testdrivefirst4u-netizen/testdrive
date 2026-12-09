@@ -11,7 +11,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
   title: "Latest Car News, Reviews & Updates in India",
-  description: "Stay updated with the latest automotive news, expert car reviews, EV updates, new launches and industry insights from India's trusted auto platform.",
+  description: "Stay updated with the latest automotive news, expert car reviews, EV updates, new launches and industry insights from India.",
   keywords: "car news india, auto news, car reviews, new car launches, electric vehicle news, bike news",
   canonicalPath: "/news",
 });
@@ -37,7 +37,7 @@ function formatDate(d: Date | null, fallback: Date) {
 }
 
 function typeColor(type: string) {
-  if (type === "review") return "bg-blue-600 text-white border-0";
+  if (type === "review") return "bg-blue-700 text-white border-0";
   if (type === "video") return "bg-purple-600 text-white border-0";
   return "bg-slate-700 text-white border-0";
 }
@@ -87,9 +87,9 @@ export default async function NewsPage() {
 
         {articles.length === 0 ? (
           <div className="text-center py-20">
-            <Newspaper className="w-12 h-12 text-gray-200 mx-auto mb-4" />
-            <p className="text-lg font-semibold text-gray-500 mb-1">No articles yet</p>
-            <p className="text-sm text-gray-400">Check back soon for the latest automotive news</p>
+            <Newspaper className="w-12 h-12 text-slate-200 mx-auto mb-4" />
+            <p className="text-lg font-semibold text-slate-500 mb-1">No articles yet</p>
+            <p className="text-sm text-slate-400">Check back soon for the latest automotive news</p>
           </div>
         ) : (
           <>
@@ -98,7 +98,7 @@ export default async function NewsPage() {
               <div>
                 <div className="flex items-center justify-between mb-5">
                   <h2 className="font-bold text-lg text-slate-900 flex items-center gap-2">
-                    <TrendingUp className="w-5 h-5 text-blue-600" /> Featured Stories
+                    <TrendingUp className="w-5 h-5 text-blue-700" /> Featured Stories
                   </h2>
                 </div>
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -106,9 +106,9 @@ export default async function NewsPage() {
                     <Link
                       key={a.id}
                       href={`/news/${a.slug}`}
-                      className="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300"
+                      className="group bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300"
                     >
-                      <div className="relative h-52 bg-gray-100 overflow-hidden">
+                      <div className="relative h-52 bg-slate-100 overflow-hidden">
                         {a.coverImage ? (
                           <img
                             src={a.coverImage} alt={a.title}
@@ -129,9 +129,9 @@ export default async function NewsPage() {
                           {a.title}
                         </h3>
                         {a.excerpt && (
-                          <p className="text-sm text-gray-500 line-clamp-2 mb-4 leading-relaxed">{a.excerpt}</p>
+                          <p className="text-sm text-slate-500 line-clamp-2 mb-4 leading-relaxed">{a.excerpt}</p>
                         )}
-                        <div className="flex items-center justify-between text-xs text-gray-400">
+                        <div className="flex items-center justify-between text-xs text-slate-400">
                           <div className="flex items-center gap-3">
                             {a.author && (
                               <span className="flex items-center gap-1">
@@ -165,9 +165,9 @@ export default async function NewsPage() {
                     <Link
                       key={a.id}
                       href={`/news/${a.slug}`}
-                      className="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
+                      className="group bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col"
                     >
-                      <div className="relative h-44 bg-gray-100 overflow-hidden">
+                      <div className="relative h-44 bg-slate-100 overflow-hidden">
                         {a.coverImage ? (
                           <img
                             src={a.coverImage} alt={a.title}
@@ -175,7 +175,7 @@ export default async function NewsPage() {
                           />
                         ) : (
                           <div className="w-full h-full bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center">
-                            <Newspaper className="w-8 h-8 text-gray-300" />
+                            <Newspaper className="w-8 h-8 text-slate-300" />
                           </div>
                         )}
                         <Badge className={`absolute top-2 left-2 text-[10px] ${typeColor(a.type)}`}>
@@ -187,9 +187,9 @@ export default async function NewsPage() {
                           {a.title}
                         </h3>
                         {a.excerpt && (
-                          <p className="text-xs text-gray-500 line-clamp-2 leading-relaxed mb-3 flex-1">{a.excerpt}</p>
+                          <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed mb-3 flex-1">{a.excerpt}</p>
                         )}
-                        <div className="flex items-center justify-between text-[11px] text-gray-400 mt-auto pt-2 border-t border-gray-50">
+                        <div className="flex items-center justify-between text-[11px] text-slate-400 mt-auto pt-2 border-t border-slate-50">
                           <div className="flex items-center gap-2">
                             {a.author && <span className="font-medium truncate max-w-[100px]">{a.author}</span>}
                             <span className="flex items-center gap-0.5">

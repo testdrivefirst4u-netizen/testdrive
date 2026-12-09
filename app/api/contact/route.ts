@@ -1,12 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { assignDealer } from "@/lib/assign-dealer";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { pushLeadToCrm, buildCrmPayload } from "@/lib/crm-push";
 
 export async function POST(req: NextRequest) {
   try {
-    const ip = req.headers.get("x-forwarded-for") ?? req.headers.get("x-real-ip") ?? "unknown";
+    const ip = clientIp(req);
     if (!rateLimit(`contact:${ip}`, 5, 10 * 60 * 1000)) {
       return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
     }
@@ -32,21 +32,16 @@ export async function POST(req: NextRequest) {
     });
 
     if (existing) {
-      const appendedNotes = existing.notes
-        ? `${existing.notes}\n---\n${message}`
-        : message;
-      const updated = await prisma.lead.update({
-        where: { id: existing.id },
+      // Unauthenticated form: keep the stored name/email/city, log the new message as an
+      // activity (with what was submitted) rather than overwriting the lead.
+      await prisma.leadActivity.create({
         data: {
-          name,
-          ...(email   && { email }),
-          ...(city    && { city }),
-          ...(subject && { vehicleName: subject }),
-          notes:  appendedNotes,
-          status: "new",
+          leadId: existing.id,
+          type: "repeat_request",
+          content: `New contact message${subject ? ` — ${subject}` : ""}:\n${message}`,
+          metadata: { name, email: email || null, city: city || null, subject: subject || null },
         },
       });
-      pushLeadToCrm(updated.dealerId, buildCrmPayload(updated));
       return NextResponse.json({ success: true, updated: true });
     }
 

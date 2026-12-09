@@ -21,10 +21,10 @@ export default function PromoStrip({ banners }: { banners: Banner[] }) {
     : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4";
 
   return (
-    <section className="bg-white py-6 border-b border-gray-100">
+    <section className="bg-white py-6 border-b border-slate-100">
       <div className={`max-w-[1400px] mx-auto px-4 sm:px-6 grid ${gridClass} gap-4`}>
         {banners.map((b) => (
-          <div key={b.id} className="relative rounded-2xl overflow-hidden group bg-gray-100 aspect-[16/6]">
+          <div key={b.id} className="relative rounded-2xl overflow-hidden group bg-slate-100 aspect-[16/6]">
             <Image
               src={b.imageUrl}
               alt={b.title}
@@ -43,7 +43,7 @@ export default function PromoStrip({ banners }: { banners: Banner[] }) {
                 )}
                 {b.linkUrl && (
                   <Link href={b.linkUrl}
-                    className="inline-flex items-center gap-1.5 h-8 px-4 bg-white text-gray-900 font-bold text-xs rounded-lg hover:bg-blue-600 hover:text-white transition-colors">
+                    className="inline-flex items-center gap-1.5 h-8 px-4 bg-white text-slate-900 font-bold text-xs rounded-lg hover:bg-blue-800 hover:text-white transition-colors">
                     {b.linkLabel || "View More"}
                     <ArrowRight className="w-3 h-3" />
                   </Link>

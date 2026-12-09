@@ -1,0 +1,1060 @@
+{
+  "brand": "citroen",
+  "oemSite": "https://www.citroen.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "citroen-c3",
+      "found": true,
+      "sourceUrl": "https://www.citroen.in/models/c3.html",
+      "notes": "Variants, ex-showroom prices and colours (with hex) from the citroen.in vehicle data API used by the site's variant/price widgets (api.citroenindia.com, price list effective 2026-04-20); specs and features from the official brochure (https://citroenstorageprod.blob.core.windows.net/citroen-assets/brochures/02b3616f-b2c1-448e-8147-3181953eed8f.pdf). Sold as Citroën C3X.",
+      "images": [
+        {
+          "url": "https://citroenstorageprod.blob.core.windows.net/citroen-assets/models/6109b82e-abb8-4454-b1c4-98a51e7601cd.png",
+          "type": "exterior",
+          "alt": "Citroën C3X side view",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/Design.webp",
+          "type": "exterior",
+          "alt": "Citroën C3X design",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/C3_Trans.png",
+          "type": "exterior",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/live-2026/750x642_1.webp",
+          "type": "exterior",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/live-2026/750x642_2.webp",
+          "type": "exterior",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/live-2026/750x642_3.webp",
+          "type": "gallery",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/live-2026/750x642_4.webp",
+          "type": "gallery",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/live-2026/750x642_5.webp",
+          "type": "gallery",
+          "alt": "Citroën C3X",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/Comfort.webp",
+          "type": "interior",
+          "alt": "Citroën C3X comfort",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/Convenience.webp",
+          "type": "interior",
+          "alt": "Citroën C3X convenience",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/Tech.webp",
+          "type": "interior",
+          "alt": "Citroën C3X technology",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c3/highlights/Safety.webp",
+          "type": "gallery",
+          "alt": "Citroën C3X safety",
+          "sourcePage": "https://www.citroen.in/models/c3.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Perla Nera Black",
+          "hex": "#000000"
+        },
+        {
+          "name": "Polar White",
+          "hex": "#F0F8FB"
+        },
+        {
+          "name": "Garnet Red",
+          "hex": "#733635"
+        },
+        {
+          "name": "Cosmo Blue",
+          "hex": "#003249"
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "#71797E"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "#003697"
+        },
+        {
+          "name": "Deep Forest Green",
+          "hex": "#182D09"
+        },
+        {
+          "name": "Cosmo Blue / Polar White Roof"
+        },
+        {
+          "name": "Garnet Red / Perla Nera Black Roof"
+        },
+        {
+          "name": "Galaxy Blue / Polar White Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Live",
+          "priceExShowroom": 499000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Live (O)",
+          "priceExShowroom": 569000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Feel",
+          "priceExShowroom": 599900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Feel (O)",
+          "priceExShowroom": 713000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Turbo Feel",
+          "priceExShowroom": 757900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Shine",
+          "priceExShowroom": 796000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Turbo Shine",
+          "priceExShowroom": 907000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo Shine AT",
+          "priceExShowroom": 968000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1198 cc (PureTech 82) / 1199 cc (PureTech 110)",
+          "Max Power": "82 PS (60 kW) @ 5750 rpm / 110 PS (81 kW) @ 5500 rpm",
+          "Max Torque": "115 Nm @ 3750 rpm (PureTech 82) / 190 Nm @ 1750 rpm (PureTech 110 MT) / 205 Nm @ 1750 rpm (PureTech 110 AT)",
+          "Transmission": "5-speed manual / 6-speed manual / 6-speed automatic",
+          "Fuel Type": "Petrol",
+          "Mileage": "19.3 km/l (PureTech 82 MT) / 19.3 km/l (PureTech 110 MT) / 18.3 km/l (PureTech 110 AT)"
+        },
+        "Dimensions": {
+          "Length": "3981 mm",
+          "Width": "1733 mm (without mirrors)",
+          "Height": "1586 mm / 1604 mm (with roof rails)",
+          "Wheelbase": "2540 mm",
+          "Boot Space": "315 L",
+          "Fuel Tank Capacity": "45 L",
+          "Kerb Weight": "958 - 1114 kg",
+          "Tyre Size": "195/65 R15",
+          "Gross Vehicle Weight": "1358 - 1514 kg"
+        },
+        "Safety": {
+          "Airbags": "6 (front driver & passenger, front seat side, curtain)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "ESP (PureTech 110)",
+          "Rear Camera": "Rear View Camera; 360° Camera",
+          "ISOFIX": "ISOFIX Child Seat Anchorage with Top Tether"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic AC",
+          "Cruise Control": "Cruise Control & Speed Limiter (PureTech 110 AT)",
+          "Keyless Entry": "Remote Keyless Entry; Proxi-Sense Passive Entry",
+          "Push Button Start": "Proxi-Sense Passive Entry & Push Start"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26 cm (10.25\") Citroën Connect Touchscreen / 25 cm Android Touchscreen",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "4",
+          "Instrument Cluster": "17.78 cm Colour Digital TFT Cluster"
+        }
+      }
+    },
+    {
+      "slug": "citroen-basalt",
+      "found": true,
+      "sourceUrl": "https://www.citroen.in/models/basalt.html",
+      "notes": "Variants, ex-showroom prices and colours (with hex) from the citroen.in vehicle data API used by the site's variant/price widgets (api.citroenindia.com, price list effective 2026-04-20); specs and features from the official brochure (https://citroenstorageprod.blob.core.windows.net/citroen-assets/brochures/f2a3c6f3-b737-4a4a-9aa6-9c157c88ec0c.pdf). Sold as Citroën BasaltX.",
+      "images": [
+        {
+          "url": "https://citroenstorageprod.blob.core.windows.net/citroen-assets/models/eb549d46-0fc9-4395-885a-01cc3b24ef13.png",
+          "type": "exterior",
+          "alt": "Citroën BasaltX side view",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/basalt-x/Basalt_02.png",
+          "type": "exterior",
+          "alt": "Citroën BasaltX",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt/Basalt.png",
+          "type": "exterior",
+          "alt": "Citroën BasaltX",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt/highlights/SUV_COUP%C3%89_SILHOUETTE.webp",
+          "type": "exterior",
+          "alt": "Citroën BasaltX SUV coupé silhouette",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt/Basalt_features.jpg",
+          "type": "gallery",
+          "alt": "Citroën BasaltX features",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt-comfort/Crafted-for-comfort.png",
+          "type": "interior",
+          "alt": "Citroën BasaltX crafted for comfort",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt-comfort/Comfort-for-every-passenger.png",
+          "type": "interior",
+          "alt": "Citroën BasaltX comfort for every passenger",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt-comfort/Set-the-mood.png",
+          "type": "interior",
+          "alt": "Citroën BasaltX set the mood",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt-comfort/Stay-connected.png",
+          "type": "interior",
+          "alt": "Citroën BasaltX stay connected",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt-comfort/Wireless-charging.png",
+          "type": "interior",
+          "alt": "Citroën BasaltX wireless charging",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt/highlights/Tropicool_Ventilated_Seats.webp",
+          "type": "interior",
+          "alt": "Citroën BasaltX Tropicool ventilated seats",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/basalt/highlights/Six_Airbags.webp",
+          "type": "gallery",
+          "alt": "Citroën BasaltX six airbags",
+          "sourcePage": "https://www.citroen.in/models/basalt.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Steel Grey",
+          "hex": "#71797E"
+        },
+        {
+          "name": "Polar White",
+          "hex": "#F0F8FB"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "#003697"
+        },
+        {
+          "name": "Garnet Red",
+          "hex": "#733635"
+        },
+        {
+          "name": "Cosmo Blue",
+          "hex": "#003249"
+        },
+        {
+          "name": "Platinum Grey",
+          "hex": "#E5E4E2"
+        },
+        {
+          "name": "Garnet Red / Perla Nera Black Roof"
+        },
+        {
+          "name": "Polar White / Perla Nera Black Roof"
+        },
+        {
+          "name": "Perla Nera Black",
+          "hex": "#000000"
+        }
+      ],
+      "variants": [
+        {
+          "name": "You",
+          "priceExShowroom": 855000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Comfort Edition - You",
+          "priceExShowroom": 875000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Turbo You",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Plus",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Comfort Edition - Plus",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Na Max",
+          "priceExShowroom": 1134300,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Turbo Plus",
+          "priceExShowroom": 1172000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Comfort Edition - Turbo Plus",
+          "priceExShowroom": 1172000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo Max",
+          "priceExShowroom": 1262500,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo AT Plus",
+          "priceExShowroom": 1297000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Comfort Edition - Turbo AT Plus",
+          "priceExShowroom": 1297000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Turbo AT Max",
+          "priceExShowroom": 1389500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750-2500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1199 cc",
+          "Max Power": "82 PS (60 kW) @ 5750 rpm / 110 PS (81 kW) @ 5500 rpm",
+          "Max Torque": "115 Nm @ 3750 rpm / 190 Nm @ 1750 rpm (110 MT) / 205 Nm @ 1750-2500 rpm (110 AT)",
+          "Transmission": "5-speed manual / 6-speed manual / 6-speed automatic",
+          "Fuel Type": "Petrol",
+          "Mileage": "18.0 km/l (PureTech 82 MT) / 19.5 km/l (PureTech 110 MT) / 18.7 km/l (PureTech 110 AT)"
+        },
+        "Dimensions": {
+          "Length": "4352 mm",
+          "Width": "1765 mm (without mirrors)",
+          "Height": "1593 mm",
+          "Wheelbase": "2651 mm",
+          "Boot Space": "470 L",
+          "Fuel Tank Capacity": "45 L",
+          "Kerb Weight": "1065 - 1240 kg",
+          "Tyre Size": "205/60 R16",
+          "Gross Vehicle Weight": "1475 - 1650 kg"
+        },
+        "Safety": {
+          "Airbags": "6 (front driver & passenger, front seat side & curtain)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "ESP",
+          "Rear Camera": "Halo 360° Camera",
+          "ISOFIX": "ISOFIX Child Seat Anchorage with Top Tether"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Tropicalised Automatic AC",
+          "Ventilated Seats": "Tropicool Ventilated Seats",
+          "Cruise Control": "Cruise Control & Speed Limiter",
+          "Push Button Start": "Push Start"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26 cm (10.25\") Citroën Connect Floating Touchscreen",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "4 / 4 + 2 tweeters",
+          "Instrument Cluster": "17.78 cm (7\") Floating Digital TFT cluster"
+        }
+      }
+    },
+    {
+      "slug": "citroen-aircross",
+      "found": true,
+      "sourceUrl": "https://www.citroen.in/models/aircross.html",
+      "notes": "Variants, ex-showroom prices and colours (with hex) from the citroen.in vehicle data API used by the site's variant/price widgets (api.citroenindia.com, price list effective 2026-06-17); specs and features from the official brochure (https://citroenstorageprod.blob.core.windows.net/citroen-assets/brochures/e7a46f26-259a-4fa2-9bf3-17a11faf4369.pdf). Sold as Citroën AircrossX.",
+      "images": [
+        {
+          "url": "https://citroenstorageprod.blob.core.windows.net/citroen-assets/models/14d65713-fd87-440b-ad35-78ed6ccc80d4.png",
+          "type": "exterior",
+          "alt": "Citroën AircrossX side view",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/aircross-x/Aircross_02.png",
+          "type": "exterior",
+          "alt": "Citroën AircrossX",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/aircross-models-page/Aircross_Trans.png",
+          "type": "exterior",
+          "alt": "Citroën AircrossX",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/aircross-x/template_rouge_final.png",
+          "type": "exterior",
+          "alt": "Citroën AircrossX",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/aircross-models-page/highlights/Front_Grille.webp",
+          "type": "exterior",
+          "alt": "Citroën AircrossX front grille",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/aircross-models-page/highlights/comfort.webp",
+          "type": "interior",
+          "alt": "Citroën AircrossX comfort",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/aircross-models-page/highlights/26cm_Floating.webp",
+          "type": "interior",
+          "alt": "Citroën AircrossX 26 cm floating touchscreen",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/aircross-models-page/highlights/6_Airbags.webp",
+          "type": "gallery",
+          "alt": "Citroën AircrossX 6 airbags",
+          "sourcePage": "https://www.citroen.in/models/aircross.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Deep Forest Green",
+          "hex": "#182D09"
+        },
+        {
+          "name": "Garnet Red",
+          "hex": "#733635"
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "#71797E"
+        },
+        {
+          "name": "Polar White",
+          "hex": "#F0F8FB"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "#003697"
+        },
+        {
+          "name": "Cosmo Blue",
+          "hex": "#003249"
+        },
+        {
+          "name": "Perla Nera Black",
+          "hex": "#000000"
+        },
+        {
+          "name": "Galaxy Blue / Perla Nera Black Roof"
+        },
+        {
+          "name": "Garnet Red / Perla Nera Black Roof"
+        },
+        {
+          "name": "Deep Forest Green / Perla Nera Black Roof"
+        },
+        {
+          "name": "Polar White / Perla Nera Black Roof"
+        },
+        {
+          "name": "Cosmo Blue / Polar White Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "You (5S)",
+          "priceExShowroom": 889000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Comfort Edition - You (5S)",
+          "priceExShowroom": 909000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Plus (5S)",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Comfort Edition - Plus (5S)",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Comfort Edition - Turbo You - 7s",
+          "priceExShowroom": 1069500,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Na Max - 5s",
+          "priceExShowroom": 1162000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 82, 1.2L 3-cyl petrol",
+          "power": "82 PS (60 kW) @ 5750 rpm",
+          "torque": "115 Nm @ 3750 rpm"
+        },
+        {
+          "name": "Turbo Plus (7S)",
+          "priceExShowroom": 1199000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Comfort Edition - Turbo Plus (7S)",
+          "priceExShowroom": 1199000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo Max - 5s",
+          "priceExShowroom": 1297000,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo Max - 7s",
+          "priceExShowroom": 1334600,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "190 Nm @ 1750 rpm"
+        },
+        {
+          "name": "Turbo AT Max - 5s",
+          "priceExShowroom": 1414000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Turbo AT Max - 7s",
+          "priceExShowroom": 1451600,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "PureTech 110, 1.2L turbo 3-cyl petrol",
+          "power": "110 PS (81 kW) @ 5500 rpm",
+          "torque": "205 Nm @ 1750-2500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1199 cc",
+          "Max Power": "82 PS (60 kW) @ 5750 rpm / 110 PS (81 kW) @ 5500 rpm",
+          "Max Torque": "115 Nm @ 3750 rpm / 190 Nm @ 1750 rpm (110 MT) / 205 Nm @ 1750-2500 rpm (110 AT)",
+          "Transmission": "5-speed manual / 6-speed manual / 6-speed automatic",
+          "Fuel Type": "Petrol",
+          "Mileage": "17.5 km/l (PureTech 82 MT) / 18.5 km/l (PureTech 110 MT) / 17.6 km/l (PureTech 110 AT)"
+        },
+        "Dimensions": {
+          "Length": "4323 mm",
+          "Width": "1796 mm (without mirrors)",
+          "Height": "1665 mm (5-seater) / 1669 mm (7-seater), with roof rails",
+          "Wheelbase": "2671 mm",
+          "Boot Space": "444 L (5-seater); 5+2: 44 L / 511 L (3rd row removed) / 839 L (3rd row removed & 2nd row folded)",
+          "Fuel Tank Capacity": "45 L",
+          "Seating Capacity": "5 / 5+2 (Flexi-pro 7-seater)",
+          "Tyre Size": "205/65 R16 / 215/60 R17"
+        },
+        "Safety": {
+          "Airbags": "6 (front driver & passenger, front seat side & curtain)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "ESP (Electronic Stability Program)",
+          "NCAP Rating": "5-star BNCAP",
+          "Rear Camera": "Halo 360° Camera (dealer-fitted mandatory accessory at additional cost)",
+          "ISOFIX": "ISOFIX Child Seat Anchorage with Top Tether"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic AC (PureTech 110)",
+          "Ventilated Seats": "Tropicool Ventilated Seats",
+          "Cruise Control": "Cruise Control & Speed Limiter",
+          "Keyless Entry": "Proxi-Sense PEPS System",
+          "Push Button Start": "Push Start"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26 cm (10.25\") Floating Touchscreen",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "4 / 4 + 2 tweeters",
+          "Instrument Cluster": "17.78 cm (7\") Coloured Floating Digital TFT Cluster"
+        }
+      }
+    },
+    {
+      "slug": "citroen-ec3",
+      "found": true,
+      "sourceUrl": "https://www.citroen.in/models/new-e-c3.html",
+      "notes": "Variants, ex-showroom prices and colours (with hex) from the citroen.in vehicle data API used by the site's variant/price widgets (api.citroenindia.com, price list effective 2026-06-17); specs and features from the official brochure (https://citroenstorageprod.blob.core.windows.net/citroen-assets/brochures/705dc82f-9709-4967-9ded-3da530171f68.pdf). Sold as Citroën ë-C3X.",
+      "images": [
+        {
+          "url": "https://citroenstorageprod.blob.core.windows.net/citroen-assets/models/00d2259a-b2cc-4b91-a637-927973650f99.png",
+          "type": "exterior",
+          "alt": "Citroën ë-C3X side view",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/modelcar/EC3_Model.png",
+          "type": "exterior",
+          "alt": "Citroën ë-C3X",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Drive.webp",
+          "type": "exterior",
+          "alt": "Citroën ë-C3X drive",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Fast_Charger.webp",
+          "type": "gallery",
+          "alt": "Citroën ë-C3X DC fast charging",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Refined_Cabin_Design.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X refined cabin design",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Spacious_Cabin.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X spacious cabin",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Technology.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X technology",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/highlights/Wireless_Charger.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X wireless charger",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/comfort/Leatherette_Luxury.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X leatherette seats",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/comfort/Premium_Cabin_Experience.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X premium cabin",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/comfort/Always_Connected.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X always connected",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/2026/e-c3x/comfort/Information_Glance.png",
+          "type": "interior",
+          "alt": "Citroën ë-C3X information at a glance",
+          "sourcePage": "https://www.citroen.in/models/new-e-c3.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Polar White",
+          "hex": "#F0F8FB"
+        },
+        {
+          "name": "Perla Nera Black",
+          "hex": "#000000"
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "#71797E"
+        },
+        {
+          "name": "Platinum Grey",
+          "hex": "#E5E4E2"
+        },
+        {
+          "name": "Cosmo Blue",
+          "hex": "#003249"
+        },
+        {
+          "name": "Polar White / Platinum Grey Roof"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "#003697"
+        },
+        {
+          "name": "Cosmo Blue / Polar White Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Live",
+          "priceExShowroom": 1209000,
+          "fuelType": "Electric",
+          "transmission": "Single Speed",
+          "engine": "eC3 Motor",
+          "power": "57 PS",
+          "torque": "143 Nm",
+          "range": "330 km (ARAI)"
+        },
+        {
+          "name": "Live (O)",
+          "priceExShowroom": 1245000,
+          "fuelType": "Electric",
+          "power": "57 PS",
+          "torque": "143 Nm",
+          "range": "330 km (ARAI)"
+        },
+        {
+          "name": "Shine",
+          "priceExShowroom": 1336300,
+          "fuelType": "Electric",
+          "transmission": "Single Speed",
+          "engine": "eC3 Motor",
+          "power": "57 PS",
+          "torque": "143 Nm",
+          "range": "330 km (ARAI)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "57 PS",
+          "Max Torque": "143 Nm",
+          "Transmission": "Single Speed Automatic",
+          "Fuel Type": "Electric",
+          "Top Speed": "107 km/h"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "29.2 kWh",
+          "Claimed Range": "330 km (ARAI certified)",
+          "DC Fast Charging Time": "57 min (10-80%)",
+          "AC Charging Time": "10 h 30 min (10-100%, 15 A plug point)",
+          "Motor Power": "57 PS (Permanent Magnet Synchronous Motor)",
+          "Motor Torque": "143 Nm"
+        },
+        "Dimensions": {
+          "Length": "3981 mm",
+          "Width": "1733 mm (without mirrors)",
+          "Height": "1586 mm / 1604 mm (with roof rails)",
+          "Wheelbase": "2540 mm",
+          "Boot Space": "315 L",
+          "Kerb Weight": "1266 - 1320 kg",
+          "Tyre Size": "195/65 R15"
+        },
+        "Safety": {
+          "Airbags": "6 (front driver & passenger standard; side & curtain on top variant)",
+          "ABS": "ABS with EBD",
+          "Rear Camera": "Rear-View Camera",
+          "ISOFIX": "ISOFIX Child Seat Anchorage with Top Tether"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26 cm Citroën Connect Touchscreen / 25 cm Android Touchscreen",
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay and Android Auto",
+          "Speakers": "4",
+          "Instrument Cluster": "Digital Cluster (LCD) / 17.78 cm Colour Digital TFT Cluster"
+        }
+      }
+    },
+    {
+      "slug": "citroen-c5-aircross",
+      "found": true,
+      "sourceUrl": "https://www.citroen.in/models/c5-aircross.html",
+      "notes": "Variants, ex-showroom prices and colours (with hex) from the citroen.in vehicle data API used by the site's variant/price widgets (api.citroenindia.com, price list effective 2026-04-20); specs and features from the official brochure (https://citroenstorageprod.blob.core.windows.net/citroen-assets/brochures/320446c3-11fb-4cd4-8b96-92ec091259ee.pdf). Sold as Citroën C5 Aircross.",
+      "images": [
+        {
+          "url": "https://citroenstorageprod.blob.core.windows.net/citroen-assets/models/35de8b22-8b69-4e83-be8c-e11ef3eb0990.png",
+          "type": "exterior",
+          "alt": "Citroën C5 Aircross side view",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c5/model/C5.png",
+          "type": "exterior",
+          "alt": "Citroën C5 Aircross",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c5/highlights/Design.webp",
+          "type": "exterior",
+          "alt": "Citroën C5 Aircross design",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c5/highlights/Comfort.webp",
+          "type": "interior",
+          "alt": "Citroën C5 Aircross comfort",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c5/highlights/Tech.webp",
+          "type": "interior",
+          "alt": "Citroën C5 Aircross technology",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        },
+        {
+          "url": "https://www.citroen.in/content/dam/citroen/india/models/c5/highlights/Safety.webp",
+          "type": "gallery",
+          "alt": "Citroën C5 Aircross safety",
+          "sourcePage": "https://www.citroen.in/models/c5-aircross.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Eclipse Blue",
+          "hex": "#456074"
+        },
+        {
+          "name": "Eclipse Blue / Black Roof Roof"
+        },
+        {
+          "name": "Perla Nera Black",
+          "hex": "#000000"
+        },
+        {
+          "name": "Cumulus Grey",
+          "hex": "#FDFFD5"
+        },
+        {
+          "name": "Cumulus Grey / Black Roof Roof"
+        },
+        {
+          "name": "Pearl White",
+          "hex": "#F8F6F0"
+        },
+        {
+          "name": "Pearl White / Black Roof Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Shine",
+          "priceExShowroom": 3732400,
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "2.0L diesel, 1997 cc",
+          "power": "177 PS (130 kW) @ 3750 rpm",
+          "torque": "400 Nm @ 2000 rpm",
+          "mileage": "17.5 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1997 cc",
+          "Max Power": "177 PS (130 kW) @ 3750 rpm",
+          "Max Torque": "400 Nm @ 2000 rpm",
+          "Transmission": "8-Speed Automatic",
+          "Fuel Type": "Diesel",
+          "Mileage": "17.5 km/l"
+        },
+        "Dimensions": {
+          "Length": "4500 mm",
+          "Width": "1969 mm",
+          "Height": "1710 mm (unladen)",
+          "Wheelbase": "2730 mm",
+          "Boot Space": "580 - 720 L (rear seats in forward position) / 1630 L (rear seats folded)",
+          "Fuel Tank Capacity": "52.5 L",
+          "Kerb Weight": "1685 kg",
+          "Tyre Size": "235/55 R18",
+          "Gross Vehicle Weight": "2060 kg"
+        },
+        "Safety": {
+          "Airbags": "6 (front driver & passenger, front seat side, curtain)",
+          "Electronic Stability Control": "Electronic Stability Program",
+          "Rear Camera": "Reversing Camera Displayed On Central Screen",
+          "Traction Control": "Traction Control"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Opening Panoramic Sunroof",
+          "Climate Control": "Dual Zone Electronic Automatic Temperature Control",
+          "Cruise Control": "Cruise Control with Speed Limiter",
+          "Keyless Entry": "Keyless Entry - Smart Key",
+          "Push Button Start": "Push Button Start"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Mirror Screen (Apple CarPlay and Android Auto)",
+          "Speakers": "6",
+          "Instrument Cluster": "31.24 cm Customisable Digital Instrument Cluster"
+        }
+      }
+    }
+  ]
+}

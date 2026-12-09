@@ -1,10 +1,10 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
     <div className="space-y-0">
       {/* Hero skeleton */}
-      <div className="relative h-[420px] sm:h-[520px] bg-gray-900 overflow-hidden">
+      <div className="relative h-[420px] sm:h-[520px] bg-slate-900 overflow-hidden">
         <S c="absolute inset-0 rounded-none opacity-30" />
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 px-4">
           <S c="h-4 w-32 rounded-full" />
@@ -23,7 +23,7 @@ export default function Loading() {
       </div>
 
       {/* Promo strip */}
-      <div className="bg-gray-100 py-3 px-4 flex gap-6 overflow-hidden">
+      <div className="bg-slate-100 py-3 px-4 flex gap-6 overflow-hidden">
         {Array.from({ length: 5 }).map((_, i) => (
           <div key={i} className="flex items-center gap-2 shrink-0">
             <S c="h-4 w-4 rounded-full" />
@@ -40,7 +40,7 @@ export default function Loading() {
         </div>
         <div className="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-8 gap-3">
           {Array.from({ length: 8 }).map((_, i) => (
-            <div key={i} className="flex flex-col items-center gap-2 p-3 bg-white rounded-2xl border border-gray-100">
+            <div key={i} className="flex flex-col items-center gap-2 p-3 bg-white rounded-2xl border border-slate-100">
               <S c="h-12 w-12 rounded-full" />
               <S c="h-3 w-14" />
             </div>
@@ -58,7 +58,7 @@ export default function Loading() {
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
           {Array.from({ length: 8 }).map((_, i) => (
-            <div key={i} className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
+            <div key={i} className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
               <S c="h-44 w-full rounded-none" />
               <div className="p-4 space-y-2">
                 <S c="h-4 w-20" />
@@ -75,7 +75,7 @@ export default function Loading() {
       </div>
 
       {/* Stats + News strip */}
-      <div className="bg-gray-50 py-10">
+      <div className="bg-slate-50 py-10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
             {Array.from({ length: 4 }).map((_, i) => (

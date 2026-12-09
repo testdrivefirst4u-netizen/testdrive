@@ -1,6 +1,6 @@
 import type React from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Plus_Jakarta_Sans } from 'next/font/google';
+import { Inter, Space_Grotesk } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
 import { Toaster } from '@/components/ui/sonner';
@@ -8,10 +8,12 @@ import { getSiteUrl } from '@/lib/site-url';
 
 const SITE_URL = getSiteUrl();
 
-const jakarta = Plus_Jakarta_Sans({
+// Body: Inter. Headings: Space Grotesk (wired as ont-heading in tailwind.config.ts).
+const inter = Inter({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
+const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
-  variable: '--font-jakarta',
-  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-heading',
+  weight: ['500', '600', '700'],
   display: 'swap',
 });
 
@@ -21,13 +23,13 @@ export const metadata: Metadata = {
     template: '%s | TestDriveFirst',
   },
   description:
-    "India's #1 auto marketplace — compare prices, specs & expert reviews for 2,000+ cars, bikes and EVs. Book test drives, find dealers, calculate EMI.",
+    "Compare on-road prices, specs and reviews for new cars, bikes and EVs in India. Book a free test drive, find dealers and calculate EMI.",
   metadataBase: new URL(SITE_URL),
   keywords: [
     'new cars india',
     'buy cars online',
     'compare cars india',
-    'car prices 2025',
+    'car prices india',
     'bikes india',
     'electric vehicles india',
     'car dealers near me',
@@ -42,7 +44,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'TestDriveFirst',
-    images: [{ url: `${SITE_URL}/og-home.jpg`, width: 1200, height: 630 }],
+    images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -64,7 +66,7 @@ const orgJsonLd = {
   '@type': 'Organization',
   name: 'TestDriveFirst',
   url: SITE_URL,
-  logo: `${SITE_URL}/logo.png`,
+  logo: `${SITE_URL}/images/logo.png`,
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',
@@ -93,20 +95,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang='en' className={jakarta.variable}>
-      <head>
-        <link rel='preconnect' href='https://fonts.googleapis.com' />
-        <link
-          rel='preconnect'
-          href='https://fonts.gstatic.com'
-          crossOrigin='anonymous'
-        />
-      </head>
-      <body className={`${jakarta.className} antialiased`}>
+    <html lang='en-IN' className={`${inter.variable} ${spaceGrotesk.variable}`}>
+      <body className='font-sans antialiased'>
         <script
           type='application/ld+json'
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([orgJsonLd, websiteJsonLd]),
+            __html: JSON.stringify([orgJsonLd, websiteJsonLd]).replace(/</g, '\\u003c'),
           }}
         />
         {children}

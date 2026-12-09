@@ -42,7 +42,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   }
 
   const hashed = await bcrypt.hash(password, 12);
-  await prisma.user.update({ where: { id }, data: { password: hashed } });
+  await prisma.user.update({ where: { id }, data: { password: hashed, passwordChangedAt: new Date() } });
 
   return NextResponse.json({ success: true });
 }

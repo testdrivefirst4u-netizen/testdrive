@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import { EMICalculator } from "@/components/emi-calculator";
 import Link from "next/link";
 import { Calculator, ChevronRight, Shield, TrendingDown, CreditCard, Info } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Car EMI Calculator India 2026 | Walley",
-  description: "Calculate your car loan EMI instantly. Enter car price, down payment, interest rate & tenure to get accurate monthly instalment. Compare banks.",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "Car EMI Calculator India 2026 | TestDriveFirst",
+  description: "Calculate your car loan EMI instantly. Enter car price, down payment, interest rate and tenure to estimate your monthly instalment and total interest.",
+  canonicalPath: "/emi-calculator",
+});
 
 export default function EMICalculatorPage() {
   return (
@@ -57,15 +59,15 @@ export default function EMICalculatorPage() {
           {/* Sidebar */}
           <aside className="space-y-5">
             {/* Info card */}
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
               <div className="flex items-center gap-2 mb-3">
-                <Info className="w-4 h-4 text-blue-600" />
-                <p className="text-sm font-bold text-gray-800">How EMI is Calculated</p>
+                <Info className="w-4 h-4 text-blue-700" />
+                <p className="text-sm font-bold text-slate-800">How EMI is Calculated</p>
               </div>
-              <p className="text-xs text-gray-500 leading-relaxed mb-3">
-                EMI = <code className="bg-gray-50 px-1 py-0.5 rounded text-blue-700">P × r × (1+r)ⁿ / ((1+r)ⁿ − 1)</code>
+              <p className="text-xs text-slate-500 leading-relaxed mb-3">
+                EMI = <code className="bg-slate-50 px-1 py-0.5 rounded text-blue-700">P × r × (1+r)ⁿ / ((1+r)ⁿ − 1)</code>
               </p>
-              <ul className="text-xs text-gray-500 space-y-1">
+              <ul className="text-xs text-slate-500 space-y-1">
                 <li><strong>P</strong> = Principal loan amount</li>
                 <li><strong>r</strong> = Monthly interest rate</li>
                 <li><strong>n</strong> = Number of months</li>
@@ -73,8 +75,8 @@ export default function EMICalculatorPage() {
             </div>
 
             {/* Average rates */}
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <p className="text-sm font-bold text-gray-800 mb-3">Bank Interest Rates</p>
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+              <p className="text-sm font-bold text-slate-800 mb-3">Bank Interest Rates</p>
               <div className="space-y-2">
                 {[
                   { bank: "SBI",       rate: "8.85%",  tag: ""       },
@@ -83,8 +85,8 @@ export default function EMICalculatorPage() {
                   { bank: "Axis Bank", rate: "9.25%",  tag: ""       },
                   { bank: "Kotak",     rate: "8.99%",  tag: ""       },
                 ].map((b) => (
-                  <div key={b.bank} className="flex items-center justify-between text-xs border-b border-gray-50 pb-1.5">
-                    <span className="text-gray-600">{b.bank}</span>
+                  <div key={b.bank} className="flex items-center justify-between text-xs border-b border-slate-50 pb-1.5">
+                    <span className="text-slate-600">{b.bank}</span>
                     <span className="flex items-center gap-1.5">
                       <span className="font-bold text-blue-700">{b.rate}</span>
                       {b.tag && <span className="text-[10px] bg-green-100 text-green-700 font-bold px-1.5 rounded-full">{b.tag}</span>}
@@ -92,7 +94,7 @@ export default function EMICalculatorPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-[10px] text-gray-400 mt-2">*Indicative rates. Check with bank for latest.</p>
+              <p className="text-[10px] text-slate-400 mt-2">*Indicative rates. Check with bank for latest.</p>
             </div>
 
             {/* CTA */}

@@ -1,4 +1,5 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { ViewPing } from "@/components/view-ping";
 import type { Metadata } from "next";
 import prisma from "@/lib/prisma";
 import { VehicleDetailPage } from "@/components/vehicle-detail-page";
@@ -27,6 +28,7 @@ async function getVehicle(brand: string, model: string) {
       slug: model,
       brand: { slug: brand },
       status: "PUBLISHED",
+      type: "CAR", // bikes/EV/commercial have their own routes; avoid duplicate pages here
     },
     include: {
       brand: { select: { name: true, slug: true, logo: true } },
@@ -67,11 +69,17 @@ export default async function CarDetailPage({ params }: Props) {
   const { brand, model } = await params;
   const vehicle = await getVehicle(brand, model);
 
-  if (!vehicle) notFound();
+  if (!vehicle) {
+    // Vehicle re-typed (e.g. an EV first entered as CAR): send old /cars/ links to its new home.
+    const moved = await prisma.vehicle.findFirst({
+      where: { slug: model, brand: { slug: brand }, status: "PUBLISHED", type: { not: "CAR" } },
+      select: { type: true },
+    });
+    const base = moved && ({ EV: "/ev", BIKE: "/bikes", SCOOTER: "/bikes", COMMERCIAL: "/commercial" } as Record<string, string>)[moved.type];
+    if (base) permanentRedirect(`${base}/${brand}/${model}`);
+    notFound();
+  }
 
-  prisma.vehicle
-    .update({ where: { id: vehicle.id }, data: { viewCount: { increment: 1 } } })
-    .catch(() => {});
 
   const similar = await prisma.vehicle.findMany({
     where: { brandId: vehicle.brandId, status: "PUBLISHED", id: { not: vehicle.id } },
@@ -88,6 +96,7 @@ export default async function CarDetailPage({ params }: Props) {
       priceMax: vehicle.priceMax,
       image: vehicle.images[0]?.url,
       url: `/cars/${brand}/${model}`,
+      discontinued: (vehicle as any).availabilityStatus === "discontinued",
     }),
     breadcrumbJsonLd([
       { name: "Home",              url: "/" },
@@ -104,7 +113,8 @@ export default async function CarDetailPage({ params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <ViewPing kind="vehicle" ids={[vehicle.id]} />
       <VehicleDetailPage vehicle={vehicle as any} similar={similar as any} vehicleType="car" />
     </>
   );

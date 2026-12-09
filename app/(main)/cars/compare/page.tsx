@@ -46,7 +46,7 @@ function PairCard({ a, b }: { a: { name: string; slug: string; priceDisplay: str
   return (
     <Link
       href={`/cars/compare/${vsSlug}`}
-      className="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-blue-200 transition-all group block"
+      className="bg-white border border-slate-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md hover:border-blue-200 transition-all group block"
     >
       <div className="relative flex gap-2 bg-slate-50 p-3">
         <div className="flex-1 relative h-16 bg-white rounded-lg overflow-hidden shadow-sm">
@@ -70,7 +70,7 @@ function PairCard({ a, b }: { a: { name: string; slug: string; priceDisplay: str
             <p className="text-[10px] text-blue-700 font-semibold">{price(b)}</p>
           </div>
         </div>
-        <p className="text-center text-[10px] text-blue-600 font-semibold group-hover:underline">Compare →</p>
+        <p className="text-center text-[10px] text-blue-700 font-semibold group-hover:underline">Compare →</p>
       </div>
     </Link>
   );
@@ -91,7 +91,7 @@ export default async function CarsComparePage() {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }} />
 
       {/* Hero */}
       <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-blue-900 text-white py-10">
@@ -126,7 +126,7 @@ export default async function CarsComparePage() {
         {pairs.length >= 2 && (
           <div>
             <div className="flex items-center gap-2 mb-5">
-              <TrendingUp className="w-4 h-4 text-blue-600" />
+              <TrendingUp className="w-4 h-4 text-blue-700" />
               <h2 className="text-lg font-bold text-slate-900">Popular Car Comparisons</h2>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -136,7 +136,7 @@ export default async function CarsComparePage() {
         )}
 
         {/* How to use */}
-        <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+        <div className="bg-white rounded-xl border border-slate-100 shadow-sm p-6">
           <h2 className="text-base font-bold text-slate-900 mb-4">How to Compare Cars</h2>
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
             {[
@@ -151,7 +151,7 @@ export default async function CarsComparePage() {
                 </div>
                 <div>
                   <p className="font-semibold text-sm text-slate-800">{item.title}</p>
-                  <p className="text-xs text-gray-500">{item.desc}</p>
+                  <p className="text-xs text-slate-500">{item.desc}</p>
                 </div>
               </div>
             ))}

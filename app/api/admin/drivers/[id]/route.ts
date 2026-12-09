@@ -28,6 +28,7 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
       return NextResponse.json({ error: "Password must be at least 8 characters" }, { status: 400 });
     }
     data.password = await bcrypt.hash(password, 12);
+    data.passwordChangedAt = new Date();
   }
   if (isActive !== undefined) data.isActive = !!isActive;
 

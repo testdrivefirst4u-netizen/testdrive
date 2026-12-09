@@ -3,7 +3,7 @@ import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL  = getSiteUrl();
 const SITE_NAME = process.env.NEXT_PUBLIC_SITE_NAME || "TestDriveFirst";
-const LOGO_URL  = `${SITE_URL}/logo.png`;
+const LOGO_URL  = `${SITE_URL}/images/logo.png`;
 
 const PUBLISHER = {
   "@type": "Organization",
@@ -40,10 +40,14 @@ export function buildMetadata({
     ? (canonicalOverride.startsWith("http") ? canonicalOverride : `${SITE_URL}${canonicalOverride}`)
     : null;
   const canonical = override || (canonicalPath ? `${SITE_URL}${canonicalPath}` : SITE_URL);
-  const imageEntry = ogImage ? [{ url: ogImage, width: 1200, height: 630, alt: title }] : [];
+  const image = ogImage || "/opengraph-image";
+  const imageEntry = [{ url: image, alt: title }];
+  // `absolute` stops the root layout's "%s | SiteName" template from adding a second suffix;
+  // titles that already carry a "| Brand" suffix are used as-is.
+  const fullTitle = title.includes(" | ") ? title : `${title} | ${SITE_NAME}`;
 
   return {
-    title: `${title} | ${SITE_NAME}`,
+    title: { absolute: fullTitle },
     description,
     keywords,
     alternates: { canonical },
@@ -67,7 +71,7 @@ export function buildMetadata({
       card:        "summary_large_image",
       title,
       description,
-      images: ogImage ? [ogImage] : [],
+      images: [image],
     },
     robots: { index: true, follow: true },
   };
@@ -83,6 +87,7 @@ export function vehicleJsonLd(vehicle: {
   priceMax?: number | null;
   image?: string;
   url: string;
+  discontinued?: boolean;
 }) {
   return {
     "@context": "https://schema.org",
@@ -95,7 +100,7 @@ export function vehicleJsonLd(vehicle: {
       lowPrice:        vehicle.priceMin,
       highPrice:       vehicle.priceMax,
       priceCurrency:   "INR",
-      availability:    "https://schema.org/InStock",
+      availability:    vehicle.discontinued ? "https://schema.org/Discontinued" : "https://schema.org/InStock",
     },
     image: vehicle.image,
     url:   `${SITE_URL}${vehicle.url}`,
@@ -129,7 +134,7 @@ export function newsArticleJsonLd(article: {
     "@type":          "NewsArticle",
     headline:         article.title,
     description:      article.description || "",
-    image:            article.coverImage || `${SITE_URL}/og-home.jpg`,
+    image:            article.coverImage || `${SITE_URL}/opengraph-image`,
     url:              `${SITE_URL}/news/${article.slug}`,
     datePublished:    article.publishedAt ? new Date(article.publishedAt).toISOString() : undefined,
     dateModified:     article.updatedAt   ? new Date(article.updatedAt).toISOString()   : undefined,
@@ -153,7 +158,7 @@ export function blogPostingJsonLd(post: {
     "@type":          "BlogPosting",
     headline:         post.title,
     description:      post.description || "",
-    image:            post.coverImage || `${SITE_URL}/og-home.jpg`,
+    image:            post.coverImage || `${SITE_URL}/opengraph-image`,
     url:              `${SITE_URL}/blog/${post.slug}`,
     datePublished:    post.publishedAt ? new Date(post.publishedAt).toISOString() : undefined,
     dateModified:     post.updatedAt   ? new Date(post.updatedAt).toISOString()   : undefined,

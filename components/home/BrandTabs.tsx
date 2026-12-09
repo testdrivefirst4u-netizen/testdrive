@@ -26,9 +26,9 @@ const TABS = [
     label: "Cars",
     icon:  Car,
     href:  "/cars",
-    activeBg:   "bg-blue-600 text-white shadow-lg shadow-blue-500/30",
-    inactiveBg: "text-slate-600 hover:bg-blue-50 hover:text-blue-700",
-    dot:   "bg-blue-600",
+    activeBg:   "bg-blue-700 text-white shadow-lg shadow-blue-500/30",
+    inactiveBg: "text-slate-600 hover:bg-blue-50 hover:text-blue-800",
+    dot:   "bg-blue-700",
     eyebrow: "New Car Brands",
     viewAll: "/cars",
   },
@@ -81,7 +81,7 @@ function BrandCard({
   return (
     <Link
       href={href}
-      className="group relative flex flex-col items-center gap-2.5 bg-white border border-gray-100 rounded-2xl px-3 pt-4 pb-3.5 hover:border-blue-200 hover:shadow-md transition-all duration-200 cursor-pointer"
+      className="group relative flex flex-col items-center gap-2.5 bg-white border border-slate-100 rounded-2xl px-3 pt-4 pb-3.5 hover:border-blue-200 hover:shadow-md transition-all duration-200 cursor-pointer"
     >
       {/* Trending badge — top 3 */}
       {rank < 3 && (
@@ -91,7 +91,7 @@ function BrandCard({
       )}
 
       {/* Logo */}
-      <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-slate-50 border border-gray-100 flex items-center justify-center overflow-hidden group-hover:border-blue-100 group-hover:bg-blue-50/40 transition-all duration-200 shadow-sm">
+      <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-slate-50 border border-slate-100 flex items-center justify-center overflow-hidden group-hover:border-blue-100 group-hover:bg-blue-50/40 transition-all duration-200 shadow-sm">
         {brand.logo ? (
           <Image
             src={brand.logo}
@@ -130,7 +130,7 @@ export function BrandTabs({ cars, bikes, electric, commercial }: Props) {
   const brands = data[active];
 
   return (
-    <section className="py-10 sm:py-12 bg-white border-b border-gray-100">
+    <section className="py-10 sm:py-12 bg-white border-b border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
 
         {/* Header row */}
@@ -157,7 +157,7 @@ export function BrandTabs({ cars, bikes, electric, commercial }: Props) {
                 key={t.key}
                 onClick={() => setActive(t.key)}
                 className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold shrink-0 transition-all duration-200 ${
-                  isActive ? t.activeBg : `bg-slate-50 border border-gray-100 ${t.inactiveBg}`
+                  isActive ? t.activeBg : `bg-slate-50 border border-slate-100 ${t.inactiveBg}`
                 }`}
               >
                 <t.icon className={`w-4 h-4 ${isActive ? "text-white" : ""}`} />
@@ -165,7 +165,7 @@ export function BrandTabs({ cars, bikes, electric, commercial }: Props) {
                 <span className={`text-[10px] font-black px-1.5 py-0.5 rounded-full leading-none ${
                   isActive
                     ? "bg-white/20 text-white"
-                    : "bg-gray-100 text-slate-500"
+                    : "bg-slate-100 text-slate-500"
                 }`}>
                   {data[t.key].length}
                 </span>
@@ -195,7 +195,7 @@ export function BrandTabs({ cars, bikes, electric, commercial }: Props) {
               href={tab.viewAll}
               className="flex flex-col items-center justify-center gap-2.5 bg-gradient-to-br from-blue-50 to-slate-100 border border-blue-100 hover:border-blue-300 rounded-2xl px-3 pt-4 pb-3.5 transition-all duration-200 hover:shadow-md group"
             >
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-blue-600 flex items-center justify-center shadow-md shadow-blue-500/20 group-hover:scale-110 transition-transform duration-200">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-blue-700 flex items-center justify-center shadow-md shadow-blue-500/20 group-hover:scale-110 transition-transform duration-200">
                 <ChevronRight className="w-6 h-6 text-white" />
               </div>
               <p className="text-[10px] sm:text-xs font-bold text-blue-700 text-center leading-tight">

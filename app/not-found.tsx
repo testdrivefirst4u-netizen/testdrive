@@ -10,7 +10,7 @@ export default function NotFound() {
           <Car className="w-5 h-5 text-white" />
         </div>
         <div className="text-left">
-          <p className="font-extrabold text-white text-base leading-none">Walley</p>
+          <p className="font-extrabold text-white text-base leading-none">TestDriveFirst</p>
           <p className="text-[9px] text-slate-400 uppercase tracking-wider">by Broaddcast</p>
         </div>
       </Link>

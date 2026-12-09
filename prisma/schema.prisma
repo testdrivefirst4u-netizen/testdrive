@@ -51,6 +51,8 @@ model User {
   phone       String?
   isActive    Boolean  @default(true)
   lastLogin   DateTime?
+  // Set whenever the password changes; sessions issued before this are rejected (lib/session-guard.ts)
+  passwordChangedAt DateTime?
   // CRM: which dealer this user belongs to (DEALER_ADMIN or SALES_EXECUTIVE)
   dealerId    String?  @db.ObjectId
   createdAt   DateTime @default(now())
@@ -939,6 +941,9 @@ model NewsletterSubscriber {
   tags           String[]  @default([])
   subscribedAt   DateTime  @default(now())
   unsubscribedAt DateTime?
+  // Double opt-in: status starts "pending" until the emailed link is clicked.
+  confirmTokenHash String?
+  confirmSentAt    DateTime?
 
   @@map("newsletter_subscribers")
 }

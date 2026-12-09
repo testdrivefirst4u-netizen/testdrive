@@ -192,16 +192,16 @@ export default function OfferPopup({
       return (
         <div className="flex items-center gap-2 mt-1.5">
           <Loader2 className="w-3.5 h-3.5 animate-spin text-blue-500 shrink-0" />
-          <span className="text-sm text-gray-500">Detecting your city…</span>
+          <span className="text-sm text-slate-500">Detecting your city…</span>
         </div>
       );
     }
     if (locState === "done" && !cityEditing) {
       return (
         <div className="flex items-center justify-between mt-1.5">
-          <span className="font-semibold text-gray-900">{city}</span>
+          <span className="font-semibold text-slate-900">{city}</span>
           <button type="button" onClick={() => setCityEditing(true)}
-            className="text-xs text-blue-600 font-medium hover:underline">
+            className="text-xs text-blue-700 font-medium hover:underline">
             Change
           </button>
         </div>
@@ -221,18 +221,18 @@ export default function OfferPopup({
               if (e.key === "Escape") { setCityEditing(false); setSuggestions([]); }
             }}
             placeholder="Type your city…"
-            className="w-full outline-none bg-transparent font-semibold text-gray-800 placeholder:font-normal placeholder:text-gray-400 text-sm"
+            className="w-full outline-none bg-transparent font-semibold text-slate-800 placeholder:font-normal placeholder:text-slate-400 text-sm"
           />
           {/* Autocomplete dropdown */}
           {citySuggestions.length > 0 && (
-            <div className="absolute left-0 right-0 top-full mt-1 bg-white border border-gray-200 rounded-xl shadow-lg z-10 overflow-hidden">
+            <div className="absolute left-0 right-0 top-full mt-1 bg-white border border-slate-200 rounded-xl shadow-lg z-10 overflow-hidden">
               {citySuggestions.map((c) => (
                 <button
                   key={c} type="button"
                   onClick={() => saveCity(c)}
-                  className="w-full text-left px-3 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors"
+                  className="w-full text-left px-3 py-2 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-800 transition-colors"
                 >
-                  <MapPin className="w-3 h-3 inline mr-1.5 text-gray-400" />{c}
+                  <MapPin className="w-3 h-3 inline mr-1.5 text-slate-400" />{c}
                 </button>
               ))}
             </div>
@@ -254,7 +254,7 @@ export default function OfferPopup({
 
         {(locState === "denied" || locState === "error") && (
           <button type="button" onClick={detectLocation}
-            className="flex items-center gap-1 text-[11px] text-blue-600 font-semibold hover:underline">
+            className="flex items-center gap-1 text-[11px] text-blue-700 font-semibold hover:underline">
             <Navigation className="w-3 h-3" />
             {locState === "denied" ? "Re-enable & detect location" : "Try detecting again"}
           </button>
@@ -310,9 +310,9 @@ export default function OfferPopup({
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
                 <CheckCircle className="w-8 h-8 text-green-600" />
               </div>
-              <h3 className="text-lg font-extrabold text-gray-900 mb-1">Request Sent!</h3>
-              <p className="text-gray-500 text-sm mb-4">
-                Hi <span className="font-semibold text-gray-800">{name}</span>, our team will
+              <h3 className="text-lg font-extrabold text-slate-900 mb-1">Request Sent!</h3>
+              <p className="text-slate-500 text-sm mb-4">
+                Hi <span className="font-semibold text-slate-800">{name}</span>, our team will
                 contact you{whatsapp ? " on WhatsApp" : ""} within{" "}
                 <span className="font-semibold text-blue-700">30 minutes</span> with exclusive
                 offers on <span className="font-semibold">{carName}</span>.
@@ -335,15 +335,15 @@ export default function OfferPopup({
               {/* Step indicator */}
               <div className="flex items-center gap-2 mb-1">
                 <div className="flex gap-1.5">
-                  <div className="w-6 h-1.5 rounded-full bg-blue-600" />
-                  <div className="w-6 h-1.5 rounded-full bg-gray-200" />
+                  <div className="w-6 h-1.5 rounded-full bg-blue-700" />
+                  <div className="w-6 h-1.5 rounded-full bg-slate-200" />
                 </div>
-                <span className="text-[10px] text-gray-400 font-medium">Step 1 of 2 — Your details</span>
+                <span className="text-[10px] text-slate-400 font-medium">Step 1 of 2 — Your details</span>
               </div>
 
               {/* Name */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors">
-                <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider flex items-center gap-1">
+              <div className="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors">
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1">
                   <User className="w-3 h-3" /> Full Name <span className="text-red-400">*</span>
                 </p>
                 <input
@@ -353,17 +353,17 @@ export default function OfferPopup({
                   onChange={(e) => { setName(e.target.value); setError(""); }}
                   onKeyDown={(e) => { if (e.key === "Enter") goStep2(); }}
                   placeholder="Enter your full name"
-                  className="w-full outline-none bg-transparent font-semibold text-gray-800 mt-1 placeholder:font-normal placeholder:text-gray-400 text-sm"
+                  className="w-full outline-none bg-transparent font-semibold text-slate-800 mt-1 placeholder:font-normal placeholder:text-slate-400 text-sm"
                 />
               </div>
 
               {/* Mobile */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors">
-                <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider flex items-center gap-1">
+              <div className="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors">
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1">
                   <Phone className="w-3 h-3" /> Mobile Number <span className="text-red-400">*</span>
                 </p>
                 <div className="flex items-center gap-2 mt-1">
-                  <span className="font-bold text-gray-700 text-sm">+91</span>
+                  <span className="font-bold text-slate-700 text-sm">+91</span>
                   <input
                     type="tel"
                     inputMode="numeric"
@@ -371,17 +371,17 @@ export default function OfferPopup({
                     onChange={(e) => { setMobile(e.target.value.replace(/\D/g, "").slice(0, 10)); setError(""); }}
                     onKeyDown={(e) => { if (e.key === "Enter") goStep2(); }}
                     placeholder="10-digit number"
-                    className="flex-1 outline-none bg-transparent font-semibold text-gray-800 placeholder:font-normal placeholder:text-gray-400 text-sm"
+                    className="flex-1 outline-none bg-transparent font-semibold text-slate-800 placeholder:font-normal placeholder:text-slate-400 text-sm"
                   />
-                  <span className={`text-[10px] font-bold shrink-0 ${mobile.length === 10 ? "text-green-600" : "text-gray-300"}`}>
+                  <span className={`text-[10px] font-bold shrink-0 ${mobile.length === 10 ? "text-green-600" : "text-slate-300"}`}>
                     {mobile.length}/10
                   </span>
                 </div>
               </div>
 
               {/* City */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors relative">
-                <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider flex items-center gap-1">
+              <div className="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-3 focus-within:border-blue-400 focus-within:bg-white transition-colors relative">
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1">
                   <MapPin className={`w-3 h-3 ${locState === "detecting" ? "text-blue-400 animate-pulse" : ""}`} />
                   Your City
                 </p>
@@ -392,14 +392,14 @@ export default function OfferPopup({
               <button
                 type="button"
                 onClick={() => setWhatsapp((p) => !p)}
-                className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-xl border transition-all ${whatsapp ? "bg-[#f0fdf4] border-[#86efac]" : "bg-gray-50 border-gray-200"}`}
+                className={`w-full flex items-center gap-3 px-3.5 py-3 rounded-xl border transition-all ${whatsapp ? "bg-[#f0fdf4] border-[#86efac]" : "bg-slate-50 border-slate-200"}`}
               >
-                <div className={`w-9 h-5 rounded-full flex items-center transition-all relative ${whatsapp ? "bg-[#25D366]" : "bg-gray-300"}`}>
+                <div className={`w-9 h-5 rounded-full flex items-center transition-all relative ${whatsapp ? "bg-[#25D366]" : "bg-slate-300"}`}>
                   <div className={`w-4 h-4 bg-white rounded-full shadow absolute transition-all ${whatsapp ? "left-[18px]" : "left-[2px]"}`} />
                 </div>
                 <div className="flex items-center gap-1.5 text-sm">
-                  <MessageCircle className={`w-4 h-4 ${whatsapp ? "text-[#25D366]" : "text-gray-400"}`} />
-                  <span className={`font-semibold ${whatsapp ? "text-gray-800" : "text-gray-500"}`}>
+                  <MessageCircle className={`w-4 h-4 ${whatsapp ? "text-[#25D366]" : "text-slate-400"}`} />
+                  <span className={`font-semibold ${whatsapp ? "text-slate-800" : "text-slate-500"}`}>
                     Get updates on WhatsApp
                   </span>
                 </div>
@@ -427,10 +427,10 @@ export default function OfferPopup({
               {/* Step indicator */}
               <div className="flex items-center gap-2 mb-1">
                 <div className="flex gap-1.5">
-                  <div className="w-6 h-1.5 rounded-full bg-blue-600" />
-                  <div className="w-6 h-1.5 rounded-full bg-blue-600" />
+                  <div className="w-6 h-1.5 rounded-full bg-blue-700" />
+                  <div className="w-6 h-1.5 rounded-full bg-blue-700" />
                 </div>
-                <span className="text-[10px] text-gray-400 font-medium">Step 2 of 2 — Preferences</span>
+                <span className="text-[10px] text-slate-400 font-medium">Step 2 of 2 — Preferences</span>
               </div>
 
               {/* Summary chip */}
@@ -440,21 +440,21 @@ export default function OfferPopup({
                   <p className="text-sm font-bold text-blue-800">{name} · +91 {mobile}</p>
                 </div>
                 <button type="button" onClick={() => { setStep(1); setError(""); }}
-                  className="text-[10px] text-blue-600 font-semibold underline">
+                  className="text-[10px] text-blue-700 font-semibold underline">
                   Edit
                 </button>
               </div>
 
               {/* Buy Time */}
               <div>
-                <p className="text-xs font-bold text-gray-600 mb-2">When are you planning to buy?</p>
+                <p className="text-xs font-bold text-slate-600 mb-2">When are you planning to buy?</p>
                 <div className="grid grid-cols-2 gap-2">
                   {(["Within 15 Days", "16-30 Days", "After 30 days", "Not Decided"] as BuyTime[]).map((t) => (
                     <button key={t} type="button" onClick={() => setBuyTime(buyTime === t ? "" : t)}
                       className={`text-xs px-3 py-2.5 rounded-xl border font-semibold transition-all text-left ${
                         buyTime === t
-                          ? "bg-blue-600 text-white border-blue-600"
-                          : "bg-white border-gray-200 text-gray-600 hover:border-blue-300"
+                          ? "bg-blue-700 text-white border-blue-700"
+                          : "bg-white border-slate-200 text-slate-600 hover:border-blue-300"
                       }`}>
                       {t}
                     </button>
@@ -464,14 +464,14 @@ export default function OfferPopup({
 
               {/* Sell Car */}
               <div>
-                <p className="text-xs font-bold text-gray-600 mb-2">Do you have a car to sell / exchange?</p>
+                <p className="text-xs font-bold text-slate-600 mb-2">Do you have a car to sell / exchange?</p>
                 <div className="flex gap-2">
                   {(["Yes", "No"] as SellCar[]).map((v) => (
                     <button key={v} type="button" onClick={() => setSellCar(sellCar === v ? "" : v)}
                       className={`flex-1 text-sm py-2.5 rounded-xl border font-bold transition-all ${
                         sellCar === v
-                          ? "bg-blue-600 text-white border-blue-600"
-                          : "bg-white border-gray-200 text-gray-600 hover:border-blue-300"
+                          ? "bg-blue-700 text-white border-blue-700"
+                          : "bg-white border-slate-200 text-slate-600 hover:border-blue-300"
                       }`}>
                       {v}
                     </button>
@@ -497,7 +497,7 @@ export default function OfferPopup({
                 }
               </button>
 
-              <p className="text-center text-[10px] text-gray-400">
+              <p className="text-center text-[10px] text-slate-400">
                 By submitting you agree to be contacted by our team. No spam.
               </p>
             </div>

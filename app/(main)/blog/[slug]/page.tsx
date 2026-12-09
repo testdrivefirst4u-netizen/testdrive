@@ -1,4 +1,6 @@
 import { notFound } from "next/navigation";
+import { ViewPing } from "@/components/view-ping";
+import { sanitizeArticleHtml } from "@/lib/sanitize";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Calendar, User, Eye, ArrowLeft, Tag, Clock, ArrowRight, BookOpen } from "lucide-react";
@@ -45,7 +47,6 @@ export default async function BlogDetailPage({ params }: Props) {
   const post = await getPost(slug);
   if (!post) notFound();
 
-  await prisma.blog.update({ where: { id: post.id }, data: { viewCount: { increment: 1 } } }).catch(() => {});
 
   const related = await prisma.blog.findMany({
     where: { status: "PUBLISHED", id: { not: post.id } },
@@ -77,7 +78,8 @@ export default async function BlogDetailPage({ params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <ViewPing kind="blog" ids={[post.id]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="min-h-screen bg-slate-50">
 
       {/* Hero */}
@@ -95,7 +97,7 @@ export default async function BlogDetailPage({ params }: Props) {
             <span className="text-blue-200 truncate max-w-[200px]">{post.title}</span>
           </nav>
 
-          <span className="inline-block text-[10px] font-bold uppercase tracking-wider bg-blue-600/60 border border-blue-400/30 text-blue-100 px-2.5 py-1 rounded-full mb-4">
+          <span className="inline-block text-[10px] font-bold uppercase tracking-wider bg-blue-700/60 border border-blue-400/30 text-blue-100 px-2.5 py-1 rounded-full mb-4">
             {post.type === "article" ? "Article" : post.type}
           </span>
 
@@ -109,7 +111,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-blue-300">
             <span className="flex items-center gap-1.5">
-              <User className="w-3.5 h-3.5" /> {post.author || "Walley Editorial"}
+              <User className="w-3.5 h-3.5" /> {post.author || "TestDriveFirst Editorial"}
             </span>
             <span className="flex items-center gap-1.5">
               <Calendar className="w-3.5 h-3.5" />
@@ -143,22 +145,22 @@ export default async function BlogDetailPage({ params }: Props) {
           <div>
             <div
               className="prose prose-slate prose-sm sm:prose-base max-w-none
-                prose-headings:font-bold prose-headings:text-gray-900
-                prose-p:text-gray-700 prose-p:leading-relaxed
-                prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline
+                prose-headings:font-bold prose-headings:text-slate-900
+                prose-p:text-slate-700 prose-p:leading-relaxed
+                prose-a:text-blue-700 prose-a:no-underline hover:prose-a:underline
                 prose-img:rounded-2xl prose-img:shadow-md
                 prose-blockquote:border-blue-500 prose-blockquote:bg-blue-50 prose-blockquote:rounded-r-xl prose-blockquote:py-1
-                prose-strong:text-gray-900
-                prose-ul:text-gray-700 prose-ol:text-gray-700
-                bg-white rounded-2xl border border-gray-100 shadow-sm p-6 sm:p-8"
-              dangerouslySetInnerHTML={{ __html: post.content }}
+                prose-strong:text-slate-900
+                prose-ul:text-slate-700 prose-ol:text-slate-700
+                bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8"
+              dangerouslySetInnerHTML={{ __html: sanitizeArticleHtml(post.content) }}
             />
 
             {tags.length > 0 && (
               <div className="mt-6 flex flex-wrap gap-2">
                 {tags.map((tag) => (
                   <span key={tag}
-                    className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs font-semibold text-gray-600 hover:border-blue-300 hover:text-blue-700 transition-colors cursor-pointer">
+                    className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-200 rounded-full text-xs font-semibold text-slate-600 hover:border-blue-300 hover:text-blue-800 transition-colors cursor-pointer">
                     <Tag className="w-3 h-3" /> {tag}
                   </span>
                 ))}
@@ -167,7 +169,7 @@ export default async function BlogDetailPage({ params }: Props) {
 
             <div className="mt-8">
               <Link href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors">
+                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 hover:text-blue-800 transition-colors">
                 <ArrowLeft className="w-4 h-4" /> Back to Blog
               </Link>
             </div>
@@ -175,16 +177,16 @@ export default async function BlogDetailPage({ params }: Props) {
 
           {/* Sidebar */}
           <div className="space-y-5">
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <h3 className="font-bold text-gray-900 text-sm mb-4">Post Info</h3>
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+              <h3 className="font-bold text-slate-900 text-sm mb-4">Post Info</h3>
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0">
                     <User className="w-4 h-4 text-blue-700" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Author</p>
-                    <p className="font-semibold text-gray-800 text-xs">{post.author || "Walley Editorial"}</p>
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Author</p>
+                    <p className="font-semibold text-slate-800 text-xs">{post.author || "TestDriveFirst Editorial"}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -192,8 +194,8 @@ export default async function BlogDetailPage({ params }: Props) {
                     <Calendar className="w-4 h-4 text-purple-700" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Published</p>
-                    <p className="font-semibold text-gray-800 text-xs">{formatDate(post.publishedAt, post.createdAt)}</p>
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Published</p>
+                    <p className="font-semibold text-slate-800 text-xs">{formatDate(post.publishedAt, post.createdAt)}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -201,8 +203,8 @@ export default async function BlogDetailPage({ params }: Props) {
                     <Clock className="w-4 h-4 text-amber-700" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Read Time</p>
-                    <p className="font-semibold text-gray-800 text-xs">{mins} min</p>
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Read Time</p>
+                    <p className="font-semibold text-slate-800 text-xs">{mins} min</p>
                   </div>
                 </div>
               </div>
@@ -217,9 +219,9 @@ export default async function BlogDetailPage({ params }: Props) {
               </Link>
             </div>
 
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <h3 className="font-bold text-gray-900 text-sm mb-3">Suggest a Topic</h3>
-              <p className="text-xs text-gray-500 mb-3">Have an idea for an article? Let us know.</p>
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+              <h3 className="font-bold text-slate-900 text-sm mb-3">Suggest a Topic</h3>
+              <p className="text-xs text-slate-500 mb-3">Have an idea for an article? Let us know.</p>
               <Link href="/contact"
                 className="flex items-center justify-center gap-2 h-9 px-4 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs rounded-xl transition-all">
                 Contact Editorial
@@ -231,20 +233,20 @@ export default async function BlogDetailPage({ params }: Props) {
         {/* Related posts */}
         {related.length > 0 && (
           <div className="mt-12">
-            <h2 className="font-bold text-gray-900 text-lg mb-5">More from the Blog</h2>
+            <h2 className="font-bold text-slate-900 text-lg mb-5">More from the Blog</h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {related.map((p) => (
                 <Link key={p.id} href={`/blog/${p.slug}`}
-                  className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow group">
+                  className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow group">
                   <div className="h-36 bg-gradient-to-br from-slate-100 to-blue-50 overflow-hidden">
                     {p.coverImage
                       ? <img src={p.coverImage} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                      : <div className="w-full h-full flex items-center justify-center"><BookOpen className="w-8 h-8 text-gray-200" /></div>
+                      : <div className="w-full h-full flex items-center justify-center"><BookOpen className="w-8 h-8 text-slate-200" /></div>
                     }
                   </div>
                   <div className="p-4">
-                    <p className="font-bold text-gray-900 text-xs leading-snug line-clamp-2 group-hover:text-blue-700 transition-colors">{p.title}</p>
-                    <p className="text-[10px] text-gray-400 mt-2">{formatDate(p.publishedAt, p.createdAt)}</p>
+                    <p className="font-bold text-slate-900 text-xs leading-snug line-clamp-2 group-hover:text-blue-700 transition-colors">{p.title}</p>
+                    <p className="text-[10px] text-slate-400 mt-2">{formatDate(p.publishedAt, p.createdAt)}</p>
                   </div>
                 </Link>
               ))}

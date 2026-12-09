@@ -97,7 +97,7 @@ export function FindCarsFilter() {
   const tab = TABS.find((t) => t.key === active)!;
 
   return (
-    <section className="bg-white border-b border-gray-100 py-8 sm:py-10">
+    <section className="bg-white border-b border-slate-100 py-8 sm:py-10">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
 
         {/* Heading */}
@@ -106,7 +106,7 @@ export function FindCarsFilter() {
         </h2>
 
         {/* Tab bar — underline style */}
-        <div className="flex gap-0 overflow-x-auto no-scrollbar border-b border-gray-200 mb-5">
+        <div className="flex gap-0 overflow-x-auto no-scrollbar border-b border-slate-200 mb-5">
           {TABS.map((t) => {
             const isActive = t.key === active;
             return (
@@ -123,7 +123,7 @@ export function FindCarsFilter() {
                 {t.label}
                 {/* Active underline */}
                 {isActive && (
-                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600 rounded-t" />
+                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-700 rounded-t" />
                 )}
               </button>
             );
@@ -136,7 +136,7 @@ export function FindCarsFilter() {
             <Link
               key={pill.href}
               href={pill.href}
-              className="inline-flex items-center h-9 px-4 rounded-full border border-gray-200 text-slate-700 text-sm font-medium hover:border-blue-500 hover:text-blue-700 hover:bg-blue-50 transition-all duration-150 bg-white shadow-sm whitespace-nowrap"
+              className="inline-flex items-center h-9 px-4 rounded-full border border-slate-200 text-slate-700 text-sm font-medium hover:border-blue-500 hover:text-blue-800 hover:bg-blue-50 transition-all duration-150 bg-white shadow-sm whitespace-nowrap"
             >
               {pill.label}
             </Link>

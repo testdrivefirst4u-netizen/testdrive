@@ -1,0 +1,438 @@
+{
+  "brand": "ktm",
+  "oemSite": "https://www.ktm.com/en-in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "ktm-200-duke",
+      "found": true,
+      "sourceUrl": "https://www.ktm.com/en-in/models/naked/ktm-200-duke",
+      "notes": "ktmindia.com redirects to ktm.com/en-in. Ex-showroom price omitted: every model page server-renders the same placeholder \"Starting from ₹2 39 000\" and the real price loads client-side per state.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-118941-electric-orange-duke-200-web",
+          "type": "exterior",
+          "alt": "KTM 200 DUKE in Electronic Orange",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-196500-ktm-200-duke-liquid-carbon-desktop",
+          "type": "exterior",
+          "alt": "KTM 200 DUKE in Liquid Carbon",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-118952-silver-metallic-duke-200-web",
+          "type": "exterior",
+          "alt": "KTM 200 DUKE in Silver Metallic",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-196499-ktm-200-duke-slate-grey-desktop",
+          "type": "exterior",
+          "alt": "KTM 200 DUKE in Slate Grey",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-171459-product-image-duke-200",
+          "type": "exterior",
+          "alt": "KTM 200 DUKE product image",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-198954-ktm-200-duke-night-desktop",
+          "type": "gallery",
+          "alt": "KTM 200 DUKE banner image",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-200-duke"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Electronic Orange",
+          "hex": "#FF6F00",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-118941-electric-orange-duke-200-web"
+        },
+        {
+          "name": "Liquid Carbon",
+          "hex": "#000000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-196500-ktm-200-duke-liquid-carbon-desktop"
+        },
+        {
+          "name": "Silver Metallic",
+          "hex": "#C0C0C0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-118952-silver-metallic-duke-200-web"
+        },
+        {
+          "name": "Slate Grey",
+          "hex": "#708090",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-196499-ktm-200-duke-slate-grey-desktop"
+        }
+      ],
+      "variants": [
+        {
+          "name": "KTM 200 DUKE",
+          "engine": "199 cc",
+          "power": "25 PS @ 10000 rpm",
+          "torque": "19.3 NM @ 8000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "199 cc",
+          "Max Power": "25 PS @ 10000 rpm",
+          "Max Torque": "19.3 NM @ 8000 rpm"
+        },
+        "Safety": {
+          "ABS": "SuperMoto ABS",
+          "Traction Control": "Yes"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Yes",
+          "Instrument Cluster": "5\" TFT Display",
+          "Navigation": "Yes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "13.5 L",
+          "Ground Clearance": "175 mm",
+          "Kerb Weight": "159 kg",
+          "Length": "2072 mm",
+          "Width": "831 mm",
+          "Seat Height": "822 mm",
+          "Wheelbase": "1357 mm",
+          "Tyre Size": "Front: Tubeless 110/70 - 17 M/C 54S; Rear: Tubeless 150/60 R17 M/C 66S"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "No"
+        }
+      }
+    },
+    {
+      "slug": "ktm-250-duke",
+      "found": true,
+      "sourceUrl": "https://www.ktm.com/en-in/models/naked/ktm-250-duke",
+      "notes": "ktmindia.com redirects to ktm.com/en-in. Ex-showroom price omitted: every model page server-renders the same placeholder \"Starting from ₹2 39 000\" and the real price loads client-side per state.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120466-metallic-silver-duke-250-web",
+          "type": "exterior",
+          "alt": "KTM 250 DUKE in Metallic Silver",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-250-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120460-ebony-black-duke-250-web",
+          "type": "exterior",
+          "alt": "KTM 250 DUKE in Ebony Black",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-250-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120467-slate-grey-duke-250-web",
+          "type": "exterior",
+          "alt": "KTM 250 DUKE in Slate Grey",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-250-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-171461-product-image-duke-250",
+          "type": "exterior",
+          "alt": "KTM 250 DUKE product image",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-250-duke"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Silver",
+          "hex": "#AAA9AD",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120466-metallic-silver-duke-250-web"
+        },
+        {
+          "name": "Ebony Black",
+          "hex": "#0C0B1D",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120460-ebony-black-duke-250-web"
+        },
+        {
+          "name": "Slate Grey",
+          "hex": "#708090",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-120467-slate-grey-duke-250-web"
+        }
+      ],
+      "variants": [
+        {
+          "name": "KTM 250 DUKE",
+          "engine": "249 cc",
+          "power": "31 PS @ 9250 rpm",
+          "torque": "25 NM @ 7250 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "249 cc",
+          "Max Power": "31 PS @ 9250 rpm",
+          "Max Torque": "25 NM @ 7250 rpm"
+        },
+        "Safety": {
+          "ABS": "SuperMoto ABS",
+          "Traction Control": "No"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Yes",
+          "Instrument Cluster": "5\" TFT Display",
+          "Navigation": "Yes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "15 L",
+          "Ground Clearance": "176 mm",
+          "Kerb Weight": "162.8 kg",
+          "Length": "2078 mm",
+          "Width": "831 mm",
+          "Seat Height": "800 mm",
+          "Wheelbase": "1357 mm",
+          "Tyre Size": "Front: Tubeless 110/70 ZR17 M/C 54W; Rear: Tubeless 150/60 ZR 17 M/C 66W"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "No"
+        }
+      }
+    },
+    {
+      "slug": "ktm-390-adventure",
+      "found": true,
+      "sourceUrl": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure",
+      "notes": "ktmindia.com redirects to ktm.com/en-in. Ex-showroom price omitted: every model page server-renders the same placeholder \"Starting from ₹2 39 000\" and the real price loads client-side per state.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-126142-arctic-flare-adventure-390-web",
+          "type": "exterior",
+          "alt": "KTM 390 ADVENTURE in Arctic Flare",
+          "sourcePage": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-126141-ebony-black-adventure-390-web",
+          "type": "exterior",
+          "alt": "KTM 390 ADVENTURE in Ebony Black",
+          "sourcePage": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-171524-product-image-adv-390",
+          "type": "exterior",
+          "alt": "KTM 390 ADVENTURE product image",
+          "sourcePage": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Arctic Flare",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-126142-arctic-flare-adventure-390-web"
+        },
+        {
+          "name": "Ebony Black",
+          "hex": "#000000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-126141-ebony-black-adventure-390-web"
+        }
+      ],
+      "variants": [
+        {
+          "name": "KTM 390 ADVENTURE",
+          "engine": "349 cc",
+          "power": "41.5 PS @ 8600 rpm",
+          "torque": "33.5 Nm @ 7000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349 cc",
+          "Max Power": "41.5 PS @ 8600 rpm",
+          "Max Torque": "33.5 Nm @ 7000 rpm"
+        },
+        "Safety": {
+          "ABS": "Cornering ABS, Switchable ABS",
+          "Traction Control": "Yes"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Yes",
+          "Instrument Cluster": "5\" TFT Display",
+          "Navigation": "Yes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "14.5 L",
+          "Ground Clearance": "228 mm",
+          "Kerb Weight": "181 kg",
+          "Length": "2160 mm",
+          "Width": "900 mm",
+          "Seat Height": "825 mm",
+          "Wheelbase": "1470 mm",
+          "Tyre Size": "Front: Tubeless - Spoke wheel 90/90-21 M/C 54H; Rear: Tubeless Spoke wheel 130/80-17 M/C 65H"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "No"
+        }
+      }
+    },
+    {
+      "slug": "ktm-390-duke",
+      "found": true,
+      "sourceUrl": "https://www.ktm.com/en-in/models/naked/ktm-390-duke",
+      "notes": "ktmindia.com redirects to ktm.com/en-in. Ex-showroom price omitted: every model page server-renders the same placeholder \"Starting from ₹2 39 000\" and the real price loads client-side per state.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127877-atlantic-blue-duke-390-web",
+          "type": "exterior",
+          "alt": "KTM 390 DUKE in Atlantic Blue",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-390-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127882-liquid-carbon-duke-390-web",
+          "type": "exterior",
+          "alt": "KTM 390 DUKE in Liquid Carbon",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-390-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127888-slate-grey-duke-390-web",
+          "type": "exterior",
+          "alt": "KTM 390 DUKE in Slate Grey",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-390-duke"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-171462-product-image-duke-390",
+          "type": "exterior",
+          "alt": "KTM 390 DUKE product image",
+          "sourcePage": "https://www.ktm.com/en-in/models/naked/ktm-390-duke"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Atlantic Blue",
+          "hex": "#000099",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127877-atlantic-blue-duke-390-web"
+        },
+        {
+          "name": "Liquid Carbon",
+          "hex": "#000099",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127882-liquid-carbon-duke-390-web"
+        },
+        {
+          "name": "Slate Grey",
+          "hex": "#808080",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-127888-slate-grey-duke-390-web"
+        }
+      ],
+      "variants": [
+        {
+          "name": "KTM 390 DUKE",
+          "engine": "349 CC",
+          "power": "41.5 PS @ 8600 rpm",
+          "torque": "33.5 Nm @ 7000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349 CC",
+          "Max Power": "41.5 PS @ 8600 rpm",
+          "Max Torque": "33.5 Nm @ 7000 rpm"
+        },
+        "Safety": {
+          "ABS": "Cornering ABS, SuperMoto ABS",
+          "Traction Control": "Yes"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Yes",
+          "Instrument Cluster": "5\" TFT Display",
+          "Navigation": "Yes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "15 L",
+          "Ground Clearance": "183 mm",
+          "Kerb Weight": "168.3 kg",
+          "Length": "2078 mm",
+          "Width": "831 mm",
+          "Seat Height": "800 mm",
+          "Wheelbase": "1357 mm",
+          "Tyre Size": "Front: Tubeless 110/70 ZR17 M/C 54HW; Rear: Tubeless 150/60 ZR 17 M/C 66W"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "No"
+        }
+      }
+    },
+    {
+      "slug": "ktm-rc-390",
+      "found": true,
+      "sourceUrl": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390",
+      "notes": "ktmindia.com redirects to ktm.com/en-in. Ex-showroom price omitted: every model page server-renders the same placeholder \"Starting from ₹2 39 000\" and the real price loads client-side per state.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-128134-blue-rc-390-web",
+          "type": "exterior",
+          "alt": "KTM RC 390 in Blue",
+          "sourcePage": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-128133-orange-rc-390-web",
+          "type": "exterior",
+          "alt": "KTM RC 390 in Orange",
+          "sourcePage": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-171453-product-image-rc-390",
+          "type": "exterior",
+          "alt": "KTM RC 390 product image",
+          "sourcePage": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-129889-rc-390-hero-banner-desktop",
+          "type": "gallery",
+          "alt": "KTM RC 390 banner image",
+          "sourcePage": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Blue",
+          "hex": "#003149",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-128134-blue-rc-390-web"
+        },
+        {
+          "name": "Orange",
+          "hex": "#FF6600",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-128133-orange-rc-390-web"
+        }
+      ],
+      "variants": [
+        {
+          "name": "KTM RC 390",
+          "engine": "373 cc",
+          "power": "43.5 PS @ 9000 rpm",
+          "torque": "37 Nm @ 7000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "373 cc",
+          "Max Power": "43.5 PS @ 9000 rpm",
+          "Max Torque": "37 Nm @ 7000 rpm"
+        },
+        "Safety": {
+          "ABS": "Cornering ABS, SuperMoto ABS",
+          "Traction Control": "Yes"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Yes",
+          "Instrument Cluster": "5\" TFT Display",
+          "Navigation": "Yes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "13.7 L",
+          "Ground Clearance": "153 mm",
+          "Kerb Weight": "172 kg",
+          "Length": "2007 mm",
+          "Width": "725 mm",
+          "Seat Height": "835 mm",
+          "Wheelbase": "1340 mm",
+          "Tyre Size": "Front: 110/70*17 RADIAL TUBELESS; Rear: 150/60*17 RADIAL TUBELESS"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "No"
+        }
+      }
+    }
+  ]
+}

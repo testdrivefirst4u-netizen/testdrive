@@ -8,8 +8,8 @@ import { Bell, ArrowRight, IndianRupee, Target } from "lucide-react";
 import { DeleteAlertButton } from "./DeleteAlertButton";
 
 export const metadata: Metadata = {
-  title: "Price Alerts | Walley",
-  description: "Manage your price drop alerts on Walley.",
+  title: "Price Alerts | TestDriveFirst",
+  description: "Manage your price drop alerts on TestDriveFirst.",
 };
 
 function formatPrice(price: number | null | undefined): string {
@@ -44,27 +44,27 @@ export default async function PriceAlertsPage() {
   return (
     <div>
       <div className="mb-6">
-        <h1 className="text-xl font-extrabold text-gray-900 flex items-center gap-2">
+        <h1 className="text-xl font-extrabold text-slate-900 flex items-center gap-2">
           <Bell className="w-5 h-5 text-amber-500" />
           Price Alerts
         </h1>
-        <p className="text-sm text-gray-500 mt-1">
+        <p className="text-sm text-slate-500 mt-1">
           {alerts.length} active alert{alerts.length !== 1 ? "s" : ""}
         </p>
       </div>
 
       {alerts.length === 0 ? (
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-12 text-center">
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-12 text-center">
           <div className="w-16 h-16 bg-amber-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <Bell className="w-8 h-8 text-amber-300" />
           </div>
-          <h2 className="font-bold text-gray-900 text-lg mb-2">No price alerts set</h2>
-          <p className="text-sm text-gray-500 mb-6">
+          <h2 className="font-bold text-slate-900 text-lg mb-2">No price alerts set</h2>
+          <p className="text-sm text-slate-500 mb-6">
             Set a price alert on any vehicle page and we will notify you when the price drops.
           </p>
           <Link
             href="/cars"
-            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition-colors"
+            className="inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition-colors"
           >
             Browse Vehicles <ArrowRight className="w-4 h-4" />
           </Link>
@@ -86,11 +86,11 @@ export default async function PriceAlertsPage() {
             return (
               <div
                 key={alert.id}
-                className="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
+                className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow overflow-hidden"
               >
                 {/* Image strip */}
                 {vehicle && (
-                  <div className="relative w-full h-36 bg-gray-50 overflow-hidden">
+                  <div className="relative w-full h-36 bg-slate-50 overflow-hidden">
                     {image ? (
                       <Image
                         src={image}
@@ -101,7 +101,7 @@ export default async function PriceAlertsPage() {
                       />
                     ) : (
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <Bell className="w-12 h-12 text-gray-200" />
+                        <Bell className="w-12 h-12 text-slate-200" />
                       </div>
                     )}
                     {/* Active badge */}
@@ -117,21 +117,21 @@ export default async function PriceAlertsPage() {
                 <div className="p-4">
                   {vehicle ? (
                     <>
-                      <p className="text-xs font-semibold text-blue-600 uppercase tracking-wide mb-0.5">
+                      <p className="text-xs font-semibold text-blue-700 uppercase tracking-wide mb-0.5">
                         {vehicle.brand.name}
                       </p>
-                      <h3 className="font-extrabold text-gray-900 text-base leading-tight">
+                      <h3 className="font-extrabold text-slate-900 text-base leading-tight">
                         {vehicle.name}
                       </h3>
 
                       {/* Current price */}
-                      <div className="flex items-center gap-1 mt-2 text-sm text-gray-600">
-                        <IndianRupee className="w-3.5 h-3.5 text-gray-400" />
+                      <div className="flex items-center gap-1 mt-2 text-sm text-slate-600">
+                        <IndianRupee className="w-3.5 h-3.5 text-slate-400" />
                         <span>
                           {vehicle.priceDisplay ||
                             formatPrice(vehicle.priceMin ?? undefined)}
                         </span>
-                        <span className="text-gray-400 text-xs">current</span>
+                        <span className="text-slate-400 text-xs">current</span>
                       </div>
 
                       {/* Target price */}
@@ -143,14 +143,14 @@ export default async function PriceAlertsPage() {
                       )}
                     </>
                   ) : (
-                    <p className="text-sm text-gray-500 italic">Vehicle details unavailable</p>
+                    <p className="text-sm text-slate-500 italic">Vehicle details unavailable</p>
                   )}
 
                   <div className="flex items-center justify-between mt-4">
                     {vehicle && (
                       <Link
                         href={`/${typeSlug}/${vehicle.brand.slug}/${vehicle.slug}`}
-                        className="text-xs font-bold text-blue-600 hover:text-blue-700 transition-colors flex items-center gap-1"
+                        className="text-xs font-bold text-blue-700 hover:text-blue-800 transition-colors flex items-center gap-1"
                       >
                         View Vehicle <ArrowRight className="w-3 h-3" />
                       </Link>

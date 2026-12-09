@@ -56,12 +56,12 @@ export async function notifyDealerNewLead(params: LeadNotifyParams) {
     <p style="font-size:13px;color:#475569;margin:0 0 12px">Log in to your dealer portal to view and respond to this lead.</p>
     <a href="${siteUrl}/dealer/leads" class="btn">View Lead →</a>
   </div>
-  <div class="foot">You received this because a lead was assigned to you on Walley.</div>
+  <div class="foot">You received this because a lead was assigned to you on TestDriveFirst.</div>
 </div>
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley Leads" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst Leads" <${process.env.EMAIL_USER}>`,
     to:   params.dealerEmail,
     subject: `New Lead: ${params.leadName}${params.vehicleName ? ` — ${params.vehicleName}` : ""}`,
     html,
@@ -122,12 +122,12 @@ export async function notifyDealerTestDriveBooked(params: TestDriveBookedParams)
     <a href="${siteUrl}/dealer/test-drives" class="btn">View Test Drive →</a>
     ${mapsUrl ? `<a href="${mapsUrl}" class="btn2">Open in Maps →</a>` : ""}
   </div>
-  <div class="foot">You received this because a test drive was booked with you on Walley.</div>
+  <div class="foot">You received this because a test drive was booked with you on TestDriveFirst.</div>
 </div>
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley Test Drives" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst Test Drives" <${process.env.EMAIL_USER}>`,
     to:   params.dealerEmail,
     subject: `Test Drive Booked: ${params.vehicleName || "Vehicle"} — ${params.leadName}`,
     html,
@@ -179,12 +179,12 @@ export async function notifyDealerNewRequest(params: DealerNewRequestParams) {
     <p style="font-size:13px;color:#475569;margin:0 0 12px">Check your available slots and Accept this request, or suggest a different time.</p>
     <a href="${siteUrl}/dealer/test-drives" class="btn">Review Request →</a>
   </div>
-  <div class="foot">You received this because a customer requested a test drive on Walley.</div>
+  <div class="foot">You received this because a customer requested a test drive on TestDriveFirst.</div>
 </div>
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley Test Drives" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst Test Drives" <${process.env.EMAIL_USER}>`,
     to:   params.dealerEmail,
     subject: `New Test Drive Request: ${params.vehicleName || "Vehicle"} — ${params.leadName}`,
     html,
@@ -231,7 +231,7 @@ export async function notifyCustomerRequestReceived(params: CustomerRequestRecei
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `We've got your request — ${params.vehicleName || "Test Drive"}`,
     html,
@@ -282,7 +282,7 @@ export async function notifyCustomerBookingConfirmed(params: CustomerBookingConf
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `Test Drive Confirmed — ${params.vehicleName || "Vehicle"}`,
     html,
@@ -334,7 +334,7 @@ export async function notifyCustomerRescheduleProposed(params: CustomerReschedul
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `New Time Suggested — ${params.vehicleName || "Vehicle"}`,
     html,
@@ -375,7 +375,7 @@ export async function notifyCustomerBookingRejected(params: CustomerBookingRejec
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `Test Drive Request Declined — ${params.vehicleName || "Vehicle"}`,
     html,
@@ -418,7 +418,7 @@ export async function notifyCustomerFeedbackRequest(params: CustomerFeedbackRequ
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `How was your ${params.vehicleName || "test drive"}?`,
     messageId: params.messageId,
@@ -468,7 +468,7 @@ export async function notifyCustomerReminder(params: ReminderParams) {
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: `Reminder: Your test drive is ${label.toLowerCase()}`,
     html,
@@ -515,7 +515,7 @@ export async function notifyCustomerTripUpdate(params: CustomerTripUpdateParams)
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.customerEmail,
     subject: heading,
     html,
@@ -573,12 +573,12 @@ export async function notifyDealerFollowUp(params: FollowUpParams) {
     </table>
     <a href="${siteUrl}/dealer/leads" class="btn">Open Dealer Portal →</a>
   </div>
-  <div class="foot">Automated reminder from Walley. Log in to your dealer portal to update lead status.</div>
+  <div class="foot">Automated reminder from TestDriveFirst. Log in to your dealer portal to update lead status.</div>
 </div>
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.dealerEmail,
     subject: `Reminder: ${params.leads.length} lead${params.leads.length > 1 ? "s" : ""} need${params.leads.length === 1 ? "s" : ""} follow-up`,
     html,
@@ -625,14 +625,36 @@ export async function notifyDealerOverdueTrip(params: OverdueTripParams) {
     <div class="row"><span class="label">Executive</span><span class="val">${params.executiveName}</span></div>
     <a href="${siteUrl}/dealer/test-drives" class="btn">Open Test Drives →</a>
   </div>
-  <div class="foot">Automated alert from Walley.</div>
+  <div class="foot">Automated alert from TestDriveFirst.</div>
 </div>
 </body></html>`;
 
   await transporter.sendMail({
-    from: `"Walley" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:   params.dealerEmail,
     subject: `Action needed: ${params.leadName}'s test drive`,
     html,
   }).catch((e) => console.error("[OVERDUE TRIP EMAIL]", e));
+}
+
+/** Double opt-in email for the newsletter. Without SMTP configured the sign-up stays "pending". */
+export async function sendNewsletterConfirmation(email: string, confirmUrl: string) {
+  const transporter = getTransporter();
+  if (!transporter) {
+    console.warn("[NEWSLETTER] EMAIL_USER/EMAIL_PASS not set; confirmation email not sent.");
+    return;
+  }
+  const html = `<!DOCTYPE html><html><body style="font-family:-apple-system,Segoe UI,sans-serif;background:#f3f6fc;padding:20px;margin:0">
+<div style="max-width:480px;margin:0 auto;background:#fff;border-radius:16px;padding:28px">
+  <h1 style="font-size:18px;color:#0f172a;margin:0 0 12px">Confirm your subscription</h1>
+  <p style="font-size:14px;color:#334155;margin:0 0 16px">Tap the button below to start receiving new launches, price updates and offers. If you didn't sign up, ignore this email and you won't hear from us.</p>
+  <a href="${confirmUrl}" style="display:inline-block;background:#1d4ed8;color:#fff;font-weight:700;font-size:14px;padding:12px 24px;border-radius:10px;text-decoration:none">Confirm subscription</a>
+  <p style="font-size:12px;color:#94a3b8;margin-top:16px">This link expires in 7 days.</p>
+</div></body></html>`;
+  await transporter.sendMail({
+    from: `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
+    to: email,
+    subject: "Confirm your TestDriveFirst newsletter subscription",
+    html,
+  }).catch((e) => console.error("[NEWSLETTER EMAIL]", e));
 }

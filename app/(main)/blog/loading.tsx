@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -12,7 +12,7 @@ export default function Loading() {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {Array.from({ length: 9 }).map((_, i) => (
-          <div key={i} className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
+          <div key={i} className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
             <S c="h-52 w-full rounded-none" />
             <div className="p-5 space-y-3">
               <S c="h-5 w-16 rounded-full" />

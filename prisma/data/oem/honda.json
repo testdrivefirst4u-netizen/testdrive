@@ -1,0 +1,2558 @@
+{
+  "brand": "honda",
+  "oemSite": "https://www.hondacarindia.com (cars); https://www.honda2wheelersindia.com (two-wheelers)",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "honda-activa-110",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/scooter/activa110",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Activa 110",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/01.png",
+          "type": "exterior",
+          "alt": "Honda Activa 110 in Decent Blue Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/style/led-headlamp.png",
+          "type": "exterior",
+          "alt": "Honda Activa 110 – LED Headlamp and Signature LED Position Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/style/Activa-110-Multi-Switch_1120x623px.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Multi-Function Switch Unit",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/style/tail-lamp.png",
+          "type": "exterior",
+          "alt": "Honda Activa 110 – Striking Tail Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/Comfort/Convenience-Open-Glove-Box-with-15W-USB-C-Port-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Open Glove Box with 15W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/Convenience/Convenience-Double-Lid-External-Fuel-Fill-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Double Lid External Fuel Fill",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/Technology/technology-smart-key-with-h-smart-technology-1120x623-sec.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Smart Key with H-Smart Technology",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/Technology/Activa-110-Meter_1120x623px.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – TFT Screen Display",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/Technology/Technology-Honda-Road-Sync-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Honda Road Sync",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/Technology/Technology-PGM-FI-Technology-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – PGM-FI Technology",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/style/acg.png",
+          "type": "gallery",
+          "alt": "Honda Activa 110 – Silent Start with ACG",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa110"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Decent Blue Metallic",
+          "hex": "#194C75",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/Activa-110/01.png"
+        },
+        {
+          "name": "Mat Axis Gray Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/360/2/Mat_Axis_Gray_Metallic.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/360/3/Pearl_Igneous_Black.png"
+        },
+        {
+          "name": "Pearl Precious White",
+          "hex": "#EDEDED",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/360/4/Pearl_Precious_White.png"
+        },
+        {
+          "name": "Pearl Siren Blue",
+          "hex": "#21222B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/360/5/Pearl_Siren_Blue.png"
+        },
+        {
+          "name": "Rebel Red Metallic",
+          "hex": "#831F2B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/360/6/Rebel_Red_Metallic.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Standard",
+          "priceExShowroom": 76358,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "109.51 cc",
+          "power": "5.88 kW @ 8000 rpm",
+          "torque": "9.05 Nm @ 5500 rpm"
+        },
+        {
+          "name": "DLX",
+          "priceExShowroom": 87011,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "109.51 cc",
+          "power": "5.88 kW @ 8000 rpm",
+          "torque": "9.05 Nm @ 5500 rpm"
+        },
+        {
+          "name": "SMART",
+          "priceExShowroom": 91482,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "109.51 cc",
+          "power": "5.88 kW @ 8000 rpm",
+          "torque": "9.05 Nm @ 5500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "109.51 cc",
+          "Max Power": "5.88 kW @ 8000 rpm",
+          "Max Torque": "9.05 Nm @ 5500 rpm",
+          "Transmission": "Automatic (V-Matic)",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "1833 mm",
+          "Width": "677 mm",
+          "Height": "1165 mm",
+          "Wheelbase": "1260 mm",
+          "Ground Clearance": "162 mm",
+          "Fuel Tank Capacity": "5.3 L",
+          "Kerb Weight": "106 kg (Standard) / 106 kg (DLX) / Smart - 105 kg (SMART)",
+          "Seat Height": "764 mm",
+          "Tyre Size": "Front: 90/90-12 54J (Tubeless); Rear: 90/100-10 53J (Tubeless)"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Standard Key (Standard) / Standard Key (DLX) / Remote (Smart) Key (SMART)",
+          "Push Button Start": "Self/Kick (Standard) / Self/Kick (DLX) / Smart- Self (SMART)"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Analog (Standard) / TFT Meter (DLX) / TFT Meter (SMART)",
+          "Connected Car Tech": "Bluetooth: No (Standard) / No (DLX) / Yes (SMART)"
+        }
+      }
+    },
+    {
+      "slug": "honda-activa-125",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/scooter/activa125",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/activa110/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Activa 125",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/activa125-360/13.png",
+          "type": "exterior",
+          "alt": "Honda Activa 125 in Rebel Red Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Design/led-headlamp-big.jpg",
+          "type": "exterior",
+          "alt": "Honda Activa 125 – LED Headlamp and Signature LED Position Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Design/design-multi-function-switch-big.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Multi-Function Switch Unit",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Design/tail-lamp.jpg",
+          "type": "exterior",
+          "alt": "Honda Activa 125 – Striking Tail Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/design/brown-seat-Inner-panel.png",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Brown Seat and Inner Panel",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/convenience/open-glove-box-big-pic.png",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Open Glove Box",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Comfort/usb-c-port-big.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – 15W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Comfort/Convenience-Advanced-Idling-Stop-System-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Advanced Idling Stop System",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/Activa125/Comfort/double-lid-external-fuel-fill.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Double Lid External Fuel Fill",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/technology/technology-smart-key-with-h-smart-technology-1120x623-sec.jpg",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – Smart Key with H-Smart Technology",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/technology/tft-screen.png",
+          "type": "gallery",
+          "alt": "Honda Activa 125 – TFT Screen Display",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/activa125"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Rebel Red Metallic",
+          "hex": "#BA1D2E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/activa125-360/13.png"
+        },
+        {
+          "name": "Mat Axis Gray Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/Colours/Mat_Axis_Gray_Metallic_Activa125_OBD2B.png"
+        },
+        {
+          "name": "Pearl Deep Ground Gray",
+          "hex": "#B3B3B3",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/Colours/Pearl_Deep_Ground_Gray_Activa125_OBD2B.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/Colours/Pearl_Igneous_Black_Activa125_OBD2B.png"
+        },
+        {
+          "name": "Pearl Precious White",
+          "hex": "#EDEDED",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/Colours/Pearl_Precious_White_Activa125_OBD2B.png"
+        },
+        {
+          "name": "Pearl Siren Blue",
+          "hex": "#21222B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/activa-125/Colours/Pearl_Siren_Blue_Activa125_OBD2B.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DLX",
+          "priceExShowroom": 91679,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "123.92 cc",
+          "power": "6.20 kW @ 6500 rpm",
+          "torque": "10.5 Nm @ 5000 rpm"
+        },
+        {
+          "name": "H-SMART",
+          "priceExShowroom": 96122,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "123.92 cc",
+          "power": "6.20 kW @ 6500 rpm",
+          "torque": "10.5 Nm @ 5000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "123.92 cc",
+          "Max Power": "6.20 kW @ 6500 rpm",
+          "Max Torque": "10.5 Nm @ 5000 rpm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "1850 mm",
+          "Width": "707 mm",
+          "Height": "1160 mm",
+          "Wheelbase": "1260 mm",
+          "Ground Clearance": "162 mm",
+          "Fuel Tank Capacity": "5.3 L",
+          "Kerb Weight": "107 Kg (DLX) / 106 Kg (H-SMART)",
+          "Seat Height": "765 mm",
+          "Tyre Size": "Front: 90/90-12 54J; Rear: 90/100-10 53J"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Standard Key (DLX) / Remote (Smart) Key (H-SMART)",
+          "Push Button Start": "Self/Kick (DLX) / Self (H-SMART)"
+        }
+      }
+    },
+    {
+      "slug": "honda-activa-e",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/e2w/products/activa-e",
+      "notes": "Specs and colours from the model page specification section; variants & ex-showroom prices (Delhi) from the site's public endpoints (/api/form/variant_v2, /api/form/productPrice). Page shows \"From ₹120133*\".",
+      "images": [
+        {
+          "url": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/banner-desktop/Activa%20e.jpg",
+          "type": "exterior",
+          "alt": "Honda Activa e:",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/3d/activa-e/blue/01.png",
+          "type": "exterior",
+          "alt": "Honda Activa e: in Pearl Shallow Blue",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/color/matt-foggy-silver-metallic/Matt-Foggy-Silver-Metallic.png",
+          "type": "exterior",
+          "alt": "Honda Activa e: in Matt Foggy Silver Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--d57bb375-f9a1-46ac-9dd0-7b9b4d778595/activae.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: activa e:",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--fae33404-cd29-40c8-a8bd-55e8b7f0d616/streamlined-elegance-640x426.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: LED lights",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--dfd87bd9-531c-4ff0-b05f-1c09a1165e73/stylish-led-lighting-640x426--1-.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: 7inch screen",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--87731700-8ee6-4b4c-a1c6-a41ffbf794c9/diamond-cut-alloys-640x426.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: Smart key",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--3d04fe99-6f59-4d3c-abbc-a9e87149dce9/desktop-front-fender.jpg?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: Stylish Front Fender and Cowls",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--e92a2567-4ceb-4f80-834a-d4ba49a52a60/desktop-reverse-with-ease.jpg?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: Reverse with Ease",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--f9a6ec03-24d8-4a20-98ae-82f3cdaafc90/smart-rear-design-640x426.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e: Smart Rear Design",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--0013e01b-3bc3-42e9-a7ac-381cdf677a09/permanant-magnet-synchronous-motor-640x426.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e:",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        },
+        {
+          "url": "https://www.honda2wheelersindia.com/adobe/dynamicmedia/deliver/dm-aid--75f8db3d-259a-4e98-ab37-15eb8d328167/3-step-adjustable-monoshock-suspension-640x426.png?preferwebp=true&quality=85",
+          "type": "gallery",
+          "alt": "Honda Activa e:",
+          "sourcePage": "https://www.honda2wheelersindia.com/e2w/products/activa-e"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Shallow Blue",
+          "hex": "#A6BCDD",
+          "imageUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/3d/activa-e/blue/01.png"
+        },
+        {
+          "name": "Matt Foggy Silver Metallic",
+          "hex": "#A6A6A6",
+          "imageUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/color/matt-foggy-silver-metallic/Matt-Foggy-Silver-Metallic.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#111111",
+          "imageUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/color/pearl-igneous-black/Pearl-Igneous-Black.png"
+        },
+        {
+          "name": "Pearl Misty White",
+          "hex": "#E8F1F1",
+          "imageUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/color/pearl-misty-white/Pearl%20Misty%20White.png"
+        },
+        {
+          "name": "Pearl Serenity Blue",
+          "hex": "#007FFF",
+          "imageUrl": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/color/--pearl-serenity-blue/Pearl-Serenity-Blue.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Activa e:",
+          "priceExShowroom": 120133,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "6 kW",
+          "torque": "22 Nm",
+          "range": "102 km (IDC)"
+        },
+        {
+          "name": "Activa e: Honda RoadSync Duo",
+          "priceExShowroom": 154733,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "6 kW",
+          "torque": "22 Nm",
+          "range": "102 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Battery & Range": {
+          "Battery Capacity": "1.5 kWh x 2 (swappable Honda Mobile Power Pack e:, Lithium-ion, IP65)",
+          "Claimed Range": "102 km (IDC)",
+          "Motor Power": "6 kW",
+          "Motor Torque": "22 Nm"
+        },
+        "Performance": {
+          "Top Speed": "80 km/h",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric"
+        },
+        "Dimensions": {
+          "Length": "1854 mm",
+          "Width": "700 mm",
+          "Height": "1125 mm",
+          "Wheelbase": "1310 mm",
+          "Ground Clearance": "171 mm",
+          "Kerb Weight": "119 kg",
+          "Tyre Size": "Front: 90/90-12; Rear: 110/80-12 (Tubeless)"
+        },
+        "Safety": {
+          "ABS": "Combined Braking System (CBS); front disc 160 mm, rear drum 130 mm"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Smart key"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "7-inch TFT (800x480)",
+          "Connected Car Tech": "Honda RoadSync Duo app",
+          "Navigation": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "honda-amaze",
+      "found": true,
+      "sourceUrl": "https://www.hondacarindia.com/honda-amaze",
+      "notes": "Variants & ex-showroom prices (New Delhi) from hondacarindia.com/check-price/honda-amaze; specs & features from the official tech-specs page data (/honda-amaze/tech-specs).",
+      "images": [
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_PEARL_WHITE_V-3__00009_chooseCar.png",
+          "type": "exterior",
+          "alt": "Honda Amaze in Platinum White Pearl",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/exterior/AR_AD_SEP_24_HONDA_AMAZE_FRONT_&_GRILLE_4K_02_new.jpg",
+          "type": "exterior",
+          "alt": "Honda Amaze front and grille",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/Convenience/AR-AM-HONDA-NEW-AMAZE-SIDE-CUT-SHOT-2024-V3_new1.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze cabin side cut",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/exterior/AR-AM-HONDA-NEW-AMAZE-FRONT-LIGHT-SHOT-2024-V3_new.jpg",
+          "type": "exterior",
+          "alt": "Honda Amaze LED projector headlamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/exterior/AR-AM-HONDA-NEW-AMAZE-REAR-LIGHT-SHOT-2024-V4_new.jpg",
+          "type": "exterior",
+          "alt": "Honda Amaze LED tail lamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/exterior/AR-AM-HONDA-NEW-AMAZE-ALLOY-WHEEL-SHOT-2024-V2_new.jpg",
+          "type": "exterior",
+          "alt": "Honda Amaze alloy wheel",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/interior/AR_AD_SEP_24_HONDA_AMAZE_CONTOUR_SEATS_6K_02_new.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze front seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/interior/AR_SN_HONDA_AMAZE_2024_REAR-SEATS_V3_new.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze rear seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/cluster-and-infotainment/AR-AM-HONDA-NEW-AMAZE-Display-AVNT-SHOT-2024-V2_new.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze touchscreen display audio",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/cluster-and-infotainment/AR-AM-HONDA-NEW-AMAZE-INSTRUMENT-CLUSTER-SHOT-2024-v2_new1.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze instrument cluster",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/design/newAmaze/Convenience/AR_AB_AMAZE_FATC_AC_CONTROL_02_02_new.jpg",
+          "type": "interior",
+          "alt": "Honda Amaze automatic climate control",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_RED_V-3__00009_chooseCar.png",
+          "type": "exterior",
+          "alt": "Honda Amaze in Radiant Red Metallic",
+          "sourcePage": "https://www.hondacarindia.com/honda-amaze"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Obsidian Blue Pearl",
+          "hex": "#424F83",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_OBSEDIAN_BLUE_V-3__00009_chooseCar.png"
+        },
+        {
+          "name": "Lunar Silver Metallic",
+          "hex": "#AFAFAE",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_LUNAR_SILVER_METALLIC_V-3__00009%201_chooseCar.png"
+        },
+        {
+          "name": "Meteoroid Grey Metallic",
+          "hex": "#535C61",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_METEROID_GREY_METALLIC_V-3__00009_chooseCar.png"
+        },
+        {
+          "name": "Golden Brown Metallic",
+          "hex": "#977B70",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360__GOLDEN_BROWN_METALLIC_V-4_p1_00009_chooseCar.png"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_PEARL_WHITE_V-3__00009_chooseCar.png"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#ED121B",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2024/newAmaze/exterior360Desktop/AMAZE_EXT_360_RED_V-3__00009_chooseCar.png"
+        },
+        {
+          "name": "Crystal Black Pearl",
+          "hex": "#000000",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2025/amaze/exterior/crystal_black_pearl/amaze_black_360_desk_00009_new.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "V MT",
+          "priceExShowroom": 765400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "18.65 km/l"
+        },
+        {
+          "name": "VX MT",
+          "priceExShowroom": 865400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "18.65 km/l"
+        },
+        {
+          "name": "ZX MT",
+          "priceExShowroom": 939400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "18.65 km/l"
+        },
+        {
+          "name": "V CVT",
+          "priceExShowroom": 870400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "19.46 km/l"
+        },
+        {
+          "name": "VX CVT",
+          "priceExShowroom": 940400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "19.46 km/l"
+        },
+        {
+          "name": "ZX CVT",
+          "priceExShowroom": 1020500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.2L i-VTEC, 1199 cc",
+          "power": "90 PS @ 6000 rpm",
+          "torque": "110 Nm @ 4800 rpm",
+          "mileage": "19.46 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1199 cc",
+          "Max Power": "66 kW (90 PS) @ 6000 rpm",
+          "Max Torque": "110 Nm @ 4800 rpm",
+          "Transmission": "5-speed Manual / CVT",
+          "Fuel Type": "Petrol (E20 compliant)",
+          "Mileage": "18.65 km/l (MT) / 19.46 km/l (CVT)"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1733 mm",
+          "Height": "1500 mm",
+          "Wheelbase": "2470 mm",
+          "Boot Space": "416 L",
+          "Fuel Tank Capacity": "35 L",
+          "Kerb Weight": "952 - 986 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "175/65 R14 (V), 185/60 R15 (VX, ZX)",
+          "Gross Vehicle Weight": "1360 kg (MT), 1380 kg (CVT)"
+        },
+        "Safety": {
+          "Airbags": "6 airbags (all grades)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Vehicle Stability Assist (VSA) with Electronic Stability & Traction Control",
+          "ADAS": "Honda SENSING (ZX)",
+          "Rear Camera": "Multi-angle rear camera (VX, ZX); LaneWatch camera (VX, ZX)",
+          "ISOFIX": "ISOFIX rear side seats",
+          "Traction Control": "Traction control (VSA)"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Fully automatic climate control (VX, ZX); manual AC (V)",
+          "Cruise Control": "Adaptive Cruise Control (ZX)",
+          "Keyless Entry": "Smart key with touch-sensor keyless access (VX, ZX)",
+          "Push Button Start": "One-push start/stop (VX, ZX)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.3 cm (8\") Advanced HD touchscreen",
+          "Apple CarPlay / Android Auto": "Wired & wireless Android Auto / Apple CarPlay",
+          "Speakers": "4 (V) / 6 (4+2) (VX, ZX)",
+          "Connected Car Tech": "Next Gen Honda Connect with TCU (VX, ZX)",
+          "Instrument Cluster": "Digital-analogue meter with 17.7 cm (7\") HD TFT MID"
+        }
+      }
+    },
+    {
+      "slug": "honda-cb350-h-ness",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice. No price returned for: DLX PRO.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/dlx-grey-360/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Grey",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Desktop/Convenience/Convenience-ASSIST-Slipper-Clutch-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda CB350 H'ness – Assist Slipper Clutch",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Bigwing/CB350-Hness/Convenience/Convenience-Side-Stand-with-Engine-Inhibitor-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda CB350 H'ness – Side Stand with Engine Inhibitor",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Desktop/Convenience/Convenience-E20-Compliant-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda CB350 H'ness – E20 Compliant",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Desktop/Convenience/Convenience-Powerful-350-cc-Engine-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda CB350 H'ness – Powerful 350 cc Engine",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/H-ness/CB350-Hness/Hness-360-Degree-New/DLX/Bigwing_Hiness_350_Black-Dlx_360-TIF/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree-New/DLX-Pro/Bigwing_Hiness_350_Rebel-red-metallic-Dlx-Pro-_360_Tiff/2.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Precious Red Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/H-ness/CB350-Hness/Hness-360-Degree-New/DLX-Pro/Cb350-Hness-Pearl-Deep-Ground-Grey-DLX-Pro/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Pearl Deep Ground Gray",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX/Bigwing_Hiness_350_Black-Dlx_360-TIF/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Athelatic-Blue-Metalic_360_Tiff/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Chrome Decent Blue Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Pearl-DeepGround-Gray/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Chrome Pearl Deep Ground Gray",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Pearl-Igneous-Black_360-TIF/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350 H'ness in DLX Pro Chrome Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness"
+        }
+      ],
+      "colours": [
+        {
+          "name": "DLX Grey",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/dlx-grey-360/1.png"
+        },
+        {
+          "name": "DLX Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/H-ness/CB350-Hness/Hness-360-Degree-New/DLX/Bigwing_Hiness_350_Black-Dlx_360-TIF/1.png"
+        },
+        {
+          "name": "DLX Pro Precious Red Metallic",
+          "hex": "#831F2B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree-New/DLX-Pro/Bigwing_Hiness_350_Rebel-red-metallic-Dlx-Pro-_360_Tiff/2.png"
+        },
+        {
+          "name": "DLX Pro Pearl Deep Ground Gray",
+          "hex": "#B3B3B3",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/H-ness/CB350-Hness/Hness-360-Degree-New/DLX-Pro/Cb350-Hness-Pearl-Deep-Ground-Grey-DLX-Pro/1.png"
+        },
+        {
+          "name": "DLX Pro Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX/Bigwing_Hiness_350_Black-Dlx_360-TIF/1.png"
+        },
+        {
+          "name": "DLX Pro Chrome Decent Blue Metallic",
+          "hex": "#04A2B1",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Athelatic-Blue-Metalic_360_Tiff/1.png"
+        },
+        {
+          "name": "DLX Pro Chrome Pearl Deep Ground Gray",
+          "hex": "#B3B3B3",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Pearl-DeepGround-Gray/1.png"
+        },
+        {
+          "name": "DLX Pro Chrome Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-Hness/Hness-360-Degree/DLX-Pro-Chrome/Bigwing_Hiness_350_Pearl-Igneous-Black_360-TIF/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DLX",
+          "priceExShowroom": 193139,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "348.36 cc",
+          "power": "15.5 kW @ 5500",
+          "torque": "30 Nm @ 3000"
+        },
+        {
+          "name": "DLX PRO",
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "348.36 cc",
+          "power": "15.5 kW @ 5500",
+          "torque": "30 Nm @ 3000"
+        },
+        {
+          "name": "DLX PRO CHROME",
+          "priceExShowroom": 197939,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "348.36 cc",
+          "power": "15.5 kW @ 5500",
+          "torque": "30 Nm @ 3000"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "348.36 cc",
+          "Max Power": "15.5 kW @ 5500",
+          "Max Torque": "30 Nm @ 3000",
+          "Transmission": "5-speed manual",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2163 mm",
+          "Width": "789 mm",
+          "Height": "1107 mm",
+          "Wheelbase": "1441 mm",
+          "Ground Clearance": "166 mm",
+          "Fuel Tank Capacity": "15 L",
+          "Kerb Weight": "181 Kg",
+          "Seat Height": "800 mm",
+          "Tyre Size": "Front: 100/90 R19 M/C 57H; Rear: 130/70 R18 M/C 63H"
+        },
+        "Safety": {
+          "Traction Control": "Honda Selectable Torque Control"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digi Analog",
+          "Connected Car Tech": "Bluetooth: Optional",
+          "Navigation": "Optional"
+        }
+      }
+    },
+    {
+      "slug": "honda-cb350rs",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/CB350RS",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice. A 2026 CB350RS page (/motorcycle/CB350RS-new) also exists.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX/Honda-Bigwing-RS_Pearl-Igneous-Black_DLX_360dgr_FINAL/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350RS in DLX Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CBR650R/Desktop/Convenience/Convenience-Assist-Slipper-Clutch--1120x623.png",
+          "type": "gallery",
+          "alt": "Honda CB350RS – Assist Slipper Clutch",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CBR650R/Desktop/Convenience/Convenience-Advanced-Analogue-Digital-Metre-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda CB350RS – Advanced Analogue Digital Metre",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing-Pro_Pearl-deep-Ground-Gray-360-dgr/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350RS in DLX Pearl deep Ground Gray",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing-RS_Pearl-Igneous-Black_Pro_360dgr_Final/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350RS in DLX Pro Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing_RS_Mat-Axis-Gray-Metallic_360dgr/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350RS in DLX Pro Mat Axis Grey Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/dlx-pro-red/1.png",
+          "type": "exterior",
+          "alt": "Honda CB350RS in DLX Pro Red",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/CB350RS"
+        }
+      ],
+      "colours": [
+        {
+          "name": "DLX Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX/Honda-Bigwing-RS_Pearl-Igneous-Black_DLX_360dgr_FINAL/1.png"
+        },
+        {
+          "name": "DLX Pearl deep Ground Gray",
+          "hex": "#B3B3B3",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing-Pro_Pearl-deep-Ground-Gray-360-dgr/1.png"
+        },
+        {
+          "name": "DLX Pro Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing-RS_Pearl-Igneous-Black_Pro_360dgr_Final/1.png"
+        },
+        {
+          "name": "DLX Pro Pearl deep Ground Gray",
+          "hex": "#B3B3B3",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing-Pro_Pearl-deep-Ground-Gray-360-dgr/1.png"
+        },
+        {
+          "name": "DLX Pro Mat Axis Grey Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/CB350RS-360-Degree/DLX-Pro/Honda-Bigwing_RS_Mat-Axis-Gray-Metallic_360dgr/1.png"
+        },
+        {
+          "name": "DLX Pro Red",
+          "hex": "#831F2B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/CB350-RS/dlx-pro-red/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DLX",
+          "priceExShowroom": 197939,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "348.36 cc",
+          "power": "15.5 kW @5500",
+          "torque": "30 Nm @3000"
+        },
+        {
+          "name": "DLX PRO",
+          "priceExShowroom": 200429,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "348.36 cc",
+          "power": "15.5 kW @5500",
+          "torque": "30 Nm @3000"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "348.36 cc",
+          "Max Power": "15.5 kW @5500",
+          "Max Torque": "30 Nm @3000",
+          "Transmission": "5-speed manual",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2171 mm",
+          "Width": "782 mm",
+          "Height": "1097 mm",
+          "Wheelbase": "1441 mm",
+          "Ground Clearance": "168 mm",
+          "Fuel Tank Capacity": "15 L",
+          "Kerb Weight": "180 kg",
+          "Seat Height": "800 mm",
+          "Tyre Size": "Front: 100/90 R19 M/C 57H; Rear: 150/70 R17 M/C 63H"
+        },
+        "Safety": {
+          "Traction Control": "Honda Selectable Torque Control"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digi Analog",
+          "Connected Car Tech": "Bluetooth: Optional",
+          "Navigation": "Optional"
+        }
+      }
+    },
+    {
+      "slug": "honda-city",
+      "found": true,
+      "sourceUrl": "https://www.hondacarindia.com/honda-city",
+      "notes": "Petrol (i-VTEC) variants & ex-showroom prices (New Delhi) from hondacarindia.com/check-price/honda-city; specs & features from the official tech-specs page data. The e:HEV hybrid is recorded separately under honda-city-e-hev. Boot space (506 L) from the model page.",
+      "images": [
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_WHITE_01_desk_01.jpg",
+          "type": "exterior",
+          "alt": "Honda City in Platinum White Pearl",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_FRONT_LOOK_WITH_GRILLE_03_a.jpg",
+          "type": "exterior",
+          "alt": "Honda City front look with grille",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_REAR_LOOK_03.jpg",
+          "type": "exterior",
+          "alt": "Honda City rear look",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_REAR_LIGHT_3K_03.jpg",
+          "type": "exterior",
+          "alt": "Honda City LED tail lamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR-AM-Honda-facelift-e-hev-Alloy-shot-2026-v4.jpg",
+          "type": "exterior",
+          "alt": "Honda City alloy wheel",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AB_CITY_EHEV_SUNROOF_SHOT_03.jpg",
+          "type": "interior",
+          "alt": "Honda City sunroof",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AB_CITY_FATC_04.jpg",
+          "type": "interior",
+          "alt": "Honda City automatic climate control",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_SPEAKERS_02.jpg",
+          "type": "interior",
+          "alt": "Honda City speakers",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Comfort%20&%20Convenience/AR_SN_HONDA-CITY_E-HEV_REAR-CABIN_02.jpg",
+          "type": "interior",
+          "alt": "Honda City rear cabin",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Comfort%20&%20Convenience/Ar_Vk_Honda_City_Hybrid_E-HEV_2026_Ventilated-Seat_Shot_V5.jpg",
+          "type": "interior",
+          "alt": "Honda City ventilated seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_RED_01_desk_01.jpg",
+          "type": "exterior",
+          "alt": "Honda City in Radiant Red Metallic",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_BLUE_01_desk_01.jpg",
+          "type": "exterior",
+          "alt": "Honda City in Obsidian Blue Pearl",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Obsidian Blue Pearl",
+          "hex": "#424F83",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_BLUE_01_desk_01.jpg"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#ED121B",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_RED_01_desk_01.jpg"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_WHITE_01_desk_01.jpg"
+        },
+        {
+          "name": "Crystal Black Pearl",
+          "hex": "#000000",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_BLACK_01_desk_01_new.jpg"
+        },
+        {
+          "name": "Meteoroid Gray Metallic",
+          "hex": "#535C61",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_GREY_01_desk_01.jpg"
+        },
+        {
+          "name": "Lunar Silver Metallic",
+          "hex": "#AFAFAE",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_SILVER_01_desk_01.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SV MT",
+          "priceExShowroom": 1199900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.77 km/l"
+        },
+        {
+          "name": "V MT",
+          "priceExShowroom": 1350700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.77 km/l"
+        },
+        {
+          "name": "ZX MT",
+          "priceExShowroom": 1546700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.77 km/l"
+        },
+        {
+          "name": "ZX+ MT",
+          "priceExShowroom": 1635700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.77 km/l"
+        },
+        {
+          "name": "V CVT",
+          "priceExShowroom": 1450700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.97 km/l"
+        },
+        {
+          "name": "ZX CVT",
+          "priceExShowroom": 1646700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.97 km/l"
+        },
+        {
+          "name": "ZX+ CVT",
+          "priceExShowroom": 1735700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "17.97 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1498 cc",
+          "Max Power": "89 kW (121 PS) @ 6600 rpm",
+          "Max Torque": "145 Nm @ 4300 rpm",
+          "Transmission": "6-speed Manual / CVT",
+          "Fuel Type": "Petrol (E20 compliant)",
+          "Mileage": "17.77 km/l (MT) / 17.97 km/l (CVT)"
+        },
+        "Dimensions": {
+          "Length": "4594 mm",
+          "Width": "1748 mm",
+          "Height": "1489 mm",
+          "Wheelbase": "2600 mm",
+          "Boot Space": "506 L",
+          "Fuel Tank Capacity": "40 L",
+          "Kerb Weight": "1123 - 1142 (MT), 1144 - 1168 (CVT) kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "185/60 R15 84H, 185/55 R16 83H",
+          "Gross Vehicle Weight": "1580 kg"
+        },
+        "Safety": {
+          "Airbags": "6 airbags (all grades)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Vehicle Stability Assist (VSA) with Electronic Stability & Traction Control",
+          "Traction Control": "Traction control (VSA)",
+          "ISOFIX": "ISOFIX rear side seats",
+          "ADAS": "Honda SENSING (V, ZX, ZX+)",
+          "Rear Camera": "Multi-angle rear camera (SV-ZX); 360° surround-vision camera (ZX+); LaneWatch (ZX, ZX+)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "One-touch electric sunroof (ZX, ZX+)",
+          "Climate Control": "Fully automatic climate control (all grades)",
+          "Ventilated Seats": "Front ventilated seats (ZX+)",
+          "Cruise Control": "Adaptive Cruise Control (V, ZX, ZX+)",
+          "Keyless Entry": "Smart key; touch-sensor keyless access (V onwards)",
+          "Push Button Start": "One-push start/stop (all grades)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.3 cm (8\") (SV, V) / 25.6 cm (10.1\") floating (ZX, ZX+)",
+          "Apple CarPlay / Android Auto": "Android Auto & Apple CarPlay (wired on SV, wireless V onwards)",
+          "Connected Car Tech": "Next Gen Honda Connect with TCU (V onwards)",
+          "Speakers": "4 (SV, V) / 4+4 (ZX, ZX+)",
+          "Instrument Cluster": "Twin-ring combi-meter with 10.6 cm (4.2\") TFT MID / 17.7 cm (7\") HD TFT MID (ZX+)"
+        }
+      }
+    },
+    {
+      "slug": "honda-city-e-hev",
+      "found": true,
+      "sourceUrl": "https://www.hondacarindia.com/honda-city",
+      "notes": "City e:HEV is listed on the Honda City page (hondacarindia.com/honda-city-ehev redirects there). Price (ex-showroom New Delhi) from check-price/honda-city; specs from the e:HEV column of the official tech-specs data; colours are shared with the City range.",
+      "images": [
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_RED_01_desk_01.jpg",
+          "type": "exterior",
+          "alt": "Honda City in Radiant Red Metallic",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_FRONT_LOOK_WITH_GRILLE_03_a.jpg",
+          "type": "exterior",
+          "alt": "Honda City front look with grille",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_REAR_LOOK_03.jpg",
+          "type": "exterior",
+          "alt": "Honda City rear look",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_REAR_LIGHT_3K_03.jpg",
+          "type": "exterior",
+          "alt": "Honda City LED tail lamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Exterior/AR-AM-Honda-facelift-e-hev-Alloy-shot-2026-v4.jpg",
+          "type": "exterior",
+          "alt": "Honda City alloy wheel",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AB_CITY_EHEV_SUNROOF_SHOT_03.jpg",
+          "type": "interior",
+          "alt": "Honda City sunroof",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AB_CITY_FATC_04.jpg",
+          "type": "interior",
+          "alt": "Honda City automatic climate control",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Interior/AR_AD_MAR_26_HONDA_CITY_e-HEV_FACE_LIFT_SPEAKERS_02.jpg",
+          "type": "interior",
+          "alt": "Honda City speakers",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Comfort%20&%20Convenience/AR_SN_HONDA-CITY_E-HEV_REAR-CABIN_02.jpg",
+          "type": "interior",
+          "alt": "Honda City rear cabin",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/Card%20Component/desktop/Comfort%20&%20Convenience/Ar_Vk_Honda_City_Hybrid_E-HEV_2026_Ventilated-Seat_Shot_V5.jpg",
+          "type": "interior",
+          "alt": "Honda City ventilated seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_WHITE_01_desk_01.jpg",
+          "type": "exterior",
+          "alt": "Honda City in Platinum White Pearl",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/technology/eHEV/ehev_xray.jpg",
+          "type": "gallery",
+          "alt": "Honda e:HEV two-motor strong hybrid system",
+          "sourcePage": "https://www.hondacarindia.com/honda-city"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Obsidian Blue Pearl",
+          "hex": "#424F83",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_BLUE_01_desk_01.jpg"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#ED121B",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_RED_01_desk_01.jpg"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_WHITE_01_desk_01.jpg"
+        },
+        {
+          "name": "Crystal Black Pearl",
+          "hex": "#000000",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_BLACK_01_desk_01_new.jpg"
+        },
+        {
+          "name": "Meteoroid Gray Metallic",
+          "hex": "#535C61",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_GREY_01_desk_01.jpg"
+        },
+        {
+          "name": "Lunar Silver Metallic",
+          "hex": "#AFAFAE",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaCity/BookingImage/Desktop/CITY_EHEV_SILVER_01_desk_01.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "ZX+ e:HEV",
+          "priceExShowroom": 2135800,
+          "fuelType": "Hybrid (Petrol)",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1.5L Atkinson-cycle i-VTEC + two-motor strong hybrid, 1498 cc",
+          "power": "126 PS (system combined)",
+          "torque": "253 Nm @ 0-3000 rpm (motor)",
+          "mileage": "27.26 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1498 cc",
+          "Max Power": "93 kW (126 PS) system combined; engine 74 kW (100 PS) @ 5600-6400 rpm; motor 80 kW (109 PS) @ 3500 rpm",
+          "Max Torque": "253 Nm @ 0-3000 rpm (motor); engine 131 Nm @ 4500-5000 rpm",
+          "Transmission": "e-CVT with engine-linked clutch",
+          "Fuel Type": "Petrol strong hybrid (E20 compliant)",
+          "Mileage": "27.26 km/l"
+        },
+        "Dimensions": {
+          "Length": "4594 mm",
+          "Width": "1748 mm",
+          "Height": "1489 mm",
+          "Wheelbase": "2600 mm",
+          "Boot Space": "506 L",
+          "Fuel Tank Capacity": "40 L",
+          "Kerb Weight": "1294 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "185/55 R16 87H",
+          "Gross Vehicle Weight": "1700 kg"
+        },
+        "Safety": {
+          "Airbags": "6 airbags (all grades)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Vehicle Stability Assist (VSA) with Electronic Stability & Traction Control",
+          "Traction Control": "Traction control (VSA)",
+          "ISOFIX": "ISOFIX rear side seats",
+          "ADAS": "Honda SENSING with Adaptive Cruise Control with Low-Speed Follow",
+          "Rear Camera": "360° surround-vision camera (ZX+)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "One-touch electric sunroof",
+          "Climate Control": "Fully automatic climate control",
+          "Ventilated Seats": "Front ventilated seats (ZX+)",
+          "Cruise Control": "Adaptive Cruise Control with Low-Speed Follow",
+          "Keyless Entry": "Smart key with touch-sensor keyless access",
+          "Push Button Start": "One-push start/stop"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm (10.1\") floating touchscreen",
+          "Apple CarPlay / Android Auto": "Android Auto & Apple CarPlay (wired on SV, wireless V onwards)",
+          "Connected Car Tech": "Next Gen Honda Connect with TCU (V onwards)",
+          "Speakers": "4+4",
+          "Instrument Cluster": "17.7 cm (7\") HD full colour TFT MID (ZX+)"
+        }
+      }
+    },
+    {
+      "slug": "honda-dio",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/scooter/dio-110",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice. No price returned for: Standard.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/dio110-360/01.png",
+          "type": "exterior",
+          "alt": "Honda Dio in Imperial Red Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/design/stylish-muffler-protector-big.png",
+          "type": "exterior",
+          "alt": "Honda Dio – Stylish Muffler Protector",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/design/alloy-wheels-big.png",
+          "type": "exterior",
+          "alt": "Honda Dio – Alloy Wheels",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/design/position-lamp-big.png",
+          "type": "exterior",
+          "alt": "Honda Dio – Position Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/dio-110/Design/fierce-led.png",
+          "type": "exterior",
+          "alt": "Honda Dio – Fierce LED Headlamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/convenience/front-pocket-big.png",
+          "type": "gallery",
+          "alt": "Honda Dio – Open Glove Box with 15W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/dio-110/Comfort/external-fuel-lid-big.png",
+          "type": "gallery",
+          "alt": "Honda Dio – Double Lid External Fuel Fill",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/convenience/retractable-pillion-footstep.png",
+          "type": "gallery",
+          "alt": "Honda Dio – Retractable Pillion Footstep",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Scooter/dio-110/Technology/tft-meter-big.png",
+          "type": "gallery",
+          "alt": "Honda Dio – TFT Meter",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/technology/idling-stop-system.png",
+          "type": "gallery",
+          "alt": "Honda Dio – Idling Stop System",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/technology/silent-start.png",
+          "type": "gallery",
+          "alt": "Honda Dio – Silent Start with ACG",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/technology/pgm-fi.png",
+          "type": "gallery",
+          "alt": "Honda Dio – PGM-FI System",
+          "sourcePage": "https://www.honda2wheelersindia.com/scooter/dio-110"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Imperial Red Metallic",
+          "hex": "#96141B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/dio110-360/01.png"
+        },
+        {
+          "name": "Mat Axis Gray Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/colors/matte-axis-grey-metallic.png"
+        },
+        {
+          "name": "Mat Marvel Blue",
+          "hex": "#0666B0",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/colors/matte-marvel-blue-metallic_25.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/colors/pearl-igneous-black.png"
+        },
+        {
+          "name": "Pearl Igneous Black + Pearl Deep Ground Gray",
+          "hex": "#A39CAF",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/scooter/dio-110/colors/pearl-igneous-black-deep-ground-grey.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Standard",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "109.51 cc",
+          "power": "5.85 kW @ 8000 rpm",
+          "torque": "9.03 N-m @ 5500 rpm"
+        },
+        {
+          "name": "DLX",
+          "priceExShowroom": 83512,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (V-Matic CVT)",
+          "engine": "109.51 cc",
+          "power": "5.85 kW @ 8000 rpm",
+          "torque": "9.03 Nm @ 5500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "109.51 cc",
+          "Max Power": "5.85 kW @ 8000 rpm",
+          "Max Torque": "9.03 N-m @ 5500 rpm (Standard) / 9.03 Nm @ 5500 rpm (DLX)",
+          "Transmission": "Automatic",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "1808 mm",
+          "Width": "677 mm",
+          "Height": "1151 mm",
+          "Wheelbase": "1260 mm",
+          "Ground Clearance": "160 mm",
+          "Fuel Tank Capacity": "5.3 L",
+          "Kerb Weight": "106 Kg (Standard) / Std. & Dlx: 106 Kg (DLX)",
+          "Seat Height": "765 mm",
+          "Tyre Size": "Front: 90/90-12 54J (Tubeless); Rear: 90/100-10 53J (Tubeless)"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self/kick"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Analog (Standard) / TFT (DLX)"
+        }
+      }
+    },
+    {
+      "slug": "honda-elevate",
+      "found": true,
+      "sourceUrl": "https://www.hondacarindia.com/honda-elevate",
+      "notes": "Variants & ex-showroom prices (New Delhi) from hondacarindia.com/check-price/honda-elevate; specs & features from the official tech-specs page data. Kerb weight per tech-specs (FAQ states 1213-1259 kg). Mileage per tech-specs (schema.org on the page states 16.92 km/l CVT).",
+      "images": [
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Platinum_White_Pearl_00_new1.png",
+          "type": "exterior",
+          "alt": "Honda Elevate in Platinum White Pearl",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2025/elevate/gallery/AR_SN_HONDA_ELEVATE_KV02_V5_Desktop_27Aug25.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2025/elevate/gallery/Ar_Vk_Honda_Elevate_KV-04_Shot_V9_Desktop_27Aug25.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2025/elevate/gallery/AR_SN_HONDA_ELEVATE_KV06_V6_Desktop_27Aug25.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2025/elevate/gallery/AR_AB_ELEVATE_KV1_BLACK_EDITION_EXTENDED_07_Desktop_27Aug25.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate Black Edition",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/Card%20Component/Exterior/headlamps_desktop.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate headlamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/Card%20Component/Exterior/tailamps_desktop.jpg",
+          "type": "exterior",
+          "alt": "Honda Elevate tail lamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/Card%20Component/Interior/int_desktop.jpg",
+          "type": "interior",
+          "alt": "Honda Elevate interior",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2025/elevate/Reasons%20to%20Buy/AR-AM-Honda-Elevate-interior-dashboard-New-shot-v1-1-Desktop_27Aug25.jpg",
+          "type": "interior",
+          "alt": "Honda Elevate dashboard",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/Card%20Component/Interior/screen_desktop.jpg",
+          "type": "interior",
+          "alt": "Honda Elevate touchscreen",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/Card%20Component/Interior/seat_desktop.jpg",
+          "type": "interior",
+          "alt": "Honda Elevate seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2024/elevate/Design/Interior/int_rearcabin_desk.jpg",
+          "type": "interior",
+          "alt": "Honda Elevate rear cabin",
+          "sourcePage": "https://www.hondacarindia.com/honda-elevate"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Obsidian Blue Pearl",
+          "hex": "#424F83",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Obsidian_Blue_Pearl_00_new1.png"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#ED121B",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Radiant_Red_Metallic_00_new1.png"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Platinum_White_Pearl_00_new1.png"
+        },
+        {
+          "name": "Lunar Silver Metallic",
+          "hex": "#AFAFAE",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Lunar_Silver_Metallic_00_new1.png"
+        },
+        {
+          "name": "Meteoroid Gray Metallic",
+          "hex": "#535C61",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Meteoroid_Gray_Metallic_00_new1.png"
+        },
+        {
+          "name": "Platinum White Pearl with Crystal Black Pearl Roof",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Platinum_White_Pearl_Dual_00_new1.png"
+        },
+        {
+          "name": "Radiant Red Metallic with Crystal Black Pearl Roof",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Radiant_Red_Metallic_Dual_00_new1.png"
+        },
+        {
+          "name": "Crystal Black Pearl",
+          "hex": "#000000",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Crystal_Black_Pearl_00_new1.png"
+        },
+        {
+          "name": "Nordic Forest Pearl with Crystal Black Pearl Roof",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Nordic_Forest_Pearl_Dual_00_new1.png"
+        },
+        {
+          "name": "Nordic Forest Pearl",
+          "hex": "#3A645F",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/NewElevate/BookingImage/Elevate_Book_EMI_D_Nordic%20Forest%20Pearl_00_new1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SV MT",
+          "priceExShowroom": 1180000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "V MT",
+          "priceExShowroom": 1229000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "VX MT",
+          "priceExShowroom": 1393000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "ZX MT",
+          "priceExShowroom": 1539000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "ZX+ MT",
+          "priceExShowroom": 1680000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "ZX+ Black MT",
+          "priceExShowroom": 1690000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "15.31 km/l"
+        },
+        {
+          "name": "V CVT",
+          "priceExShowroom": 1379000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "16.61 km/l"
+        },
+        {
+          "name": "VX CVT",
+          "priceExShowroom": 1539000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "16.61 km/l"
+        },
+        {
+          "name": "ZX CVT",
+          "priceExShowroom": 1689000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "16.61 km/l"
+        },
+        {
+          "name": "ZX+ CVT",
+          "priceExShowroom": 1830000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "16.61 km/l"
+        },
+        {
+          "name": "ZX+ Black CVT",
+          "priceExShowroom": 1840000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)",
+          "engine": "1.5L i-VTEC DOHC, 1498 cc",
+          "power": "121 PS @ 6600 rpm",
+          "torque": "145 Nm @ 4300 rpm",
+          "mileage": "16.61 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1498 cc",
+          "Max Power": "89 kW (121 PS) @ 6600 rpm",
+          "Max Torque": "145 Nm @ 4300 rpm",
+          "Transmission": "6-speed Manual / CVT",
+          "Fuel Type": "Petrol (E20 compliant)",
+          "Mileage": "15.31 km/l (MT) / 16.61 km/l (CVT)"
+        },
+        "Dimensions": {
+          "Length": "4312 mm",
+          "Width": "1790 mm",
+          "Height": "1650 mm",
+          "Wheelbase": "2650 mm",
+          "Ground Clearance": "220 mm",
+          "Boot Space": "458 L",
+          "Fuel Tank Capacity": "40 L",
+          "Kerb Weight": "1226 - 1291 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/55 R17 94V, 215/60 R16 95H",
+          "Gross Vehicle Weight": "MT: 1650 kg, CVT: 1700 kg"
+        },
+        "Safety": {
+          "Airbags": "6 airbags (all grades)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Vehicle Stability Assist (VSA) with Electronic Stability & Traction Control",
+          "ADAS": "Honda SENSING (ZX, ZX+, ZX+ Black)",
+          "Rear Camera": "Multi-angle rear camera (V onwards); LaneWatch (VX onwards); 360° surround vision camera (ZX+, ZX+ Black)",
+          "ISOFIX": "ISOFIX rear side seats",
+          "Traction Control": "Traction control (VSA)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "One-touch electric sunroof (VX, ZX, ZX+, ZX+ Black)",
+          "Climate Control": "Fully automatic climate control with rear AC vents (all grades)",
+          "Cruise Control": "Adaptive Cruise Control (ZX, ZX+, ZX+ Black)",
+          "Keyless Entry": "Smart key with touch-sensor keyless access (all grades)",
+          "Push Button Start": "One-push start/stop (all grades)",
+          "Power Seats": "8-way power driver & 4-way power co-driver seat (ZX+, ZX+ Black)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.3 cm (8\") (V, VX) / 26.03 cm (10.25\") (ZX onwards)",
+          "Apple CarPlay / Android Auto": "Wired & wireless Android Auto / Apple CarPlay (V onwards)",
+          "Speakers": "4 (V) / 6 (VX) / 8 (ZX onwards)",
+          "Connected Car Tech": "Next Gen Honda Connect with TCU (V onwards)",
+          "Instrument Cluster": "Digital-analogue meter with 17.7 cm (7\") HD TFT MID"
+        }
+      }
+    },
+    {
+      "slug": "honda-hornet-2-0",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/360/01.png",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0 in Athletic Blue Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/Design/Design-All-New-Graphics-1120x623.jpg",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0 – All New Graphics",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/Design/Design-LED-Headlamp-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0 – LED Headlamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/Design/Design-Sporty-Alloy-Wheels-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0 – Sporty Alloy Wheels",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/Design/Design-Short-Sporty-Muffler-1120x623.jpg",
+          "type": "exterior",
+          "alt": "Honda Hornet 2.0 – Short Sporty Muffler",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/Design/Design-Sporty-Split-Seat-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – Sporty Split Seat",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/convenience/golden-upside-down.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – Golden Upside Down (USD) Front Forks",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/convenience/usb-c-charging.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – USB C Charging",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/Comfort/convenience-stress-free-riding-posture-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – Stress-Free Riding Posture",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/convenience/superior-aerodynamics.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – Superior Aerodynamics",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/Technology/tft-meter.png",
+          "type": "gallery",
+          "alt": "Honda Hornet 2.0 – TFT Meter",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Athletic Blue Metallic",
+          "hex": "#00268C",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Hornet-2/360/01.png"
+        },
+        {
+          "name": "Matte Axis Grey Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/360/Matte-Axis-Grey-Metallic.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/360/Pearl-Igneous-Black.png"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#831F2B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/hornet-2-0/360/Radiant-Red-Metallic.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Hornet 2.0",
+          "priceExShowroom": 150301,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "184.40 cc",
+          "power": "12.5 kW @ 8500 rpm",
+          "torque": "15.7 Nm @ 6000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "184.40 cc",
+          "Max Power": "12.5 kW @ 8500 rpm",
+          "Max Torque": "15.7 Nm @ 6000 rpm",
+          "Transmission": "5-speed manual, Multiplate Wet Clutch",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2034 mm",
+          "Width": "783 mm",
+          "Height": "1064 mm",
+          "Wheelbase": "1356 mm",
+          "Ground Clearance": "168 mm",
+          "Fuel Tank Capacity": "12 L",
+          "Kerb Weight": "142 Kg",
+          "Tyre Size": "Front: 110/70-17 MC 54S (Tubeless); Rear: 140/70- 17 MC 66S(Tubeless)"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self Start"
+        }
+      }
+    },
+    {
+      "slug": "honda-sp-125",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/sp-125",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/SP125/banner/desktop-sp125.jpg",
+          "type": "exterior",
+          "alt": "Honda SP 125",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/13.png",
+          "type": "exterior",
+          "alt": "Honda SP 125 in Pearl Siren Blue",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Design/Desktop/Design-Sharp-LED-DC-Headlamp-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda SP 125 – Sharp LED DC Headlamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/SP125/Design/Design-New-Edgy-Graphics-1120x623.jpg",
+          "type": "exterior",
+          "alt": "Honda SP 125 – Stylish Graphics",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Design/Desktop/Design-Aggressive-Tank-Design-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda SP 125 – Aggressive Tank Design",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Design/Desktop/Design-Sporty-Split-Alloy-Wheels-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda SP 125 – Sporty Split Alloy Wheels",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Design/Desktop/Design-New-Bold-Rear-Stance-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda SP 125 – Rear Stance with Signature Tail Lamp",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/SP125/Comfort/Convenience-New-15W-USB-C-Port-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda SP 125 – New 15W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/SP125/Comfort/Convenience-Integrated-Headlamp-Beam--Passing-Switch--1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda SP 125 – Integrated Headlamp Beam & Passing Switch",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/SP125/Comfort/Convenience-Seal-Chain-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda SP 125 – Seal Chain",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Technology/Desktop/Technology-New-TFT-Meter-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda SP 125 – TFT Meter",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Technology/Desktop/Technology-Honda-RoadSync-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda SP 125 – Honda RoadSync",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/sp-125"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Siren Blue",
+          "hex": "#21222B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/13.png"
+        },
+        {
+          "name": "Imperial Red Metallic",
+          "hex": "#96141B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Colours/Imperial_Red_Metallic_sp125.png"
+        },
+        {
+          "name": "Mat Axis Grey Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Colours/Mat_Axis_Grey_Metallic_sp125.png"
+        },
+        {
+          "name": "Mat Marvel Blue Metallic",
+          "hex": "#0666B0",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Colours/Mat_Marvel_Blue_Metallic_sp125.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#000000",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/sp-125/Colours/Pearl_Igneous_Black_sp125.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "STD",
+          "priceExShowroom": 90498,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "123.94 cc",
+          "power": "8kW @ 7500 rpm",
+          "torque": "10.9 Nm @ 6000 rpm"
+        },
+        {
+          "name": "DLX",
+          "priceExShowroom": 98086,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "123.94 cc",
+          "power": "8 kW @ 7500 rpm",
+          "torque": "10.9 Nm @ 6000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "123.94 cc",
+          "Max Power": "8kW @ 7500 rpm (STD) / 8 kW @ 7500 rpm (DLX)",
+          "Max Torque": "10.9 Nm @ 6000 rpm",
+          "Transmission": "5-speed manual, Multiplate Wet Clutch",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2027 mm",
+          "Width": "785 mm",
+          "Height": "1091 mm",
+          "Wheelbase": "1285 mm",
+          "Ground Clearance": "160 mm",
+          "Fuel Tank Capacity": "11 L",
+          "Kerb Weight": "116 Kg (STD) / 117 Kg (DLX)",
+          "Seat Height": "790 mm",
+          "Tyre Size": "Front: 80/100-18 M/C 47P, Tubeless; Rear: 100/80-18 M/C 53P, Tubeless"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self/Kick (STD) / Self/kick (DLX)"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Fully Digital Meter (STD) / TFT (DLX)"
+        }
+      }
+    },
+    {
+      "slug": "honda-shine-100",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/shine-100",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice. No price returned for: Shine100.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Shine 100",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Desktop/360/01.png",
+          "type": "exterior",
+          "alt": "Honda Shine 100 in Red with Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Shine-100/Desktop/Design/Design-Appealing-Front-Cowl-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 100 – Appealing Front Cowl",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Shine-100/Desktop/Design/Design-Stylish-Alloy-Wheels-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 100 – Stylish Alloy Wheels",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine100/Design/Design-Stylish-Graphics-1120x623.jpg",
+          "type": "exterior",
+          "alt": "Honda Shine 100 – Stylish Graphics",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Shine-100/Desktop/Design/Design-Simplistic-Instrument-Panel-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 100 – Simplistic Instrument Panel",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine100/Comfort/Convenience-Easy-Ground-Touch-and-Optimum-Seat-Height-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – Easy Ground Touch and Optimum Seat Height",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Shine-100/Desktop/Convenience/Convenience-Longer-and-Comfortable-Seat-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – Longer and Comfortable Seat",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Shine-100/Desktop/Convenience/Convenience-Small-Turning-Radius-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – Small Turning Radius",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine100/Comfort/Convenience-Superb-Suspension-Dynamics-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – Superb Suspension Dynamics",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine100/Technology/shine100-technology-esp-technology-1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – eSP Technology",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine100/Technology/shine100-technology-pgm-fi-fuel-injection1120x623.jpg",
+          "type": "gallery",
+          "alt": "Honda Shine 100 – PGM-FI Fuel Injection",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-100"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Red with Black",
+          "hex": "#A11A16",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Desktop/360/01.png"
+        },
+        {
+          "name": "Blue with Black",
+          "hex": "#0063AD",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Colours/Blue_with_Black.png"
+        },
+        {
+          "name": "Gray with Black",
+          "hex": "#6B6A69",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Colours/Gray_with_Black.png"
+        },
+        {
+          "name": "Green with Black",
+          "hex": "#00666A",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Colours/Green_with_Black.png"
+        },
+        {
+          "name": "Orange with Black",
+          "hex": "#D1582C",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Shine-100/Colours/Orange_with_Black.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Shine100",
+          "fuelType": "Petrol",
+          "transmission": "Manual (4-speed)",
+          "engine": "98.98 cc",
+          "power": "5.43 kW @ 7500 rpm",
+          "torque": "8.05 Nm @ 5000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "98.98 cc",
+          "Max Power": "5.43 kW @ 7500 rpm",
+          "Max Torque": "8.05 Nm @ 5000 rpm",
+          "Transmission": "4-speed manual, Multiplate Wet Clutch",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "1955 mm",
+          "Width": "754 mm",
+          "Height": "1050 mm",
+          "Wheelbase": "1245 mm",
+          "Ground Clearance": "168 mm",
+          "Fuel Tank Capacity": "9 L",
+          "Kerb Weight": "99 kg",
+          "Seat Height": "786 mm",
+          "Tyre Size": "Front: 2.75 - 17 41P, Tube Type; Rear: 3.00 - 17 50P, Tube Type"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self/Kick"
+        }
+      }
+    },
+    {
+      "slug": "honda-shine-125",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/shine-125",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Shine 125",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/360/01.png",
+          "type": "exterior",
+          "alt": "Honda Shine 125 in Decent Blue Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Design/Design-Chrome-Front-Visor-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 125 – Stylish Front Chrome Visor",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Design/Design-Attractive-Chrome-Muffler-Cover-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 125 – Attractive Chrome Muffler Cover",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Design/Design-All-New-Aero-Type-Fuel-Cap-1120x623.png",
+          "type": "exterior",
+          "alt": "Honda Shine 125 – All New Aero Type Fuel Cap",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Comfort/Convenience-New-15W-USB-C-Port-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – New 15W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/convenience/high-ground-clearance-big.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – High Ground Clearance",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Technology/Fully-d-meter-1120x623.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – Fully Digital Meter",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Technology/tech-stop-system.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – Idling Stop System",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Technology/New-BSI-Technology.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – NEW 125 cc BS-VI Engine OBD2B Compliant E20",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Technology/ACG-Starter.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – Silent ACG Starter",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/Shine125/Technology/shine125-technology-esp-technology.png",
+          "type": "gallery",
+          "alt": "Honda Shine 125 – eSP Technology",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/shine-125"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Decent Blue Metallic",
+          "hex": "#194C75",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/360/01.png"
+        },
+        {
+          "name": "Matte Axis Gray Metallic",
+          "hex": "#545864",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Colours/Matte_Axis_Gray_Metallic.png"
+        },
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#282828",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Colours/Pearl_Igneous_Black.png"
+        },
+        {
+          "name": "Pearl Siren Blue",
+          "hex": "#21222B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Colours/Pearl_Siren_Blue.png"
+        },
+        {
+          "name": "Rebel Red Metallic",
+          "hex": "#831F2B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Colours/Rebel_Red_Metallic.png"
+        },
+        {
+          "name": "Geny Gray Metallic",
+          "hex": "#585858",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/shine-125/Colours/Geny_Gray_Metallic.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Disc",
+          "priceExShowroom": 87782,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "123.94 cc",
+          "power": "7.93 kW @ 7500 rpm",
+          "torque": "11 Nm @ 6000 rpm"
+        },
+        {
+          "name": "Drum",
+          "priceExShowroom": 83422,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "123.94 cc",
+          "power": "7.93 kW @ 7500 rpm",
+          "torque": "11 Nm @ 6000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "123.94 cc",
+          "Max Power": "7.93 kW @ 7500 rpm",
+          "Max Torque": "11 Nm @ 6000 rpm",
+          "Transmission": "5-speed manual, Multiplate Wet Clutch",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2046 mm",
+          "Width": "741 mm (Disc) / 728 mm (Drum)",
+          "Height": "1116 mm",
+          "Wheelbase": "1285 mm",
+          "Ground Clearance": "162 mm",
+          "Fuel Tank Capacity": "10.5 L",
+          "Kerb Weight": "113 Kg",
+          "Seat Height": "791 mm",
+          "Tyre Size": "Front: 80/100-18 M/C 47P; Rear: 90/90-18 M/C 51P"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self/Kick"
+        }
+      }
+    },
+    {
+      "slug": "honda-unicorn",
+      "found": true,
+      "sourceUrl": "https://www.honda2wheelersindia.com/motorcycle/unicorn",
+      "notes": "Variants, colours & specs from the model page (embedded Sitecore data); ex-showroom prices (Delhi) from the site's public price endpoint /api/form/productPrice. No price returned for: Unicorn.",
+      "images": [
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/new_asset_compressed/Redwings/unicorn/banner/banner.jpg",
+          "type": "exterior",
+          "alt": "Honda Unicorn",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/360/1.png",
+          "type": "exterior",
+          "alt": "Honda Unicorn in Pearl Igneous Black",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/pop-ups/2/banner-fully-digital-panel.jpg",
+          "type": "exterior",
+          "alt": "Honda Unicorn – LCD Digital Panel",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/pop-ups/2/3d-wing-mark.jpg",
+          "type": "exterior",
+          "alt": "Honda Unicorn – 3D Wing Mark",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/pop-ups/3/banner-new-15w-USB-C.jpg",
+          "type": "gallery",
+          "alt": "Honda Unicorn – New 15 W USB-C Port",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/pop-ups/3/engine-stop-switch.jpg",
+          "type": "gallery",
+          "alt": "Honda Unicorn – Engine Stop Switch",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/Technology/Technology-Mainteanance-Free-Battery-1120x623-(1).png",
+          "type": "gallery",
+          "alt": "Honda Unicorn – Maintenance Free Battery",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/Matt_Axis_Grey_Metallic.png",
+          "type": "exterior",
+          "alt": "Honda Unicorn in Matt Axis Grey Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        },
+        {
+          "url": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/RADIANT_RED_MET_ALLIC.png",
+          "type": "exterior",
+          "alt": "Honda Unicorn in Radiant Red Metallic",
+          "sourcePage": "https://www.honda2wheelersindia.com/motorcycle/unicorn"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Igneous Black",
+          "hex": "#000000",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/360/1.png"
+        },
+        {
+          "name": "Matt Axis Grey Metallic",
+          "hex": "#39383E",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/Matt_Axis_Grey_Metallic.png"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#96141B",
+          "imageUrl": "https://edge.sitecorecloud.io/hondamotorc388f-hmsi8ece-prodb777-e813/media/Project/HONDA2WI/honda2wheelersindia/motorcycle/Unicorn/RADIANT_RED_MET_ALLIC.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Unicorn",
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "162.71 cc",
+          "power": "9.7 kW @7500 rpm",
+          "torque": "14.8 Nm @ 5250 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "162.71 cc",
+          "Max Power": "9.7 kW @7500 rpm",
+          "Max Torque": "14.8 Nm @ 5250 rpm",
+          "Transmission": "5-speed manual, Multiplate Wet Clutch",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "2081 mm",
+          "Width": "756 mm",
+          "Height": "1103 mm",
+          "Wheelbase": "1335 mm",
+          "Ground Clearance": "187 mm",
+          "Fuel Tank Capacity": "13 L",
+          "Kerb Weight": "139 kg",
+          "Seat Height": "798 mm",
+          "Tyre Size": "Front: 80/100-18 M/C 47P, Tubeless; Rear: 100/90-18 M/C 56P, Tubeless"
+        },
+        "Comfort & Convenience": {
+          "Push Button Start": "Self/Kick"
+        }
+      }
+    }
+  ]
+}

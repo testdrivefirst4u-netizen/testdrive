@@ -1,0 +1,432 @@
+{
+  "brand": "ather",
+  "oemSite": "https://www.atherenergy.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "ather-450x",
+      "found": true,
+      "sourceUrl": "https://www.atherenergy.com/450",
+      "notes": "Prices are the \"effective ex-showroom\" (Bengaluru) from the OEM price data on atherenergy.com, i.e. after incentives/introductory offer. Specs from OEM compare page (variant 3.5 kWh shown at model level).",
+      "images": [
+        {
+          "url": "https://media.atherenergy.com/450x-mono-cosmic-black-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Cosmic Black",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450x-mono-true-red-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in True Red",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450x-overtones-space-grey-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Space Grey",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450x-overtones-lunar-grey-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Lunar Grey",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450x-overtones-still-white-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Still White",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450s-hyper-sand-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Hyper Sand",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/450x-matte-stealth-blue-d.webp",
+          "type": "exterior",
+          "alt": "Ather 450X in Stealth Blue",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/2026-450-Gallery-d-4.webp",
+          "type": "gallery",
+          "alt": "Ather 450 gallery image",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/2026-450-Gallery-d-5.webp",
+          "type": "gallery",
+          "alt": "Ather 450 gallery image",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/2026-450-Gallery-d-2.webp",
+          "type": "gallery",
+          "alt": "Ather 450 gallery image",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/2026-450-Gallery-d-1.webp",
+          "type": "gallery",
+          "alt": "Ather 450 gallery image",
+          "sourcePage": "https://www.atherenergy.com/450"
+        },
+        {
+          "url": "https://media.atherenergy.com/2026-450-Gallery-d-3.webp",
+          "type": "gallery",
+          "alt": "Ather 450 gallery image",
+          "sourcePage": "https://www.atherenergy.com/450"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Cosmic Black",
+          "hex": "#000000",
+          "imageUrl": "https://media.atherenergy.com/450x-mono-cosmic-black-d.webp"
+        },
+        {
+          "name": "True Red",
+          "hex": "#CA2C2C",
+          "imageUrl": "https://media.atherenergy.com/450x-mono-true-red-d.webp"
+        },
+        {
+          "name": "Space Grey",
+          "hex": "#4C5054",
+          "imageUrl": "https://media.atherenergy.com/450x-overtones-space-grey-d.webp"
+        },
+        {
+          "name": "Lunar Grey",
+          "hex": "#C1C1C1",
+          "imageUrl": "https://media.atherenergy.com/450x-overtones-lunar-grey-d.webp"
+        },
+        {
+          "name": "Still White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://media.atherenergy.com/450x-overtones-still-white-d.webp"
+        },
+        {
+          "name": "Hyper Sand",
+          "hex": "#D9C0A9",
+          "imageUrl": "https://media.atherenergy.com/450s-hyper-sand-d.webp"
+        },
+        {
+          "name": "Stealth Blue",
+          "hex": "#26354C",
+          "imageUrl": "https://media.atherenergy.com/450x-matte-stealth-blue-d.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "450X 2.9 kWh (126 km IDC)",
+          "priceExShowroom": 148998,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "6.4 kW (peak)",
+          "torque": "26 Nm",
+          "range": "126 km (IDC)"
+        },
+        {
+          "name": "450X 3.5 kWh (161 km IDC)",
+          "priceExShowroom": 162999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "6.4 kW (peak)",
+          "torque": "26 Nm",
+          "range": "161 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "90 km/h",
+          "Fuel Type": "Electric",
+          "Transmission": "Belt drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "3.5 kWh",
+          "Claimed Range": "161 km (IDC)",
+          "AC Charging Time": "0-80%: 3 hr 25 min; 0-100%: 4 hr 30 min (home charging)",
+          "DC Fast Charging Time": "Up to 30 km in 10 min (Ather Grid)",
+          "Motor Power": "6.4 kW (peak)",
+          "Motor Torque": "26 Nm"
+        },
+        "Dimensions": {
+          "Ground Clearance": "17 cm",
+          "Kerb Weight": "111.6 kg",
+          "Seat Height": "78 cm",
+          "Wheelbase": "129.6 cm"
+        },
+        "Safety": {
+          "Traction Control": "Multi-Mode Traction Control"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Infinite Cruise"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "17.7 cm (7\") dashboard",
+          "Navigation": "Google Maps",
+          "Connected Car Tech": "Ather Connect™ (OTA Updates: Yes)"
+        }
+      }
+    },
+    {
+      "slug": "ather-450-apex",
+      "found": true,
+      "sourceUrl": "https://www.atherenergy.com/compare-electric-scooter",
+      "notes": "No dedicated 450 Apex page; data from OEM compare page and price data (colour code \"indium-blue\" in price data; 1 colour listed). Price is effective ex-showroom Bengaluru.",
+      "images": [
+        {
+          "url": "https://media.atherenergy.com/apex.webp",
+          "type": "exterior",
+          "alt": "Ather 450 Apex",
+          "sourcePage": "https://www.atherenergy.com/compare-electric-scooter"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Indium Blue"
+        }
+      ],
+      "variants": [
+        {
+          "name": "450 Apex 3.5 kWh (165 km IDC)",
+          "priceExShowroom": 194999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "7.0 kW (peak)",
+          "torque": "26 Nm",
+          "range": "165 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "100 km/h",
+          "Fuel Type": "Electric",
+          "Transmission": "Belt drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "3.5 kWh",
+          "Claimed Range": "165 km (IDC)",
+          "AC Charging Time": "0-80%: 3 hr 25 min; 0-100%: 4 hr 30 min (home charging)",
+          "DC Fast Charging Time": "Up to 30 km in 10 min (Ather Grid)",
+          "Motor Power": "7.0 kW (peak)",
+          "Motor Torque": "26 Nm"
+        },
+        "Dimensions": {
+          "Ground Clearance": "17 cm",
+          "Kerb Weight": "111.6 kg",
+          "Seat Height": "78 cm",
+          "Wheelbase": "129.6 cm"
+        },
+        "Safety": {
+          "Traction Control": "Multi-Mode Traction Control"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Infinite Cruise"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "17.7 cm (7\") dashboard",
+          "Navigation": "Google Maps",
+          "Connected Car Tech": "Ather Connect™ (OTA Updates: Yes)"
+        }
+      }
+    },
+    {
+      "slug": "ather-rizta",
+      "found": true,
+      "sourceUrl": "https://www.atherenergy.com/rizta",
+      "notes": "Prices are effective ex-showroom (Bengaluru) from OEM price data. Model-level specs are for Rizta Z 3.5 kWh. OEM spec PDF: https://media.atherenergy.com/Ather-Rizta-specifications.pdf",
+      "images": [
+        {
+          "url": "https://media.atherenergy.com/Blue-Mono.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Pangong Blue",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/ather_rizta_2025_34th_terracotta_mono-sep15.webp",
+          "type": "exterior",
+          "alt": "Ather Rizta in Terracotta Red",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Ather-Rizta-Terracotta-Red-Dual-Sep15.webp",
+          "type": "exterior",
+          "alt": "Ather Rizta in Terracotta Red Duo",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Blue-Duo.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Pangong Blue Duo",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Yellow-Duo.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Alphonso Yellow Duo",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Green-Duo.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Cardamom Green Duo",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Grey-Duo.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Deccan Grey Duo",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Grey-Mono.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Deccan Grey",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/White-Mono.png",
+          "type": "exterior",
+          "alt": "Ather Rizta in Siachen White",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        },
+        {
+          "url": "https://media.atherenergy.com/Rizta-Z.webp",
+          "type": "exterior",
+          "alt": "Ather Rizta Z",
+          "sourcePage": "https://www.atherenergy.com/compare-electric-scooter"
+        },
+        {
+          "url": "https://media.atherenergy.com/Rizta-S.webp",
+          "type": "exterior",
+          "alt": "Ather Rizta S",
+          "sourcePage": "https://www.atherenergy.com/compare-electric-scooter"
+        },
+        {
+          "url": "https://media.atherenergy.com/Ather-Rizta-Electric-Scooter-Headlight.webp",
+          "type": "exterior",
+          "alt": "Ather Rizta headlight",
+          "sourcePage": "https://www.atherenergy.com/rizta"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pangong Blue",
+          "hex": "#343F61",
+          "imageUrl": "https://media.atherenergy.com/Blue-Mono.png"
+        },
+        {
+          "name": "Terracotta Red",
+          "hex": "#822A21",
+          "imageUrl": "https://media.atherenergy.com/ather_rizta_2025_34th_terracotta_mono-sep15.webp"
+        },
+        {
+          "name": "Terracotta Red Duo",
+          "hex": "#822A21",
+          "imageUrl": "https://media.atherenergy.com/Ather-Rizta-Terracotta-Red-Dual-Sep15.webp"
+        },
+        {
+          "name": "Pangong Blue Duo",
+          "hex": "#343F61",
+          "imageUrl": "https://media.atherenergy.com/Blue-Duo.png"
+        },
+        {
+          "name": "Alphonso Yellow Duo",
+          "hex": "#E7CA75",
+          "imageUrl": "https://media.atherenergy.com/Yellow-Duo.png"
+        },
+        {
+          "name": "Cardamom Green Duo",
+          "hex": "#A7B9A8",
+          "imageUrl": "https://media.atherenergy.com/Green-Duo.png"
+        },
+        {
+          "name": "Deccan Grey Duo",
+          "hex": "#7B7B7F",
+          "imageUrl": "https://media.atherenergy.com/Grey-Duo.png"
+        },
+        {
+          "name": "Deccan Grey",
+          "hex": "#7B7B7F",
+          "imageUrl": "https://media.atherenergy.com/Grey-Mono.png"
+        },
+        {
+          "name": "Siachen White",
+          "hex": "#FBFBF8",
+          "imageUrl": "https://media.atherenergy.com/White-Mono.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Rizta S 2.7 kWh / 2.9 kWh (123 km IDC)",
+          "priceExShowroom": 121999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "4.3 kW (peak)",
+          "torque": "22 Nm",
+          "range": "123 km (IDC)"
+        },
+        {
+          "name": "Rizta S 3.5 kWh (161 km IDC)",
+          "priceExShowroom": 144999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "4.3 kW (peak)",
+          "torque": "22 Nm",
+          "range": "161 km (IDC)"
+        },
+        {
+          "name": "Rizta Z 2.7 kWh / 2.9 kWh (123 km IDC)",
+          "priceExShowroom": 136999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "4.3 kW (peak)",
+          "torque": "22 Nm",
+          "range": "123 km (IDC)"
+        },
+        {
+          "name": "Rizta Z 3.5 kWh (161 km IDC)",
+          "priceExShowroom": 156999,
+          "fuelType": "Electric",
+          "transmission": "Belt drive",
+          "power": "4.3 kW (peak)",
+          "torque": "22 Nm",
+          "range": "161 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "80 km/h",
+          "Fuel Type": "Electric",
+          "Transmission": "Belt drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "3.5 kWh",
+          "Claimed Range": "161 km (IDC)",
+          "AC Charging Time": "0-80%: 3 hr 25 min; 0-100%: 4 hr 30 min (home charging)",
+          "DC Fast Charging Time": "Up to 30 km in 10 min (Ather Grid)",
+          "Motor Power": "4.3 kW (peak)",
+          "Motor Torque": "22 Nm"
+        },
+        "Dimensions": {
+          "Ground Clearance": "15 cm",
+          "Kerb Weight": "125 kg",
+          "Seat Height": "78 cm",
+          "Wheelbase": "128.5 cm"
+        },
+        "Safety": {
+          "Traction Control": "SkidControl™"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "17.7 cm (7\") dashboard",
+          "Navigation": "Google Maps",
+          "Connected Car Tech": "Ather Connect™ (OTA Updates: Yes)"
+        }
+      }
+    }
+  ]
+}

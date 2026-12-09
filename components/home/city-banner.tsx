@@ -18,7 +18,7 @@ export function CityBanner() {
   if (!mounted || !city) return null;
 
   return (
-    <div className="bg-blue-600 text-white text-center py-2 px-4">
+    <div className="bg-blue-700 text-white text-center py-2 px-4">
       <div className="max-w-[1400px] mx-auto flex items-center justify-center gap-2 text-sm">
         <MapPin className="w-3.5 h-3.5 text-blue-200" />
         <span className="text-blue-100">Showing prices &amp; dealers near</span>

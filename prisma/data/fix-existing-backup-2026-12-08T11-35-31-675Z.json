@@ -1,0 +1,156 @@
+[
+  {
+    "id": "6a3f5be77a0fe76cfa54077a",
+    "name": "Exter",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "Hatchback",
+    "categoryId": "6a38ed78e70d7e87752eab4c",
+    "priceMin": 1000000,
+    "priceMax": 1500000,
+    "priceDisplay": "₹10.00 - ₹15.00 Lakh"
+  },
+  {
+    "id": "6a3f831d0f7c287f145e4e0c",
+    "name": "creta Electric",
+    "type": "CAR",
+    "isElectric": true,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 2500000,
+    "priceMax": 3000000,
+    "priceDisplay": "₹25.00 - ₹30.00 Lakh"
+  },
+  {
+    "id": "6a51e060e9880590627b6859",
+    "name": "IONIQ 5",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080c",
+    "priceMin": 3863000,
+    "priceMax": 4495000,
+    "priceDisplay": "₹38.63 - ₹44.95 Lakh"
+  },
+  {
+    "id": "6a51e2a341cc51257b3718a5",
+    "name": "e-vitara",
+    "type": "CAR",
+    "isElectric": true,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 1500000,
+    "priceMax": 2000000,
+    "priceDisplay": "₹15.00 - ₹20.00 Lakh"
+  },
+  {
+    "id": "6a3f66747a0fe76cfa5407ef",
+    "name": "Alcazar",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a38ed78e70d7e87752eab4c",
+    "priceMin": 1630000,
+    "priceMax": 2015000,
+    "priceDisplay": "₹16.30 - ₹20.15 Lakh"
+  },
+  {
+    "id": "6a3f619d7a0fe76cfa5407c5",
+    "name": "Grand i10 NIOS",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "Hatchback",
+    "categoryId": "6a38ed78e70d7e87752eab4c",
+    "priceMin": 523000,
+    "priceMax": 845000,
+    "priceDisplay": "₹5.23 - ₹8.45 Lakh"
+  },
+  {
+    "id": "6a51de8e84b01ca6005c3dee",
+    "name": "I20",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "Hatchback",
+    "categoryId": "6a3f6c687a0fe76cfa54080f",
+    "priceMin": 685000,
+    "priceMax": 1134000,
+    "priceDisplay": "₹6.85 - ₹11.34 Lakh"
+  },
+  {
+    "id": "6a51e77f41cc51257b3718be",
+    "name": "INVICTO",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "MUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080d",
+    "priceMin": 2250000,
+    "priceMax": 2850000,
+    "priceDisplay": "₹22.50 - ₹28.50 Lakh"
+  },
+  {
+    "id": "6a51eb008b771fd3cdc6c005",
+    "name": "baleno",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "Hatchback",
+    "categoryId": "6a3f6c687a0fe76cfa54080f",
+    "priceMin": 649000,
+    "priceMax": 945000,
+    "priceDisplay": "₹6.49 - ₹9.45 Lakh"
+  },
+  {
+    "id": "6a51dde184b01ca6005c3d8c",
+    "name": "creta-n-line",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 1613000,
+    "priceMax": 2053000,
+    "priceDisplay": "₹16.13 - ₹20.53 Lakh"
+  },
+  {
+    "id": "6a51ea1e8b771fd3cdc6bfe9",
+    "name": "fronx",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "Crossover",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 748000,
+    "priceMax": 1055000,
+    "priceDisplay": "₹7.48 - ₹10.55 Lakh"
+  },
+  {
+    "id": "6a51e96a8b771fd3cdc6bfcb",
+    "name": "grand-vitara",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 1045000,
+    "priceMax": 1745000,
+    "priceDisplay": "₹10.45 - ₹17.45 Lakh"
+  },
+  {
+    "id": "6a51e8b18b771fd3cdc6bf95",
+    "name": "jimny",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 994000,
+    "priceMax": 1484000,
+    "priceDisplay": "₹9.94 - ₹14.84 Lakh"
+  },
+  {
+    "id": "6a51d912e6bdcfec41831af8",
+    "name": "Venue-N-Line",
+    "type": "CAR",
+    "isElectric": false,
+    "bodyType": "SUV",
+    "categoryId": "6a3f6c687a0fe76cfa54080e",
+    "priceMin": 1216000,
+    "priceMax": 1330000,
+    "priceDisplay": "₹12.16 - ₹13.30 Lakh"
+  }
+]

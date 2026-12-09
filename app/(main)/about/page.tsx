@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Car, Users, Award, Shield, TrendingUp, MapPin, ChevronRight, HeartHandshake } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About Walley by Broaddcast | India's Trusted Auto Marketplace",
-  description: "Walley is India's trusted automotive marketplace by Broaddcast. Compare 2,000+ vehicles, find dealers, calculate EMI, and book test drives.",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "About TestDriveFirst",
+  description: "TestDriveFirst is an automotive marketplace to compare vehicle prices and specs, find dealers, calculate EMI and book test drives.",
+  canonicalPath: "/about",
+});
 
 export default function AboutPage() {
   return (
@@ -22,26 +24,25 @@ export default function AboutPage() {
           <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-xl shadow-blue-900/50">
             <Car className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-3xl sm:text-5xl font-extrabold mb-4">India&apos;s Most Trusted<br />Auto Marketplace</h1>
+          <h1 className="text-3xl sm:text-5xl font-extrabold mb-4">Research, Compare<br />and Test Drive</h1>
           <p className="text-blue-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Walley by Broaddcast is on a mission to make buying a vehicle simple, transparent, and exciting for every Indian.
+            TestDriveFirst is on a mission to make buying a vehicle simple, transparent, and exciting for every Indian.
           </p>
         </div>
       </div>
 
-      {/* Stats */}
-      <div className="bg-slate-50 border-b border-gray-100">
+      {/* What you can do */}
+      <div className="bg-slate-50 border-b border-slate-100">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-2 sm:grid-cols-4 gap-6">
           {[
-            { Icon: Car,      value: "2,000+",  label: "Vehicle Listings"  },
-            { Icon: Users,    value: "1M+",     label: "Monthly Users"     },
-            { Icon: Award,    value: "50+",     label: "Brands Covered"    },
-            { Icon: MapPin,   value: "500+",    label: "Verified Dealers"  },
-          ].map(({ Icon, value, label }) => (
+            { Icon: Car,      label: "Explore new vehicles"   },
+            { Icon: Award,    label: "Compare prices & specs" },
+            { Icon: MapPin,   label: "Find dealers near you"  },
+            { Icon: Users,    label: "Book a test drive"      },
+          ].map(({ Icon, label }) => (
             <div key={label} className="text-center">
-              <Icon className="w-6 h-6 text-blue-600 mx-auto mb-2" />
-              <p className="text-2xl sm:text-3xl font-extrabold text-gray-900">{value}</p>
-              <p className="text-xs text-gray-500 mt-0.5">{label}</p>
+              <Icon className="w-6 h-6 text-blue-700 mx-auto mb-2" />
+              <p className="text-sm sm:text-base font-bold text-slate-900">{label}</p>
             </div>
           ))}
         </div>
@@ -51,13 +52,13 @@ export default function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mb-16">
           <div>
-            <p className="text-xs font-black uppercase tracking-widest text-blue-600 mb-3">Our Story</p>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Making vehicle buying easy for every Indian</h2>
-            <p className="text-gray-500 text-sm leading-relaxed mb-4">
-              Walley was born from a simple frustration — buying a car in India was confusing, opaque, and stressful. Prices weren&apos;t transparent, comparisons were hard, and dealers weren&apos;t always trustworthy.
+            <p className="text-xs font-black uppercase tracking-widest text-blue-700 mb-3">Our Story</p>
+            <h2 className="text-2xl font-bold text-slate-900 mb-4">Making vehicle buying easy for every Indian</h2>
+            <p className="text-slate-500 text-sm leading-relaxed mb-4">
+              TestDriveFirst was born from a simple frustration — buying a car in India was confusing, opaque, and stressful. Prices weren&apos;t transparent, comparisons were hard, and dealers weren&apos;t always trustworthy.
             </p>
-            <p className="text-gray-500 text-sm leading-relaxed">
-              Founded by Broaddcast Technologies, we built Walley to fix that. Our platform aggregates real on-road prices, expert reviews, and dealer listings — putting buyers in control.
+            <p className="text-slate-500 text-sm leading-relaxed">
+              Founded by Broaddcast Technologies, we built TestDriveFirst to fix that. Our platform aggregates real on-road prices, expert reviews, and dealer listings — putting buyers in control.
             </p>
           </div>
           <div className="space-y-4">
@@ -71,8 +72,8 @@ export default function AboutPage() {
                   <Icon className="w-5 h-5 text-blue-700" />
                 </div>
                 <div>
-                  <p className="font-bold text-sm text-gray-900 mb-0.5">{title}</p>
-                  <p className="text-xs text-gray-500 leading-relaxed">{desc}</p>
+                  <p className="font-bold text-sm text-slate-900 mb-0.5">{title}</p>
+                  <p className="text-xs text-slate-500 leading-relaxed">{desc}</p>
                 </div>
               </div>
             ))}
@@ -87,7 +88,7 @@ export default function AboutPage() {
             <Link href="/cars" className="h-12 px-8 bg-white text-blue-700 font-bold text-sm rounded-xl hover:bg-blue-50 transition-all flex items-center justify-center gap-2">
               <Car className="w-4 h-4" /> Browse Cars
             </Link>
-            <Link href="/test-drive" className="h-12 px-8 bg-blue-600/40 border border-blue-400/40 text-white font-bold text-sm rounded-xl hover:bg-blue-600/60 transition-all flex items-center justify-center">
+            <Link href="/test-drive" className="h-12 px-8 bg-blue-700/40 border border-blue-400/40 text-white font-bold text-sm rounded-xl hover:bg-blue-800/60 transition-all flex items-center justify-center">
               Book Test Drive
             </Link>
           </div>

@@ -36,7 +36,7 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
 
   const data: any = { email: loginEmail };
   if (loginName)     data.name     = loginName;
-  if (loginPassword) data.password = await bcrypt.hash(loginPassword, 12);
+  if (loginPassword) { data.password = await bcrypt.hash(loginPassword, 12); data.passwordChangedAt = new Date(); }
 
   const user = await prisma.user.update({
     where: { id: dealer.adminUserId },

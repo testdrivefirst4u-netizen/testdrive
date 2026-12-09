@@ -1,0 +1,980 @@
+{
+  "brand": "mg",
+  "oemSite": "https://www.mgmotor.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "mg-astor",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mgastor",
+      "notes": "Variants/prices, colours and images from the model page; specs from the official brochure (MG Astor - Brochure.pdf). Full spec table on the site loads from a keyed API and was not used.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0338?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor in Glaze Red",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-308?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor bold celestial grille",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-309?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor full led hawkeye headlamps",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-310?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor turbine-inspired machined alloys",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-311?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor tail lamps",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-312?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Astor rear bumper",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-313?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor dual tone sangria red interior theme",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-314?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor full digital cluster with 17.78 cm embedded lcd screen",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0349?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor premium leather# layered interiors",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-316?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor 25.7cm hd touchscreen",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-322?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor panoramic skyroof",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-257?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Astor steering wheel covers",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgastor"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Glaze Red",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0338?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Havana Grey",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0339?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Aurora Silver",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0340?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Candy White",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0341?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Starry Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0342?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Candy White with Black Dual Tone",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/as-img-dsc-0343?$mg-rgb-4k-image-responsive$"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Sprint 5MT (Ivory)",
+          "priceExShowroom": 979100,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Shine 5MT (Ivory)",
+          "priceExShowroom": 1134100,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Select 5MT (Ivory)",
+          "priceExShowroom": 1240100,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro 5MT (Ivory)",
+          "priceExShowroom": 1337100,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Select 8CVT (Ivory)",
+          "priceExShowroom": 1356100,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro 8CVT (Ivory)",
+          "priceExShowroom": 1452100,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Savvy Pro 8CVT (Ivory)",
+          "priceExShowroom": 1530100,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Savvy Pro 8CVT (Sangria-Red)",
+          "priceExShowroom": 1530100,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1498 cc",
+          "Max Power": "110 PS @ 6000 rpm",
+          "Max Torque": "144 Nm @ 4400 rpm",
+          "Transmission": "5MT, CVT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4323 mm",
+          "Width": "1809 mm",
+          "Height": "1650 mm",
+          "Wheelbase": "2585 mm",
+          "Fuel Tank Capacity": "48 L",
+          "Tyre Size": "215/55 R17 (main wheel); 215/60 R16 (spare)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ADAS": "ADAS Autonomous Level 2 (14 features)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic sunroof",
+          "Cruise Control": "Adaptive Cruise Control",
+          "Ventilated Seats": "Ventilated Seats"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Full Digital Cluster"
+        }
+      }
+    },
+    {
+      "slug": "mg-comet-ev",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india",
+      "notes": "Variants/prices, colours and images from the model page; specs from the official brochure (MG Comet EV - Brochure.pdf). Full spec table on the site loads from a keyed API and was not used.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0191?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Comet EV in Green & Black",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0165?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Comet EV 2-Door and 4-Seater",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0183?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Comet EV Fabric Seat Upholstery",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0163?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Comet EV 10.25 Integrated Floating Widescreen",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0164?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Comet EV Leather Covered Steering Wheel",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/comet-ev-electric-car-in-india"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Green & Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0191?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Silver",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0192?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "White",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0194?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0190?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "White & Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cm-img-dsc-0193?$mg-rgb-4k-image-responsive$"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Executive",
+          "priceExShowroom": 789800,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Excite",
+          "priceExShowroom": 899800,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Excite FC",
+          "priceExShowroom": 926800,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Exclusive",
+          "priceExShowroom": 989800,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Exclusive FC",
+          "priceExShowroom": 1016800,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "42 PS",
+          "Max Torque": "110 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "17.3 kWh (17.4 kWh FC variants)",
+          "Claimed Range": "230 km (ARAI)",
+          "AC Charging Time": "7 hours (3.3 kW, 0-100%); 3.5 hours (7.4 kW, 0-100%, FC variants)",
+          "Motor Power": "42 PS",
+          "Motor Torque": "110 Nm"
+        },
+        "Dimensions": {
+          "Length": "2974 mm",
+          "Width": "1505 mm",
+          "Height": "1640 mm",
+          "Wheelbase": "2010 mm",
+          "Tyre Size": "145/70 R12"
+        },
+        "Safety": {
+          "Rear Camera": "Reverse Parking Camera"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Instrument Cluster": "Full Digital Cluster"
+        }
+      }
+    },
+    {
+      "slug": "mg-gloster",
+      "found": false,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mggloster",
+      "notes": "not listed on OEM India site (Gloster URL redirects to the MG Majestor page)"
+    },
+    {
+      "slug": "mg-hector",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mghector",
+      "notes": "Variants/prices, colours and images from the model page; specs from the official brochure (MG Hector - Brochure.pdf). Full spec table on the site loads from a keyed API and was not used.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0001?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector in Celadon Blue",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-ext-0001?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector Aura-Hex Grille",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-ext-0006?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector Aura Bolt Alloy Wheels",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-ext-0004?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector Aura Sculpt Bumpers",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-ext-0002?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector LED Connected Tail Lights",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-ext-0005?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG Hector Floating Light Turn Indicators",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0005?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector 14-inch HD portrait screen infotainment system",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0012?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector Dual-tone ice grey interiors for 5-seater",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0004?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector Dual-tone urban tan interiors for 6- and 7-seater",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0003?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector Dual-pane panoramic sunroof",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0006?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector 7-inch full digital cluster",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-int-0001?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG Hector Infinity by Harman speakers",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mghector"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Celadon Blue",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0001?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Aurora Silver",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0002?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Glaze Red",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0003?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Pearl White",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0004?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Starry Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/mgi-hector-thm-img-0005?$mg-rgb-4k-image-responsive$"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Style",
+          "priceExShowroom": 1214000,
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Select Pro MT",
+          "priceExShowroom": 1494800,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Smart Pro MT",
+          "priceExShowroom": 1594800,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Smart Pro CVT",
+          "priceExShowroom": 1714800,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro MT",
+          "priceExShowroom": 1764800,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro CVT",
+          "priceExShowroom": 1874800,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Savvy Pro CVT",
+          "priceExShowroom": 1964800,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro MT (7 Seater)",
+          "priceExShowroom": 1799800,
+          "transmission": "Manual",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Sharp Pro CVT (7 Seater)",
+          "priceExShowroom": 2014800,
+          "transmission": "CVT",
+          "fuelType": "Petrol"
+        },
+        {
+          "name": "Savvy Pro (7 Seater)",
+          "priceExShowroom": 2014800,
+          "fuelType": "Petrol"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1451 cc",
+          "Max Power": "143 PS @ 5200 ±200 rpm",
+          "Max Torque": "250 Nm @ 3000 ±200 rpm",
+          "Transmission": "6 MT, CVT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4,699 mm (Style variant: 4,655 mm)",
+          "Width": "1,835 mm",
+          "Height": "1,760 mm",
+          "Wheelbase": "2,750 mm",
+          "Fuel Tank Capacity": "60 L",
+          "Seating Capacity": "5 / 6 / 7",
+          "Tyre Size": "215/60 R17 (Style, Select Pro); 215/55 R18 (Smart Pro)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS + EBD",
+          "Electronic Stability Control": "Electronic Stability Program (ESP)",
+          "ADAS": "ADAS Autonomous Level 2 (11 features)",
+          "Rear Camera": "360° Around View (HD) Camera System",
+          "ISOFIX": "ISOFIX Child Seat Anchors",
+          "Traction Control": "Traction Control System"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Pane Panoramic Sunroof",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Adaptive Cruise Control (ACC)",
+          "Power Seats": "6-Way Power Adjust Driver Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "35.56 cm (14 inch) HD screen",
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay & Android Auto",
+          "Speakers": "Infinity by Harman",
+          "Connected Car Tech": "70+ Connected Car Features (i-SMART)",
+          "Instrument Cluster": "7-inch full digital cluster"
+        }
+      }
+    },
+    {
+      "slug": "mg-hector-plus",
+      "found": false,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mghector-plus-7-seater",
+      "notes": "not listed on OEM India site as a separate model: Hector Plus URLs redirect to the MG Hector page, which now covers 5/6/7-seater versions"
+    },
+    {
+      "slug": "mg-m9",
+      "found": true,
+      "sourceUrl": "https://www.mgselect.co.in/m9",
+      "notes": "Sold via MG Select (mgselect.co.in, MG India's premium channel). Specs from the official M9 brochure (mg-m9-brochure.pdf) and model page.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_1?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 luxury MPV exterior view",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9-2?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 front exterior view",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_3?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 front grille and headlight design",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_4?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 side profile",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_5?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 front side view",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_6?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "exterior",
+          "alt": "MG M9 rear exterior view",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/m9_airbags?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920",
+          "type": "interior",
+          "alt": "MG M9 seven-seat interior view",
+          "sourcePage": "https://www.mgselect.co.in/m9"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metal Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/metal-black?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920"
+        },
+        {
+          "name": "Pearl White with Black Roof",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/pearl-white?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920"
+        },
+        {
+          "name": "Concrete Grey with Black Roof",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/concrete-grey?fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=85&wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "M9",
+          "priceExShowroom": 7994800,
+          "fuelType": "Electric"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "245 PS",
+          "Max Torque": "350 Nm",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "NMC 90 kWh",
+          "Claimed Range": "548 km (MIDC)",
+          "DC Fast Charging Time": "90 mins (160 kW charger)",
+          "AC Charging Time": "0-100% in 9.5 hours (AC fast charger)",
+          "Motor Power": "245 PS",
+          "Motor Torque": "350 Nm"
+        },
+        "Dimensions": {
+          "Boot Space": "up to 1720 L (plus 55 L frunk)",
+          "Seating Capacity": "7",
+          "Tyre Size": "19-inch self-sealing tyres"
+        },
+        "Safety": {
+          "Airbags": "7",
+          "NCAP Rating": "5-star Euro NCAP",
+          "ADAS": "ADAS (lane, front & side collision alerts); driver monitoring system"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Ventilated seats",
+          "Power Seats": "12-way adjustable driver seat with memory; 8-way power-adjustable passenger seat"
+        }
+      }
+    },
+    {
+      "slug": "mg-windsor-ev",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india",
+      "notes": "Variants/prices, colours, images and key specs from the model page and its FAQ; remaining specs from the official brochure (MG Windsor EV - Brochure.pdf). BaaS pricing (from ₹9.99 lakh + ₹4.30/km) not used as ex-showroom.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-129?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "exterior",
+          "alt": "MG Windsor EV in Celadon Blue, front three-quarter view",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/001-windsor-pro-exterior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "exterior",
+          "alt": "MG Windsor EV in Celadon Blue with LED light bar, front three-quarter view",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/002-windsor-pro-exterior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "exterior",
+          "alt": "MG Windsor EV in Celadon Blue, side profile at sunset",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/008-windsor-pro-exterior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "exterior",
+          "alt": "MG Windsor EV rear close-up with connected LED tail lamp and glass roof",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/001-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV front cabin with ivory quilted leatherette seats",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/002-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV interior with black quilted seats and floating touchscreen, side view",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/003-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV rear seat in ivory quilted upholstery with centre armrest and cup holder",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/004-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV steering wheel with MG logo and digital driver display",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/005-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV storage compartment holding four beverage cans",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/006-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV door panel with wood-finish trim, blue ambient lighting and speaker",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/007-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV centre console with wireless phone charger and cup holders",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/008-windsor-pro-interior?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80",
+          "type": "interior",
+          "alt": "MG Windsor EV powered driver seat adjustment controls",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/windsor-ev-electric-car-in-india"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Celadon Blue",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-129?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        },
+        {
+          "name": "Aurora Silver",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-130?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        },
+        {
+          "name": "Glaze Red",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-128?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        },
+        {
+          "name": "Starry Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-088?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        },
+        {
+          "name": "Pearl White",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-087?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        },
+        {
+          "name": "Turquoise Green",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/cuv-img-dsc-086?wid=1920&fmt=webp-alpha&resMode=bisharp&fit=constrain&qlt=80"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Excite",
+          "priceExShowroom": 1484800,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "136 PS",
+          "torque": "200 Nm",
+          "range": "332 km (MIDC)"
+        },
+        {
+          "name": "Exclusive",
+          "priceExShowroom": 1614800,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "136 PS",
+          "torque": "200 Nm",
+          "range": "332 km (MIDC)"
+        },
+        {
+          "name": "Essence",
+          "priceExShowroom": 1714800,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "136 PS",
+          "torque": "200 Nm",
+          "range": "332 km (MIDC)"
+        },
+        {
+          "name": "Exclusive Pro",
+          "priceExShowroom": 1804800,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "136 PS",
+          "torque": "200 Nm",
+          "range": "449 km (MIDC)"
+        },
+        {
+          "name": "Essence Pro",
+          "priceExShowroom": 1914800,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "136 PS",
+          "torque": "200 Nm",
+          "range": "449 km (MIDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "136 PS / 100 kW",
+          "Max Torque": "200 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "38 kWh (Excite, Exclusive, Essence) / 52.9 kWh (Exclusive Pro, Essence Pro)",
+          "Claimed Range": "332 km (38 kWh) / 449 km (52.9 kWh), MIDC",
+          "DC Fast Charging Time": "~45 min (45 kW, 38 kWh) / ~50 min (60 kW, 52.9 kWh, 20-80%)",
+          "AC Charging Time": "~7 hrs (7.4 kW, 38 kWh) / ~9.5 hrs (7.4 kW, 52.9 kWh)",
+          "Motor Power": "136 PS / 100 kW",
+          "Motor Torque": "200 Nm"
+        },
+        "Dimensions": {
+          "Length": "4,295 mm",
+          "Width": "1,850 mm",
+          "Height": "1,677 mm",
+          "Wheelbase": "2,700 mm",
+          "Ground Clearance": "186 mm",
+          "Boot Space": "579 L / 604 L (Excite, Exclusive)",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17 (Excite); 215/55 R18 (others)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ADAS": "Level-2 ADAS (Essence Pro)",
+          "Rear Camera": "360° Surround View Cameras"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Ventilated Seats",
+          "Power Seats": "6-Way Powered Driver Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "39.6 cm (15.6\") Grandview touch display; 25.6 cm (10.1\") on Excite",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Speakers": "9 Speakers Audio System by Infinity (6 speakers on Excite)"
+        }
+      }
+    },
+    {
+      "slug": "mg-zs-ev",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india",
+      "notes": "Variants/prices, colours and images from the model page; specs from the official brochure (MG ZSEV - Brochure.pdf). Full spec table on the site loads from a keyed API and was not used.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0319?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG ZS EV in Red",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0305?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG ZS EV exterior image",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0262?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG ZS EV r17 tomahawk",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0261?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG ZS EV full led hawkeye",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0263?$mg-rgb-4k-image-responsive$",
+          "type": "exterior",
+          "alt": "MG ZS EV tail lamps",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0266?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG ZS EV plush interiors",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0265?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG ZS EV plush interiors – dark grey",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0307?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG ZS EV infotainment",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0267?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG ZS EV ckuster",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0290?$mg-rgb-4k-image-responsive$",
+          "type": "interior",
+          "alt": "MG ZS EV panoramic sun roof",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mgzsev-electric-car-in-india"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Red",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0319?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Grey",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0320?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0318?$mg-rgb-4k-image-responsive$"
+        },
+        {
+          "name": "White",
+          "imageUrl": "https://mgmotor.scene7.com/is/image/mgmotor/zs-img-dsc-0321?$mg-rgb-4k-image-responsive$"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Executive",
+          "priceExShowroom": 1799000,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Excite Pro",
+          "priceExShowroom": 1874600,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Exclusive Plus Dark Grey Interiors",
+          "priceExShowroom": 1999600,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Exclusive Plus Ivory Interiors",
+          "priceExShowroom": 1999600,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Essence Dark Grey Interiors",
+          "priceExShowroom": 2074600,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Essence Ivory Essence Iconic Ivory Interiors",
+          "priceExShowroom": 2074600,
+          "fuelType": "Electric",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "176.75 PS",
+          "Max Torque": "280 Nm",
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "50.3 kWh",
+          "Claimed Range": "461 km",
+          "DC Fast Charging Time": "60 minutes (50 kW CCS, 0-80%)",
+          "AC Charging Time": "8.5 to 9 hours (7.4 kW, 0-100%)",
+          "Motor Power": "176.75 PS",
+          "Motor Torque": "280 Nm"
+        },
+        "Dimensions": {
+          "Length": "4323 mm",
+          "Width": "1809 mm",
+          "Height": "1649 mm (with roof rails)",
+          "Wheelbase": "2585 mm",
+          "Tyre Size": "215/55 R17"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ADAS": "ADAS Autonomous Level 2"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Pane Panoramic Sunroof",
+          "Cruise Control": "Adaptive Cruise Control (ACC)"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Speakers": "JBL speaker audio",
+          "Instrument Cluster": "Full Digital Cluster with 17.78 cm Embedded LCD Screen"
+        }
+      }
+    }
+  ]
+}

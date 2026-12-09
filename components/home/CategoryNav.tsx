@@ -10,7 +10,7 @@ const CATEGORIES = [
   {
     icon: Car,
     label: "New Cars",
-    sub: "500+ models",
+    sub: "Prices & specs",
     href: "/cars",
     gradient: "from-blue-600 to-blue-800",
     bg: "from-blue-50 to-blue-100/50",
@@ -101,7 +101,7 @@ const CATEGORIES = [
     sub: "Latest auto news",
     href: "/news",
     gradient: "from-slate-600 to-slate-800",
-    bg: "from-slate-50 to-gray-100",
+    bg: "from-slate-50 to-slate-100",
     border: "border-slate-100 hover:border-slate-300",
     glow: "hover:shadow-slate-500/10",
     tag: null,
@@ -143,7 +143,7 @@ const CATEGORIES = [
 
 export function CategoryNav() {
   return (
-    <section className="py-10 bg-white border-b border-gray-100">
+    <section className="py-10 bg-white border-b border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between mb-6">
           <div>
@@ -163,7 +163,7 @@ export function CategoryNav() {
               >
                 {cat.tag && (
                   <span className={`absolute top-2 right-2 text-[9px] font-black px-1.5 py-0.5 rounded-full leading-none ${
-                    cat.tag === "HOT" ? "bg-red-500 text-white" : "bg-blue-600 text-white"
+                    cat.tag === "HOT" ? "bg-red-500 text-white" : "bg-blue-700 text-white"
                   }`}>
                     {cat.tag}
                   </span>

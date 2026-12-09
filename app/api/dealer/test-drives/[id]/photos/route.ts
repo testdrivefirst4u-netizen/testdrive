@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { validateImageUpload } from "@/lib/validate-image-upload";
 import { dealerAuth } from "@/lib/auth-dealer";
 import prisma from "@/lib/prisma";
 import { imagekit } from "@/lib/imagekit";
@@ -40,10 +41,10 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ id:
     return NextResponse.json({ error: "Not found" }, { status: 404 });
   }
 
-  const { file, fileName, latitude, longitude } = await req.json();
-  if (!file || !fileName) {
-    return NextResponse.json({ error: "file and fileName are required" }, { status: 400 });
-  }
+  const { file: rawFile, fileName: rawName, latitude, longitude } = await req.json();
+  const checked = validateImageUpload(rawFile, rawName);
+  if (!checked.ok) return NextResponse.json({ error: checked.error }, { status: checked.status });
+  const { file, fileName } = checked;
 
   let uploadedUrl: string;
   try {

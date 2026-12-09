@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Briefcase, ChevronRight, MapPin, Clock, ArrowRight, Users, Zap, Heart, Star, CheckCircle2 } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Careers at Walley by Broaddcast — Join Our Team",
-  description: "Join Walley (Broaddcast) and help build India's best automotive marketplace. We're hiring engineers, designers, content writers, and sales professionals.",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "Careers at TestDriveFirst — Join Our Team",
+  description: "Join TestDriveFirst (Broaddcast) and help build a better way to research and buy vehicles in India. Open roles in engineering, design, editorial and sales.",
+  canonicalPath: "/careers",
+});
 
 const JOBS = [
   { title: "Senior Frontend Engineer", dept: "Engineering", location: "Hyderabad / Remote", type: "Full-time", exp: "3–6 years", skills: ["React", "Next.js", "TypeScript"], new: true },
@@ -17,10 +19,10 @@ const JOBS = [
 ];
 
 const PERKS = [
-  { Icon: Zap, title: "Fast-Moving Startup", desc: "Ship features weekly. Your work is live for millions of users." },
+  { Icon: Zap, title: "Fast-Moving Startup", desc: "Ship features weekly and see your work go live quickly." },
   { Icon: Heart, title: "Health & Wellness", desc: "Full medical cover for you and your family from day one." },
-  { Icon: Star, title: "Competitive Pay", desc: "Market-leading salaries + ESOPs for all permanent employees." },
-  { Icon: Users, title: "Great Team", desc: "Work with alumni from IIT, BITS, Google, Amazon, and Ola." },
+  { Icon: Star, title: "Competitive Pay", desc: "Competitive salaries + ESOPs for all permanent employees." },
+  { Icon: Users, title: "Great Team", desc: "Work closely with a small, collaborative team." },
 ];
 
 const DEPT_COLORS: Record<string, string> = {
@@ -48,14 +50,12 @@ export default function CareersPage() {
             Build the Future of<br />Car Buying in India
           </h1>
           <p className="text-blue-200 text-sm sm:text-base max-w-xl mb-8 leading-relaxed">
-            We&apos;re a small, hungry team building a product that millions of Indians use to make one of the biggest purchases of their lives. Come make it better.
+            We&apos;re a small, hungry team building a product that helps Indians make one of the biggest purchases of their lives. Come make it better.
           </p>
           <div className="flex flex-wrap gap-4">
             {[
-              { label: "15 Team Members" },
               { label: "Hyderabad HQ" },
               { label: "Remote-Friendly" },
-              { label: "Series A — Funded" },
             ].map(({ label }) => (
               <div key={label} className="flex items-center gap-1.5 text-xs text-slate-300">
                 <CheckCircle2 className="w-3.5 h-3.5 text-green-400" /> {label}
@@ -70,33 +70,33 @@ export default function CareersPage() {
         {/* Perks */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
           {PERKS.map(({ Icon, title, desc }) => (
-            <div key={title} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
+            <div key={title} className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
               <div className="w-10 h-10 bg-blue-50 border border-blue-100 rounded-xl flex items-center justify-center mb-4">
                 <Icon className="w-5 h-5 text-blue-700" />
               </div>
-              <p className="font-bold text-sm text-gray-900 mb-1.5">{title}</p>
-              <p className="text-xs text-gray-500 leading-relaxed">{desc}</p>
+              <p className="font-bold text-sm text-slate-900 mb-1.5">{title}</p>
+              <p className="text-xs text-slate-500 leading-relaxed">{desc}</p>
             </div>
           ))}
         </div>
 
         {/* Open roles */}
         <div className="flex items-center justify-between mb-6">
-          <h2 className="text-xl font-extrabold text-gray-900">Open Positions</h2>
-          <span className="text-sm text-gray-400">{JOBS.length} roles</span>
+          <h2 className="text-xl font-extrabold text-slate-900">Open Positions</h2>
+          <span className="text-sm text-slate-400">{JOBS.length} roles</span>
         </div>
 
         <div className="space-y-3 mb-12">
           {JOBS.map((j) => (
-            <div key={j.title} className="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md hover:border-blue-200 transition-all p-5 sm:p-6">
+            <div key={j.title} className="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:border-blue-200 transition-all p-5 sm:p-6">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div className="flex-1">
                   <div className="flex flex-wrap items-center gap-2 mb-2">
-                    <h3 className="font-bold text-gray-900">{j.title}</h3>
+                    <h3 className="font-bold text-slate-900">{j.title}</h3>
                     {j.new && <span className="text-[10px] font-bold text-white bg-green-600 px-2 py-0.5 rounded-full uppercase tracking-wider">New</span>}
                     <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${DEPT_COLORS[j.dept]}`}>{j.dept}</span>
                   </div>
-                  <div className="flex flex-wrap items-center gap-3 text-xs text-gray-400 mb-3">
+                  <div className="flex flex-wrap items-center gap-3 text-xs text-slate-400 mb-3">
                     <span className="flex items-center gap-1"><MapPin className="w-3 h-3" /> {j.location}</span>
                     <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> {j.type}</span>
                     <span className="flex items-center gap-1"><Briefcase className="w-3 h-3" /> {j.exp}</span>
@@ -108,7 +108,7 @@ export default function CareersPage() {
                   </div>
                 </div>
                 <a href={`mailto:careers@broaddcast.com?subject=Application: ${encodeURIComponent(j.title)}`}
-                  className="flex-shrink-0 flex items-center gap-2 h-10 px-5 bg-blue-700 hover:bg-blue-600 text-white font-bold text-sm rounded-xl transition-all">
+                  className="flex-shrink-0 flex items-center gap-2 h-10 px-5 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm rounded-xl transition-all">
                   Apply <ArrowRight className="w-4 h-4" />
                 </a>
               </div>

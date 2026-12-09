@@ -1,0 +1,1765 @@
+{
+  "brand": "kia",
+  "oemSite": "https://www.kia.com/in/",
+  "scrapedAt": "2026-12-09T04:00:03.092Z",
+  "vehicles": [
+    {
+      "slug": "kia-carens-clavis",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/carens-clavis/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (X-Line) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page. Mileage not shown on the official site. CNG power/torque not shown on site; ISG/CNG figures omitted.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/isg/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis front three-quarter view in Ivory Silver Gloss",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-1.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis Digital Tiger Face with Diamond Finish Decor",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-2.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis with Star Map LED DRLs with Integrated Turn Signals and Ice cube MRF LED Headlamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-3.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis Star Map LED Connected Tail Lamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-4.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis- R17 - 43.66 cm (17”) Crystal Cut Dual Tone Alloy Wheels",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/ext/Ex-5.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis Robust Front and Rear Skid Plates with Satin Chrome Finish",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/saf/Saf-3.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis All Wheel Disc Brakes",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/Int-1.png",
+          "type": "interior",
+          "alt": "Kia Carens Clavis dual-pane panoramic sunroof",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/Int-2.png",
+          "type": "interior",
+          "alt": "Kia Carens Clavis - 67.62 cm (26.62”) Dual Panoramic Display Panel",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/int_9_1.webp",
+          "type": "interior",
+          "alt": "Kia Carens Clavis interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/int/int_10.webp",
+          "type": "interior",
+          "alt": "Kia Carens Clavis interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-clavis/per/Per-1.png",
+          "type": "gallery",
+          "alt": "Kia Carens Clavis SmartStream G1.5 T-Gdi Petrol Engine",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ivory Silver Gloss",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/isg/08-d.png"
+        },
+        {
+          "name": "Imperial Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/mpb/08-d.png"
+        },
+        {
+          "name": "Pewter Olive",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/ewe/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Gravity Gray",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/kdg/08-d.png"
+        },
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt202/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Dark Gun Metal",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g1utt204/exterior/k2g/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HTE",
+          "priceExShowroom": 1138900,
+          "fuelType": "Petrol / CNG",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 CNG 6MT",
+          "power": "84.4 kW @ 6300 rpm (Smartstream G1.5)",
+          "torque": "143.8 Nm @ 4500 rpm (Smartstream G1.5)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTE(O)",
+          "priceExShowroom": 1234900,
+          "fuelType": "Petrol / CNG / Diesel",
+          "transmission": "Manual / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 T-GDi 6MT / Smartstream G1.5 T-GDi 7DCT / Smartstream G1.5 6MT / Smartstream G1.5 CNG 6MT / 1.5L CRDi VGT 6MT / 1.5L CRDi VGT 6AT",
+          "power": "117.5 kW @ 5500 rpm (Smartstream G1.5 T-GDi) / 84.4 kW @ 6300 rpm (Smartstream G1.5) / 85 kW @ 4000 rpm (1.5L CRDi VGT)",
+          "torque": "253 Nm @ 1500-3500 rpm (Smartstream G1.5 T-GDi) / 143.8 Nm @ 4500 rpm (Smartstream G1.5) / 250 Nm @ 1500-2750 rpm (1.5L CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTE(EX)",
+          "priceExShowroom": 1285900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Manual",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / Smartstream G1.5 T-GDi 6MT / Smartstream G1.5 6MT / 1.5L CRDi VGT 6MT",
+          "power": "117.5 kW @ 5500 rpm (Smartstream G1.5 T-GDi) / 84.4 kW @ 6300 rpm (Smartstream G1.5) / 85 kW @ 4000 rpm (1.5L CRDi VGT)",
+          "torque": "253 Nm @ 1500-3500 rpm (Smartstream G1.5 T-GDi) / 143.8 Nm @ 4500 rpm (Smartstream G1.5) / 250 Nm @ 1500-2750 rpm (1.5L CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+",
+          "priceExShowroom": 1643900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic / Manual",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / 1.5L CRDi VGT 6AT / 1.5L CRDi VGT 6MT",
+          "power": "117.5 kW @ 5500 rpm (Smartstream G1.5 T-GDi) / 85 kW @ 4000 rpm (1.5L CRDi VGT)",
+          "torque": "253 Nm @ 1500-3500 rpm (Smartstream G1.5 T-GDi) / 250 Nm @ 1500-2750 rpm (1.5L CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+(O)",
+          "priceExShowroom": 1641900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Manual",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / Smartstream G1.5 T-GDi 6MT / 1.5L CRDi VGT 6MT",
+          "power": "117.5 kW @ 5500 rpm (Smartstream G1.5 T-GDi) / 85 kW @ 4000 rpm (1.5L CRDi VGT)",
+          "torque": "253 Nm @ 1500-3500 rpm (Smartstream G1.5 T-GDi) / 250 Nm @ 1500-2750 rpm (1.5L CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX",
+          "priceExShowroom": 1900900,
+          "fuelType": "Diesel",
+          "transmission": "Manual",
+          "engine": "1.5L CRDi VGT 6MT",
+          "power": "85 kW @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX",
+          "priceExShowroom": 1999900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT)",
+          "engine": "Smartstream G1.5 T-GDi 7DCT",
+          "power": "117.5 kW @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX(O)",
+          "priceExShowroom": 1961900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT)",
+          "engine": "Smartstream G1.5 T-GDi 7DCT",
+          "power": "117.5 kW @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX+",
+          "priceExShowroom": 1903900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT) / Manual (iMT) / Manual",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / Smartstream G1.5 T-GDi 6iMT / Smartstream G1.5 T-GDi 6MT",
+          "power": "117.5 kW @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX+",
+          "priceExShowroom": 2178900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT)",
+          "engine": "Smartstream G 1.5 T-GDi 7 DCT",
+          "power": "117.5 kW @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "X-Line",
+          "priceExShowroom": 2178900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT)",
+          "engine": "Smartstream G 1.5 T-GDi 7 DCT",
+          "power": "117.5 kW @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1482 cc / 1497 cc / 1493 cc",
+          "Max Power": "117.5 kW @ 5500 rpm (G1.5 T-GDi) / 84.4 kW @ 6300 rpm (G1.5) / 85 kW @ 4000 rpm (1.5 CRDi)",
+          "Max Torque": "253 Nm (G1.5 T-GDi) / 143.8 Nm (G1.5) / 250 Nm (1.5 CRDi)",
+          "Transmission": "6MT / 6iMT / 7DCT / 6AT",
+          "Fuel Type": "Petrol / CNG / Diesel"
+        },
+        "Dimensions": {
+          "Length": "4550 mm",
+          "Width": "1800 mm",
+          "Height": "1708 mm",
+          "Wheelbase": "2780 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Seating Capacity": "6 / 7"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS (Anti-Lock Brake System)",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "ADAS": "ADAS Level 2 with 20 Autonomous Features (DCT)",
+          "Rear Camera": "360 Degree Camera",
+          "ISOFIX": "ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Pane Panoramic Sunroof",
+          "Climate Control": "Fully Automatic Air Conditioner",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Auto Cruise Control with Speed Limiting Option",
+          "Keyless Entry": "Keyless Entry with Burglar Alarm",
+          "Push Button Start": "Smart Key with Push Button Start & Motion Sensor",
+          "Power Seats": "4-Way Power Driver Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect",
+          "Speakers": "BOSE Premium Sound System with 8 Speakers",
+          "Connected Car Tech": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect",
+          "Instrument Cluster": "31.12 cm (12.25”) HD Display Instrument Cluster",
+          "Navigation": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect"
+        }
+      }
+    },
+    {
+      "slug": "kia-carens-clavis-ev",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/carens-clavis-ev/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (X-Line ER) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/ism/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV front three-quarter view in Ivory Silver Matte",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-kv-d.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV new electric car",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-2.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV Electric Car with Digital Tiger Face with Grille Cover",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-3.jpg",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV Electric Car with Ice Cube MFR LED Headlamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-4.jpg",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV Electric Car showing Star Map LED Connected Tail Lamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-5.jpg",
+          "type": "exterior",
+          "alt": "Kia Clavis EV electric car with R17 43.66cm (17”) Crystal Cut Dual Tone Aero Alloy Wheels",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-5/s5-kv-d.png",
+          "type": "exterior",
+          "alt": "Kia Carens Clavis EV elctric car showing front display",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-3/ev-chager.png",
+          "type": "interior",
+          "alt": "Driver and Passenger Relaxation Seats in Kia Carens Clavis EV electric car",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-4/s4-1.png",
+          "type": "interior",
+          "alt": "Kia Carens Clavis EV Electric Car with Dual Pane Panoramic Sunroof",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-5/s5-7.png",
+          "type": "interior",
+          "alt": "Kia Carens Clavis EV Electric Car with 67.62 cm (26.62”) Dual Panoramic Display Panel",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-5/s5-1.jpg",
+          "type": "interior",
+          "alt": "Kia Carens Clavis EV Electric Car comes with Front Ventilated Seats",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/kia-carens-clavis-ev/showroom/s-1/s1-3.png",
+          "type": "gallery",
+          "alt": "Kia Carens Clavis EV Electric Car Vehicle to Load (V2L) icon",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carens-clavis-ev.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ivory Silver Matte",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/ism/08-d.png"
+        },
+        {
+          "name": "Imperial Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/mpb/08-d.png"
+        },
+        {
+          "name": "Pewter Olive",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/ewe/08-d.png"
+        },
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Gravity Grey",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/kdg/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt021/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Dark Gun Metal",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis_ev/xyw7zhz7ztt019/exterior/k2g/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HTK+",
+          "priceExShowroom": 1803900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "42 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "404 km"
+        },
+        {
+          "name": "HTX E",
+          "priceExShowroom": 1999900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "42 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "404 km"
+        },
+        {
+          "name": "HTX",
+          "priceExShowroom": 2053900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "42 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "404 km"
+        },
+        {
+          "name": "HTX E ER",
+          "priceExShowroom": 2203900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        },
+        {
+          "name": "HTX ER",
+          "priceExShowroom": 2253900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        },
+        {
+          "name": "GTX ER",
+          "priceExShowroom": 2303900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        },
+        {
+          "name": "HTX+ ER",
+          "priceExShowroom": 2453900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        },
+        {
+          "name": "GTX+ ER",
+          "priceExShowroom": 2499900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        },
+        {
+          "name": "X-Line ER",
+          "priceExShowroom": 2499900,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "51.4 kWh battery",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": "490 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "42 kWh / 51.4 kWh",
+          "Claimed Range": "404 km (42 kWh) / 490 km (51.4 kWh, ARAI MIDC-Full)",
+          "AC Charging Time": "4 h (42 kWh) / 4 h 45 min (51.4 kWh) with 11 kW AC charger"
+        },
+        "Dimensions": {
+          "Length": "4550 mm",
+          "Width": "1800 mm",
+          "Height": "1730 mm (with roof rack)",
+          "Wheelbase": "2780 mm",
+          "Seating Capacity": "6 / 7"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS (Anti-Lock Brake System)",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "ADAS": "ADAS Level 2 with 20 Autonomous Features",
+          "Rear Camera": "360 Degree Camera",
+          "ISOFIX": "ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic Sunroof",
+          "Climate Control": "Fully Automatic Air Conditioner",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Smart Cruise Control (SCC) with Stop and Go",
+          "Keyless Entry": "Smart Key with Motion Sensor & Remote Start",
+          "Power Seats": "4-Way Power Driver Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect",
+          "Speakers": "BOSE Premium Sound System with 8 Speakers",
+          "Connected Car Tech": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect",
+          "Instrument Cluster": "31.12 cm (12.25”) HD Display Instrument Cluster",
+          "Navigation": "31.12 cm (12.25”) HD Touchscreen Navigation with Kia Connect"
+        }
+      }
+    },
+    {
+      "slug": "kia-carnival",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/carnival/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (Limousine+) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page. Mileage not shown on the official site.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/carnival/8tb72hc5jgg000/exterior/gwp/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine front three-quarter view in Glacier White Pearl",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/banner/main-1-d.jpg",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/banner/sec-slier.jpg",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/luminplus/LP-1.jpg",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/lumin/Lu-1.jpg",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine with 18” Diamond Cut Alloy Wheels",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/lumin/Lu-3.jpg",
+          "type": "exterior",
+          "alt": "Kia Carnival Limousine exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/exterior/Ex-2.jpg",
+          "type": "exterior",
+          "alt": "2024 Kia Carnival Limousine with Front LED Fog Lamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/luminplus/LP-2.jpg",
+          "type": "interior",
+          "alt": "Kia Carnival Limousine interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/luminplus/LP-3.jpg",
+          "type": "interior",
+          "alt": "Kia Carnival Limousine with Bose Premium speaker",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/luminplus/LP-4.jpg",
+          "type": "interior",
+          "alt": "Kia Carnival Limousine interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/luminplus/LP-5.jpg",
+          "type": "interior",
+          "alt": "Kia Carnival Limousine interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/carnival/banner/B-1-d.jpg",
+          "type": "gallery",
+          "alt": "2024 New Kia carnival limousine",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/carnival.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/carnival/8tb72hc5jgg000/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Fusion Black",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/carnival/8tb72hc5jgg000/exterior/fsb/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Limousine+",
+          "priceExShowroom": 5964900,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (8AT)",
+          "engine": "2151 cc",
+          "power": "193 PS",
+          "torque": "45 kgf.m",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2151 cc",
+          "Max Power": "193 PS",
+          "Max Torque": "45 kgf.m",
+          "Transmission": "8AT",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "5155 mm",
+          "Width": "1995 mm",
+          "Height": "1775 mm (with roof rails)",
+          "Wheelbase": "3090 mm",
+          "Fuel Tank Capacity": "72 L",
+          "Seating Capacity": "7",
+          "Tyre Size": "235/60 R18"
+        },
+        "Safety": {
+          "Airbags": "8",
+          "ADAS": "Level 2.0 with 23 features",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Electronic Stability Control",
+          "Rear Camera": "360-Degree Camera",
+          "ISOFIX": "ISOFIX"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Sunroof",
+          "Climate Control": "Independently controlled 3-zone fully automatic temperature Control",
+          "Cruise Control": "Smart Cruise Control with Stop / Go",
+          "Keyless Entry": "Smart Key with Push Button Start",
+          "Push Button Start": "Smart Key with Push Button Start",
+          "Power Seats": "12-Way Power Driver's Seat with 4-Way Lumbar Support & Memory Function"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "12.3” AVNT with Kia Connect, India Maps & System OTA",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Speakers": "12 Speakers Sound System",
+          "Connected Car Tech": "12.3” AVNT with Kia Connect, India Maps & System OTA",
+          "Instrument Cluster": "12.3” Full TFT LCD Cluster",
+          "Navigation": "12.3” AVNT with Kia Connect, India Maps & System OTA"
+        }
+      }
+    },
+    {
+      "slug": "kia-ev6",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/ev6/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (GT-Line AWD) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/swp/08-d.png",
+          "type": "exterior",
+          "alt": "Kia EV6 front three-quarter view in Snow White Pearl",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec1/kv_1_d.jpg",
+          "type": "exterior",
+          "alt": "New Kia EV6 2025 Electric Car",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec1/kv_2_d.jpg",
+          "type": "exterior",
+          "alt": "2025 Kia EV6 Facelift Model",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec1/kv_3_d.jpg",
+          "type": "exterior",
+          "alt": "Kia EV6 2025 Range, Charging Time and Speed Performance",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/Se2-Ba.jpg",
+          "type": "exterior",
+          "alt": "Kia EV6 rear tail lamps with Sequential Indicators",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/Se2-A.jpg",
+          "type": "exterior",
+          "alt": "New Kia EV6 with R19 – 48.74 cm (19”) Aerodynamic Gloss Finish Alloy Wheels​",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/Se3.jpg",
+          "type": "exterior",
+          "alt": "New Kia EV6 Electric Car with Dual LED Headlamps with Adaptive Driving Beam",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/se1.jpg",
+          "type": "interior",
+          "alt": "Kia EV6 Interior: Front Comfortable Seats with Vegan Leatherette Bolsters",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/se2.jpg",
+          "type": "interior",
+          "alt": "Remote Folding Seats of Kia EV6 luxury electric car",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/se_1.jpg",
+          "type": "interior",
+          "alt": "Kia EV6 interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec2/se_2.jpg",
+          "type": "interior",
+          "alt": "Advance feature in Kia EV6- Augmented Reality Head-Up Display",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev6/meet/sec3/se3_b.jpg",
+          "type": "gallery",
+          "alt": "fast charging Kia EV6 electric car in moonscape color",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev6.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Snow White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/swp/08-d.png"
+        },
+        {
+          "name": "Wolf Grey",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/klm/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Runway Red",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev6/asw5ycz7zkk876/exterior/cr5/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "GT-Line AWD",
+          "priceExShowroom": 6597937,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": "84 kWh battery, front & rear motors",
+          "power": "325 PS",
+          "torque": "605 Nm",
+          "mileage": null,
+          "range": "650+ km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "Automatic",
+          "Fuel Type": "Electric",
+          "Drivetrain": "AWD"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "84 kWh",
+          "Claimed Range": "650+ km",
+          "DC Fast Charging Time": "18 min (10-80%, 350 kW) / 73 min (10-80%, 50 kW)",
+          "Motor Power": "325 PS",
+          "Motor Torque": "605 Nm"
+        },
+        "Dimensions": {
+          "Length": "4695 mm",
+          "Width": "1890 mm",
+          "Height": "1570 mm",
+          "Wheelbase": "2900 mm",
+          "Seating Capacity": "5",
+          "Tyre Size": "235/55 R19"
+        },
+        "Safety": {
+          "Airbags": "8",
+          "ADAS": "ADAS 2.0 with 27 features",
+          "ABS": "ABS (Anti-lock Brake System)",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "Rear Camera": "360-degree camera with Blind View monitor"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Wide sunroof with tilt and sliding function",
+          "Climate Control": "Dual Zone Automatic Air conditioner",
+          "Ventilated Seats": "Ventilated Driver & Passenger seats",
+          "Cruise Control": "Smart Cruise Control (SCC) with Stop & Go Functionality",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Smart key with push button start",
+          "Power Seats": "10-way driver power seat with memory function"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "Panaramic curved display (12.3\" touchscreen + 12.3\" cluster)",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & CarPlay with voice recognition",
+          "Speakers": "14 speaker Meridian speaker system",
+          "Connected Car Tech": "Kia Connect 2.0"
+        }
+      }
+    },
+    {
+      "slug": "kia-ev9",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/ev9/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (GT-Line AWD) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/obg/08-d.png",
+          "type": "exterior",
+          "alt": "Kia EV9 front three-quarter view in Ocean Blue",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s4-2.jpg",
+          "type": "exterior",
+          "alt": "Kia EV9 with Ice cube LED headlAMP",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s16-4.jpg",
+          "type": "exterior",
+          "alt": "Kia EV9- Smart Power Tailgate",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s4-3.jpg",
+          "type": "interior",
+          "alt": "Kia EV9 with Trinity Panoramic Display",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s4-5.jpg",
+          "type": "interior",
+          "alt": "Kia EV9 Electric Car 2nd Row Captain Seats with Relaxation & Massage Function",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s4-6.jpg",
+          "type": "interior",
+          "alt": "Kia EV9 Electric Car in India with Dual Sunroof",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s6-1.jpg",
+          "type": "interior",
+          "alt": "Kia EV9 interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/adas-1.png",
+          "type": "gallery",
+          "alt": "Kia EV9 gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/Over-1.png",
+          "type": "gallery",
+          "alt": "Kia EV9 gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/Vehicle-1.png",
+          "type": "gallery",
+          "alt": "Kia EV9 gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s2-1-d.jpg",
+          "type": "gallery",
+          "alt": "Kia EV9 GT-Line AWD",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/ev9/show/s1-1-d.jpg",
+          "type": "gallery",
+          "alt": "Kia EV9 GT-Line electric car",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/ev9.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ocean Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/obg/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Snow White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/swp/08-d.png"
+        },
+        {
+          "name": "Panthera Metal",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/p2m/08-d.png"
+        },
+        {
+          "name": "Pebble Gray",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/ev9/dow7ybz7zhh325/exterior/dfg/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "GT-Line AWD",
+          "priceExShowroom": 12991312,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": "99.8 kWh battery",
+          "power": "384.23 PS",
+          "torque": "700 Nm",
+          "mileage": null,
+          "range": "561 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric",
+          "Drivetrain": "AWD"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "99.8 kWh",
+          "Claimed Range": "561 km (ARAI MIDC-Full)",
+          "DC Fast Charging Time": "24 min (10-80%, 350 kW)",
+          "Motor Power": "384.23 PS (282.6 kW)",
+          "Motor Torque": "700 Nm"
+        },
+        "Dimensions": {
+          "Length": "5015 mm",
+          "Width": "1980 mm",
+          "Height": "1780 mm (with roof rails)",
+          "Wheelbase": "3100 mm",
+          "Boot Space": "333 L",
+          "Seating Capacity": "6",
+          "Tyre Size": "275/50 R20"
+        },
+        "Safety": {
+          "Airbags": "10",
+          "ADAS": "Level 2 with 27 autonomous features",
+          "ABS": "ABS (Anti-lock Brake System)",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "Rear Camera": "360 Degree Camera"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Sunroof",
+          "Climate Control": "Independently Controlled 3-zone Fully Automatic Temperature Control",
+          "Ventilated Seats": "1st & 2nd Row Heated & Ventilated Seats",
+          "Cruise Control": "Smart Cruise Control with Stop & Go, Machine Learning",
+          "Power Seats": "18-way Driver Power Seat with Memory Function"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "Trinity Panoramic Display (12.3” Instrument Cluster+ 6” HVAC Controls +12.3” Touchscreen Navigation)",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "Meridian Premium Sound System with 14 Speakers",
+          "Connected Car Tech": "Next-gen Kia Connect with 100+ Features",
+          "Instrument Cluster": "Trinity Panoramic Display (12.3” Instrument Cluster+ 6” HVAC Controls +12.3” Touchscreen Navigation)",
+          "Navigation": "Trinity Panoramic Display (12.3” Instrument Cluster+ 6” HVAC Controls +12.3” Touchscreen Navigation)"
+        }
+      }
+    },
+    {
+      "slug": "kia-seltos",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/seltos/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (X-Line(O)) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page. Mileage not shown on the official site.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/ebb/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Seltos front three-quarter view in Frost Blue",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/Exterior_1.png",
+          "type": "exterior",
+          "alt": "New Kia Seltos Digital Tiger Grill and Hood Integration",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/Exterior_2.png",
+          "type": "exterior",
+          "alt": "Kia Seltos Intense Ice Cube LED Projection Headlamps with Star Map LED DRLs",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/exter_1.png",
+          "type": "exterior",
+          "alt": "Kia Seltos Bigger space with increased dimensions",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/Exterior_4.png",
+          "type": "exterior",
+          "alt": "Kia Seltos Automatic Streamline Door Handles",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/Exterior_5.png",
+          "type": "exterior",
+          "alt": "Kia Seltos Iconic R18- 46.20 cm (18”) Sporty Crystal Cut Alloy Wheels and Neon Brake calipers",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/exterior/Exterior_6.png",
+          "type": "exterior",
+          "alt": "Kia Seltos Striking Star Map LED connected Tail Lamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/section/section_3.png",
+          "type": "interior",
+          "alt": "New Kia Seltos with higher ground clearance and expanded interior space",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/gtx-o/pc-3.png",
+          "type": "interior",
+          "alt": "Kia Seltos wide touchscreen car dashboard displaying apps like FM radio, Phone, calendar, and digital clock with modern interface.",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/interior/int_desk_3.png",
+          "type": "interior",
+          "alt": "Kia Seltos Bose Premium Sound System with 8 Speakers",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/interior/int_desk_5.png",
+          "type": "interior",
+          "alt": "Kia Seltos car dashboard featuring a digital display with icons for media, navigation, and controls, sleek steering wheel with buttons.",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/new-seltos/showroom/section/Digi_Key_1.png",
+          "type": "gallery",
+          "alt": "Kia Seltos gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/seltos.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Frost Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/ebb/08-d.png"
+        },
+        {
+          "name": "Ivory Silver Gloss",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/isg/08-d.png"
+        },
+        {
+          "name": "Imperial Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/mpb/08-d.png"
+        },
+        {
+          "name": "Morning Haze",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/dm9/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Gravity Gray",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/kdg/08-d.png"
+        },
+        {
+          "name": "Magma Red",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/ar2/08-d.png"
+        },
+        {
+          "name": "Pewter Olive",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/ewe/08-d.png"
+        },
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg205/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Matte Graphite",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/new_seltos/1mw5k8g1ugg206/exterior/k2g/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HTE",
+          "priceExShowroom": 1124900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.5 6MT / 1.5l CRDi VGT 6MT",
+          "power": "84.4 kW (Smartstream G1.5) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTE(O)",
+          "priceExShowroom": 1241900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (IVT) / Automatic",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 IVT / 1.5l CRDi VGT 6MT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK",
+          "priceExShowroom": 1341900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (IVT) / Automatic",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 IVT / 1.5l CRDi VGT 6MT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK(O)",
+          "priceExShowroom": 1451900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (IVT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6MT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX",
+          "priceExShowroom": 1591900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (IVT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6MT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX(A)",
+          "priceExShowroom": 1701900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (IVT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 6MT / Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6MT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX",
+          "priceExShowroom": 1871900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (IVT) / Automatic (DCT)",
+          "engine": "Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX(A)",
+          "priceExShowroom": 1981900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (IVT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "X-Line(A)",
+          "priceExShowroom": 1981900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (IVT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 IVT / Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6AT",
+          "power": "84.4 kW (Smartstream G1.5) / 117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "143.8 Nm (Smartstream G1.5) / 253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX(O)",
+          "priceExShowroom": 2156900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6AT",
+          "power": "117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "X-Line(O)",
+          "priceExShowroom": 2156900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.5 T-GDi 7DCT / 1.5l CRDi VGT 6AT",
+          "power": "117.5 kW (Smartstream G1.5 T-GDi) / 85 kW (1.5l CRDi VGT)",
+          "torque": "253 Nm (Smartstream G1.5 T-GDi) / 250 Nm (1.5l CRDi VGT)",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1482 cc / 1497 cc (petrol), 1493 cc (diesel)",
+          "Max Power": "84.4 kW (G1.5) / 117.5 kW (G1.5 T-GDi) / 85 kW (1.5 CRDi)",
+          "Max Torque": "143.8 Nm (G1.5) / 253 Nm (G1.5 T-GDi) / 250 Nm (1.5 CRDi)",
+          "Transmission": "6MT / IVT / 7DCT / 6AT",
+          "Fuel Type": "Petrol / Diesel"
+        },
+        "Dimensions": {
+          "Length": "4460 mm",
+          "Width": "1830 mm",
+          "Height": "1635 mm",
+          "Wheelbase": "2690 mm",
+          "Boot Space": "447 L",
+          "Fuel Tank Capacity": "47 L (G1.5, 1.5 CRDi) / 50 L (G1.5 T-GDi)",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "NCAP Rating": "5-star (Bharat NCAP)",
+          "ABS": "ABS (Anti-lock Brake System)",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "ADAS": "ADAS Level 2+ with 28 Autonomous Features",
+          "Rear Camera": "Rear View Camera with Dynamic Guidelines",
+          "ISOFIX": "ISOFIX (Rear Anchors)",
+          "Traction Control": "Traction Control Mode [Sand / Mud / Snow]"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Pane Panoramic Sunroof",
+          "Climate Control": "12.7cm (5”) Touch Screen - Dual Zone Automatic Temperature Control",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Navigation-based Smart Cruise Control-Zone (NSSC-Z)",
+          "Keyless Entry": "Smart Key with Push Button Start & Motion Sensor",
+          "Push Button Start": "Smart Key with Push Button Start & Motion Sensor",
+          "Power Seats": "10-Way Power Driver Seat with Power Lumbar Adjust"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto/Apple CarPlay",
+          "Speakers": "Bose Premium Sound System with 8 Speakers",
+          "Connected Car Tech": "Kia Connect 2.0",
+          "Instrument Cluster": "31.24cm (12.3”) HD Display Instrument Cluster",
+          "Navigation": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit"
+        }
+      }
+    },
+    {
+      "slug": "kia-sonet",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/sonet/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (X-Line) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page. Mileage not shown on the official site.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/gb2/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Sonet front three-quarter view in Glacier White Pearl + Aurora Black Pearl",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/new/Taillamp.png",
+          "type": "exterior",
+          "alt": "Kia Sonet exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/htk/htk_2.png",
+          "type": "exterior",
+          "alt": "2023 Kia sonet With An All-Electric Engine Driving On A Mountain Road Three-Quarter View",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/htk/htk_5.png",
+          "type": "exterior",
+          "alt": "Kia Sonet X-Line Variant Exterior Front View",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/x-line/desktop/alloy_wheel.jpg",
+          "type": "exterior",
+          "alt": "Kia Sonet X-Line SUV Edition",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/x-line/desktop/nose_grille.jpg",
+          "type": "exterior",
+          "alt": "2023 Kia sonet With An All-Electric Engine Driving On A Mountain Road Three-Quarter View",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/x-line/desktop/power_window.png",
+          "type": "exterior",
+          "alt": "Kia Sonet X-Line SUV showcasing wheel",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/new/ADAS.png",
+          "type": "interior",
+          "alt": "Kia Sonet interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/new/360camera.png",
+          "type": "interior",
+          "alt": "Kia Sonet interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/interior/2023/1-d.jpg",
+          "type": "interior",
+          "alt": "Kia Sonet interior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/interior/2023/2-d.jpg",
+          "type": "interior",
+          "alt": "2023 Kia sonet With An All-Electric Engine Driving On A Mountain Road Three-Quarter View",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/showroom/sonet/slider/new/range-d.jpg",
+          "type": "gallery",
+          "alt": "Kia Sonet gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/sonet.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Glacier White Pearl + Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/gb2/08-d.png"
+        },
+        {
+          "name": "Gravity Grey",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/kdg/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Pewter Olive",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/ewe/08-d.png"
+        },
+        {
+          "name": "Imperial Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/mpb/08-d.png"
+        },
+        {
+          "name": "Magma Red",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh078/exterior/ar2/08-d.png"
+        },
+        {
+          "name": "Matte Graphite",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/sonet/sxw5k2g1uhh075/exterior/k2g/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HTE",
+          "priceExShowroom": 744900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.2 5MT",
+          "power": "61 kW",
+          "torque": "115 Nm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTE(O)",
+          "priceExShowroom": 787900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic",
+          "engine": "Smartstream G1.2 5MT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "61 kW (Smartstream G1.2) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "115 Nm (Smartstream G1.2) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK(O)",
+          "priceExShowroom": 888900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Manual (iMT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.2 5MT / G1.0T-GDi Smartstream iMT / G1.0T-GDi Smartstream 7DCT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "61 kW (Smartstream G1.2) / 88 kW (G1.0T-GDi Smartstream) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "115 Nm (Smartstream G1.2) / 172 Nm (G1.0T-GDi Smartstream) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+",
+          "priceExShowroom": 927900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic",
+          "engine": "Smartstream G1.2 5MT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "61 kW (Smartstream G1.2) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "115 Nm (Smartstream G1.2) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+(O)",
+          "priceExShowroom": 975900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Manual (iMT) / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.2 5MT / G1.0T-GDi Smartstream iMT / G1.0T-GDi Smartstream 7DCT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "61 kW (Smartstream G1.2) / 88 kW (G1.0T-GDi Smartstream) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "115 Nm (Smartstream G1.2) / 172 Nm (G1.0T-GDi Smartstream) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX",
+          "priceExShowroom": 1159900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Manual / Automatic",
+          "engine": "G1.0T-GDi Smartstream 7DCT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "88 kW (G1.0T-GDi Smartstream) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "172 Nm (G1.0T-GDi Smartstream) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "GTX+",
+          "priceExShowroom": 1374900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic",
+          "engine": "G1.0T-GDi Smartstream 7DCT / D1.5 CRDI VGT 6AT",
+          "power": "88 kW (G1.0T-GDi Smartstream) / 85 kW (D1.5 CRDI VGT)",
+          "torque": "172 Nm (G1.0T-GDi Smartstream) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "X-Line",
+          "priceExShowroom": 1388900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (DCT)",
+          "engine": "G1.0T-GDi Smartstream 7DCT",
+          "power": "88 kW",
+          "torque": "172 Nm",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc to 1493 cc",
+          "Max Power": "88 kW (1.0 T-GDi) / 61 kW (1.2) / 85 kW (1.5 CRDi)",
+          "Max Torque": "172 Nm (1.0 T-GDi) / 115 Nm (1.2) / 250 Nm (1.5 CRDi)",
+          "Transmission": "5MT / iMT / 7DCT / 6MT / 6AT",
+          "Fuel Type": "Petrol / Diesel"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1790 mm",
+          "Height": "1610 mm / 1642 mm (trim dependent)",
+          "Wheelbase": "2500 mm",
+          "Boot Space": "385 L"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "ADAS": "ADAS Level1 with 10 Autonomous Features",
+          "Rear Camera": "360 Degree Camera with Blind View Monitor in Cluster",
+          "ISOFIX": "ISOFIX child anchor",
+          "Traction Control": "Traction modes - Sand/ Mud/ Wet"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric Sunroof",
+          "Climate Control": "Fully automatic Air conditioner",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Cruise Control with Manual Speed Limit Assist",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Smart key with push button start",
+          "Power Seats": "4-Way Power Driver's Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (10.25”) HD Touchscreen Navigation with Wired Android Auto & Apple CarPlay",
+          "Apple CarPlay / Android Auto": "26.03 cm (10.25”) HD Touchscreen Navigation with Wired Android Auto & Apple CarPlay",
+          "Speakers": "BOSE premium 7 speaker system",
+          "Connected Car Tech": "Kia Connect with OTA",
+          "Navigation": "26.03 cm (10.25”) HD Touchscreen Navigation with Wired Android Auto & Apple CarPlay"
+        }
+      }
+    },
+    {
+      "slug": "kia-syros",
+      "found": true,
+      "sourceUrl": "https://www.kia.com/in/our-vehicles/syros/specs.html",
+      "notes": "Variants = trims from specs.html trim tabs; priceExShowroom is the trim starting price Kia shows on that tab (ex-showroom); engine lists the powertrains Kia lists for the trim. Feature specs are the feature text listed for the top trim (HTX(O)) on specs.html; dimensions/engine figures from specs.html tables, FAQ and main page. Mileage not shown on the official site.",
+      "images": [
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ebb/08-d.png",
+          "type": "exterior",
+          "alt": "Kia Syros front three-quarter view in Frost Blue",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros/specs.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Ex_Mout_lamp_d.jpg",
+          "type": "exterior",
+          "alt": "Kia Syros exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Ex_sidedoor_d_1.jpg",
+          "type": "exterior",
+          "alt": "Kia Syros with Starmap LED Tail Lamps",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Ex_wheel_d.jpg",
+          "type": "exterior",
+          "alt": "Kia Syros exterior",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Ex_lamps_d.jpg",
+          "type": "exterior",
+          "alt": "Kia Syros SUV with Shark Finn Antenna and Integrated Spoiler",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Ex_ORVM_d.jpg",
+          "type": "exterior",
+          "alt": "Kia Syros SUV with Robust Front & Rear Skid Plate with Silver Metallic Finish",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/main/Sunroof_1.png",
+          "type": "interior",
+          "alt": "Kia Syros Dual Pane Panoramic Sunroof icon",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/int/Int-1.jpg",
+          "type": "interior",
+          "alt": "Kia Syros with Dual Pane Panoramic Sunroof",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/int/Int-2.jpg",
+          "type": "interior",
+          "alt": "Kia Syros SUV with Electric Parking Brake with Auto Hold",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/Int_screen_d.jpg",
+          "type": "interior",
+          "alt": "KIA Syros car digital instrument cluster showing drive mode options, speedometer, and RPM behind a steering wheel",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/new/car1.png",
+          "type": "gallery",
+          "alt": "Kia Syros gallery",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        },
+        {
+          "url": "https://www.kia.com/content/dam/kia2/in/en/our-vehicles/syros/main/OTA_1.png",
+          "type": "gallery",
+          "alt": "OTA Software Updates with Kia Syros Remote Diagnostics",
+          "sourcePage": "https://www.kia.com/in/our-vehicles/syros.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Frost Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ebb/08-d.png"
+        },
+        {
+          "name": "Ivory Silver Gloss",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/isg/08-d.png"
+        },
+        {
+          "name": "Gravity Gray",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/kdg/08-d.png"
+        },
+        {
+          "name": "Imperial Blue",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/mpb/08-d.png"
+        },
+        {
+          "name": "Magma Red",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ar2/08-d.png"
+        },
+        {
+          "name": "Pewter Olive",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ewe/08-d.png"
+        },
+        {
+          "name": "Glacier White Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/gwp/08-d.png"
+        },
+        {
+          "name": "Aurora Black Pearl",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/abp/08-d.png"
+        },
+        {
+          "name": "Ivory Silver Matte",
+          "imageUrl": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ism/08-d.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HTE",
+          "priceExShowroom": 841900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.0T-Gdi 6MT",
+          "power": "120 PS",
+          "torque": "172 Nm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTE(O)",
+          "priceExShowroom": 921900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.0T-Gdi 6MT / D1.5 CRDI VGT 6MT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK(EX)",
+          "priceExShowroom": 981900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual",
+          "engine": "Smartstream G1.0T-Gdi 6MT / D1.5 CRDI VGT 6MT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+",
+          "priceExShowroom": 1075900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.0T-Gdi 6MT / Smartstream G1.0T-Gdi 7DCT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTK+(O)",
+          "priceExShowroom": 1201900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Manual / Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.0T-Gdi 6MT / Smartstream G1.0T-Gdi 7DCT / D1.5 CRDI VGT 6MT / D1.5 CRDI VGT 6AT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX",
+          "priceExShowroom": 1401900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.0T-Gdi 7DCT / D1.5 CRDI VGT 6AT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "HTX(O)",
+          "priceExShowroom": 1499900,
+          "fuelType": "Petrol / Diesel",
+          "transmission": "Automatic (DCT) / Automatic",
+          "engine": "Smartstream G1.0T-Gdi 7DCT / D1.5 CRDI VGT 6AT",
+          "power": "120 PS (Smartstream G1.0T-Gdi) / 116 PS (D1.5 CRDI VGT)",
+          "torque": "172 Nm (Smartstream G1.0T-Gdi) / 250 Nm (D1.5 CRDI VGT)",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "120 PS (1.0 T-GDi) / 116 PS (1.5 CRDi)",
+          "Max Torque": "172 Nm (1.0 T-GDi) / 250 Nm (1.5 CRDi)",
+          "Transmission": "6MT / 7DCT / 6AT",
+          "Fuel Type": "Petrol / Diesel"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1805 mm",
+          "Height": "1625 mm / 1640 mm / 1680 mm (tyre/roof rack dependent)",
+          "Wheelbase": "2550 mm",
+          "Boot Space": "390 L (465 L with 2nd row slid forward)",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "NCAP Rating": "5-star (Bharat NCAP)",
+          "ABS": "ABS (Anti-lock Brake System) with EBD",
+          "Electronic Stability Control": "ESC (Electronic Stability Control)",
+          "Rear Camera": "Rear View Camera with Dynamic Guidelines",
+          "ISOFIX": "ISOFIX (Rear Anchors)",
+          "Traction Control": "Traction Control Mode [Sand/Mud/Snow]"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual Pane Panoramic Sunroof",
+          "Climate Control": "12.7 cm (5”) Touchscreen – Fully Automatic Air Conditioner Control",
+          "Ventilated Seats": "Front Ventilated Seats",
+          "Cruise Control": "Cruise Control with Manual Speed Limit Assist",
+          "Keyless Entry": "Smart Key with Push Button Start",
+          "Push Button Start": "Smart Key with Push Button Start",
+          "Power Seats": "4-Way Power Driver Seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit with Wireless Android Auto/Apple CarPlay",
+          "Apple CarPlay / Android Auto": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit with Wireless Android Auto/Apple CarPlay",
+          "Speakers": "Harman Kardon Premium 8 Speakers Sound System",
+          "Connected Car Tech": "Kia Connect 2.0",
+          "Instrument Cluster": "31.24 cm (12.3”) HD Display Instrument Cluster",
+          "Navigation": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit with Wireless Android Auto/Apple CarPlay"
+        }
+      }
+    }
+  ]
+}

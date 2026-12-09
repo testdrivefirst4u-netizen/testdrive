@@ -98,7 +98,7 @@ export default function BikesPage() {
               <Link
                 key={h.label}
                 href={h.href}
-                className="bg-white border border-gray-100 rounded-xl p-4 hover:border-blue-200 hover:shadow-md transition-all group"
+                className="bg-white border border-slate-100 rounded-xl p-4 hover:border-blue-200 hover:shadow-md transition-all group"
               >
                 <div className="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center mb-3 group-hover:bg-blue-100 transition-colors">
                   <Icon className="w-5 h-5 text-blue-700" />
@@ -106,7 +106,7 @@ export default function BikesPage() {
                 <p className="font-semibold text-sm text-slate-900 group-hover:text-blue-700 transition-colors">
                   {h.label}
                 </p>
-                <p className="text-xs text-gray-500 mt-0.5">{h.desc}</p>
+                <p className="text-xs text-slate-500 mt-0.5">{h.desc}</p>
               </Link>
             );
           })}

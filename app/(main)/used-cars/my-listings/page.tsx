@@ -90,7 +90,7 @@ export default function MyListingsPage() {
       case "pending":
         return "bg-yellow-100 text-yellow-800"
       default:
-        return "bg-gray-100 text-gray-800"
+        return "bg-slate-100 text-slate-800"
     }
   }
 
@@ -119,8 +119,8 @@ export default function MyListingsPage() {
       <div className="max-w-6xl mx-auto">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-3xl font-bold text-gray-800 mb-2">My Car Listings</h1>
-            <p className="text-gray-600">Manage your car listings and track their performance</p>
+            <h1 className="text-3xl font-bold text-slate-800 mb-2">My Car Listings</h1>
+            <p className="text-slate-600">Manage your car listings and track their performance</p>
           </div>
           <Button asChild>
             <a href="/used-cars/sell">
@@ -131,13 +131,13 @@ export default function MyListingsPage() {
         </div>
 
         {/* Filter Tabs */}
-        <div className="flex space-x-1 mb-6 bg-gray-100 p-1 rounded-lg w-fit">
+        <div className="flex space-x-1 mb-6 bg-slate-100 p-1 rounded-lg w-fit">
           {["all", "active", "sold", "pending"].map((status) => (
             <button
               key={status}
               onClick={() => setFilter(status as any)}
               className={`px-4 py-2 rounded-md text-sm font-medium capitalize transition-colors ${
-                filter === status ? "bg-white text-gray-900 shadow-sm" : "text-gray-600 hover:text-gray-900"
+                filter === status ? "bg-white text-slate-900 shadow-sm" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               {status} ({status === "all" ? listings.length : listings.filter((l) => l.status === status).length})
@@ -163,14 +163,14 @@ export default function MyListingsPage() {
 
                 <CardContent className="p-4">
                   <h3 className="font-semibold text-lg mb-1">{listing.name}</h3>
-                  <p className="text-sm text-gray-500 mb-3">
+                  <p className="text-sm text-slate-500 mb-3">
                     {listing.year} • {listing.kmDriven.toLocaleString()} km • {listing.fuelType} •{" "}
                     {listing.transmission}
                   </p>
 
                   <p className="text-2xl font-bold text-green-600 mb-3">₹{listing.price} L</p>
 
-                  <div className="grid grid-cols-2 gap-4 text-sm text-gray-600 mb-4">
+                  <div className="grid grid-cols-2 gap-4 text-sm text-slate-600 mb-4">
                     <div className="flex items-center space-x-1">
                       <Eye className="w-4 h-4" />
                       <span>{listing.views} views</span>
@@ -181,7 +181,7 @@ export default function MyListingsPage() {
                     </div>
                   </div>
 
-                  <p className="text-xs text-gray-500 mb-4">
+                  <p className="text-xs text-slate-500 mb-4">
                     Posted on {new Date(listing.postedDate).toLocaleDateString()}
                   </p>
 
@@ -206,11 +206,11 @@ export default function MyListingsPage() {
           </div>
         ) : (
           <div className="text-center py-12">
-            <div className="text-gray-400 mb-4">
+            <div className="text-slate-400 mb-4">
               <Plus className="w-16 h-16 mx-auto mb-4" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-600 mb-2">No listings found</h3>
-            <p className="text-gray-500 mb-4">
+            <h3 className="text-xl font-semibold text-slate-600 mb-2">No listings found</h3>
+            <p className="text-slate-500 mb-4">
               {filter === "all" ? "You haven't created any car listings yet" : `No ${filter} listings found`}
             </p>
             <Button asChild>

@@ -8,7 +8,6 @@ import { CategoryNav } from "@/components/home/CategoryNav";
 import { CompareSection } from "@/components/home/CompareSection";
 import { ServicesSection } from "@/components/services-section";
 import { StatsSection } from "@/components/stats-section";
-import { TestimonialsSection } from "@/components/testimonials-section";
 import { NewsSection } from "@/components/news-section";
 import { buildMetadata } from "@/lib/seo";
 import HeroBannerSlider from "@/components/home/HeroBanners";
@@ -21,20 +20,20 @@ export const revalidate = 60;
 
 /* ── SEO ────────────────────────────────────────────── */
 export const metadata: Metadata = buildMetadata({
-  title: "New Cars, Bikes & Electric Vehicles in India | Walley",
+  title: "New Cars, Bikes & Electric Vehicles in India | TestDriveFirst",
   description:
-    "India's trusted auto marketplace — compare prices, read expert reviews, and explore 2,000+ new cars, bikes, and electric vehicles. EMI calculator, dealer finder and more.",
+    "Compare prices and specs of new cars, bikes and electric vehicles in India, read reviews, calculate EMI, find dealers and book a test drive at home.",
   keywords:
     "new cars india, bikes, electric vehicles, car prices, car comparison, maruti, hyundai, tata, honda, ola electric, ev india",
   canonicalPath: "/",
-  ogImage: "/og-home.jpg",
+  ogImage: "/opengraph-image",
 });
 
 /* ── Skeletons ─────────────────────────────────────── */
 function VehicleSectionSkeleton({ dark = false }: { dark?: boolean }) {
-  const card = dark ? "bg-white/10" : "bg-gray-100";
+  const card = dark ? "bg-white/10" : "bg-slate-100";
   const bg = dark ? "bg-blue-950" : "bg-white";
-  const bar = dark ? "bg-white/20" : "bg-gray-100";
+  const bar = dark ? "bg-white/20" : "bg-slate-100";
   return (
     <div className={`py-10 ${bg}`}>
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
@@ -48,12 +47,12 @@ function VehicleSectionSkeleton({ dark = false }: { dark?: boolean }) {
         <div className="flex gap-4 overflow-hidden">
           {Array.from({ length: 5 }).map((_, i) => (
             <div key={i} className="flex-shrink-0 w-[240px] sm:w-[260px]">
-              <div className={`rounded-2xl border border-gray-100 overflow-hidden animate-pulse ${card}`}>
-                <div className={`h-[148px] ${dark ? "bg-white/10" : "bg-gray-100"}`} />
+              <div className={`rounded-2xl border border-slate-100 overflow-hidden animate-pulse ${card}`}>
+                <div className={`h-[148px] ${dark ? "bg-white/10" : "bg-slate-100"}`} />
                 <div className="p-3 space-y-2">
-                  <div className={`h-3 w-14 rounded ${dark ? "bg-white/10" : "bg-gray-100"}`} />
-                  <div className={`h-4 w-3/4 rounded ${dark ? "bg-white/10" : "bg-gray-100"}`} />
-                  <div className={`h-4 w-1/2 rounded ${dark ? "bg-white/10" : "bg-gray-100"}`} />
+                  <div className={`h-3 w-14 rounded ${dark ? "bg-white/10" : "bg-slate-100"}`} />
+                  <div className={`h-4 w-3/4 rounded ${dark ? "bg-white/10" : "bg-slate-100"}`} />
+                  <div className={`h-4 w-1/2 rounded ${dark ? "bg-white/10" : "bg-slate-100"}`} />
                 </div>
               </div>
             </div>
@@ -66,13 +65,13 @@ function VehicleSectionSkeleton({ dark = false }: { dark?: boolean }) {
 
 function BrandSkeleton() {
   return (
-    <div className="py-10 bg-slate-50 border-y border-gray-100">
+    <div className="py-10 bg-slate-50 border-y border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
-        <div className="h-3 w-32 bg-gray-200 rounded animate-pulse mb-2" />
-        <div className="h-7 w-48 bg-gray-200 rounded animate-pulse mb-6" />
+        <div className="h-3 w-32 bg-slate-200 rounded animate-pulse mb-2" />
+        <div className="h-7 w-48 bg-slate-200 rounded animate-pulse mb-6" />
         <div className="flex gap-3 overflow-hidden">
           {Array.from({ length: 9 }).map((_, i) => (
-            <div key={i} className="flex-shrink-0 w-[88px] h-[106px] bg-gray-200 rounded-2xl animate-pulse" />
+            <div key={i} className="flex-shrink-0 w-[88px] h-[106px] bg-slate-200 rounded-2xl animate-pulse" />
           ))}
         </div>
       </div>
@@ -82,13 +81,13 @@ function BrandSkeleton() {
 
 function CompareSkeleton() {
   return (
-    <div className="py-10 bg-white border-t border-gray-100">
+    <div className="py-10 bg-white border-t border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
-        <div className="h-3 w-20 bg-gray-100 rounded animate-pulse mb-2" />
-        <div className="h-7 w-64 bg-gray-100 rounded animate-pulse mb-6" />
+        <div className="h-3 w-20 bg-slate-100 rounded animate-pulse mb-2" />
+        <div className="h-7 w-64 bg-slate-100 rounded animate-pulse mb-6" />
         <div className="flex gap-4 overflow-hidden">
           {Array.from({ length: 4 }).map((_, i) => (
-            <div key={i} className="flex-shrink-0 w-[310px] sm:w-[340px] h-[200px] bg-gray-100 rounded-2xl animate-pulse" />
+            <div key={i} className="flex-shrink-0 w-[310px] sm:w-[340px] h-[200px] bg-slate-100 rounded-2xl animate-pulse" />
           ))}
         </div>
       </div>
@@ -101,18 +100,17 @@ const SITE_URL = getSiteUrl();
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Broaddcast Walley",
+  name: "TestDriveFirst",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo.png`,
-  description: "India's trusted automotive marketplace for new cars, bikes, and electric vehicles.",
-  contactPoint: { "@type": "ContactPoint", telephone: "+91-1800-123-4567", contactType: "customer service" },
+  logo: `${SITE_URL}/images/logo.png`,
+  description: "Automotive marketplace for new cars, bikes, and electric vehicles in India.",
   sameAs: ["https://www.facebook.com/broaddcast", "https://www.instagram.com/broaddcast"],
 };
 
 const webSiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "Walley by Broaddcast",
+  name: "TestDriveFirst",
   url: SITE_URL,
   potentialAction: {
     "@type": "SearchAction",
@@ -159,7 +157,7 @@ export default async function HomePage() {
 
   return (
     <div className="bg-white">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationJsonLd, webSiteJsonLd]) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationJsonLd, webSiteJsonLd]).replace(/</g, "\\u003c") }} />
       {/* City personalization strip */}
       <CityBanner />
 
@@ -277,11 +275,8 @@ export default async function HomePage() {
         />
       </Suspense>
 
-      {/* Stats */}
+      {/* How it works (non-numeric value props) */}
       <StatsSection />
-
-      {/* Testimonials */}
-      <TestimonialsSection />
 
       {/* News with tabs */}
       <Suspense fallback={<div className="h-64 bg-white" />}>

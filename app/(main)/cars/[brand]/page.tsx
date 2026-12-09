@@ -57,7 +57,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CarBrandPage({ params }: Props) {
   const { brand: brandSlug } = await params;
   const data = await getBrandWithVehicles(brandSlug);
-  if (!data) notFound();
+  // A brand with no published models of this type is an empty page: return 404, not a thin 200.
+  if (!data || data.vehicles.length === 0) notFound();
   const { brand, vehicles } = data;
 
   const jsonLd = [
@@ -73,7 +74,7 @@ export default async function CarBrandPage({ params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <div className="min-h-screen bg-slate-50">
         <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-blue-900 text-white py-10">
           <div className="max-w-6xl mx-auto px-4 sm:px-6">
@@ -105,7 +106,7 @@ export default async function CarBrandPage({ params }: Props) {
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
           {vehicles.length === 0 ? (
-            <div className="text-center py-24 text-gray-400 border-2 border-dashed border-gray-200 rounded-3xl">
+            <div className="text-center py-24 text-slate-400 border-2 border-dashed border-slate-200 rounded-3xl">
               No {brand.name} models are currently listed.
             </div>
           ) : (

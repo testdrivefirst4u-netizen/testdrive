@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
 
 export async function GET(_req: NextRequest, { params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
@@ -23,7 +23,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ tok
 }
 
 export async function POST(req: NextRequest, { params }: { params: Promise<{ token: string }> }) {
-  const ip = req.headers.get("x-forwarded-for") ?? req.headers.get("x-real-ip") ?? "unknown";
+  const ip = clientIp(req);
   if (!rateLimit(`feedback-submit:${ip}`, 10, 10 * 60 * 1000)) {
     return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
   }
@@ -39,14 +39,20 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ tok
   if (typeof rating !== "number" || rating < 1 || rating > 5) {
     return NextResponse.json({ error: "A rating between 1 and 5 is required" }, { status: 400 });
   }
+  const text = typeof feedback === "string" ? feedback.trim().slice(0, 2000) : "";
 
-  await prisma.testDriveVisit.update({
-    where: { publicToken: token },
+  // Single use: the link is in an email/SMS and may be forwarded, so the first submission wins.
+  // updateMany with the "not yet submitted" condition makes this atomic against double-submits.
+  const { count } = await prisma.testDriveVisit.updateMany({
+    where: { publicToken: token, customerRatingSubmitted: null },
     data: {
       customerRatingSubmitted: Math.round(rating),
-      customerFeedbackSubmitted: (feedback || "").trim() || null,
+      customerFeedbackSubmitted: text || null,
     },
   });
+  if (count === 0) {
+    return NextResponse.json({ error: "Feedback has already been submitted for this test drive" }, { status: 409 });
+  }
 
   return NextResponse.json({ success: true });
 }

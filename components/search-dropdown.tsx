@@ -25,7 +25,7 @@ function typeLabel(type: string) {
   if (type === "SCOOTER") return { label: "Scooter", cls: "bg-orange-50 text-orange-600" };
   if (type === "EV") return { label: "EV", cls: "bg-teal-50 text-teal-600" };
   if (type === "COMMERCIAL") return { label: "Commercial", cls: "bg-purple-50 text-purple-600" };
-  return { label: "Car", cls: "bg-blue-50 text-blue-600" };
+  return { label: "Car", cls: "bg-blue-50 text-blue-700" };
 }
 
 export function SearchDropdown() {
@@ -97,7 +97,7 @@ export function SearchDropdown() {
     <div ref={wrapRef} className="relative w-full">
       {/* Input */}
       <div className="relative">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400 pointer-events-none" />
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
         <Input
           ref={inputRef}
           type="text"
@@ -106,13 +106,13 @@ export function SearchDropdown() {
           onKeyDown={handleKey}
           onFocus={() => results.length > 0 && setOpen(true)}
           placeholder="Search cars, bikes, EVs…"
-          className="pl-9 pr-8 h-10 text-sm border-gray-200 focus:border-blue-400"
+          className="pl-9 pr-8 h-10 text-sm border-slate-200 focus:border-blue-400"
           autoComplete="off"
         />
         {query && (
           <button
             onClick={() => { setQuery(""); setResults([]); setOpen(false); inputRef.current?.focus(); }}
-            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 transition-colors"
+            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 transition-colors"
           >
             <X className="w-3.5 h-3.5" />
           </button>
@@ -121,23 +121,23 @@ export function SearchDropdown() {
 
       {/* Dropdown */}
       {showDropdown && (
-        <div className="absolute top-full left-0 right-0 z-50 mt-1.5 bg-white rounded-2xl border border-gray-100 shadow-2xl overflow-hidden min-w-[320px]">
+        <div className="absolute top-full left-0 right-0 z-50 mt-1.5 bg-white rounded-2xl border border-slate-100 shadow-2xl overflow-hidden min-w-[320px]">
           {loading ? (
             <div className="p-3 space-y-2">
               {Array.from({ length: 4 }).map((_, i) => (
                 <div key={i} className="flex gap-3 items-center animate-pulse">
-                  <div className="w-12 h-9 bg-gray-100 rounded-lg flex-shrink-0" />
+                  <div className="w-12 h-9 bg-slate-100 rounded-lg flex-shrink-0" />
                   <div className="flex-1 space-y-1.5">
-                    <div className="h-3 bg-gray-100 rounded w-3/4" />
-                    <div className="h-2.5 bg-gray-100 rounded w-1/2" />
+                    <div className="h-3 bg-slate-100 rounded w-3/4" />
+                    <div className="h-2.5 bg-slate-100 rounded w-1/2" />
                   </div>
                 </div>
               ))}
             </div>
           ) : results.length > 0 ? (
             <>
-              <div className="px-3 pt-2.5 pb-1 border-b border-gray-50">
-                <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">
+              <div className="px-3 pt-2.5 pb-1 border-b border-slate-50">
+                <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest">
                   {results.length} result{results.length !== 1 ? "s" : ""}
                 </p>
               </div>
@@ -153,7 +153,7 @@ export function SearchDropdown() {
                           i === activeIdx ? "bg-blue-50" : "hover:bg-slate-50"
                         }`}
                       >
-                        <div className="w-12 h-9 relative flex-shrink-0 rounded-lg overflow-hidden bg-gray-50 border border-gray-100">
+                        <div className="w-12 h-9 relative flex-shrink-0 rounded-lg overflow-hidden bg-slate-50 border border-slate-100">
                           <Image
                             src={r.images[0]?.url || "/placeholder.svg"}
                             alt={r.name} fill
@@ -163,7 +163,7 @@ export function SearchDropdown() {
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-sm font-semibold text-slate-900 truncate">{r.name}</p>
-                          <p className="text-xs text-gray-400 truncate">
+                          <p className="text-xs text-slate-400 truncate">
                             {r.brand.name} · {r.priceDisplay || (r.priceMin ? `₹${r.priceMin} Lakh` : "Price TBD")}
                           </p>
                         </div>
@@ -175,7 +175,7 @@ export function SearchDropdown() {
                   );
                 })}
               </ul>
-              <div className="border-t border-gray-50 px-3 py-2">
+              <div className="border-t border-slate-50 px-3 py-2">
                 <button
                   onClick={handleSearch}
                   className="text-xs text-blue-700 font-semibold hover:underline"
@@ -186,9 +186,9 @@ export function SearchDropdown() {
             </>
           ) : (
             <div className="px-4 py-6 text-center">
-              <Search className="w-6 h-6 text-gray-200 mx-auto mb-2" />
-              <p className="text-sm font-semibold text-gray-500">No results for "{query}"</p>
-              <p className="text-xs text-gray-400 mt-0.5">Try a different name or brand</p>
+              <Search className="w-6 h-6 text-slate-200 mx-auto mb-2" />
+              <p className="text-sm font-semibold text-slate-500">No results for "{query}"</p>
+              <p className="text-xs text-slate-400 mt-0.5">Try a different name or brand</p>
             </div>
           )}
         </div>

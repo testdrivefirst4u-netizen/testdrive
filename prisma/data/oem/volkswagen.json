@@ -1,0 +1,576 @@
+{
+  "brand": "volkswagen",
+  "oemSite": "https://www.volkswagen.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "volkswagen-golf-gti",
+      "found": true,
+      "sourceUrl": "https://www.volkswagen.co.in/en/models/golf-gti.html",
+      "notes": "Specs, colours and price from the schema.org Vehicle data embedded in the official model page. Single variant; price effective from 22 Sep 2025 (post-GST rate cut).",
+      "images": [
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-model-page-banner?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Volkswagen Golf GTI",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-model-volkswagen041025?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Golf GTI",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-side-image-2?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Golf GTI Side View",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-new-gallery-image?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Golf GTI Rear section view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-new-gallery-image-4?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Golf GTI Rear Look side angle",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/exteriors-section-cover-image?Zm10PXdlYnAmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmZDY2Mg==",
+          "type": "exterior",
+          "alt": "Volkswagen Golf GTI exterior",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/interiors-cover-image-v2?Zm10PXdlYnAmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmZDY2Mg==",
+          "type": "interior",
+          "alt": "Volkswagen Golf GTI interior",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/comfort-and-c-cover-image?Zm10PXdlYnAmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmZDY2Mg==",
+          "type": "interior",
+          "alt": "Volkswagen Golf GTI comfort and convenience",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/technology-golf-gti?Zm10PXdlYnAmcWx0PTc5JndpZD0yODgwJmJmYz1vZmYmOWU4Ng==",
+          "type": "gallery",
+          "alt": "Volkswagen Golf GTI technology",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-performance-3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE2MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYzg4ZA==",
+          "type": "gallery",
+          "alt": "Volkswagen Golf GTI Performance - Fast.Loud.Fun",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/golf-gti-safety-section-image?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "gallery",
+          "alt": "Volkswagen Golf GTI Safety",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/golf-gti.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Grenadilla Black Metallic"
+        },
+        {
+          "name": "Oryx White Premium Mother-of-Pearl Black"
+        },
+        {
+          "name": "Moonstone Grey Black"
+        },
+        {
+          "name": "Kings Red Premium Metallic Black"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Golf GTI 2.0L TSI DSG",
+          "priceExShowroom": 5090900,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed DSG",
+          "engine": "2.0L TSI",
+          "power": "265 PS (195 kW) @ 5250 - 6500 rpm",
+          "torque": "370 Nm @ 1600 - 4500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "265 PS (195 kW) @ 5250 - 6500 rpm",
+          "Max Torque": "370 Nm @ 1600 - 4500 rpm",
+          "Transmission": "7-Speed DSG",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4289 mm",
+          "Width": "1789 mm",
+          "Height": "1471 mm",
+          "Wheelbase": "2627 mm",
+          "Ground Clearance": "136 mm",
+          "Boot Space": "380 L (expandable up to 1237 L)",
+          "Fuel Tank Capacity": "45 L",
+          "Kerb Weight": "1454 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "225/40 R18",
+          "Gross Vehicle Weight": "1950 kg"
+        },
+        "Safety": {
+          "Airbags": "7",
+          "ADAS": "Adaptive Cruise Control, Lane Assist, Front Assist with emergency braking",
+          "Rear Camera": "Rear-view camera & Park Distance Control"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Adaptive Cruise Control"
+        }
+      }
+    },
+    {
+      "slug": "volkswagen-taigun",
+      "found": true,
+      "sourceUrl": "https://www.volkswagen.co.in/en/models/taigun.html",
+      "notes": "Variants, prices, colours and dimensions from schema.org ProductGroup data embedded in the official model page; feature notes from the page description.",
+      "images": [
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section8?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "exterior",
+          "alt": "Volkswagen The new Taigun",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section2?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE2MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYzg4ZA==",
+          "type": "exterior",
+          "alt": "The new Taigun wears its sharper lines",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section7?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Know more about The new Taigun",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/gt-plus-sport-3?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun GT Plus Sport",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/gt-plus-chrome?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun GT Plus Chrome",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/topline-sg-mtat?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun Topline",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/highline-plus-mtat?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun Highline Plus",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/gt-Line-mtat?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun GT Line",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/comfortline-mt?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+          "type": "exterior",
+          "alt": "The new Taigun Comfortline",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "interior",
+          "alt": "The new Taigun leatherette seats with piping",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section5?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "interior",
+          "alt": "The new Taigun Panoramic Sunroof",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/the-new-taigun-section3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "gallery",
+          "alt": "The new Taigun 1.0L and 1.5L TSI engine options",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/taigun.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Lava Blue Metallic"
+        },
+        {
+          "name": "Carbon Steel Grey Metallic"
+        },
+        {
+          "name": "Deep Black Pearl Effect"
+        },
+        {
+          "name": "Wild Cherry Red Metallic"
+        },
+        {
+          "name": "Reflex Silver Metallic"
+        },
+        {
+          "name": "Candy White"
+        },
+        {
+          "name": "Steel Grey"
+        },
+        {
+          "name": "Avocado Pearl Effect"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Comfortline 1.0L TSI MT",
+          "priceExShowroom": 1099900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline 1.0L TSI MT",
+          "priceExShowroom": 1299900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline 1.0L TSI AT",
+          "priceExShowroom": 1409900,
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline Plus 1.0L TSI MT",
+          "priceExShowroom": 1441900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline Plus 1.0L TSI AT",
+          "priceExShowroom": 1556900,
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Topline 1.0L TSI MT",
+          "priceExShowroom": 1621900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Topline 1.0L TSI AT",
+          "priceExShowroom": 1737900,
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Line 1.0L TSI MT",
+          "priceExShowroom": 1471900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Line 1.0L TSI AT",
+          "priceExShowroom": 1586900,
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Plus Chrome 1.5L TSI DSG",
+          "priceExShowroom": 1916900,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed DSG Automatic",
+          "engine": "1.5L TSI"
+        },
+        {
+          "name": "GT Plus Sport 1.5L TSI DSG",
+          "priceExShowroom": 1946900,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed DSG Automatic",
+          "engine": "1.5L TSI"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1.0L TSI / 1.5L TSI",
+          "Transmission": "6-Speed Manual / 8-Speed Automatic (1.0L TSI); 7-Speed DSG (1.5L TSI)",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4221 mm",
+          "Width": "1760 mm",
+          "Height": "1612 mm",
+          "Wheelbase": "2651 mm",
+          "Boot Space": "385 L",
+          "Fuel Tank Capacity": "50 L"
+        },
+        "Safety": {
+          "NCAP Rating": "5-star GNCAP"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic sunroof"
+        }
+      }
+    },
+    {
+      "slug": "volkswagen-tiguan-r-line",
+      "found": false,
+      "sourceUrl": "https://www.volkswagen.co.in/en/models/tiguan-r-line.html",
+      "notes": "not listed on OEM India site (tiguan-r-line.html and tiguan.html redirect to the models overview; current SUV line-up lists Taigun and Tayron)"
+    },
+    {
+      "slug": "volkswagen-virtus",
+      "found": true,
+      "sourceUrl": "https://www.volkswagen.co.in/en/models/virtus.html",
+      "notes": "Virtus is sold as Virtus Chrome and Virtus Sport; variants, prices and colours from schema.org data on virtus-chrome.html and virtus-sport.html; feature/mileage data from the Vehicle data and FAQ on virtus.html.",
+      "images": [
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-home-banner-db?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Virtus",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gallery-image-2?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "volkswagen virtus front view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-chrome.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gallery-chrome?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "volkswagen virtus side view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-chrome.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gallery-image-4?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "volkswagen virtus grey side view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-chrome.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gt-sport-intro?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "Volkswagen Virtus GT Plus Sport",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-sport.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gt-line-intro?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "Volkswagen Virtus GT Line",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-sport.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-sport-gallery-images?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "Volkswagen Virtus Sport Gallery Top View",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-sport.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-gallery-4?Zm10PXBuZy1hbHBoYSZ3aWQ9MTI4MCZiZmM9b2ZmJjJiMjM=",
+          "type": "exterior",
+          "alt": "Volkswagen Virtus Sport Gallery image",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-sport.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/volkswagen-virtus-sharp-shoulder-line?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "exterior",
+          "alt": "Impressive Virtus Exterior looks",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/interior-image?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Virtus Interior",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus-sport.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/virtus-leather-seats?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Virtus stunning Interior looks",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/volkswagen-virtus-ac?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen virtus Climatronic AC",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/virtus.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Lava Blue"
+        },
+        {
+          "name": "Deep Black Pearl"
+        },
+        {
+          "name": "Carbon Steel Grey"
+        },
+        {
+          "name": "Candy White"
+        },
+        {
+          "name": "Rising Blue Metallic"
+        },
+        {
+          "name": "Reflex Silver"
+        },
+        {
+          "name": "Wild Cherry Red"
+        },
+        {
+          "name": "Carbon Steel Grey Matte"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Comfortline 1.0L TSI MT",
+          "priceExShowroom": 1070900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline 1.0L TSI MT",
+          "priceExShowroom": 1350900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline 1.0L TSI AT",
+          "priceExShowroom": 1470900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline Plus 1.0L TSI MT",
+          "priceExShowroom": 1390900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Highline Plus 1.0L TSI AT",
+          "priceExShowroom": 1499900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Topline 1.0L TSI MT",
+          "priceExShowroom": 1515900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "Topline 1.0L TSI AT",
+          "priceExShowroom": 1634900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Plus 1.5L TSI MT",
+          "priceExShowroom": 1708900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1.5L TSI"
+        },
+        {
+          "name": "GT Plus 1.5L TSI DSG",
+          "priceExShowroom": 1884900,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed DSG",
+          "engine": "1.5L TSI"
+        },
+        {
+          "name": "GT Line 1.0L TSI MT",
+          "priceExShowroom": 1434900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Manual",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Line 1.0L TSI AT",
+          "priceExShowroom": 1524900,
+          "fuelType": "Petrol",
+          "transmission": "6-Speed Automatic",
+          "engine": "1.0L TSI"
+        },
+        {
+          "name": "GT Plus Sport 1.5L TSI DSG",
+          "priceExShowroom": 1919900,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed DSG",
+          "engine": "1.5L TSI"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1.0L TSI / 1.5L TSI",
+          "Transmission": "Manual / 6-Speed Automatic (1.0L TSI); Manual / 7-Speed DSG (1.5L TSI)",
+          "Fuel Type": "Petrol",
+          "Mileage": "18.70 - 20.19 km/l"
+        },
+        "Dimensions": {
+          "Length": "4561 mm",
+          "Width": "1752 mm",
+          "Height": "1507 mm",
+          "Wheelbase": "2651 mm",
+          "Ground Clearance": "179 mm (unladen)",
+          "Boot Space": "521 L (expandable up to 1050 L)",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Electronic Stability Control",
+          "NCAP Rating": "5-star Global NCAP"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric Sunroof (GT Line / GT Plus Sport)",
+          "Climate Control": "Climatronic AC",
+          "Ventilated Seats": "Front ventilated leatherette seats",
+          "Cruise Control": "Cruise Control",
+          "Keyless Entry": "KESSY"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm (10\")",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto and Apple CarPlay",
+          "Speakers": "8 Speakers (GT Line / GT Plus Sport)",
+          "Instrument Cluster": "20.32 cm (8\") Digital Cockpit"
+        }
+      }
+    }
+  ]
+}

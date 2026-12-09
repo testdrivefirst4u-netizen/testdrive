@@ -64,6 +64,7 @@ interface Vehicle {
   priceMin: number | null;
   priceMax: number | null;
   priceDisplay: string | null;
+  availabilityStatus?: string | null;
   exShowroomPrice: number | null;
   onRoadPrice: number | null;
   description: string | null;
@@ -339,7 +340,7 @@ function TestDriveModal({
             <h3 className='text-xl font-bold text-slate-900 mb-2'>
               Test Drive Booked!
             </h3>
-            <p className='text-gray-500 text-sm leading-relaxed'>
+            <p className='text-slate-500 text-sm leading-relaxed'>
               We&apos;ll contact you shortly to confirm your test drive slot for
               the{' '}
               <span className='font-semibold text-blue-700'>{vehicleName}</span>
@@ -350,7 +351,7 @@ function TestDriveModal({
           <form onSubmit={handleSubmit} className='px-6 py-5 space-y-4'>
             {/* Vehicle (read-only) */}
             <div>
-              <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+              <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                 Vehicle
               </label>
               <div className='mt-1 bg-blue-50 border border-blue-100 rounded-xl px-3 py-2.5 text-sm font-semibold text-blue-800'>
@@ -362,21 +363,21 @@ function TestDriveModal({
             <div className={`rounded-xl border-2 px-3 py-3 transition-all ${coords ? 'border-green-200 bg-green-50' : 'border-dashed border-blue-200 bg-blue-50/40'}`}>
               <div className='flex items-center gap-2'>
                 {locating ? (
-                  <Loader2 className='w-4 h-4 text-blue-600 animate-spin shrink-0' />
+                  <Loader2 className='w-4 h-4 text-blue-700 animate-spin shrink-0' />
                 ) : coords ? (
                   <CheckCircle className='w-4 h-4 text-green-600 shrink-0' />
                 ) : (
-                  <MapPin className='w-4 h-4 text-blue-600 shrink-0' />
+                  <MapPin className='w-4 h-4 text-blue-700 shrink-0' />
                 )}
                 <div className='flex-1 min-w-0'>
-                  <p className='text-xs font-bold text-gray-800'>
+                  <p className='text-xs font-bold text-slate-800'>
                     {locating ? 'Detecting your location…' : coords ? 'Location shared' : 'Share your location'}
                   </p>
                   {(address || coords) && (
-                    <p className='text-[11px] text-gray-500 truncate'>{address || 'Current location'}</p>
+                    <p className='text-[11px] text-slate-500 truncate'>{address || 'Current location'}</p>
                   )}
                   {!locating && !coords && (
-                    <p className='text-[11px] text-gray-500'>Helps us find you precisely for the test drive</p>
+                    <p className='text-[11px] text-slate-500'>Helps us find you precisely for the test drive</p>
                   )}
                 </div>
                 <button
@@ -393,13 +394,13 @@ function TestDriveModal({
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
                 placeholder='Or type your city / address manually'
-                className='mt-2.5 w-full border border-gray-200 rounded-lg px-3 py-2 text-xs outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all bg-white'
+                className='mt-2.5 w-full border border-slate-200 rounded-lg px-3 py-2 text-xs outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all bg-white'
               />
             </div>
 
             {/* Name */}
             <div>
-              <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+              <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                 Full Name <span className='text-red-500'>*</span>
               </label>
               <input
@@ -410,17 +411,17 @@ function TestDriveModal({
                   setError('');
                 }}
                 placeholder='Enter your full name'
-                className='mt-1 w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
+                className='mt-1 w-full border border-slate-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
               />
             </div>
 
             {/* Mobile */}
             <div>
-              <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+              <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                 Mobile Number <span className='text-red-500'>*</span>
               </label>
-              <div className='mt-1 flex items-center border border-gray-200 rounded-xl overflow-hidden focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-200 transition-all'>
-                <span className='px-3 py-2.5 bg-gray-50 border-r border-gray-200 text-sm text-gray-500 font-medium'>
+              <div className='mt-1 flex items-center border border-slate-200 rounded-xl overflow-hidden focus-within:border-blue-500 focus-within:ring-1 focus-within:ring-blue-200 transition-all'>
+                <span className='px-3 py-2.5 bg-slate-50 border-r border-slate-200 text-sm text-slate-500 font-medium'>
                   +91
                 </span>
                 <input
@@ -438,7 +439,7 @@ function TestDriveModal({
 
             {/* Email (optional) */}
             <div>
-              <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+              <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                 Email (optional)
               </label>
               <input
@@ -446,14 +447,14 @@ function TestDriveModal({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder='your@email.com'
-                className='mt-1 w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
+                className='mt-1 w-full border border-slate-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
               />
             </div>
 
             {/* Date + Time — 2-col */}
             <div className='grid grid-cols-2 gap-3'>
               <div>
-                <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+                <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                   Preferred Date
                 </label>
                 <input
@@ -461,18 +462,18 @@ function TestDriveModal({
                   value={preferredDate}
                   min={minDateStr}
                   onChange={(e) => setDate(e.target.value)}
-                  className='mt-1 w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
+                  className='mt-1 w-full border border-slate-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
                 />
               </div>
               <div>
-                <label className='text-xs font-semibold text-gray-500 uppercase tracking-wide'>
+                <label className='text-xs font-semibold text-slate-500 uppercase tracking-wide'>
                   Preferred Time
                 </label>
                 <input
                   type='time'
                   value={preferredTime}
                   onChange={(e) => setTime(e.target.value)}
-                  className='mt-1 w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
+                  className='mt-1 w-full border border-slate-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-200 transition-all'
                 />
               </div>
             </div>
@@ -492,7 +493,7 @@ function TestDriveModal({
               {loading ? 'Booking...' : 'Confirm Test Drive'}
             </button>
 
-            <p className='text-center text-[11px] text-gray-400'>
+            <p className='text-center text-[11px] text-slate-400'>
               By submitting you agree to be contacted by our team. No spam.
             </p>
           </form>
@@ -565,14 +566,14 @@ function DealerOffersSection({
   }
 
   return (
-    <div className='bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden'>
+    <div className='bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden'>
       {/* Header */}
-      <div className='px-5 py-4 border-b border-gray-100 flex items-center justify-between'>
+      <div className='px-5 py-4 border-b border-slate-100 flex items-center justify-between'>
         <h2 className='font-bold text-slate-900 flex items-center gap-2'>
-          <BadgeCheck className='w-4 h-4 text-blue-600' />
+          <BadgeCheck className='w-4 h-4 text-blue-700' />
           {brandName} Authorized Dealers
           {!loading && dealers.length > 0 && (
-            <span className='bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full'>
+            <span className='bg-blue-700 text-white text-[10px] font-bold px-2 py-0.5 rounded-full'>
               {dealers.length}
             </span>
           )}
@@ -600,7 +601,7 @@ function DealerOffersSection({
               <p className='font-semibold text-slate-900 text-sm mb-1'>
                 Find the best deal on {vehicleName}
               </p>
-              <p className='text-gray-500 text-xs leading-relaxed'>
+              <p className='text-slate-500 text-xs leading-relaxed'>
                 Our team will connect you with the nearest authorised{' '}
                 {brandName} dealer and get you exclusive offers.
               </p>
@@ -644,7 +645,7 @@ function DealerOffersSection({
                       <p className='font-bold text-sm text-slate-900'>
                         {d.name}
                       </p>
-                      <span className='flex items-center gap-1 text-xs text-gray-500'>
+                      <span className='flex items-center gap-1 text-xs text-slate-500'>
                         <MapPin className='w-3 h-3' />
                         {d.city}
                         {d.state ? `, ${d.state}` : ''}
@@ -660,7 +661,7 @@ function DealerOffersSection({
                       )}
                       {o.offerPrice != null && (
                         <div>
-                          <p className='text-[10px] text-gray-400 uppercase tracking-wide'>
+                          <p className='text-[10px] text-slate-400 uppercase tracking-wide'>
                             Offer Price
                           </p>
                           <p className='font-bold text-blue-700 text-sm'>
@@ -670,7 +671,7 @@ function DealerOffersSection({
                       )}
                       {o.discount != null && (
                         <div>
-                          <p className='text-[10px] text-gray-400 uppercase tracking-wide'>
+                          <p className='text-[10px] text-slate-400 uppercase tracking-wide'>
                             {o.discountType === 'percentage'
                               ? 'Discount %'
                               : 'Discount'}
@@ -684,7 +685,7 @@ function DealerOffersSection({
                       )}
                       {o.priceDisplay && !o.offerPrice && (
                         <div>
-                          <p className='text-[10px] text-gray-400 uppercase tracking-wide'>
+                          <p className='text-[10px] text-slate-400 uppercase tracking-wide'>
                             Price
                           </p>
                           <p className='font-bold text-blue-700 text-sm'>
@@ -694,7 +695,7 @@ function DealerOffersSection({
                       )}
                       {o.validUntil && (
                         <div>
-                          <p className='text-[10px] text-gray-400 uppercase tracking-wide'>
+                          <p className='text-[10px] text-slate-400 uppercase tracking-wide'>
                             Valid Till
                           </p>
                           <p className='font-semibold text-slate-700 text-xs'>
@@ -711,7 +712,7 @@ function DealerOffersSection({
                       )}
                     </div>
                     {o.notes && (
-                      <p className='text-[11px] text-gray-500 mt-2 italic'>
+                      <p className='text-[11px] text-slate-500 mt-2 italic'>
                         {o.notes}
                       </p>
                     )}
@@ -734,9 +735,9 @@ function DealerOffersSection({
       {/* Dealers without specific offer — still show as available */}
       {!loading && !error && dealersWithoutOffers.length > 0 && (
         <div
-          className={`p-5 space-y-3 ${dealersWithOffers.length > 0 ? 'border-t border-gray-100' : ''}`}
+          className={`p-5 space-y-3 ${dealersWithOffers.length > 0 ? 'border-t border-slate-100' : ''}`}
         >
-          <p className='text-xs font-bold text-gray-500 uppercase tracking-wider flex items-center gap-1.5'>
+          <p className='text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5'>
             <BadgeCheck className='w-3.5 h-3.5 text-blue-500' /> All Authorised
             Dealers
           </p>
@@ -744,7 +745,7 @@ function DealerOffersSection({
             {dealersWithoutOffers.map((d) => (
               <div
                 key={d.id}
-                className='border border-gray-100 rounded-2xl p-3.5 hover:border-blue-200 hover:bg-blue-50/20 transition-all'
+                className='border border-slate-100 rounded-2xl p-3.5 hover:border-blue-200 hover:bg-blue-50/20 transition-all'
               >
                 <div className='flex items-start gap-3'>
                   {d.logo ? (
@@ -757,20 +758,20 @@ function DealerOffersSection({
                     />
                   ) : (
                     <div className='w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center shrink-0'>
-                      <Car className='w-4 h-4 text-blue-600' />
+                      <Car className='w-4 h-4 text-blue-700' />
                     </div>
                   )}
                   <div className='flex-1 min-w-0'>
                     <p className='font-bold text-sm text-slate-900 truncate'>
                       {d.name}
                     </p>
-                    <p className='text-xs text-gray-500 flex items-center gap-1 mt-0.5'>
+                    <p className='text-xs text-slate-500 flex items-center gap-1 mt-0.5'>
                       <MapPin className='w-3 h-3 shrink-0' />
                       {d.city}
                       {d.state ? `, ${d.state}` : ''}
                     </p>
                     {d.address && (
-                      <p className='text-[11px] text-gray-400 mt-0.5 truncate'>
+                      <p className='text-[11px] text-slate-400 mt-0.5 truncate'>
                         {d.address}
                       </p>
                     )}
@@ -827,7 +828,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
   }
   function shareWhatsApp() {
     const url = getShareUrl();
-    const text = `Check out the ${vehicle.brand.name} ${vehicle.name} on Walley! ${url}`;
+    const text = `Check out the ${vehicle.brand.name} ${vehicle.name} on TestDriveFirst! ${url}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
     setShareOpen(false);
   }
@@ -857,19 +858,19 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
     return acc;
   }, {});
 
-  const categoryPath = vehicleType === 'car' ? '/cars' : `/${vehicleType}s`;
+  const categoryPath = ({ car: '/cars', bike: '/bikes', scooter: '/bikes', ev: '/ev', commercial: '/commercial' } as const)[vehicleType];
 
   return (
     <div className='min-h-screen bg-slate-50'>
       {/* Breadcrumb strip */}
-      <div className='bg-white border-b border-gray-100'>
+      <div className='bg-white border-b border-slate-100'>
         <div className='max-w-[1400px] mx-auto px-4 sm:px-6 py-3'>
           <Breadcrumb>
             <BreadcrumbList>
               <BreadcrumbItem>
                 <BreadcrumbLink
                   href='/'
-                  className='text-gray-400 hover:text-blue-700 text-xs'
+                  className='text-slate-400 hover:text-blue-800 text-xs'
                 >
                   Home
                 </BreadcrumbLink>
@@ -878,7 +879,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
               <BreadcrumbItem>
                 <BreadcrumbLink
                   href={categoryPath}
-                  className='text-gray-400 hover:text-blue-700 text-xs'
+                  className='text-slate-400 hover:text-blue-800 text-xs'
                 >
                   {vehicle.category.name}
                 </BreadcrumbLink>
@@ -887,7 +888,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
               <BreadcrumbItem>
                 <BreadcrumbLink
                   href={`${categoryPath}?brand=${vehicle.brand.slug}`}
-                  className='text-gray-400 hover:text-blue-700 text-xs'
+                  className='text-slate-400 hover:text-blue-800 text-xs'
                 >
                   {vehicle.brand.name}
                 </BreadcrumbLink>
@@ -908,7 +909,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
           {/* ── Left / Main ── */}
           <div className='lg:col-span-2 space-y-5'>
             {/* Gallery */}
-            <div className='bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm'>
+            <div className='bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm'>
               <div className='relative h-64 sm:h-80 md:h-[400px] bg-slate-50'>
                 <Image
                   src={mainImage}
@@ -928,7 +929,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     </Badge>
                   )}
                   {vehicle.isPopular && (
-                    <Badge className='bg-blue-600 text-white border-0'>
+                    <Badge className='bg-blue-700 text-white border-0'>
                       Popular
                     </Badge>
                   )}
@@ -951,13 +952,13 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     onClick={() => setShareOpen((p) => !p)}
                     className='w-8 h-8 bg-white/80 hover:bg-white rounded-full flex items-center justify-center transition-colors shadow-sm'
                   >
-                    <Share2 className='w-4 h-4 text-gray-600' />
+                    <Share2 className='w-4 h-4 text-slate-600' />
                   </button>
                   {shareOpen && (
-                    <div className='absolute top-10 right-0 bg-white rounded-xl shadow-xl border border-gray-100 py-1.5 z-50 min-w-[160px]'>
+                    <div className='absolute top-10 right-0 bg-white rounded-xl shadow-xl border border-slate-100 py-1.5 z-50 min-w-[160px]'>
                       <button
                         onClick={shareWhatsApp}
-                        className='flex items-center gap-2.5 w-full px-4 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 transition-colors'
+                        className='flex items-center gap-2.5 w-full px-4 py-2 text-sm text-slate-700 hover:bg-green-50 hover:text-green-700 transition-colors'
                       >
                         <svg
                           viewBox='0 0 24 24'
@@ -969,7 +970,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       </button>
                       <button
                         onClick={copyLink}
-                        className='flex items-center gap-2.5 w-full px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700 transition-colors'
+                        className='flex items-center gap-2.5 w-full px-4 py-2 text-sm text-slate-700 hover:bg-blue-50 hover:text-blue-800 transition-colors'
                       >
                         <svg
                           viewBox='0 0 24 24'
@@ -1002,8 +1003,8 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       }}
                       className={`flex-shrink-0 w-16 h-12 rounded-lg overflow-hidden border-2 transition-all ${
                         activeImage === i && activeColour < 0
-                          ? 'border-blue-600 shadow-sm'
-                          : 'border-transparent hover:border-gray-300'
+                          ? 'border-blue-700 shadow-sm'
+                          : 'border-transparent hover:border-slate-300'
                       }`}
                     >
                       <Image
@@ -1020,8 +1021,8 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
             </div>
 
             {/* Quick spec bar */}
-            <div className='bg-white rounded-2xl border border-gray-100 shadow-sm px-5 py-4'>
-              <div className='grid grid-cols-2 sm:grid-cols-4 gap-4 divide-x divide-gray-100'>
+            <div className='bg-white rounded-2xl border border-slate-100 shadow-sm px-5 py-4'>
+              <div className='grid grid-cols-2 sm:grid-cols-4 gap-4 divide-x divide-slate-100'>
                 {[
                   {
                     label: isEV ? 'Range' : 'Mileage',
@@ -1033,13 +1034,13 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     label: 'Engine',
                     value: vehicle.engine,
                     icon: Zap,
-                    color: 'text-blue-600',
+                    color: 'text-blue-700',
                   },
                   {
                     label: 'Power',
                     value: vehicle.power,
                     icon: Zap,
-                    color: 'text-blue-600',
+                    color: 'text-blue-700',
                   },
                   {
                     label: 'Torque',
@@ -1053,7 +1054,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     <div key={s.label} className='pl-4 first:pl-0'>
                       <div className='flex items-center gap-1.5 mb-0.5'>
                         <s.icon className={`w-3 h-3 ${s.color}`} />
-                        <p className='text-[10px] text-gray-400 font-medium uppercase tracking-wide'>
+                        <p className='text-[10px] text-slate-400 font-medium uppercase tracking-wide'>
                           {s.label}
                         </p>
                       </div>
@@ -1068,10 +1069,10 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
             {/* Tabs */}
             <div
               ref={tabsRef}
-              className='bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden'
+              className='bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden'
             >
               <Tabs value={activeTab} onValueChange={setActiveTab}>
-                <TabsList className='w-full rounded-none border-b border-gray-100 bg-slate-50 h-auto p-0 justify-start overflow-x-auto'>
+                <TabsList className='w-full rounded-none border-b border-slate-100 bg-slate-50 h-auto p-0 justify-start overflow-x-auto'>
                   {[
                     'overview',
                     'specs',
@@ -1083,7 +1084,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     <TabsTrigger
                       key={t}
                       value={t}
-                      className='rounded-none border-b-2 border-transparent data-[state=active]:border-blue-700 data-[state=active]:text-blue-700 data-[state=active]:bg-white px-5 py-3 text-sm font-semibold text-gray-500 capitalize whitespace-nowrap'
+                      className='rounded-none border-b-2 border-transparent data-[state=active]:border-blue-700 data-[state=active]:text-blue-700 data-[state=active]:bg-white px-5 py-3 text-sm font-semibold text-slate-500 capitalize whitespace-nowrap'
                     >
                       {t === 'emi'
                         ? 'EMI'
@@ -1095,14 +1096,14 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                 {/* Overview */}
                 <TabsContent value='overview' className='p-5 space-y-5 m-0'>
                   {(vehicle.overview || vehicle.description) && (
-                    <p className='text-gray-600 leading-relaxed text-sm'>
+                    <p className='text-slate-600 leading-relaxed text-sm'>
                       {vehicle.overview || vehicle.description}
                     </p>
                   )}
                   {vehicle.keyHighlights?.length > 0 && (
                     <div>
                       <h3 className='font-bold text-sm text-slate-900 mb-3 flex items-center gap-2'>
-                        <BadgeCheck className='w-4 h-4 text-blue-600' /> Key
+                        <BadgeCheck className='w-4 h-4 text-blue-700' /> Key
                         Highlights
                       </h3>
                       <ul className='grid grid-cols-1 sm:grid-cols-2 gap-2'>
@@ -1111,7 +1112,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                             key={i}
                             className='flex gap-2 items-start bg-blue-50 rounded-xl px-3 py-2'
                           >
-                            <CheckCircle className='w-4 h-4 text-blue-600 mt-0.5 shrink-0' />
+                            <CheckCircle className='w-4 h-4 text-blue-700 mt-0.5 shrink-0' />
                             <span className='text-sm text-slate-700'>{h}</span>
                           </li>
                         ))}
@@ -1166,16 +1167,16 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   {vehicle.specGroups.length > 0 ? (
                     vehicle.specGroups.map((sg) => (
                       <div key={sg.id} className='mb-6 last:mb-0'>
-                        <h3 className='font-bold text-sm bg-slate-50 border border-gray-100 rounded-xl px-4 py-2 mb-3 text-slate-900'>
+                        <h3 className='font-bold text-sm bg-slate-50 border border-slate-100 rounded-xl px-4 py-2 mb-3 text-slate-900'>
                           {sg.group.name}
                         </h3>
-                        <div className='divide-y divide-gray-50'>
+                        <div className='divide-y divide-slate-50'>
                           {sg.specValues.map((sv) => (
                             <div
                               key={sv.specItem.name}
                               className='flex justify-between py-2.5 px-2 text-sm'
                             >
-                              <span className='text-gray-500'>
+                              <span className='text-slate-500'>
                                 {sv.specItem.name}
                               </span>
                               <span className='font-semibold text-slate-800'>
@@ -1188,7 +1189,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       </div>
                     ))
                   ) : (
-                    <p className='text-gray-400 text-sm text-center py-8'>
+                    <p className='text-slate-400 text-sm text-center py-8'>
                       No specifications available yet
                     </p>
                   )}
@@ -1199,7 +1200,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   {Object.entries(featureGroups).length > 0 ? (
                     Object.entries(featureGroups).map(([cat, feats]) => (
                       <div key={cat} className='mb-5 last:mb-0'>
-                        <h3 className='font-bold text-sm bg-slate-50 border border-gray-100 rounded-xl px-4 py-2 mb-3 text-slate-900'>
+                        <h3 className='font-bold text-sm bg-slate-50 border border-slate-100 rounded-xl px-4 py-2 mb-3 text-slate-900'>
                           {cat}
                         </h3>
                         <div className='grid grid-cols-1 sm:grid-cols-2 gap-2'>
@@ -1211,13 +1212,13 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                               {f.available ? (
                                 <CheckCircle className='w-4 h-4 text-emerald-500 shrink-0' />
                               ) : (
-                                <XCircle className='w-4 h-4 text-gray-200 shrink-0' />
+                                <XCircle className='w-4 h-4 text-slate-200 shrink-0' />
                               )}
                               <span
                                 className={
                                   f.available
                                     ? 'text-slate-700'
-                                    : 'text-gray-400'
+                                    : 'text-slate-400'
                                 }
                               >
                                 {f.name}
@@ -1228,7 +1229,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       </div>
                     ))
                   ) : (
-                    <p className='text-gray-400 text-sm text-center py-8'>
+                    <p className='text-slate-400 text-sm text-center py-8'>
                       No features data available
                     </p>
                   )}
@@ -1241,7 +1242,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       {vehicle.variants.map((v) => (
                         <div
                           key={v.id}
-                          className='border border-gray-100 rounded-2xl p-4 hover:border-blue-200 hover:bg-blue-50/30 transition-all'
+                          className='border border-slate-100 rounded-2xl p-4 hover:border-blue-200 hover:bg-blue-50/30 transition-all'
                         >
                           <div className='flex justify-between items-start gap-4'>
                             <div className='flex-1 min-w-0'>
@@ -1251,13 +1252,13 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                               <div className='flex flex-wrap gap-2'>
                                 {v.fuelType && <FuelBadge fuel={v.fuelType} />}
                                 {v.transmission && (
-                                  <span className='flex items-center gap-1 text-xs text-gray-600 bg-gray-50 border border-gray-100 px-2 py-0.5 rounded-full'>
+                                  <span className='flex items-center gap-1 text-xs text-slate-600 bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full'>
                                     <Settings2 className='w-3 h-3' />
                                     {v.transmission}
                                   </span>
                                 )}
                                 {(v.mileage || v.range) && (
-                                  <span className='flex items-center gap-1 text-xs text-gray-600 bg-gray-50 border border-gray-100 px-2 py-0.5 rounded-full'>
+                                  <span className='flex items-center gap-1 text-xs text-slate-600 bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full'>
                                     {isEV ? (
                                       <BatteryCharging className='w-3 h-3 text-teal-500' />
                                     ) : (
@@ -1285,7 +1286,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       ))}
                     </div>
                   ) : (
-                    <p className='text-gray-400 text-sm text-center py-8'>
+                    <p className='text-slate-400 text-sm text-center py-8'>
                       No variants available
                     </p>
                   )}
@@ -1297,7 +1298,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     <div className='space-y-5'>
                       {vehicle.colours[activeColour >= 0 ? activeColour : 0]
                         ?.imageUrl && (
-                        <div className='relative h-48 bg-slate-50 rounded-2xl overflow-hidden border border-gray-100'>
+                        <div className='relative h-48 bg-slate-50 rounded-2xl overflow-hidden border border-slate-100'>
                           <Image
                             src={
                               vehicle.colours[
@@ -1325,15 +1326,15 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                               title={c.name}
                               className={`flex flex-col items-center gap-1.5 p-2 rounded-xl border-2 transition-all ${
                                 activeColour === i
-                                  ? 'border-blue-600 bg-blue-50'
-                                  : 'border-transparent hover:border-gray-200'
+                                  ? 'border-blue-700 bg-blue-50'
+                                  : 'border-transparent hover:border-slate-200'
                               }`}
                             >
                               <div
-                                className='w-8 h-8 rounded-full border border-gray-200 shadow-sm'
+                                className='w-8 h-8 rounded-full border border-slate-200 shadow-sm'
                                 style={{ backgroundColor: c.hexCode || '#ccc' }}
                               />
-                              <span className='text-[10px] text-gray-500 max-w-[60px] text-center leading-tight'>
+                              <span className='text-[10px] text-slate-500 max-w-[60px] text-center leading-tight'>
                                 {c.name}
                               </span>
                             </button>
@@ -1342,7 +1343,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       </div>
                     </div>
                   ) : (
-                    <p className='text-gray-400 text-sm text-center py-8'>
+                    <p className='text-slate-400 text-sm text-center py-8'>
                       No colour information available
                     </p>
                   )}
@@ -1367,7 +1368,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
 
             {/* FAQs */}
             {vehicle.faqs.length > 0 && (
-              <div className='bg-white rounded-2xl border border-gray-100 shadow-sm p-5'>
+              <div className='bg-white rounded-2xl border border-slate-100 shadow-sm p-5'>
                 <h2 className='font-bold text-slate-900 mb-4'>
                   Frequently Asked Questions
                 </h2>
@@ -1376,12 +1377,12 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     <AccordionItem
                       key={faq.id}
                       value={faq.id}
-                      className='border border-gray-100 rounded-xl px-4 data-[state=open]:border-blue-200 data-[state=open]:bg-blue-50/30'
+                      className='border border-slate-100 rounded-xl px-4 data-[state=open]:border-blue-200 data-[state=open]:bg-blue-50/30'
                     >
-                      <AccordionTrigger className='text-sm font-semibold py-3 hover:text-blue-700 hover:no-underline text-left'>
+                      <AccordionTrigger className='text-sm font-semibold py-3 hover:text-blue-800 hover:no-underline text-left'>
                         {faq.question}
                       </AccordionTrigger>
-                      <AccordionContent className='text-gray-600 text-sm pb-3 leading-relaxed'>
+                      <AccordionContent className='text-slate-600 text-sm pb-3 leading-relaxed'>
                         {faq.answer}
                       </AccordionContent>
                     </AccordionItem>
@@ -1394,7 +1395,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
           {/* ── Right Sidebar ── */}
           <div className='space-y-4'>
             {/* Main CTA card */}
-            <div className='bg-white rounded-2xl border border-gray-100 shadow-sm p-5 sticky top-20'>
+            <div className='bg-white rounded-2xl border border-slate-100 shadow-sm p-5 sticky top-20'>
               <div className='flex items-center gap-2 mb-1'>
                 {vehicle.brand.logo && (
                   <Image
@@ -1405,18 +1406,23 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                     className='object-contain'
                   />
                 )}
-                <span className='text-xs font-semibold text-gray-400'>
+                <span className='text-xs font-semibold text-slate-400'>
                   {vehicle.brand.name}
                 </span>
               </div>
               <h1 className='text-xl font-extrabold text-slate-900 leading-tight mb-1'>
                 {vehicle.name}
               </h1>
+              {vehicle.availabilityStatus === 'discontinued' && (
+                <p className='inline-block mt-1 rounded-md bg-slate-100 px-2 py-1 text-xs font-semibold text-slate-600'>
+                  Discontinued: no longer sold new by the manufacturer
+                </p>
+              )}
               <p className='text-3xl font-black text-blue-700 mt-2 leading-none'>
                 {vehicle.priceDisplay || 'Price on request'}
               </p>
               {vehicle.exShowroomPrice && (
-                <p className='text-xs text-gray-400 mt-1'>
+                <p className='text-xs text-slate-400 mt-1'>
                   Ex-showroom: ₹{(vehicle.exShowroomPrice / 100000).toFixed(2)}{' '}
                   Lakh
                 </p>
@@ -1429,6 +1435,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                 >
                   Check Best Offers <ArrowRight className='w-4 h-4' />
                 </Button>
+                {vehicle.availabilityStatus !== 'discontinued' && (
                 <Button
                   variant='outline'
                   className='w-full h-10 border-blue-200 text-blue-700 hover:bg-blue-50 hover:border-blue-400 font-semibold text-sm gap-2'
@@ -1436,20 +1443,21 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                 >
                   <CalendarDays className='w-4 h-4' /> Book Test Drive
                 </Button>
+                )}
               </div>
 
               {/* Quick EMI preview */}
               {vehicle.priceMin && vehicle.priceMin > 0 && (
-                <div className='mt-4 pt-4 border-t border-gray-100'>
+                <div className='mt-4 pt-4 border-t border-slate-100'>
                   <div className='flex items-center justify-between mb-1'>
                     <div className='flex items-center gap-1.5'>
                       <Calculator className='w-3.5 h-3.5 text-blue-500' />
-                      <p className='text-xs font-semibold text-gray-600'>
+                      <p className='text-xs font-semibold text-slate-600'>
                         EMI starts at
                       </p>
                     </div>
                     <button
-                      className='text-[10px] text-blue-600 font-semibold hover:underline'
+                      className='text-[10px] text-blue-700 font-semibold hover:underline'
                       onClick={scrollToEmi}
                     >
                       Calculate →
@@ -1461,18 +1469,18 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                       (vehicle.priceMin * 0.8 * (8.5 / 1200)) /
                         (1 - Math.pow(1 + 8.5 / 1200, -60)),
                     ).toLocaleString('en-IN')}
-                    <span className='text-xs font-medium text-gray-400 ml-1'>
+                    <span className='text-xs font-medium text-slate-400 ml-1'>
                       /month*
                     </span>
                   </p>
-                  <p className='text-[10px] text-gray-400 mt-0.5'>
+                  <p className='text-[10px] text-slate-400 mt-0.5'>
                     20% down · 8.5% p.a. · 5 yr tenure
                   </p>
                 </div>
               )}
 
               {/* Quick specs */}
-              <div className='grid grid-cols-2 gap-3 mt-5 pt-4 border-t border-gray-100'>
+              <div className='grid grid-cols-2 gap-3 mt-5 pt-4 border-t border-slate-100'>
                 {[
                   {
                     label: isEV ? 'Range' : 'Mileage',
@@ -1485,7 +1493,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   .filter((s) => s.value)
                   .map((s) => (
                     <div key={s.label}>
-                      <p className='text-[10px] text-gray-400 uppercase tracking-wide'>
+                      <p className='text-[10px] text-slate-400 uppercase tracking-wide'>
                         {s.label}
                       </p>
                       <p className='font-bold text-sm text-slate-900 mt-0.5'>
@@ -1498,7 +1506,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
 
             {/* Similar Vehicles */}
             {similar.length > 0 && (
-              <div className='bg-white rounded-2xl border border-gray-100 shadow-sm p-4 '>
+              <div className='bg-white rounded-2xl border border-slate-100 shadow-sm p-4 '>
                 <h2 className='font-bold text-sm text-slate-900 mb-3 flex items-center justify-between'>
                   Similar Vehicles
                   <Link
@@ -1517,7 +1525,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                         href={path}
                         className='flex gap-3 items-center p-2 rounded-xl hover:bg-blue-50 transition-colors group '
                       >
-                        <div className='flex-shrink-0 rounded-lg overflow-hidden bg-gray-50'>
+                        <div className='flex-shrink-0 rounded-lg overflow-hidden bg-slate-50'>
                           <Image
                             src={
                               s.images[0]?.url ||
@@ -1538,7 +1546,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                             {s.priceDisplay || '—'}
                           </p>
                         </div>
-                        <ChevronRight className='w-4 h-4 text-gray-300 flex-shrink-0' />
+                        <ChevronRight className='w-4 h-4 text-slate-300 flex-shrink-0' />
                       </Link>
                     );
                   })}
@@ -1550,6 +1558,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
       </div>
 
       {/* ── Sticky mobile Test Drive CTA ── above mobile bottom nav */}
+      {vehicle.availabilityStatus !== 'discontinued' && (
       <div className='fixed bottom-[76px] right-4 z-40 lg:hidden'>
         <button
           onClick={openTestDrive}
@@ -1559,6 +1568,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
           Book Test Drive
         </button>
       </div>
+      )}
 
       {/* ── Modals & overlays ── */}
       <OfferPopup

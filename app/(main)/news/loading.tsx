@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -16,7 +16,7 @@ export default function Loading() {
       </div>
 
       {/* Featured article */}
-      <div className="bg-white rounded-3xl border border-gray-100 overflow-hidden">
+      <div className="bg-white rounded-3xl border border-slate-100 overflow-hidden">
         <div className="grid md:grid-cols-2">
           <S c="h-72 md:h-80 rounded-none" />
           <div className="p-8 space-y-4">
@@ -38,7 +38,7 @@ export default function Loading() {
       {/* Article grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {Array.from({ length: 9 }).map((_, i) => (
-          <div key={i} className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
+          <div key={i} className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
             <S c="h-48 w-full rounded-none" />
             <div className="p-5 space-y-3">
               <div className="flex gap-2">

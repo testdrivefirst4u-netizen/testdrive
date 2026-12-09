@@ -1,0 +1,215 @@
+{
+  "brand": "yezdi",
+  "oemSite": "https://www.jawayezdimotorcycles.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "yezdi-adventure",
+      "found": true,
+      "sourceUrl": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure",
+      "notes": "Product HTML pages on jawayezdimotorcycles.com returned HTTP 429 (rate-limited) to our requests, so ex-showroom prices and full spec tables could not be read. Colours/colour images come from the official Shopify store data (/products.json; Shopify variants are colours, each priced at the ₹999 booking amount, not recorded). Specs only where stated in the official product description. OEM product title: \"Yezdi Adventure\".",
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Yellow_Falcon_ADV_-_360_Angles_3.png?v=1785317053",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Yellow Falcon",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.192.png?v=1759128034",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Nebula Blue White",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.142.png?v=1758874692",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Glacier White",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.134.png?v=1759129379",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Tornado Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.211.png?v=1758883323",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Desert Khaki",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_484c5b6d-c3c3-42a6-898a-c490bcd10357.jpg?v=1760364029",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Wolf Grey",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_3b3f7404-7df5-4212-a601-61cd1bf38244.jpg?v=1760364029",
+          "type": "exterior",
+          "alt": "Yezdi Adventure in Forest Green",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-adventure"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Yellow Falcon",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Yellow_Falcon_ADV_-_360_Angles_3.png?v=1785317053"
+        },
+        {
+          "name": "Nebula Blue White",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.192.png?v=1759128034"
+        },
+        {
+          "name": "Glacier White",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.142.png?v=1758874692"
+        },
+        {
+          "name": "Tornado Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.134.png?v=1759129379"
+        },
+        {
+          "name": "Desert Khaki",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Adventure.211.png?v=1758883323"
+        },
+        {
+          "name": "Wolf Grey",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_484c5b6d-c3c3-42a6-898a-c490bcd10357.jpg?v=1760364029"
+        },
+        {
+          "name": "Forest Green",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_3b3f7404-7df5-4212-a601-61cd1bf38244.jpg?v=1760364029"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Yezdi Adventure",
+          "engine": "334 cc",
+          "power": "29.6 PS",
+          "torque": "29.8 Nm",
+          "transmission": "6-speed"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "334 cc",
+          "Max Power": "29.6 PS",
+          "Max Torque": "29.8 Nm",
+          "Transmission": "6-speed"
+        },
+        "Dimensions": {
+          "Ground Clearance": "220 mm",
+          "Seat Height": "815 mm"
+        },
+        "Safety": {
+          "ABS": "Dual-channel ABS"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digital instrument console",
+          "Navigation": "Turn-by-turn navigation"
+        }
+      }
+    },
+    {
+      "slug": "yezdi-roadster",
+      "found": true,
+      "sourceUrl": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster",
+      "notes": "Product HTML pages on jawayezdimotorcycles.com returned HTTP 429 (rate-limited) to our requests, so ex-showroom prices and full spec tables could not be read. Colours/colour images come from the official Shopify store data (/products.json; Shopify variants are colours, each priced at the ₹999 booking amount, not recorded). Specs only where stated in the official product description. OEM product title: \"Yezdi Roadster\".",
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster999.560.png?v=1754995053",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Shadow Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Red_Wolf_-_360_Angles_3.png?v=1772437305",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Red Wolf",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Green_Hawk_ROD_-_360_Angles_3.png?v=1785308135",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Green Mamba",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster_.515.png?v=1754994249",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Shark skin blue",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster999.515.png?v=1754994471",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Smoke grey",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_b0e7379e-2faa-4e07-ba68-87f1fc3a1617.jpg?v=1760521003",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Bloodrush maroon",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e14ffd57-e859-4b7e-a194-d103753f8d39.jpg?v=1760521003",
+          "type": "exterior",
+          "alt": "Yezdi Roadster in Savage green",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/yezdi-roadster"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Shadow Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster999.560.png?v=1754995053"
+        },
+        {
+          "name": "Red Wolf",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Red_Wolf_-_360_Angles_3.png?v=1772437305"
+        },
+        {
+          "name": "Green Mamba",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Green_Hawk_ROD_-_360_Angles_3.png?v=1785308135"
+        },
+        {
+          "name": "Shark skin blue",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster_.515.png?v=1754994249"
+        },
+        {
+          "name": "Smoke grey",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Roadster999.515.png?v=1754994471"
+        },
+        {
+          "name": "Bloodrush maroon",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_b0e7379e-2faa-4e07-ba68-87f1fc3a1617.jpg?v=1760521003"
+        },
+        {
+          "name": "Savage green",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e14ffd57-e859-4b7e-a194-d103753f8d39.jpg?v=1760521003"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Yezdi Roadster",
+          "engine": "334 cc",
+          "power": "29 HP",
+          "torque": "29.9 Nm",
+          "transmission": "6-speed gearbox with assist & slipper clutch"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "334 cc",
+          "Max Power": "29 HP",
+          "Max Torque": "29.9 Nm",
+          "Transmission": "6-speed gearbox with assist & slipper clutch"
+        },
+        "Safety": {
+          "ABS": "Dual-channel ABS"
+        }
+      }
+    }
+  ]
+}

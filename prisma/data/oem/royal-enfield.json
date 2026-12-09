@@ -1,0 +1,1401 @@
+{
+  "brand": "royal-enfield",
+  "oemSite": "https://www.royalenfield.com/in/en/",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "royal-enfield-bullet-350",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/",
+      "notes": "Page title: \"Royal Enfield Bullet 350 Price, Colours & Images in India\". Prices are per-colour \"Starts from\" ex-showroom prices as shown on the page, which labels them \"Ex-Showroom Chennai\" (no Delhi figure on this page). Variant names combine the trim name from the page AR link with the colour. Specs from https://www.royalenfield.com/in/en/motorcycles/bullet-350/prices-in-delhi/ (no HTML spec table on the model page).",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/new-battalion-black/battalion-black-000.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Bullet 350 in Battalion Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/the-standard-black/the-standard-black-0000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Bullet 350 in Standard Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/standard-maroon/standard-maroon-000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Bullet 350 in Standard Maroon",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/black-gold/black-gold-000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Bullet 350 in Black Gold",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/military-black/military-black-000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Bullet 350 in Military Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Battalion Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/new-battalion-black/battalion-black-000.png"
+        },
+        {
+          "name": "Standard Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/the-standard-black/the-standard-black-0000.webp"
+        },
+        {
+          "name": "Standard Maroon",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/standard-maroon/standard-maroon-000.webp"
+        },
+        {
+          "name": "Black Gold",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/black-gold/black-gold-000.webp"
+        },
+        {
+          "name": "Military Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/bullet/colours/military-black/military-black-000.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Standard - Battalion Black",
+          "priceExShowroom": 169243
+        },
+        {
+          "name": "Standard - Standard Black",
+          "priceExShowroom": 193273
+        },
+        {
+          "name": "Standard - Standard Maroon",
+          "priceExShowroom": 193273
+        },
+        {
+          "name": "Black Gold - Black Gold",
+          "priceExShowroom": 211250
+        },
+        {
+          "name": "Military - Military Black",
+          "priceExShowroom": 166981
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349cc",
+          "Max Power": "20.2 Bhp @ 6100 Rpm (14.87 Kw)",
+          "Max Torque": "27 Nm @ 4000 Rpm",
+          "Transmission": "5 Speed Constant Mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1390 mm",
+          "Ground Clearance": "170 mm",
+          "Length": "2110 mm",
+          "Width": "785 mm (Without mirrors)",
+          "Seat Height": "805 mm",
+          "Kerb Weight": "195 kg",
+          "Fuel Tank Capacity": "13 L",
+          "Tyre Size": "Front: SPOKES WHEEL - 100/90 - 19\" - 57P (TUBE TYPE), Rear: SPOKES WHEEL - 120/80 - 18\" - 62P (TUBE TYPE)"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-classic-350",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/classic-350/",
+      "notes": "Page title: \"Royal Enfield Classic 350 Price, Colours & Images in India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/signature-white/signature-white1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Signature White",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/emerald/emerald1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Emerald",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/stealth-black/stealth-black1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Stealth Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/gun-grey/gun-grey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Gun Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/gorkha-edition/gorkha-edition1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Gorkha Edition",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/cammando-sand/cammando-sand1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Commando Sand",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/medallion-bronze/medallion-bronze1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Medallion Bronze",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/madras-red/madras-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Madras Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/redditch-red/redditch-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 350 in Redditch Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-350/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Signature White",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/signature-white/signature-white1.png"
+        },
+        {
+          "name": "Emerald",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/emerald/emerald1.png"
+        },
+        {
+          "name": "Stealth Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/stealth-black/stealth-black1.png"
+        },
+        {
+          "name": "Gun Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/gun-grey/gun-grey1.png"
+        },
+        {
+          "name": "Gorkha Edition",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/gorkha-edition/gorkha-edition1.png"
+        },
+        {
+          "name": "Commando Sand",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/cammando-sand/cammando-sand1.png"
+        },
+        {
+          "name": "Medallion Bronze",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/medallion-bronze/medallion-bronze1.png"
+        },
+        {
+          "name": "Madras Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/madras-red/madras-red1.png"
+        },
+        {
+          "name": "Redditch Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/new-classic-350/revamp/colors/redditch-red/redditch-red1.png"
+        },
+        {
+          "name": "Gorkha Green"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Signature - Signature White",
+          "priceExShowroom": 226069
+        },
+        {
+          "name": "Heritage Chrome - Emerald",
+          "priceExShowroom": 226069
+        },
+        {
+          "name": "Dark - Stealth Black",
+          "priceExShowroom": 221179
+        },
+        {
+          "name": "Dark - Gun Grey",
+          "priceExShowroom": 221179
+        },
+        {
+          "name": "Signals - Commando Sand",
+          "priceExShowroom": 212370
+        },
+        {
+          "name": "Heritage Premium - Medallion Bronze",
+          "priceExShowroom": 200633
+        },
+        {
+          "name": "Heritage Classic - Madras Red",
+          "priceExShowroom": 196227
+        },
+        {
+          "name": "Redditch - Redditch Red",
+          "priceExShowroom": 188934
+        },
+        {
+          "name": "Gorkha Green",
+          "priceExShowroom": 212370
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349CC",
+          "Max Power": "20.2 BHP @ 6100 RPM (14.87 KW)",
+          "Max Torque": "27 NM @ 4000 RPM",
+          "Transmission": "5 SPEED CONSTANT MESH"
+        },
+        "Dimensions": {
+          "Wheelbase": "1390 MM",
+          "Ground Clearance": "170 MM",
+          "Length": "2145 MM",
+          "Width": "785 MM (WITHOUT MIRRORS)",
+          "Height": "1090 MM (WITHOUT MIRRORS)",
+          "Kerb Weight": "195 KG (WITH 90% FUEL & OIL)",
+          "Fuel Tank Capacity": "13 LTR"
+        },
+        "Safety": {
+          "ABS": "DUAL CHANNEL"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-classic-650",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/classic-650/",
+      "notes": "Page title: \"Royal Enfield Classic 650 Price, Colours & Images in India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/black-chrome/black-chrome1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 650 in Black Chrome",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/teal/teal1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 650 in Teal",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/bruntingthorpe-blue/bruntingthorpe-blue1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 650 in Bruntingthorpe Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/vallam-red/vallum-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Classic 650 in Vallam Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/classic-650/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black Chrome",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/black-chrome/black-chrome1.png"
+        },
+        {
+          "name": "Teal",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/teal/teal1.png"
+        },
+        {
+          "name": "Bruntingthorpe Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/bruntingthorpe-blue/bruntingthorpe-blue1.png"
+        },
+        {
+          "name": "Vallam Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/classic-650/colors/new/vallam-red/vallum-red1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Classic 650 - Black Chrome",
+          "priceExShowroom": 382097
+        },
+        {
+          "name": "Classic 650 - Teal",
+          "priceExShowroom": 372427
+        },
+        {
+          "name": "Classic 650 - Bruntingthorpe Blue",
+          "priceExShowroom": 367592
+        },
+        {
+          "name": "Classic 650 - Vallam Red",
+          "priceExShowroom": 367592
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "647.95 cc",
+          "Max Power": "34.6 kW @ 7250 rpm",
+          "Max Torque": "52.3 Nm @ 5650 rpm",
+          "Transmission": "6 Speed constant mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1475 mm",
+          "Ground Clearance": "154 mm",
+          "Length": "2318 mm",
+          "Width": "892 mm",
+          "Height": "1137 mm",
+          "Seat Height": "800 mm",
+          "Kerb Weight": "243 kg",
+          "Fuel Tank Capacity": "14.8 litres",
+          "Tyre Size": "Front: 100/90-19, Rear: 140/70 R18"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-continental-gt-650",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/",
+      "notes": "Page title: \"Royal Enfield Continental GT 650 Bike Price & Colours\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/mr-clean/mr-clean1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Continental GT 650 Bike in Mr Clean",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/rocker-red/rocker-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Continental GT 650 Bike in Rocker Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/british-racing-green/british-racing-green1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Continental GT 650 Bike in British Racing Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/apex-grey/apex-grey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Continental GT 650 Bike in Apex Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mr Clean",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/mr-clean/mr-clean1.png"
+        },
+        {
+          "name": "Rocker Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/rocker-red/rocker-red1.png"
+        },
+        {
+          "name": "British Racing Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/british-racing-green/british-racing-green1.png"
+        },
+        {
+          "name": "Apex Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/continental-gt/revamp/color/360-images/apex-grey/apex-grey1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Chrome - Mr Clean",
+          "priceExShowroom": 387667
+        },
+        {
+          "name": "Standard - Rocker Red",
+          "priceExShowroom": 358427
+        },
+        {
+          "name": "Standard - British Racing Green",
+          "priceExShowroom": 358427
+        },
+        {
+          "name": "Blacked Out - Apex Grey",
+          "priceExShowroom": 380921
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "648 cc",
+          "Transmission": "6-speed constant mesh",
+          "Max Power": "34.9 kW (47.4 PS) @7150 RPM",
+          "Max Torque": "52.3 Nm @ 5150 rpm"
+        },
+        "Dimensions": {
+          "Wheelbase": "1398 mm",
+          "Ground Clearance": "174 mm",
+          "Length": "2119 mm",
+          "Width": "780 mm",
+          "Height": "1092 mm",
+          "Seat Height": "804mm",
+          "Kerb Weight": "214 kg",
+          "Fuel Tank Capacity": "12.5 litres",
+          "Tyre Size": "Front: 100/90-18 M/C 56H, Rear: 130/70-R18 M/C 63V / 130/70-18 M/C 63H"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-guerrilla-450",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/",
+      "notes": "Page title: \"Royal Enfield Guerrilla 450 Price, New Apex Colours & Images in India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-red/apex-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Apex Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-grey/apex-grey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Apex Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-green/apex-green1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Apex Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/twilight-blue-new-updated/twilightblue1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Twilight Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/shadow-ash/shadow-ash1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Shadow Ash",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/peix-bronze/peix-bronze1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Peix Bronze",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/smoke-silver/smoke-silver1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Smoke Silver",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/brava-blue/brava-blue1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Guerrilla 450 in Brava Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Apex Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-red/apex-red1.png"
+        },
+        {
+          "name": "Apex Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-grey/apex-grey1.png"
+        },
+        {
+          "name": "Apex Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/apex-green/apex-green1.png"
+        },
+        {
+          "name": "Twilight Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/twilight-blue-new-updated/twilightblue1.png"
+        },
+        {
+          "name": "Shadow Ash",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/shadow-ash/shadow-ash1.png"
+        },
+        {
+          "name": "Peix Bronze",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/peix-bronze/peix-bronze1.png"
+        },
+        {
+          "name": "Smoke Silver",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/smoke-silver/smoke-silver1.png"
+        },
+        {
+          "name": "Brava Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/guerrilla-450/new/product-shots/brava-blue/brava-blue1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Apex - Apex Red",
+          "priceExShowroom": 259498
+        },
+        {
+          "name": "Apex - Apex Black",
+          "priceExShowroom": 269499
+        },
+        {
+          "name": "Apex - Apex Green",
+          "priceExShowroom": 269499
+        },
+        {
+          "name": "Dash - Twilight Blue",
+          "priceExShowroom": 259498
+        },
+        {
+          "name": "Shadow Ash",
+          "priceExShowroom": 279498
+        },
+        {
+          "name": "Peix Bronze",
+          "priceExShowroom": 279498
+        },
+        {
+          "name": "Smoke Silver",
+          "priceExShowroom": 279498
+        },
+        {
+          "name": "Brava Blue",
+          "priceExShowroom": 284498
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "452cc",
+          "Max Power": "40.02PS (29.44kW) @8000 rpm",
+          "Max Torque": "40 Nm @ 5500 rpm",
+          "Transmission": "6 Speed"
+        },
+        "Dimensions": {
+          "Wheelbase": "1440 mm",
+          "Ground Clearance": "169 mm",
+          "Length": "2090 mm",
+          "Width": "855 mm (Without Mirrors)",
+          "Height": "1095 mm (without mirrors)",
+          "Seat Height": "780 mm",
+          "Kerb Weight": "185 kg",
+          "Fuel Tank Capacity": "11 L",
+          "Tyre Size": "Front: 120/70 R17, Rear: 160/60 R17"
+        },
+        "Safety": {
+          "ABS": "Dual Channel Abs"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-himalayan-450",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/",
+      "notes": "Page title: \"Himalayan 450 Motorcycle Prices & Colours | Royal Enfield India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/hanle-black/hanle-black1.png",
+          "type": "exterior",
+          "alt": "Himalayan 450 Motorcycle in Hanle Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/kamet-white/kamet-white1.png",
+          "type": "exterior",
+          "alt": "Himalayan 450 Motorcycle in Kamet White",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/slate-poppy-blue/slate-poppy-blue1.png",
+          "type": "exterior",
+          "alt": "Himalayan 450 Motorcycle in Slate Poppy Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/kaza-brown/kaza-brown1.png",
+          "type": "exterior",
+          "alt": "Himalayan 450 Motorcycle in Kaza Brown",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/mana-black/mana-black1.png",
+          "type": "exterior",
+          "alt": "Himalayan 450 Motorcycle in Mana Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Hanle Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/hanle-black/hanle-black1.png"
+        },
+        {
+          "name": "Kamet White",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/kamet-white/kamet-white1.png"
+        },
+        {
+          "name": "Slate Poppy Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/slate-poppy-blue/slate-poppy-blue1.png"
+        },
+        {
+          "name": "Kaza Brown",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/kaza-brown/kaza-brown1.png"
+        },
+        {
+          "name": "Mana Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/colours/mana-black/mana-black1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Summit - Hanle Black",
+          "priceExShowroom": 322081
+        },
+        {
+          "name": "Summit - Kamet White",
+          "priceExShowroom": 316678
+        },
+        {
+          "name": "Pass - Slate Poppy Blue",
+          "priceExShowroom": 312353
+        },
+        {
+          "name": "Base - Kaza Brown",
+          "priceExShowroom": 308029
+        },
+        {
+          "name": "Mana Black",
+          "priceExShowroom": 339564
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "452 cc",
+          "Max Power": "40.02 PS (29.44 KW) @ 8000 RPM",
+          "Max Torque": "40 NM @ 5500 RPM",
+          "Transmission": "6 speed"
+        },
+        "Dimensions": {
+          "Wheelbase": "1510 mm",
+          "Ground Clearance": "230 mm",
+          "Length": "2245 mm",
+          "Width": "852 mm",
+          "Height": "1316 mm",
+          "Seat Height": "825mm (STANDARD SEAT ADJUSTABLE TO 845mm) 805mm (LOW SEAT ADJUSTABLE TO 825mm) 860mm (Rally Seat Mana Black)",
+          "Kerb Weight": "196 kg",
+          "Fuel Tank Capacity": "17.0 Litres",
+          "Tyre Size": "Front: 90/90-21”, Rear: 140/80 R 17”"
+        },
+        "Safety": {
+          "ABS": "Dual channel ABS, switchable"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "“4 Inch round TFT display with phone connectivity, full map navigation (powered by google maps), media controls"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-hunter-350",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/",
+      "notes": "Page title: \"Royal Enfield Hunter 350 Price, Colours & Images in India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/monsoon-white/monsoon-white1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Moonshot White",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/mumbai-yellow/mumbai-yellow1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Mumbai Yellow",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/tarmac-black/tarmac-black1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Tarmac Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/graphite-grey/graphite-grey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Graphite Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/tokyo-black/tokyo-black1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Tokyo Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/london-red/london-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in London Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/rebel-blue/rebel-blue1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Rebel Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/dapper-grey/dappergrey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Dapper Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/rio-white-new/rio-white1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Rio White",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/factory-black/factory-black1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Hunter 350 in Factory Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Moonshot White",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/monsoon-white/monsoon-white1.png"
+        },
+        {
+          "name": "Mumbai Yellow",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/mumbai-yellow/mumbai-yellow1.png"
+        },
+        {
+          "name": "Tarmac Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/tarmac-black/tarmac-black1.png"
+        },
+        {
+          "name": "Graphite Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/graphite-grey/graphite-grey1.png"
+        },
+        {
+          "name": "Tokyo Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/tokyo-black/tokyo-black1.png"
+        },
+        {
+          "name": "London Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/london-red/london-red1.png"
+        },
+        {
+          "name": "Rebel Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/rebel-blue/rebel-blue1.png"
+        },
+        {
+          "name": "Dapper Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/dapper-grey/dappergrey1.png"
+        },
+        {
+          "name": "Rio White",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/rio-white-new/rio-white1.png"
+        },
+        {
+          "name": "Factory Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/hunter/colors/factory-black/factory-black1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metro - Moonshot White",
+          "priceExShowroom": 172445
+        },
+        {
+          "name": "Metro - Mumbai Yellow",
+          "priceExShowroom": 172445
+        },
+        {
+          "name": "Base Premium - Tarmac Black",
+          "priceExShowroom": 152235
+        },
+        {
+          "name": "Metro - Graphite Grey",
+          "priceExShowroom": 167703
+        },
+        {
+          "name": "Metro - Tokyo Black",
+          "priceExShowroom": 172445
+        },
+        {
+          "name": "Metro - London Red",
+          "priceExShowroom": 172445
+        },
+        {
+          "name": "Metro - Rebel Blue",
+          "priceExShowroom": 172445
+        },
+        {
+          "name": "Metro - Dapper Grey",
+          "priceExShowroom": 167703
+        },
+        {
+          "name": "Metro - Rio White",
+          "priceExShowroom": 167703
+        },
+        {
+          "name": "Retro - Factory Black",
+          "priceExShowroom": 137640
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349cc",
+          "Max Power": "20.2 BHP @ 6100 rpm (14.87 kW)",
+          "Max Torque": "27 Nm @ 4000 rpm",
+          "Transmission": "5 Speed constant mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1370 mm",
+          "Ground Clearance": "160 mm",
+          "Length": "2055 mm",
+          "Width": "810 mm (without mirrors)",
+          "Height": "1070 mm (without mirrors)",
+          "Seat Height": "790 mm",
+          "Kerb Weight": "181 kg (with 90% fuel & oil)",
+          "Fuel Tank Capacity": "13 ltr",
+          "Tyre Size": "Front: Alloy wheel- 110/70-17\" 54P ( Tubeless Tyre), Rear: Alloy Wheel - 140/70 - 17'' - 66P (Tubeless Tyre)"
+        },
+        "Safety": {
+          "ABS": "Dual Channel ABS"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digi-analog (kmph)(single scale)"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-interceptor-650",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/interceptor/",
+      "notes": "Page title: \"Interceptor 650 Price, Colours & Images | Royal Enfield India\". Prices are per-colour \"Starts from\" ex-showroom prices as shown on the page, which labels them \"Ex-Showroom Chennai\" (no Delhi figure on this page). Variant names combine the trim name from the page AR link with the colour. Specs from https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-interceptor-technical-specifications-india.pdf (no HTML spec table on the model page).",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/black-ray/black_ray_000.png",
+          "type": "exterior",
+          "alt": "Interceptor 650 in Black Ray",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/interceptor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/sunset-strip/sunset_strip_000.png",
+          "type": "exterior",
+          "alt": "Interceptor 650 in Sunset Strip",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/interceptor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/canyon-red/canyon_red_000.png",
+          "type": "exterior",
+          "alt": "Interceptor 650 in Canyon Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/interceptor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/cali-green/cali_green_000.png",
+          "type": "exterior",
+          "alt": "Interceptor 650 in Cali Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/interceptor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/mark-2/mark2_000.png",
+          "type": "exterior",
+          "alt": "Interceptor 650 in Mark 2",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/interceptor/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black Ray",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/black-ray/black_ray_000.png"
+        },
+        {
+          "name": "Sunset Strip",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/sunset-strip/sunset_strip_000.png"
+        },
+        {
+          "name": "Canyon Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/canyon-red/canyon_red_000.png"
+        },
+        {
+          "name": "Cali Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/cali-green/cali_green_000.png"
+        },
+        {
+          "name": "Mark 2",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/india/motorcycles/interceptor/new/colours/studio-shots/mark-2/mark2_000.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Blacked Out - Black Ray",
+          "priceExShowroom": 357987
+        },
+        {
+          "name": "Custom - Sunset Strip",
+          "priceExShowroom": 346836
+        },
+        {
+          "name": "Standard - Canyon Red",
+          "priceExShowroom": 337909
+        },
+        {
+          "name": "Standard - Cali Green",
+          "priceExShowroom": 337909
+        },
+        {
+          "name": "Chrome - Mark 2",
+          "priceExShowroom": 369137
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "648cc",
+          "Max Power": "34.9 kW @ 7250 rpm",
+          "Max Torque": "52.3 Nm @ 5150 rpm",
+          "Transmission": "6-speed constant mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1398 mm",
+          "Ground Clearance": "174 mm",
+          "Length": "2119 mm",
+          "Width": "835 mm",
+          "Height": "1067 mm",
+          "Fuel Tank Capacity": "13.7 litres",
+          "Kerb Weight": "218 kg",
+          "Tyre Size": "Front: 100/90-18 M/C 56H, Rear: 130/70-R18 M/C 63V / 130/70-18 M/C 63H"
+        },
+        "Safety": {
+          "ABS": "Front brake: 320 mm disc, ABS; Rear brake: 240 mm disc, ABS"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-meteor-350",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/meteor/",
+      "notes": "Page title: \"Royal Enfield Meteor 350 Price, Colours & Images in India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/supernova-halycon-black/supernova-halycon-black1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Supernova Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/aurora-petrol-green/aurora-petrol-green1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Aurora Retro Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/aurora-passion-red/aurora-passion-red1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Aurora Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/stellar-marine-blue/stellar-marine-blue1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Stellar Marine Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/stellar-gungrey/stellar-gungrey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Stellar Matt Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/fireball-orange/fireball-orange1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Fireball Orange",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/fireball-nardo-grey/fireball-nardo-grey1.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Meteor 350 in Fireball Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/meteor/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Supernova Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/supernova-halycon-black/supernova-halycon-black1.png"
+        },
+        {
+          "name": "Aurora Retro Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/aurora-petrol-green/aurora-petrol-green1.png"
+        },
+        {
+          "name": "Aurora Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/aurora-passion-red/aurora-passion-red1.png"
+        },
+        {
+          "name": "Stellar Marine Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/stellar-marine-blue/stellar-marine-blue1.png"
+        },
+        {
+          "name": "Stellar Matt Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/stellar-gungrey/stellar-gungrey1.png"
+        },
+        {
+          "name": "Fireball Orange",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/fireball-orange/fireball-orange1.png"
+        },
+        {
+          "name": "Fireball Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/meteor/product-shots/fireball-nardo-grey/fireball-nardo-grey1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Supernova - Supernova Black",
+          "priceExShowroom": 223077
+        },
+        {
+          "name": "Aurora - Aurora Retro Green",
+          "priceExShowroom": 213167
+        },
+        {
+          "name": "Aurora - Aurora Red",
+          "priceExShowroom": 213167
+        },
+        {
+          "name": "Stellar - Stellar Marine Blue",
+          "priceExShowroom": 210201
+        },
+        {
+          "name": "Stellar - Stellar Matt Grey",
+          "priceExShowroom": 210201
+        },
+        {
+          "name": "Fireball - Fireball Orange",
+          "priceExShowroom": 201590
+        },
+        {
+          "name": "Fireball - Fireball Grey",
+          "priceExShowroom": 201590
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "349.34 cc",
+          "Max Power": "20.2 BHP @ 6100 rpm (14.87 kW)",
+          "Max Torque": "27 Nm @ 4000 rpm",
+          "Transmission": "5 Speed constant mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1400 mm",
+          "Ground Clearance": "170 mm",
+          "Length": "2140 mm",
+          "Width": "845 mm (without mirrors)",
+          "Height": "1140 mm (without mirrors), 1310 mm (with Windscreen)",
+          "Seat Height": "765 mm",
+          "Kerb Weight": "191 kg (with 90% fuel & oil)",
+          "Fuel Tank Capacity": "15 ltr"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-scram-440",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/scram-440/",
+      "notes": "Page title: \"Scram 440 Price, Colours & Images | Royal Enfield India\". Prices are per-colour ex-showroom from the page attribute data-price-dl (Delhi); the page label reads \"Ex-showroom Chennai\" and the Chennai/Mumbai attributes carry the same values. Variant names combine the trim name from the page AR link with the colour. Specs from the model page technical specifications table.",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/flash-blue/flash-blue1.png",
+          "type": "exterior",
+          "alt": "Scram 440 in Force Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/scram-440/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/flash-grey/flash-grey1.png",
+          "type": "exterior",
+          "alt": "Scram 440 in Force Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/scram-440/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/falsh-teal/flash-teal1.png",
+          "type": "exterior",
+          "alt": "Scram 440 in Force Teal",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/scram-440/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/trail-green/trail-green1.png",
+          "type": "exterior",
+          "alt": "Scram 440 in Trail Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/scram-440/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Force Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/flash-blue/flash-blue1.png"
+        },
+        {
+          "name": "Force Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/flash-grey/flash-grey1.png"
+        },
+        {
+          "name": "Force Teal",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/falsh-teal/flash-teal1.png"
+        },
+        {
+          "name": "Trail Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/scram-440/colours/product-shots/new/trail-green/trail-green1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Force Blue",
+          "priceExShowroom": 232371
+        },
+        {
+          "name": "Force Grey",
+          "priceExShowroom": 232371
+        },
+        {
+          "name": "Force Teal",
+          "priceExShowroom": 232371
+        },
+        {
+          "name": "Trail Green",
+          "priceExShowroom": 224805
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "443 CC",
+          "Max Torque": "34 Nm @ 4000 rpm",
+          "Transmission": "6 Speed",
+          "Max Power": "25.4 Bhp (18.7 KW) @ 6250 rpm"
+        },
+        "Dimensions": {
+          "Wheelbase": "1460mm",
+          "Ground Clearance": "200mm",
+          "Seat Height": "795 mm",
+          "Length": "2165mm",
+          "Width": "840mm",
+          "Height": "1170mm (without mirrors)",
+          "Fuel Tank Capacity": "15 L",
+          "Kerb Weight": "196 Kg (Alloy / Spoke)"
+        },
+        "Safety": {
+          "ABS": "Dual Channel, Swichtable at rear"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digital - Analogue cluster",
+          "Navigation": "Tripper Pod (Optional)"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-shotgun-650",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/",
+      "notes": "Page title: \"Royal Enfield Shotgun 650 Price, Images & Colors in India\". Prices are per-colour \"Starts from\" ex-showroom prices as shown on the page, which labels them \"Ex-Showroom Chennai\" (no Delhi figure on this page). Variant names combine the trim name from the page AR link with the colour. Specs from https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-shotgun-650-technical-specifications.pdf (no HTML spec table on the model page).",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/stencil-white/stencil-white-000.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Shotgun 650 in Stencil White",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/sheet-metal-grey/metal-grey-000.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Shotgun 650 in Sheet Metal Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/drill-green/drill-green-000.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Shotgun 650 in Green Drill",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/plasma-blue/plasma-blue-000.png",
+          "type": "exterior",
+          "alt": "Royal Enfield Shotgun 650 in Plasma Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Stencil White",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/stencil-white/stencil-white-000.png"
+        },
+        {
+          "name": "Sheet Metal Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/sheet-metal-grey/metal-grey-000.png"
+        },
+        {
+          "name": "Green Drill",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/drill-green/drill-green-000.png"
+        },
+        {
+          "name": "Plasma Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/shotgun-650/colors/plasma-blue/plasma-blue-000.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Shotgun - Stencil White",
+          "priceExShowroom": 416139
+        },
+        {
+          "name": "Shotgun - Sheet Metal Grey",
+          "priceExShowroom": 401002
+        },
+        {
+          "name": "Shotgun - Green Drill",
+          "priceExShowroom": 412947
+        },
+        {
+          "name": "Shotgun - Plasma Blue",
+          "priceExShowroom": 412947
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "648cc",
+          "Max Power": "34.6 kW @7250 rpm",
+          "Max Torque": "52.3 Nm @5650 rpm",
+          "Transmission": "6 Speed constant mesh",
+          "Mileage": "22 km/l"
+        },
+        "Dimensions": {
+          "Wheelbase": "1465 mm",
+          "Ground Clearance": "140 mm",
+          "Length": "2170 mm",
+          "Width": "820 mm",
+          "Height": "1105 mm",
+          "Seat Height": "795 mm",
+          "Kerb Weight": "240 kg (with 90% fuel & oil)",
+          "Gross Vehicle Weight": "428 kg",
+          "Fuel Tank Capacity": "13.8 litres",
+          "Tyre Size": "Front: 100/90-18 M/C 56H (Tubeless Type), Rear: 150/70 R17 M/C 69H (Tubeless Type)"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    },
+    {
+      "slug": "royal-enfield-super-meteor-650",
+      "found": true,
+      "sourceUrl": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/",
+      "notes": "Page title: \"Royal Enfield Super Meteor 650 Price, Mileage & Colours in India\". Prices are per-colour \"Starts from\" ex-showroom prices as shown on the page, which labels them \"Ex-Showroom Chennai\" (no Delhi figure on this page). Variant names combine the trim name from the page AR link with the colour. Specs from https://www.royalenfield.com/content/dam/royal-enfield/india/wingman/banner/royal-enfield-super-meteor-650-technical-specifications.pdf (no HTML spec table on the model page).",
+      "images": [
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/celestial-red/new/celestial_red_000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Super Meteor 650 in Celestial Red",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/celestial-blue/new/celestial_blue_000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Super Meteor 650 in Celestial Blue",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/interstellar-green/new/interstellar_green_000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Super Meteor 650 in Interstellar Green",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/interstellar-grey/new/interstellar_grey_000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Super Meteor 650 in Interstellar Grey",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/"
+        },
+        {
+          "url": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/astral-black/new/astral_black_000.webp",
+          "type": "exterior",
+          "alt": "Royal Enfield Super Meteor 650 in Astral Black",
+          "sourcePage": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Celestial Red",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/celestial-red/new/celestial_red_000.webp"
+        },
+        {
+          "name": "Celestial Blue",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/celestial-blue/new/celestial_blue_000.webp"
+        },
+        {
+          "name": "Interstellar Green",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/interstellar-green/new/interstellar_green_000.webp"
+        },
+        {
+          "name": "Interstellar Grey",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/interstellar-grey/new/interstellar_grey_000.webp"
+        },
+        {
+          "name": "Astral Black",
+          "imageUrl": "https://www.royalenfield.com/content/dam/royal-enfield/super-meteor-650/motorcycles/colors/studio-shots/astral-black/new/astral_black_000.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Celestial - Celestial Red",
+          "priceExShowroom": 439960
+        },
+        {
+          "name": "Celestial - Celestial Blue",
+          "priceExShowroom": 439960
+        },
+        {
+          "name": "Intersteller - Interstellar Green",
+          "priceExShowroom": 422972
+        },
+        {
+          "name": "Intersteller - Interstellar Grey",
+          "priceExShowroom": 422972
+        },
+        {
+          "name": "Astral - Astral Black",
+          "priceExShowroom": 405988
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "648 cc",
+          "Max Power": "34.6 kW (47PS) @7250 rpm",
+          "Max Torque": "52.3 Nm @5650 rpm",
+          "Transmission": "6 Speed constant mesh"
+        },
+        "Dimensions": {
+          "Wheelbase": "1500 mm",
+          "Ground Clearance": "135 mm",
+          "Length": "2260 mm",
+          "Width": "890 mm (without mirrors)",
+          "Height": "1155 mm",
+          "Seat Height": "740 mm",
+          "Kerb Weight": "241 kg (with 90% fuel & oil)",
+          "Fuel Tank Capacity": "15.7 litres",
+          "Tyre Size": "Front: 100/90 - 19 M/C 57H (Tubeless Type), Rear: 150/80 B16 M/C 71H (Tubeless Type)"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    }
+  ]
+}

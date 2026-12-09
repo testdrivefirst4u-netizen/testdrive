@@ -45,7 +45,7 @@ export function RecentlyViewedRail() {
           </div>
           <button
             onClick={handleClear}
-            className="flex items-center gap-1 text-xs text-gray-400 hover:text-gray-600 transition-colors"
+            className="flex items-center gap-1 text-xs text-slate-400 hover:text-slate-600 transition-colors"
           >
             <X className="w-3 h-3" /> Clear
           </button>
@@ -64,7 +64,7 @@ export function RecentlyViewedRail() {
                 href={href}
                 className="flex items-center gap-3 bg-white rounded-2xl border border-amber-100 hover:border-amber-300 hover:shadow-md px-3.5 py-3 transition-all group flex-shrink-0 min-w-[210px]"
               >
-                <div className="relative w-16 h-11 rounded-xl overflow-hidden bg-gray-50 shrink-0">
+                <div className="relative w-16 h-11 rounded-xl overflow-hidden bg-slate-50 shrink-0">
                   <Image
                     src={item.image || "/placeholder.svg"}
                     alt={item.name}
@@ -74,7 +74,7 @@ export function RecentlyViewedRail() {
                   />
                 </div>
                 <div className="min-w-0 flex-1">
-                  <p className="text-[10px] text-gray-400 font-medium truncate">
+                  <p className="text-[10px] text-slate-400 font-medium truncate">
                     {item.brand}
                   </p>
                   <p className="text-sm font-bold text-slate-900 truncate group-hover:text-blue-700 transition-colors">
@@ -82,7 +82,7 @@ export function RecentlyViewedRail() {
                   </p>
                   <p className="text-xs text-blue-700 font-semibold">{item.price}</p>
                 </div>
-                <ChevronRight className="w-4 h-4 text-gray-300 group-hover:text-blue-400 shrink-0 transition-colors" />
+                <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-blue-400 shrink-0 transition-colors" />
               </Link>
             );
           })}

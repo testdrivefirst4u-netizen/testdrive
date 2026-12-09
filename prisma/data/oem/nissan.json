@@ -1,0 +1,534 @@
+{
+  "brand": "nissan",
+  "oemSite": "https://www.nissan.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "nissan-magnite",
+      "found": true,
+      "sourceUrl": "https://www.nissan.in/vehicles/new/nissan-magnite.html",
+      "notes": "Variants and ex-showroom prices from the official price list (nissan.in/prices-list.html, incl. Kuro Edition). Specs, features and colours from the official brochure (www-asia.nissan-cdn.net .../brochures/2026/New-Nissan-Magnite-Main-Brochure.pdf). Per-variant power/torque/mileage assigned by powertrain from the brochure technical table. A dealer-fitted retrofit CNG kit is offered separately (not listed as a variant).",
+      "images": [
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/1-Nissan-MC-VLP-Desktop-2880-x-2048-21-Nov.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/Nissan-BOLD-INSIDE-OUT-Desktop-2880-x-2048_26-11_V2.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite Front Cross View Exterior & Front seating view interior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/TEKNA%2B_VLP_V1.png",
+          "type": "exterior",
+          "alt": "Nissan Magnite TEKNA+",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/1-Nissan-MC--Exterior_Desktop_764-x-1144_pix-18-Nov.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/4-Nissan-MC--Exterior_Desktop_764-x-1144_pix.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/10-Nissan-MC--Exterior_Desktop_764-x-1144_pix.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/7-Nissan-MC--Exterior_Desktop_764-x-1144_pix.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite Alloy Wheels",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/13-Nissan-MC--Exterior_Desktop_764-x-1144_pix.jpg",
+          "type": "exterior",
+          "alt": "Nissan Magnite exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/28-Nissan-MC-INTERIOR-Desktop_764-x-1144_pix-4oct.jpg",
+          "type": "interior",
+          "alt": "Nissan Magnite infotainment system",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/Images/37---1-Nissan-MC-INTERIOR-Desktop_764-x-1144_pix_22-11-2024.jpg",
+          "type": "interior",
+          "alt": "Nissan Magnite interior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/34-Nissan-MC-INTERIOR-Desktop_764-x-1144_pix.jpg",
+          "type": "interior",
+          "alt": "Nissan Magnite interior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/new-magnite/overview/section/43-Nissan-MC-INTERIOR-Desktop_764-x-1144_pix.jpg",
+          "type": "interior",
+          "alt": "Nissan Magnite Boot Space",
+          "sourcePage": "https://www.nissan.in/vehicles/new/nissan-magnite.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Blade Silver"
+        },
+        {
+          "name": "Storm White"
+        },
+        {
+          "name": "Pearl White"
+        },
+        {
+          "name": "Onyx Black"
+        },
+        {
+          "name": "Flare Garnet Red"
+        },
+        {
+          "name": "Olive Bronze"
+        },
+        {
+          "name": "Metallic Grey"
+        },
+        {
+          "name": "Sunrise Copper Orange"
+        },
+        {
+          "name": "Pearl White & Onyx Black"
+        },
+        {
+          "name": "Flare Garnet Red & Onyx Black"
+        },
+        {
+          "name": "Blade Silver & Onyx Black"
+        },
+        {
+          "name": "Sunrise Copper Orange & Onyx Black"
+        }
+      ],
+      "variants": [
+        {
+          "name": "MT Kuro Edition",
+          "priceExShowroom": 785000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "EZ-SHIFT Kuro Edition",
+          "priceExShowroom": 840000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "Turbo MT Kuro Edition",
+          "priceExShowroom": 916000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "160 Nm @ 2800-3600 rpm",
+          "mileage": "19.9 km/l"
+        },
+        {
+          "name": "Turbo CVT Kuro Edition",
+          "priceExShowroom": 999400,
+          "fuelType": "Petrol",
+          "transmission": "CVT (X-TRONIC)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "152 Nm @ 2200-4400 rpm",
+          "mileage": "17.9 km/l"
+        },
+        {
+          "name": "MT VISIA",
+          "priceExShowroom": 569400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "MT VISIA+",
+          "priceExShowroom": 626000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "MT ACENTA",
+          "priceExShowroom": 687000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "MT N-CONNECTA",
+          "priceExShowroom": 750000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "MT TEKNA",
+          "priceExShowroom": 843000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "MT TEKNA+",
+          "priceExShowroom": 876000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.4 km/l"
+        },
+        {
+          "name": "TURBO MT N-CONNECTA",
+          "priceExShowroom": 881000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "160 Nm @ 2800-3600 rpm",
+          "mileage": "19.9 km/l"
+        },
+        {
+          "name": "TURBO MT TEKNA",
+          "priceExShowroom": 961000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "160 Nm @ 2800-3600 rpm",
+          "mileage": "19.9 km/l"
+        },
+        {
+          "name": "TURBO MT TEKNA+",
+          "priceExShowroom": 995000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "160 Nm @ 2800-3600 rpm",
+          "mileage": "19.9 km/l"
+        },
+        {
+          "name": "EZ-SHIFT VISIA",
+          "priceExShowroom": 630000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "EZ-SHIFT ACENTA",
+          "priceExShowroom": 742000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "EZ-SHIFT N-CONNECTA",
+          "priceExShowroom": 805000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "EZ-SHIFT TEKNA",
+          "priceExShowroom": 898000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "EZ-SHIFT TEKNA+",
+          "priceExShowroom": 931000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (EZ-Shift, 5-speed)",
+          "engine": "1.0L Petrol (B4D), 999 cc",
+          "power": "72 PS @ 6250 rpm",
+          "torque": "96 Nm @ 3400-3600 rpm",
+          "mileage": "19.7 km/l"
+        },
+        {
+          "name": "Turbo X-TRONIC CVT ACENTA",
+          "priceExShowroom": 930000,
+          "fuelType": "Petrol",
+          "transmission": "CVT (X-TRONIC)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "152 Nm @ 2200-4400 rpm",
+          "mileage": "17.9 km/l"
+        },
+        {
+          "name": "Turbo X-TRONIC CVT N-CONNECTA",
+          "priceExShowroom": 974000,
+          "fuelType": "Petrol",
+          "transmission": "CVT (X-TRONIC)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "152 Nm @ 2200-4400 rpm",
+          "mileage": "17.9 km/l"
+        },
+        {
+          "name": "Turbo X-TRONIC CVT TEKNA",
+          "priceExShowroom": 1069000,
+          "fuelType": "Petrol",
+          "transmission": "CVT (X-TRONIC)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "152 Nm @ 2200-4400 rpm",
+          "mileage": "17.9 km/l"
+        },
+        {
+          "name": "Turbo X-TRONIC CVT TEKNA+",
+          "priceExShowroom": 1099000,
+          "fuelType": "Petrol",
+          "transmission": "CVT (X-TRONIC)",
+          "engine": "1.0L Turbo Petrol (HRA0), 999 cc",
+          "power": "100 PS @ 5000 rpm",
+          "torque": "152 Nm @ 2200-4400 rpm",
+          "mileage": "17.9 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "999 cc",
+          "Max Power": "72 PS @ 6250 rpm (1.0L NA) / 100 PS @ 5000 rpm (1.0L Turbo)",
+          "Max Torque": "96 Nm @ 3400-3600 rpm (1.0L NA) / 160 Nm @ 2800-3600 rpm (Turbo MT) / 152 Nm @ 2200-4400 rpm (Turbo CVT)",
+          "Transmission": "5 MT / 5 AMT (EZ-Shift) / X-TRONIC CVT (Turbo)",
+          "Fuel Type": "Petrol",
+          "Mileage": "19.4 km/l (MT) / 19.7 km/l (AMT) / 19.9 km/l (Turbo MT) / 17.9 km/l (Turbo CVT)",
+          "Emission Standard": "BSVI Phase 2"
+        },
+        "Dimensions": {
+          "Length": "3994 mm",
+          "Width": "1758 mm",
+          "Height": "1572 mm",
+          "Wheelbase": "2500 mm",
+          "Ground Clearance": "205 mm",
+          "Boot Space": "336 L (690 L with 2nd row folded)",
+          "Fuel Tank Capacity": "40 L",
+          "Kerb Weight": "1019 - 1103 kg",
+          "Tyre Size": "195/60R16",
+          "Gross Vehicle Weight": "1402 - 1486 kg"
+        },
+        "Safety": {
+          "Airbags": "6 (2 front / 2 side / 2 curtain), standard",
+          "ABS": "ABS with EBD",
+          "NCAP Rating": "Global NCAP 2025: 5 Star adult, 3 Star child",
+          "Rear Camera": "Rear Camera with Projection Guidelines",
+          "ISOFIX": "Isofix"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Cruise Control (MT/CVT only)",
+          "Keyless Entry": "Remote Keyless Entry",
+          "Push Button Start": "Push Button Start/Stop"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm (8 inch) floating touchscreen / 22.86 cm (9 inch) touchscreen",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Speakers": "3D sound by ARKAMYS (4 speakers + 2 tweeters) / JBL speakers",
+          "Instrument Cluster": "Multi-Information Cluster with 8.89 cm (3.5 inch) LCD Display (lower grades)"
+        }
+      }
+    },
+    {
+      "slug": "nissan-x-trail",
+      "found": true,
+      "sourceUrl": "https://www.nissan.in/vehicles/new/x-trail.html",
+      "notes": "Model page is live on nissan.in but no price is shown (X-Trail is not on the official price list), so no variant price recorded. Specs, features and colours from the official launch brochure (www-asia.nissan-cdn.net .../brochures/Nissan-X-Trail-Launch-Brochure.pdf, information as of 23-Jul-2024).",
+      "images": [
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/overview/Nissan-X-Trail-VLP-Desktop-2880-x-2048.KV-8Jan.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/overview/8-Nissan-X-TRAIL-VLP-Banner-2880x2048--D2.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/1-MIJ-D.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/2-MIJ-D.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/3-MIJ-D.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/3-SUVE-D.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/5-SUVE-D.jpg",
+          "type": "exterior",
+          "alt": "Nissan X-Trail exterior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/overview/Insect/VLP-Section-Desktop-2880-x-2048-D-18-Nov.jpg",
+          "type": "interior",
+          "alt": "Nissan X-Trail interior",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/2-SUVE-D.jpg",
+          "type": "gallery",
+          "alt": "Nissan X-Trail",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/5-MIJ-D.jpg",
+          "type": "gallery",
+          "alt": "Nissan X-Trail",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/1-SOTA-D.jpg",
+          "type": "gallery",
+          "alt": "Nissan X-Trail technology",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        },
+        {
+          "url": "https://www-asia.nissan-cdn.net/content/dam/Nissan/in/vehicles/x-trail/gallery/2-SOTA-D.jpg",
+          "type": "gallery",
+          "alt": "Nissan X-Trail technology",
+          "sourcePage": "https://www.nissan.in/vehicles/new/x-trail.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Champagne Silver"
+        },
+        {
+          "name": "Diamond Black"
+        },
+        {
+          "name": "Pearl White"
+        }
+      ],
+      "variants": [
+        {
+          "name": "X-Trail 1.5L VC-Turbo 2WD Mild Hybrid XTRONIC CVT",
+          "fuelType": "Petrol (mild hybrid)",
+          "transmission": "XTRONIC CVT",
+          "engine": "1.5L Variable Compression Turbo Petrol, 1498 cc",
+          "power": "163 PS @ 4800 rpm",
+          "torque": "300 Nm @ 2800-3600 rpm",
+          "mileage": "13.7 km/l (EU-WVTA)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1498 cc",
+          "Max Power": "163 PS @ 4800 rpm",
+          "Max Torque": "300 Nm @ 2800-3600 rpm",
+          "Transmission": "XTRONIC CVT",
+          "Fuel Type": "Petrol (mild hybrid)",
+          "Mileage": "13.7 km/l (EU-WVTA)",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "4680 mm",
+          "Width": "1840 mm",
+          "Height": "1725 mm (unladen)",
+          "Wheelbase": "2705 mm",
+          "Ground Clearance": "210 mm",
+          "Boot Space": "177 L (behind 3rd row) / 585 L (behind 2nd row) / 1424 L (2nd & 3rd row folded, up to roof)",
+          "Fuel Tank Capacity": "55 L",
+          "Kerb Weight": "1676 kg",
+          "Seating Capacity": "7",
+          "Tyre Size": "255/45 R20",
+          "Gross Vehicle Weight": "2285 kg"
+        },
+        "Safety": {
+          "Airbags": "7 (2 front, 2 side, 2 curtain, 1 front far-side)",
+          "ABS": "ABS with EBD and Brake Assist",
+          "Electronic Stability Control": "VDC (Vehicle Dynamic Control)",
+          "Rear Camera": "Rear View Camera; Around View Monitor with Moving Object Detection",
+          "Traction Control": "TCS (Traction Control System)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic Electric Sunroof",
+          "Climate Control": "Dual Zone Automatic Air Conditioner with Tri Mode Option",
+          "Cruise Control": "Cruise Control",
+          "Keyless Entry": "Smart Key",
+          "Push Button Start": "Smart Key with Push Button Start"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm",
+          "Apple CarPlay / Android Auto": "Apple CarPlay & Android Auto",
+          "Speakers": "4 Speakers, 2 Tweeters",
+          "Instrument Cluster": "31.2 cm Full TFT Digital Instrument Cluster"
+        }
+      }
+    }
+  ]
+}

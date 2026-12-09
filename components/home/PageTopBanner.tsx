@@ -34,7 +34,7 @@ export default function PageTopBanner({ position }: { position: string }) {
   const b = banners[idx];
 
   return (
-    <div className="relative w-full overflow-hidden bg-gray-900 mb-0">
+    <div className="relative w-full overflow-hidden bg-slate-900 mb-0">
       <div className="relative w-full max-h-[200px] sm:max-h-[260px] aspect-[16/4]">
         <Image
           src={b.imageUrl}
@@ -52,7 +52,7 @@ export default function PageTopBanner({ position }: { position: string }) {
             {b.subtitle && <p className="text-white/75 text-xs sm:text-sm mb-3">{b.subtitle}</p>}
             {b.linkUrl && (
               <Link href={b.linkUrl}
-                className="inline-flex items-center h-8 px-4 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-xl transition-colors">
+                className="inline-flex items-center h-8 px-4 bg-blue-700 hover:bg-blue-500 text-white font-bold text-xs rounded-xl transition-colors">
                 {b.linkLabel || "Explore"}
               </Link>
             )}

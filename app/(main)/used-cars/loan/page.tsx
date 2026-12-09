@@ -95,8 +95,8 @@ export default function UsedCarLoanPage() {
 
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-800 mb-4">Used Car Loan</h1>
-          <p className="text-gray-600">Get instant approval for your used car loan with competitive interest rates</p>
+          <h1 className="text-3xl font-bold text-slate-800 mb-4">Used Car Loan</h1>
+          <p className="text-slate-600">Get instant approval for your used car loan with competitive interest rates</p>
         </div>
 
         {/* Features */}
@@ -104,9 +104,9 @@ export default function UsedCarLoanPage() {
           {loanFeatures.map((feature, index) => (
             <Card key={index} className="text-center">
               <CardContent className="p-6">
-                <feature.icon className="w-12 h-12 mx-auto text-blue-600 mb-4" />
+                <feature.icon className="w-12 h-12 mx-auto text-blue-700 mb-4" />
                 <h3 className="font-semibold text-lg mb-2">{feature.title}</h3>
-                <p className="text-gray-600 text-sm">{feature.description}</p>
+                <p className="text-slate-600 text-sm">{feature.description}</p>
               </CardContent>
             </Card>
           ))}
@@ -260,7 +260,7 @@ export default function UsedCarLoanPage() {
                   Apply for Loan
                 </Button>
 
-                <p className="text-xs text-gray-500 text-center">By applying, you agree to our terms and conditions</p>
+                <p className="text-xs text-slate-500 text-center">By applying, you agree to our terms and conditions</p>
               </div>
             </CardContent>
           </Card>
@@ -275,31 +275,31 @@ export default function UsedCarLoanPage() {
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
               <div className="text-center">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-blue-600">1</span>
+                  <span className="text-2xl font-bold text-blue-700">1</span>
                 </div>
                 <h3 className="font-semibold mb-2">Apply Online</h3>
-                <p className="text-gray-600 text-sm">Fill the application form with basic details</p>
+                <p className="text-slate-600 text-sm">Fill the application form with basic details</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-blue-600">2</span>
+                  <span className="text-2xl font-bold text-blue-700">2</span>
                 </div>
                 <h3 className="font-semibold mb-2">Document Verification</h3>
-                <p className="text-gray-600 text-sm">Submit required documents for verification</p>
+                <p className="text-slate-600 text-sm">Submit required documents for verification</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-blue-600">3</span>
+                  <span className="text-2xl font-bold text-blue-700">3</span>
                 </div>
                 <h3 className="font-semibold mb-2">Approval</h3>
-                <p className="text-gray-600 text-sm">Get instant approval within 24 hours</p>
+                <p className="text-slate-600 text-sm">Get instant approval within 24 hours</p>
               </div>
               <div className="text-center">
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <span className="text-2xl font-bold text-blue-600">4</span>
+                  <span className="text-2xl font-bold text-blue-700">4</span>
                 </div>
                 <h3 className="font-semibold mb-2">Disbursement</h3>
-                <p className="text-gray-600 text-sm">Loan amount disbursed directly to dealer</p>
+                <p className="text-slate-600 text-sm">Loan amount disbursed directly to dealer</p>
               </div>
             </div>
           </CardContent>

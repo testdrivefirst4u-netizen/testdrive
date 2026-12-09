@@ -3,11 +3,21 @@ import CredentialsProvider from "next-auth/providers/credentials";
 import { PrismaAdapter } from "@auth/prisma-adapter";
 import bcrypt from "bcryptjs";
 import prisma from "@/lib/prisma";
+import { revalidateToken } from "@/lib/session-guard";
 import { authConfig } from "@/lib/auth.config";
 import type { Role } from "@prisma/client";
+import { ADMIN_PORTAL_ROLES } from "@/lib/roles";
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
   ...authConfig,
+  callbacks: {
+    ...authConfig.callbacks,
+    // Re-check the user every few minutes: ends sessions after a password change, deactivation or role change.
+    async jwt(params) {
+      const token = await authConfig.callbacks!.jwt!(params);
+      return token ? revalidateToken(token, ADMIN_PORTAL_ROLES) : null;
+    },
+  },
   secret: process.env.NEXTAUTH_SECRET,
   adapter: PrismaAdapter(prisma),
   trustHost: true,
@@ -30,6 +40,8 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
         });
 
         if (!user || !user.password) return null;
+        // Only staff may hold an admin session; dealers/drivers use their own portals.
+        if (!(ADMIN_PORTAL_ROLES as readonly string[]).includes(user.role)) return null;
 
         const valid = await bcrypt.compare(
           credentials.password as string,

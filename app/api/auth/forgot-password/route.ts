@@ -2,15 +2,17 @@ import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import crypto from "crypto";
 import nodemailer from "nodemailer";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
+import { hashResetToken } from "@/lib/reset-token";
 
-function getIp(req: NextRequest) {
-  return req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
-}
+// Same response whether or not the account exists, so this endpoint can't be used to
+// discover which emails have staff/dealer accounts.
+const GENERIC_OK = { success: true, message: "If an account exists for this email, a reset link has been sent." };
 
 async function sendResetEmail(email: string, resetLink: string, portalLabel: string) {
   if (!process.env.EMAIL_USER || !process.env.EMAIL_PASS) {
-    console.log(`[PASSWORD RESET] ${email} → ${resetLink}`);
+    // Never log the link itself: anyone with log access could take over the account.
+    console.warn("[PASSWORD RESET] EMAIL_USER/EMAIL_PASS not set; reset email not sent.");
     return;
   }
   const transporter = nodemailer.createTransport({
@@ -41,15 +43,15 @@ async function sendResetEmail(email: string, resetLink: string, portalLabel: str
 </body></html>`;
 
   await transporter.sendMail({
-    from:    `"Walley" <${process.env.EMAIL_USER}>`,
+    from:    `"TestDriveFirst" <${process.env.EMAIL_USER}>`,
     to:      email,
-    subject: "Reset your Walley password",
+    subject: "Reset your TestDriveFirst password",
     html,
   }).catch((e) => console.error("[RESET EMAIL]", e));
 }
 
 export async function POST(req: NextRequest) {
-  const ip = getIp(req);
+  const ip = clientIp(req);
   if (!rateLimit(`forgot:${ip}`, 3, 15 * 60 * 1000)) {
     return NextResponse.json({ error: "Too many requests. Try again later." }, { status: 429 });
   }
@@ -66,25 +68,23 @@ export async function POST(req: NextRequest) {
     }
 
     const user = await prisma.user.findUnique({ where: { email } });
-    if (!user) {
-      return NextResponse.json({ error: "No account found with this email" }, { status: 404 });
-    }
+    if (!user) return NextResponse.json(GENERIC_OK);
+    // Also cap per account, so one inbox can't be flooded from many IPs.
+    if (!rateLimit(`forgot-user:${user.id}`, 3, 60 * 60 * 1000)) return NextResponse.json(GENERIC_OK);
 
     const portalRoles: Record<string, string[]> = {
       dealer: ["DEALER_ADMIN", "SALES_EXECUTIVE"],
       admin:  ["SUPER_ADMIN", "ADMIN", "EDITOR"],
     };
     const allowedRoles = portalRoles[portal] ?? portalRoles.admin;
-    if (!allowedRoles.includes(user.role)) {
-      return NextResponse.json({ error: "No account found with this email" }, { status: 404 });
-    }
+    if (!allowedRoles.includes(user.role)) return NextResponse.json(GENERIC_OK);
 
     // Delete any existing token for this user
     await prisma.passwordResetToken.deleteMany({ where: { userId: user.id } });
 
     const token     = crypto.randomBytes(32).toString("hex");
     const expiresAt = new Date(Date.now() + 60 * 60 * 1000);
-    await prisma.passwordResetToken.create({ data: { userId: user.id, token, expiresAt } });
+    await prisma.passwordResetToken.create({ data: { userId: user.id, token: hashResetToken(token), expiresAt } });
 
     const baseUrl   = process.env.NEXTAUTH_URL ?? "http://localhost:3000";
     const resetPath = portal === "dealer" ? "/dealer/reset-password" : "/admin/reset-password";
@@ -93,7 +93,7 @@ export async function POST(req: NextRequest) {
 
     await sendResetEmail(email, resetLink, label);
 
-    return NextResponse.json({ success: true });
+    return NextResponse.json(GENERIC_OK);
   } catch (e) {
     console.error("[FORGOT PASSWORD]", e);
     return NextResponse.json({ error: "Something went wrong" }, { status: 500 });

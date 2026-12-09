@@ -39,10 +39,10 @@ function NewsCard({ article }: { article: NewsArticle }) {
   return (
     <Link
       href={`/news/${article.slug}`}
-      className="flex-shrink-0 w-[280px] sm:w-[340px] bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg hover:border-blue-100 transition-all duration-300 group"
+      className="flex-shrink-0 w-[280px] sm:w-[340px] bg-white rounded-2xl overflow-hidden border border-slate-100 hover:shadow-lg hover:border-blue-100 transition-all duration-300 group"
     >
       {/* Thumbnail */}
-      <div className="relative h-44 bg-gray-100 overflow-hidden">
+      <div className="relative h-44 bg-slate-100 overflow-hidden">
         {article.coverImage ? (
           <img
             src={article.coverImage}
@@ -62,7 +62,7 @@ function NewsCard({ article }: { article: NewsArticle }) {
         <h3 className="font-bold text-sm text-slate-900 line-clamp-2 leading-snug mb-2 group-hover:text-blue-700 transition-colors">
           {article.title}
         </h3>
-        <div className="flex items-center gap-4 text-xs text-gray-400 mb-2.5">
+        <div className="flex items-center gap-4 text-xs text-slate-400 mb-2.5">
           {article.author && (
             <span className="flex items-center gap-1">
               <User className="w-3 h-3" />
@@ -75,7 +75,7 @@ function NewsCard({ article }: { article: NewsArticle }) {
           </span>
         </div>
         {article.excerpt && (
-          <p className="text-xs text-gray-500 line-clamp-2 leading-relaxed">{article.excerpt}</p>
+          <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">{article.excerpt}</p>
         )}
       </div>
     </Link>
@@ -106,7 +106,7 @@ export function NewsTabs({ groups }: { groups: NewsGroups }) {
   if (total === 0) return null;
 
   return (
-    <section className="py-12 bg-white border-t border-gray-100">
+    <section className="py-12 bg-white border-t border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
         {/* Header row */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
@@ -133,8 +133,8 @@ export function NewsTabs({ groups }: { groups: NewsGroups }) {
                     active === tab.key
                       ? "bg-white text-blue-700 shadow-sm"
                       : hasContent
-                        ? "text-gray-500 hover:text-gray-800"
-                        : "text-gray-300 cursor-not-allowed"
+                        ? "text-slate-500 hover:text-slate-800"
+                        : "text-slate-300 cursor-not-allowed"
                   }`}
                 >
                   {tab.label}
@@ -146,7 +146,7 @@ export function NewsTabs({ groups }: { groups: NewsGroups }) {
 
         {/* Cards */}
         {articles.length === 0 ? (
-          <div className="text-center py-12 text-gray-400 text-sm">
+          <div className="text-center py-12 text-slate-400 text-sm">
             No {TABS.find((t) => t.key === active)?.label} available yet
           </div>
         ) : (
@@ -154,17 +154,17 @@ export function NewsTabs({ groups }: { groups: NewsGroups }) {
             {canLeft && (
               <button
                 onClick={() => scroll("left")}
-                className="absolute -left-4 top-[80px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-gray-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/news:opacity-100"
+                className="absolute -left-4 top-[80px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-slate-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/news:opacity-100"
               >
-                <ChevronLeft className="w-5 h-5 text-gray-700" />
+                <ChevronLeft className="w-5 h-5 text-slate-700" />
               </button>
             )}
             {canRight && articles.length > 3 && (
               <button
                 onClick={() => scroll("right")}
-                className="absolute -right-4 top-[80px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-gray-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/news:opacity-100"
+                className="absolute -right-4 top-[80px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-slate-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/news:opacity-100"
               >
-                <ChevronRight className="w-5 h-5 text-gray-700" />
+                <ChevronRight className="w-5 h-5 text-slate-700" />
               </button>
             )}
             <div

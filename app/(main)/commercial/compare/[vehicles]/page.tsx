@@ -1,4 +1,5 @@
 import { notFound, redirect } from "next/navigation";
+import { ViewPing } from "@/components/view-ping";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -107,7 +108,6 @@ export default async function CommercialCompareDetailPage({ params }: { params: 
   const alsoCompare: Array<[typeof related[0], typeof related[0]]> = [];
   for (let i = 0; i + 1 < related.length; i += 2) alsoCompare.push([related[i], related[i + 1]]);
 
-  await prisma.vehicle.updateMany({ where: { id: { in: rawVehicles.map((v) => v.id) } }, data: { viewCount: { increment: 1 } } }).catch(() => {});
 
   const compareUrl = `${SITE_URL}/commercial/compare/${slug}`;
   const names = vehicles.map((v) => `${v.brand.name} ${v.name}`);
@@ -125,7 +125,8 @@ export default async function CommercialCompareDetailPage({ params }: { params: 
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <ViewPing kind="vehicle" ids={rawVehicles.map((v) => v.id)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }} />
 
       <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-blue-900 text-white pt-8 pb-10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
@@ -163,14 +164,14 @@ export default async function CommercialCompareDetailPage({ params }: { params: 
         <CompareClientSection vehicles={vehicles} shareUrl={compareUrl} />
 
         {alsoCompare.length >= 1 && (
-          <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-5">
+          <div className="bg-white rounded-xl border border-slate-100 shadow-sm p-5">
             <h2 className="font-bold text-slate-900 text-base mb-4">People Also Compare</h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {alsoCompare.map(([a, b], i) => (
                 <Link key={i} href={`/commercial/compare/${a.slug}-vs-${b.slug}`}
-                  className="flex items-center gap-2 p-3 bg-slate-50 rounded-xl border border-gray-100 hover:border-blue-200 hover:bg-blue-50/30 transition-all group">
+                  className="flex items-center gap-2 p-3 bg-slate-50 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/30 transition-all group">
                   <div className="relative w-8 h-6 flex-shrink-0"><Image src={a.images[0]?.url || "/placeholder.svg"} alt={a.name} fill className="object-contain" sizes="32px" /></div>
-                  <span className="text-[10px] font-bold text-gray-400">vs</span>
+                  <span className="text-[10px] font-bold text-slate-400">vs</span>
                   <div className="relative w-8 h-6 flex-shrink-0"><Image src={b.images[0]?.url || "/placeholder.svg"} alt={b.name} fill className="object-contain" sizes="32px" /></div>
                   <p className="text-[10px] font-bold text-slate-800 truncate group-hover:text-blue-700">{a.name} vs {b.name}</p>
                 </Link>
@@ -180,9 +181,9 @@ export default async function CommercialCompareDetailPage({ params }: { params: 
         )}
 
         <div className="flex flex-wrap gap-2">
-          <Link href="/commercial/compare" className="text-xs bg-white border border-gray-200 text-blue-600 rounded-full px-3 py-1.5 hover:bg-blue-50 transition-colors">← Compare More Vehicles</Link>
+          <Link href="/commercial/compare" className="text-xs bg-white border border-slate-200 text-blue-700 rounded-full px-3 py-1.5 hover:bg-blue-50 transition-colors">← Compare More Vehicles</Link>
           {vehicles.map((v) => (
-            <Link key={v.id} href={`/commercial/${v.brand.slug}/${v.slug}`} className="text-xs bg-white border border-gray-200 text-slate-600 rounded-full px-3 py-1.5 hover:bg-slate-50 transition-colors">View {v.name} Details</Link>
+            <Link key={v.id} href={`/commercial/${v.brand.slug}/${v.slug}`} className="text-xs bg-white border border-slate-200 text-slate-600 rounded-full px-3 py-1.5 hover:bg-slate-50 transition-colors">View {v.name} Details</Link>
           ))}
         </div>
       </div>

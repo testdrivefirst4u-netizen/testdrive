@@ -48,7 +48,7 @@ const SERVICES = [
 
 export function ServicesSection() {
   return (
-    <section className="py-12 bg-white border-t border-gray-100">
+    <section className="py-12 bg-white border-t border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between mb-8">
           <div>
@@ -73,7 +73,7 @@ export function ServicesSection() {
 
                 {/* Text */}
                 <h3 className={`font-bold text-sm mb-1.5 leading-tight ${s.accent} group-hover:opacity-90`}>{s.title}</h3>
-                <p className="text-xs text-gray-500 leading-snug mb-3.5 flex-1">{s.desc}</p>
+                <p className="text-xs text-slate-500 leading-snug mb-3.5 flex-1">{s.desc}</p>
 
                 {/* CTA */}
                 <span className={`inline-flex items-center gap-1 text-xs font-bold ${s.accent} group-hover:gap-2 transition-all duration-200`}>

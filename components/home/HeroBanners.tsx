@@ -40,7 +40,7 @@ export default function HeroBannerSlider({ banners }: { banners: Banner[] }) {
 
   return (
     <div
-      className="relative w-full overflow-hidden bg-gray-900"
+      className="relative w-full overflow-hidden bg-slate-900"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
@@ -75,7 +75,7 @@ export default function HeroBannerSlider({ banners }: { banners: Banner[] }) {
             {banner.linkUrl && (
               <Link
                 href={banner.linkUrl}
-                className="inline-flex items-center gap-2 h-10 sm:h-11 px-5 sm:px-6 bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm rounded-xl transition-all hover:shadow-lg hover:shadow-blue-500/30"
+                className="inline-flex items-center gap-2 h-10 sm:h-11 px-5 sm:px-6 bg-blue-700 hover:bg-blue-500 text-white font-bold text-sm rounded-xl transition-all hover:shadow-lg hover:shadow-blue-500/30"
               >
                 {banner.linkLabel || "Explore Now"}
               </Link>

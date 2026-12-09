@@ -1,0 +1,1234 @@
+{
+  "brand": "hero-motocorp",
+  "oemSite": "https://www.heromotocorp.com/en-in.html",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "hero-motocorp-destini-125",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Destini 125 Groovy Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Groovy Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIBRD/360/1.png"
+        },
+        {
+          "name": "Eternal White",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIFWT/360/1.png"
+        },
+        {
+          "name": "Regal Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDRVCFIPEB/360/1.png"
+        },
+        {
+          "name": "Mystique Magenta",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDSZCFIMGV/360/1.png"
+        },
+        {
+          "name": "Pearl Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYDSZCFIPBE/360/1.png"
+        },
+        {
+          "name": "Gun Metal Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDESYHSZCFIGMM/360/1.png"
+        },
+        {
+          "name": "Teal Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDSTRHSZCFIBTB/360/1.png"
+        },
+        {
+          "name": "Gloss Goldfish Silver",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/new-destini-125/HDSTRHSZCFIGGS/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DESTINI 125 ZX+",
+          "priceExShowroom": 90019
+        },
+        {
+          "name": "DESTINI 125 ZX",
+          "priceExShowroom": 89497
+        },
+        {
+          "name": "DESTINI 125 VX",
+          "priceExShowroom": 80138
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "1862 mm",
+          "Ground Clearance": "162 mm",
+          "Kerb Weight": "115 kg",
+          "Fuel Tank Capacity": "5.3 Litres",
+          "Wheelbase": "1302 mm",
+          "Seat Height": "770 mm",
+          "Width": "Disc - 703 mm (ZX+ & ZX) ; Drum - 697 mm (VX)",
+          "Height": "1125 mm",
+          "Tyre Size": "Front: 90/90 - 12, Rear: 100/80 - 12"
+        },
+        "Performance": {
+          "Max Torque": "10.4 @ 5500 rpm",
+          "Max Power": "9 bhp @ 7000 rpm",
+          "Transmission": "Dry, Centrifugal",
+          "Engine Displacement": "124.6 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-glamour",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Glamour Black Metalic Silver studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black Metalic Silver",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBMS/360/1.png"
+        },
+        {
+          "name": "Candy Blazing Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Black-Sports Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFIBSR/360/1.png"
+        },
+        {
+          "name": "Techno Blu Met Blk",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/glamour/HGLATDRSCFITBK/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "GLAMOUR DISC BRAKE OBD2B",
+          "priceExShowroom": 89151
+        },
+        {
+          "name": "GLAMOUR DRUM BRAKE OBD2B",
+          "priceExShowroom": 85463
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "2042 mm",
+          "Ground Clearance": "170 mm",
+          "Fuel Tank Capacity": "10 Litres",
+          "Wheelbase": "1267 mm",
+          "Seat Height": "793 mm",
+          "Width": "742 mm (Disc), 720 mm (Drum)",
+          "Height": "1090 mm",
+          "Tyre Size": "Front: 80/100-18 tubeless, Rear: 100/80-18 tubeless"
+        },
+        "Performance": {
+          "Max Torque": "10.4 Nm @ 6000 rpm",
+          "Max Power": "7.75 kW @ 7500 rpm",
+          "Mileage": "65 km/l",
+          "Transmission": "Constant mesh, 5-speed",
+          "Engine Displacement": "124.7 cm³"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-hf-deluxe",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Hf Deluxe Sports Red Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sports Red Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFISBK/360/1.png"
+        },
+        {
+          "name": "Black Nexus Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFIBKB/360/1.png"
+        },
+        {
+          "name": "Black Grey Stripe",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHADRKCFIBKG/360/1.png"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHCDRSCFIBLK/360/1.png"
+        },
+        {
+          "name": "Candy Blazing Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLHAIRSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Black-Red Stripe",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLXBIRSCFIBKR/360/1.png"
+        },
+        {
+          "name": "Blk Funk Lime Yellow",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/hf-deluxe/HDLXBIRSCFIBKY/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "HF DELUXE ALL BLACK OBD2B",
+          "priceExShowroom": 59477
+        },
+        {
+          "name": "HF DELUXE PRO",
+          "priceExShowroom": 72620
+        },
+        {
+          "name": "HF DELUXE I3S CAST OBD2B",
+          "priceExShowroom": 70442
+        },
+        {
+          "name": "HF DELUXE KICK CAST OBD2B",
+          "priceExShowroom": 63877
+        },
+        {
+          "name": "HF DELUXE SELF CAST OBD2B",
+          "priceExShowroom": 68792
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "1965 mm",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "112 kg",
+          "Seat Height": "805 mm",
+          "Fuel Tank Capacity": "9.6 Litre",
+          "Wheelbase": "1235 mm",
+          "Width": "720 mm",
+          "Height": "1045 mm",
+          "Tyre Size": "Front: 80/100-18 M/C 47P (Tubeless), Rear: 80/100-18 M/C 54P (Tubeless)"
+        },
+        "Performance": {
+          "Max Torque": "8.05 Nm @ 6000 rpm",
+          "Max Power": "5.9 Kw @ 8000 rpm",
+          "Transmission": "4-speed Constant Mesh",
+          "Engine Displacement": "97.2 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-mavrick-440",
+      "found": false,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/Mavrick.html",
+      "notes": "not listed on OEM India site (Mavrick 440 product page redirects to the homepage and the model is in the site's product hide list)",
+      "images": [],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    },
+    {
+      "slug": "hero-motocorp-pleasure-plus",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Pleasure+ Xtec Teal Blue studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Teal Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIBTL/360/1.png"
+        },
+        {
+          "name": "Mat Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIMBK/360/1.png"
+        },
+        {
+          "name": "Matte Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIMMR/360/1.png"
+        },
+        {
+          "name": "Mat Vernier Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRVCFIMVG/360/1.png"
+        },
+        {
+          "name": "Matte Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRZCFIMBK/360/1.png"
+        },
+        {
+          "name": "Matte Vernier Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRZCFIMVG/360/1.png"
+        },
+        {
+          "name": "Pearl Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNCDRZCFIPBE/360/1.png"
+        },
+        {
+          "name": "Polestar Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNJDRLMFIPLB/360/1.png"
+        },
+        {
+          "name": "Pearl Silver White",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNJDRLMFIPSW/360/1.png"
+        },
+        {
+          "name": "Sport Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNJDRLMFISRD/360/1.png"
+        },
+        {
+          "name": "Copper Brown",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNWDRZCFICOB/360/1.png"
+        },
+        {
+          "name": "Aqua Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/pleasure-plus-xtec/HPLNJDRZCFIILG/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "PLEASURE+ XTEC ZX OBD2B",
+          "priceExShowroom": 77912
+        },
+        {
+          "name": "PLEASURE+ VX OBD2B",
+          "priceExShowroom": 73529
+        },
+        {
+          "name": "PLEASURE+ LX OBD2B",
+          "priceExShowroom": 69766
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "1769 mm",
+          "Wheelbase": "1238 mm",
+          "Width": "704 mm",
+          "Height": "1161 mm",
+          "Tyre Size": "90/100x10-53 J (Tubeless)"
+        },
+        "Performance": {
+          "Max Torque": "8.70 Nm @ 5500 Revolutions Per Minute (RPM)",
+          "Max Power": "6.0kW (8 BHP) @ 7000 Revolutions per Minute(RPM)",
+          "Engine Displacement": "110.9 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-splendor-plus",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Splendor + Blue Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Blue Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBBK/360/1.png"
+        },
+        {
+          "name": "Black Heavy Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIBHG/360/1.png"
+        },
+        {
+          "name": "Force Silver",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIFSV/360/1.png"
+        },
+        {
+          "name": "Black Red Purple",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFIRPB/360/1.png"
+        },
+        {
+          "name": "Sports Red Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUMDRSCFISBK/360/1.png"
+        },
+        {
+          "name": "Black And Accent",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUNIRSCFIBLA/360/1.png"
+        },
+        {
+          "name": "Matt Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUNIRSCFIMAG/360/1.png"
+        },
+        {
+          "name": "Industrial Dark Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUNHRSCFIIDG/360/1.png"
+        },
+        {
+          "name": "Matt Vernier Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUNIRSCFIMVG/360/1.png"
+        },
+        {
+          "name": "Candy Blazing Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/splendor-plus/HSPUNHRSCFIBRD/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SPLENDOR + DRUM BRAKE OBD2B",
+          "priceExShowroom": 78912
+        },
+        {
+          "name": "SPLENDOR + I3S OBD2B",
+          "priceExShowroom": 80045
+        },
+        {
+          "name": "SPLENDOR + SPECIAL EDITIONS OBD2B",
+          "priceExShowroom": 81666
+        },
+        {
+          "name": "SPLENDOR + 125 MILLION EDITION",
+          "priceExShowroom": 81666
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "2000 mm",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "112 kg",
+          "Fuel Tank Capacity": "9.8 Litre",
+          "Wheelbase": "1236 mm",
+          "Width": "720 mm",
+          "Height": "1052 mm",
+          "Tyre Size": "Front: 80/100-18 M/C 47P (Tubeless), Rear: 80/100-18 M/C 54P (Tubeless)"
+        },
+        "Performance": {
+          "Max Torque": "8.05 N-m @ 6000 rpm",
+          "Max Power": "5.9 kW @ 8000 rpm",
+          "Transmission": "4-speed Constant Mesh",
+          "Engine Displacement": "97.2 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-super-splendor-xtec",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Super Splendor Xtec Candy Blazing Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Candy Blazing Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIGBL/360/1.png"
+        },
+        {
+          "name": "Matt Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIMAG/360/1.png"
+        },
+        {
+          "name": "Matt Nexus Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/super-splendor-xtec/HSPSEDRSCFIMBN/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SUPER SPLENDOR XTEC DISC BRAKE OBD2B",
+          "priceExShowroom": 89044
+        },
+        {
+          "name": "SUPER SPLENDOR XTEC DRUM BRAKE OBD2B",
+          "priceExShowroom": 85448
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "2042 mm",
+          "Wheelbase": "1267 mm",
+          "Seat Height": "793 mm",
+          "Width": "752 mm (Disc)/ 729 mm (Drum)",
+          "Height": "1092 mm",
+          "Tyre Size": "Front: 80/100- 18 Tubeless, Rear: 90/90- 18 Tubeless"
+        },
+        "Performance": {
+          "Max Torque": "10.6 Nm @ 6000 rpm",
+          "Max Power": "10.7 BHP @7500rpm",
+          "Transmission": "5-Speed Constant Mesh",
+          "Engine Displacement": "124.7 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-vida-v2",
+      "found": true,
+      "sourceUrl": "https://www.vidaworld.com/vida-v2-pro.html",
+      "notes": "Hero's EV brand VIDA (vidaworld.com). Variants V2 Plus and V2 Pro (V2 Lite page now redirects to the homepage). Prices are Delhi exShowRoomPrice from the site's price-master.json (site shows a lower \"effective price\" after offers/subsidy). Battery, IDC range and top speed from model pages; seat height and kerb weight from the model pages' schema.org data; colour images are 360-viewer frames.",
+      "images": [
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/black/01.png",
+          "type": "exterior",
+          "alt": "VIDA V2 Plus in Black",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/orange/01.png",
+          "type": "exterior",
+          "alt": "VIDA V2 Plus in Mat Abbrax Orange",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/red/01.png",
+          "type": "exterior",
+          "alt": "VIDA V2 Plus in Sports Red Glossy",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/blue/01.png",
+          "type": "exterior",
+          "alt": "VIDA V2 Plus in Matt Cyan Blue",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/white/01.png",
+          "type": "exterior",
+          "alt": "VIDA V2 Plus in Mat Pearl White",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-1.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 1",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-2.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 2",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-3.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 3",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-4.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 4",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-5.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 5",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-plus/plus-image-6.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Plus product image 6",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-plus.html"
+        },
+        {
+          "url": "https://www.vidaworld.com/content/dam/vida2-0/product-detail-page/desktop/vida-2-0/v2-pro/pro-image-1.png",
+          "type": "gallery",
+          "alt": "VIDA V2 Pro product image 1",
+          "sourcePage": "https://www.vidaworld.com/vida-v2-pro.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/black/01.png"
+        },
+        {
+          "name": "Mat Abbrax Orange",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/orange/01.png"
+        },
+        {
+          "name": "Sports Red Glossy",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/red/01.png"
+        },
+        {
+          "name": "Matt Cyan Blue",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/blue/01.png"
+        },
+        {
+          "name": "Mat Pearl White",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-plus/desktop/white/01.png"
+        },
+        {
+          "name": "Mat Nexus Blue",
+          "imageUrl": "https://www.vidaworld.com/content/dam/vida2-0/360-degree-images/v2-pro/desktop/nexusblue/01.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "VIDA V2 Plus",
+          "priceExShowroom": 160990,
+          "fuelType": "Electric",
+          "range": "143 km* (IDC)"
+        },
+        {
+          "name": "VIDA V2 Pro",
+          "priceExShowroom": 165000,
+          "fuelType": "Electric",
+          "range": "165 km* (IDC)"
+        }
+      ],
+      "specs": {
+        "Battery & Range": {
+          "Battery Capacity": "3.4 kWh (V2 Plus) / 3.9 kWh (V2 Pro)",
+          "Claimed Range": "143 km* IDC (V2 Plus) / 165 km* IDC (V2 Pro)"
+        },
+        "Performance": {
+          "Top Speed": "80 km/h (V2 Plus) / 90 km/h (V2 Pro)",
+          "Fuel Type": "Electric"
+        },
+        "Dimensions": {
+          "Seat Height": "777 mm",
+          "Kerb Weight": "124 kg (V2 Plus) / 125 kg (V2 Pro)"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "7 inch TFT screen with touch functionality"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-xoom-110",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/scooters/xoom.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Xoom 110 Black studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/scooters/xoom.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIBLK/360/1.png"
+        },
+        {
+          "name": "Polestar Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDRVCFIPLB/360/1.png"
+        },
+        {
+          "name": "Sport Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDSZCFISRD/360/1.png"
+        },
+        {
+          "name": "Matt Shadow Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDSECFIMSY/360/1.png"
+        },
+        {
+          "name": "Moon Yellow",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/xoom/HXOMKDSZCFIMYL/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XOOM 110 VX OBD2B",
+          "priceExShowroom": 75321
+        },
+        {
+          "name": "XOOM 110 ZX OBD2B",
+          "priceExShowroom": 81003
+        },
+        {
+          "name": "XOOM 110 COMBAT OBD2B",
+          "priceExShowroom": 81556
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "1881 mm",
+          "Ground Clearance": "155 mm",
+          "Wheelbase": "1300 mm",
+          "Seat Height": "770 mm",
+          "Width": "Drum 717 / Disc 731 mm",
+          "Height": "1118 mm",
+          "Tyre Size": "90/90 - 12 54J"
+        },
+        "Performance": {
+          "Max Torque": "8.70 Nm @ 5750 Revolutions Per Minute (RPM)",
+          "Max Power": "6.0kW (8.05 BHP) @ 7250 Revolutions per Minute(RPM)",
+          "Engine Displacement": "110.9 cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-xpulse-200-4v",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Xpulse 200 4v Met Nexus Blue White studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Met Nexus Blue White",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFINBW/360/1.png"
+        },
+        {
+          "name": "Techno Blu Met Blk",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFITBK/360/1.png"
+        },
+        {
+          "name": "Black-Sports Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGDDSSFIBSR/360/1.png"
+        },
+        {
+          "name": "Black Industrial Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGHDSSFIBIG/360/1.png"
+        },
+        {
+          "name": "Pearl Fadeless White",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xpulse-200-4v/HXPLGPDSSFIFWT/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XPULSE 200 4V",
+          "priceExShowroom": 149727
+        },
+        {
+          "name": "XPULSE 200 4V PRO",
+          "priceExShowroom": 159528
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "2255mm (Pro)<br> 2222mm (Base)",
+          "Ground Clearance": "270mm (Pro)<br> 220mm (Base)",
+          "Kerb Weight": "161KG (Pro)<br> 159KG (Base)",
+          "Fuel Tank Capacity": "13.0 Litres",
+          "Wheelbase": "1427mm (Pro)<br> 1410mm (Base)",
+          "Seat Height": "891mm (Pro) 825mm (Base)",
+          "Width": "862mm",
+          "Height": "1380mm (Pro)<br> 1320mm (Base)",
+          "Tyre Size": "Front: 90/90-21 M/C54S, Rear: 120/80-18 M/C 62S"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Full Digital LCD , with Bluetooth & Turn by Turn Navigation"
+        },
+        "Performance": {
+          "Max Torque": "17.35 Nm@ 6500 RPM",
+          "Max Power": "14.1 KW/18.9BHP @ 8500 RPM",
+          "Transmission": "5-speed Constant Mesh",
+          "Engine Displacement": "199.6cc"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-xtreme-125r",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 125r Black Pearl Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black Pearl Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBPR/360/1.png"
+        },
+        {
+          "name": "Black Mattshadow Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBGY/360/1.png"
+        },
+        {
+          "name": "Black Leaf Green",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSASSCFIBLG/360/1.png"
+        },
+        {
+          "name": "Black Moon Yellow",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPASSCFIBMY/360/1.png"
+        },
+        {
+          "name": "Black Cocktail Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPASSCFIBCB/360/1.png"
+        },
+        {
+          "name": "Abrax Orange",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPSSSCFIABO/360/1.png"
+        },
+        {
+          "name": "Stallion Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPSSSCFIBLK/360/1.png"
+        },
+        {
+          "name": "Cobalt Blue",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPSSSCFICTB/360/1.png"
+        },
+        {
+          "name": "Firestorm Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRPSSSCFISRD/360/1.png"
+        },
+        {
+          "name": "Stealth Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-125r/HXTRSTSSCFIBRK/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XTREME 125R STEALTH EDITION",
+          "priceExShowroom": 116250
+        },
+        {
+          "name": "XTREME 125R DUAL CHANNEL ABS",
+          "priceExShowroom": 109550
+        },
+        {
+          "name": "XTREME 125R ABS SINGLE SEAT",
+          "priceExShowroom": 96700
+        },
+        {
+          "name": "XTREME 125R ABS OBD2B",
+          "priceExShowroom": 96700
+        },
+        {
+          "name": "XTREME 125R IBS OBD2B",
+          "priceExShowroom": 91500
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Torque": "10.5 Nm @ 6500 rpm",
+          "Max Power": "11.4 bhp @8250 rpm",
+          "Transmission": "5-speed constant mesh",
+          "Engine Displacement": "125 cc"
+        },
+        "Dimensions": {
+          "Seat Height": "794 mm",
+          "Tyre Size": "Front: 90/90-70, Rear: 120/80-17"
+        }
+      }
+    },
+    {
+      "slug": "hero-motocorp-xtreme-160r-4v",
+      "found": true,
+      "sourceUrl": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html",
+      "notes": "Prices are Delhi ex-showroom from the site's product price API (DEL/DELHI). Gallery images are frames from the OEM 360 viewer.",
+      "images": [
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/1.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/3.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/5.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/7.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/9.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        },
+        {
+          "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/11.png",
+          "type": "exterior",
+          "alt": "Hero Xtreme 160r 4v Carbon Red studio view",
+          "sourcePage": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Carbon Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Carbon Grey",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIMGM/360/1.png"
+        },
+        {
+          "name": "Abrax Orange",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIABO/360/1.png"
+        },
+        {
+          "name": "Pro Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCDDSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Pro Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCDDSCFIMBK/360/1.png"
+        },
+        {
+          "name": "Carbon Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTRCPDSCFIMBK/360/1.png"
+        },
+        {
+          "name": "Standard Red",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTEMDSSCFIBRD/360/1.png"
+        },
+        {
+          "name": "Standard Black",
+          "imageUrl": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/xtreme-160r-4v/HXTEMDSSCFIPEB/360/1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XTREME 160R 4V CARBON",
+          "priceExShowroom": 141000
+        },
+        {
+          "name": "XTREME 160R 4V PRO",
+          "priceExShowroom": 137000
+        },
+        {
+          "name": "XTREME 160R 4V STANDARD",
+          "priceExShowroom": 127000
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Length": "2029 mm",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "147.5 Kg",
+          "Fuel Tank Capacity": "12 L",
+          "Wheelbase": "Alloy",
+          "Seat Height": "800mm",
+          "Width": "793 mm",
+          "Height": "1052 mm",
+          "Tyre Size": "Front: 100/80- 17 (TL), Rear: 130/70 R 17(TL)"
+        },
+        "Performance": {
+          "Max Torque": "14.6Nm @6500 rpm",
+          "Max Power": "<div>16.9 Ps/12.4kW @ 8500rpm</div>",
+          "Transmission": "5 Speed Constant Mesh",
+          "Engine Displacement": "163.2"
+        },
+        "Safety": {
+          "ABS": "Dual Channel"
+        }
+      }
+    }
+  ]
+}

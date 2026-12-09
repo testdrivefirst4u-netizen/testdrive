@@ -49,14 +49,14 @@ export default function RegisterPage() {
   if (done) {
     return (
       <div className="min-h-screen bg-slate-50 flex items-center justify-center px-4">
-        <div className="bg-white rounded-3xl border border-gray-100 shadow-sm p-10 max-w-sm w-full text-center">
+        <div className="bg-white rounded-3xl border border-slate-100 shadow-sm p-10 max-w-sm w-full text-center">
           <div className="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-5">
             <CheckCircle2 className="w-8 h-8 text-green-600" />
           </div>
-          <h2 className="text-xl font-extrabold text-gray-900 mb-2">Account Created!</h2>
-          <p className="text-gray-500 text-sm mb-7">Welcome to Walley, {form.name.split(" ")[0]}. Your account is ready.</p>
+          <h2 className="text-xl font-extrabold text-slate-900 mb-2">Account Created!</h2>
+          <p className="text-slate-500 text-sm mb-7">Welcome to TestDriveFirst, {form.name.split(" ")[0]}. Your account is ready.</p>
           <Link href="/login"
-            className="w-full h-12 bg-blue-700 hover:bg-blue-600 text-white font-bold text-sm rounded-xl transition-all flex items-center justify-center">
+            className="w-full h-12 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm rounded-xl transition-all flex items-center justify-center">
             Sign In to Your Account
           </Link>
         </div>
@@ -78,43 +78,43 @@ export default function RegisterPage() {
               <Car className="w-5 h-5 text-blue-200" />
             </div>
             <div>
-              <h1 className="text-xl sm:text-2xl font-extrabold">Join Walley</h1>
-              <p className="text-blue-200 text-xs">India&apos;s trusted automotive marketplace</p>
+              <h1 className="text-xl sm:text-2xl font-extrabold">Join TestDriveFirst</h1>
+              <p className="text-blue-200 text-xs">Save vehicles, track prices and book test drives</p>
             </div>
           </div>
         </div>
       </div>
 
       <div className="max-w-lg mx-auto px-4 sm:px-6 py-10">
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-7 sm:p-8">
-          <h2 className="font-bold text-gray-900 text-lg mb-6">Create your free account</h2>
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-7 sm:p-8">
+          <h2 className="font-bold text-slate-900 text-lg mb-6">Create your free account</h2>
 
           <form onSubmit={submit} className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1.5">Full Name</label>
+              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Full Name</label>
               <input value={form.name} onChange={(e) => update("name", e.target.value)} required
                 type="text" placeholder="Rahul Sharma"
-                className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1.5">Email Address</label>
+              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Email Address</label>
               <input value={form.email} onChange={(e) => update("email", e.target.value)} required
                 type="email" placeholder="rahul@example.com"
-                className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-xs font-semibold text-gray-700 mb-1.5">Phone Number</label>
+                <label className="block text-xs font-semibold text-slate-700 mb-1.5">Phone Number</label>
                 <input value={form.phone} onChange={(e) => update("phone", e.target.value)} required
                   type="tel" placeholder="+91 98765 43210"
-                  className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                  className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
               </div>
               <div>
-                <label className="block text-xs font-semibold text-gray-700 mb-1.5">City</label>
+                <label className="block text-xs font-semibold text-slate-700 mb-1.5">City</label>
                 <select value={form.city} onChange={(e) => update("city", e.target.value)}
-                  className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 outline-none text-sm bg-white appearance-none transition-all">
+                  className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 outline-none text-sm bg-white appearance-none transition-all">
                   <option value="">Select city</option>
                   {CITIES.map((c) => <option key={c}>{c}</option>)}
                 </select>
@@ -122,33 +122,33 @@ export default function RegisterPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1.5">Password</label>
+              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Password</label>
               <div className="relative">
                 <input value={form.password} onChange={(e) => update("password", e.target.value)} required
                   type={show ? "text" : "password"} placeholder="Min. 8 characters"
-                  className="w-full h-11 px-4 pr-11 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                  className="w-full h-11 px-4 pr-11 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
                 <button type="button" onClick={() => setShow(!show)}
-                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
                   {show ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1.5">Confirm Password</label>
+              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Confirm Password</label>
               <input value={form.confirm} onChange={(e) => update("confirm", e.target.value)} required
                 type="password" placeholder="Re-enter password"
-                className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
             </div>
 
             <label className="flex items-start gap-3 cursor-pointer">
               <input type="checkbox" checked={form.terms} onChange={(e) => update("terms", e.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border-gray-300 text-blue-700 accent-blue-700 cursor-pointer" />
-              <span className="text-xs text-gray-500 leading-relaxed">
-                I agree to Walley&apos;s{" "}
-                <Link href="/terms" className="text-blue-600 hover:underline font-semibold">Terms of Service</Link>{" "}
+                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-blue-700 accent-blue-700 cursor-pointer" />
+              <span className="text-xs text-slate-500 leading-relaxed">
+                I agree to TestDriveFirst&apos;s{" "}
+                <Link href="/terms" className="text-blue-700 hover:underline font-semibold">Terms of Service</Link>{" "}
                 and{" "}
-                <Link href="/privacy" className="text-blue-600 hover:underline font-semibold">Privacy Policy</Link>
+                <Link href="/privacy" className="text-blue-700 hover:underline font-semibold">Privacy Policy</Link>
               </span>
             </label>
 
@@ -157,22 +157,22 @@ export default function RegisterPage() {
             )}
 
             <button type="submit" disabled={loading}
-              className="w-full h-12 bg-blue-700 hover:bg-blue-600 disabled:bg-blue-400 text-white font-bold text-sm rounded-xl transition-all flex items-center justify-center gap-2">
+              className="w-full h-12 bg-blue-700 hover:bg-blue-800 disabled:bg-blue-400 text-white font-bold text-sm rounded-xl transition-all flex items-center justify-center gap-2">
               {loading ? <><Loader2 className="w-4 h-4 animate-spin" /> Creating Account…</> : "Create Account"}
             </button>
           </form>
 
-          <p className="text-center text-xs text-gray-500 mt-5">
+          <p className="text-center text-xs text-slate-500 mt-5">
             Already have an account?{" "}
-            <Link href="/login" className="text-blue-600 font-semibold hover:underline">Sign In</Link>
+            <Link href="/login" className="text-blue-700 font-semibold hover:underline">Sign In</Link>
           </p>
         </div>
 
         <div className="mt-6 grid grid-cols-3 gap-4 text-center">
           {["Free to Join", "No Spam", "Secure Data"].map((t) => (
-            <div key={t} className="bg-white rounded-xl border border-gray-100 p-3">
+            <div key={t} className="bg-white rounded-xl border border-slate-100 p-3">
               <CheckCircle2 className="w-4 h-4 text-green-500 mx-auto mb-1" />
-              <p className="text-xs font-semibold text-gray-600">{t}</p>
+              <p className="text-xs font-semibold text-slate-600">{t}</p>
             </div>
           ))}
         </div>

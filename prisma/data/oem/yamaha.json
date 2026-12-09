@@ -1,0 +1,757 @@
+{
+  "brand": "yamaha",
+  "oemSite": "https://www.yamaha-motor-india.com/",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "yamaha-aerox-155",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-aerox.html",
+      "notes": "Page title: \"Yamaha Aerox 155 Price in India, Top Speed, Mileage & Features\". Also includes colours/variants from https://www.yamaha-motor-india.com/yamaha-aerox155versions.html (\"Yamaha Aerox 155 Versions Price India Specs Mileage Features Model\"). Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155/color/mettalic-black.webp",
+          "type": "exterior",
+          "alt": "yamaha aerox 155 in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-aerox.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155vs/color/Racing-Blue.webp",
+          "type": "exterior",
+          "alt": "yamaha aerox 155 in Racing Blue",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-aerox.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155vs/color/vermillion.webp",
+          "type": "exterior",
+          "alt": "yamaha aerox 155 in Ice Fluo Vermillion",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-aerox.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155/color/mettalic-black.webp"
+        },
+        {
+          "name": "Racing Blue",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155vs/color/Racing-Blue.webp"
+        },
+        {
+          "name": "Ice Fluo Vermillion",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/aerox_all/aerox155vs/color/vermillion.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metallic Black",
+          "priceExShowroom": 147030
+        },
+        {
+          "name": "Aerox 155 Versions - Racing Blue",
+          "priceExShowroom": 151050
+        },
+        {
+          "name": "Aerox 155 Versions - Ice Fluo Vermillion",
+          "priceExShowroom": 151050
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "155 CC",
+          "Max Power": "11.0kW(15.0PS)/8000r/min",
+          "Max Torque": "13.9N.m(1.4kgf.m)/6500r/min",
+          "Transmission": "V-belt automatic"
+        },
+        "Dimensions": {
+          "Seat Height": "790 mm",
+          "Wheelbase": "1350 mm",
+          "Kerb Weight": "126 kg",
+          "Ground Clearance": "145 mm",
+          "Fuel Tank Capacity": "5.5 L",
+          "Tyre Size": "Front: 110/80-14M/C 53P Tubeless, Rear: 140/70-14M/C 62P Tubeless",
+          "Length": "1,980 mm",
+          "Width": "700 mm",
+          "Height": "1,150 mm"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Fully digital anti-glare multifunction negative LCD",
+          "Connected Car Tech": "Y-Connect (Smartphone Bluetooth Connectivity): Equipped"
+        },
+        "Safety": {
+          "Traction Control": "Traction control system: Equipped"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-fz-s-fi",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html",
+      "notes": "Page title: \"Yamaha FZS FI 2025 Price, Specs, Mileage & Features in India\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON. The site also lists a separate FZ-S Fi Hybrid page (/yamaha-fzs-fi-hybrid.html), not merged here.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/metallic_black.webp",
+          "type": "exterior",
+          "alt": "yamaha fz s fi in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/vermillion.webp",
+          "type": "exterior",
+          "alt": "yamaha fz s fi in Ice Fluo-Vermillion",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/metallic_grey.webp",
+          "type": "exterior",
+          "alt": "yamaha fz s fi in Metallic Grey",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/matte_black.webp",
+          "type": "exterior",
+          "alt": "yamaha fz s fi in Matte Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/cyberGreen.webp",
+          "type": "exterior",
+          "alt": "yamaha fz s fi in Cyber Green",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/metallic_black.webp"
+        },
+        {
+          "name": "Ice Fluo-Vermillion",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/vermillion.webp"
+        },
+        {
+          "name": "Metallic Grey",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/metallic_grey.webp"
+        },
+        {
+          "name": "Matte Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/matte_black.webp"
+        },
+        {
+          "name": "Cyber Green",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzs-fi/color/cyberGreen.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metallic Black",
+          "priceExShowroom": 131380
+        },
+        {
+          "name": "Ice Fluo-Vermillion",
+          "priceExShowroom": 131380
+        },
+        {
+          "name": "Metallic Grey",
+          "priceExShowroom": 131380
+        },
+        {
+          "name": "Matte Black",
+          "priceExShowroom": 131380
+        },
+        {
+          "name": "Cyber Green",
+          "priceExShowroom": 131380
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "149 cc",
+          "Max Power": "9.1 kW (12.4PS) / 7,250 r/min",
+          "Max Torque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+          "Transmission": "Constant mesh, 5-speed"
+        },
+        "Dimensions": {
+          "Length": "2,000mm",
+          "Width": "780mm",
+          "Height": "1,075mm",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "137 kg",
+          "Seat Height": "790 mm",
+          "Wheelbase": "1,330 mm",
+          "Fuel Tank Capacity": "13 L",
+          "Tyre Size": "Front: 100/80-17M/C 52P Tubeless, Rear: 140/60R17M/C 63P Radial Tubeless"
+        },
+        "Safety": {
+          "ABS": "Single Channel ABS",
+          "Traction Control": "Traction Control System: Equipped"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Y-Connect: Enabled"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-fz-x",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-fzx.html",
+      "notes": "Page title: \"Check Out Yamaha FZ X Price, Specs, Features & Mileage in India\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON. The site also lists a separate FZ-X Hybrid page (/yamaha-fzxhybrid.html), not merged here.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzx/color/metallic_black.webp",
+          "type": "exterior",
+          "alt": "yamaha fz x in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzx.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzx/color/matte_blue.webp",
+          "type": "exterior",
+          "alt": "yamaha fz x in Dark Matte Blue",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-fzx.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzx/color/metallic_black.webp"
+        },
+        {
+          "name": "Dark Matte Blue",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fz_series_all/fzx/color/matte_blue.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metallic Black",
+          "priceExShowroom": 126170
+        },
+        {
+          "name": "Dark Matte Blue",
+          "priceExShowroom": 126170
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "149 cc",
+          "Max Power": "9.1 kW (12.4PS) / 7,250 r/min",
+          "Max Torque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+          "Transmission": "Constant mesh, 5-speed"
+        },
+        "Dimensions": {
+          "Length": "2,020 mm",
+          "Width": "785 mm",
+          "Height": "1,100 mm",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "139 kg",
+          "Seat Height": "810 mm",
+          "Wheelbase": "1,330 mm",
+          "Fuel Tank Capacity": "10 L",
+          "Tyre Size": "Front: 100/80-17M/C 52P Tubeless, Rear: 140/60R17M/C 63P Radial Tubeless"
+        },
+        "Safety": {
+          "Traction Control": "Traction Control System: Equipped"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-fascino-125",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html",
+      "notes": "Page title: \"Yamaha Fascino 125 FI Hybrid Price, Mileage & Features\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Drum/yellow_cocktail_drum.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Yellow Cocktail",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Drum/metallic_black_drum.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/matte_black_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Matte Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/light_green_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Metallic Light Green",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/light_blue_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Cool Blue Metallic",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/dark_matte_blue_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Dark Matte Blue",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Spl/orange_grey_spl.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Metallic Orangish Gray- Spl",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Spl/matte_black_spl.webp",
+          "type": "exterior",
+          "alt": "yamaha fascino 125 in Matte Black - Spl",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Yellow Cocktail",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Drum/yellow_cocktail_drum.webp"
+        },
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Drum/metallic_black_drum.webp"
+        },
+        {
+          "name": "Matte Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/matte_black_disc.webp"
+        },
+        {
+          "name": "Metallic Light Green",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/light_green_disc.webp"
+        },
+        {
+          "name": "Cool Blue Metallic",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/light_blue_disc.webp"
+        },
+        {
+          "name": "Dark Matte Blue",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Disc/dark_matte_blue_disc.webp"
+        },
+        {
+          "name": "Metallic Orangish Gray- Spl",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Spl/orange_grey_spl.webp"
+        },
+        {
+          "name": "Matte Black - Spl",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/fascino_all/new_fascino125fi/color/Spl/matte_black_spl.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Fascino Drum - Yellow Cocktail",
+          "priceExShowroom": 79780
+        },
+        {
+          "name": "Fascino Drum - Metallic Black",
+          "priceExShowroom": 79780
+        },
+        {
+          "name": "Fascino Disc - Matte Black",
+          "priceExShowroom": 91870
+        },
+        {
+          "name": "Fascino Disc - Metallic Light Green",
+          "priceExShowroom": 91870
+        },
+        {
+          "name": "Fascino Disc - Cool Blue Metallic",
+          "priceExShowroom": 91870
+        },
+        {
+          "name": "Fascino Disc - Dark Matte Blue",
+          "priceExShowroom": 91870
+        },
+        {
+          "name": "Fascino S - Metallic Orangish Gray- Spl",
+          "priceExShowroom": 99830
+        },
+        {
+          "name": "Fascino S - Matte Black - Spl",
+          "priceExShowroom": 99830
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "125 cc",
+          "Max Torque": "10.3 N.m(1.1kgf.m)/5000 r/min",
+          "Max Power": "6.0kW(8.2PS)/6500r/min",
+          "Transmission": "V-Belt Automatic"
+        },
+        "Dimensions": {
+          "Seat Height": "780 mm",
+          "Wheelbase": "1280 mm",
+          "Ground Clearance": "145 mm",
+          "Kerb Weight": "98 kg",
+          "Fuel Tank Capacity": "5.2 L",
+          "Tyre Size": "Front: 90/90-12 Tubeless, Rear: 110/90-10 Tubeless",
+          "Length": "1,920 mm",
+          "Width": "685 mm",
+          "Height": "1,150 mm"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Color TFT Meter: Equipped*",
+          "Connected Car Tech": "Y-Connect: Equipped*"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-mt-15-v2",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html",
+      "notes": "Page title: \"Yamaha MT 15 V2 Price India On Road Specs Mileage and Colours\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/color_06.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/silverCyan.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Metallic Silver Cyan",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/color_04.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Metallic Black Dlx",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/icestorm.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Ice Storm Dlx",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/violet.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Vivid Violet Metallic Dlx",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/ice_fluo_vermillion.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Ice Fluo Vermillion Dlx",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/motogp.webp",
+          "type": "exterior",
+          "alt": "yamaha mt 15 v2 in Monster Energy Yamaha Motogp Edition",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/color_06.webp"
+        },
+        {
+          "name": "Metallic Silver Cyan",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/silverCyan.webp"
+        },
+        {
+          "name": "Metallic Black Dlx",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/color_04.webp"
+        },
+        {
+          "name": "Ice Storm Dlx",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/icestorm.webp"
+        },
+        {
+          "name": "Vivid Violet Metallic Dlx",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/violet.webp"
+        },
+        {
+          "name": "Ice Fluo Vermillion Dlx",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/ice_fluo_vermillion.webp"
+        },
+        {
+          "name": "Monster Energy Yamaha Motogp Edition",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/mt_series/mt15v2/color/motogp.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metallic Black",
+          "priceExShowroom": 167110
+        },
+        {
+          "name": "Metallic Silver Cyan",
+          "priceExShowroom": 168010
+        },
+        {
+          "name": "Metallic Black Dlx",
+          "priceExShowroom": 177230
+        },
+        {
+          "name": "Ice Storm Dlx",
+          "priceExShowroom": 177230
+        },
+        {
+          "name": "Vivid Violet Metallic Dlx",
+          "priceExShowroom": 177230
+        },
+        {
+          "name": "Ice Fluo Vermillion Dlx",
+          "priceExShowroom": 177230
+        },
+        {
+          "name": "Monster Energy Yamaha Motogp Edition",
+          "priceExShowroom": 169510
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "155 CC",
+          "Max Power": "13.5kW(18.4PS)/10000r/min",
+          "Transmission": "Constant mesh, 6-speed",
+          "Max Torque": "14.1N.m(1.4kgf.m)/7500r/min"
+        },
+        "Dimensions": {
+          "Length": "2015mm",
+          "Width": "800mm",
+          "Height": "1,070mm",
+          "Ground Clearance": "170 mm",
+          "Kerb Weight": "141 kg",
+          "Seat Height": "810mm",
+          "Wheelbase": "1,325 mm",
+          "Fuel Tank Capacity": "10L",
+          "Tyre Size": "Front: 100/80-17M/C 52P - Tubeless, Rear: 140/70R-17M/C 66H - Radial Tubeless"
+        },
+        "Safety": {
+          "ABS": "Dual Channel",
+          "Traction Control": "Traction control system: Equipped"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Color TFT Meter: Equipped*",
+          "Navigation": "Turn By Turn Navigation: Equipped*",
+          "Connected Car Tech": "Y-Connect (Smartphone Bluetooth Connectivity): Equipped"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-r15-v4",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-r15v4.html",
+      "notes": "Page title: \"Yamaha R15 V4 Price India Specifications, Mileage, Features & Colours\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/metallic_black.webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/dark_knight.webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Dark Knight",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/motogp.webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Monster Energy Yamaha Motogp Edition",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/white(quickShifter).webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Intensity White",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/matte_pearl_white.webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Matte Pearl White",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/racing_blue.webp",
+          "type": "exterior",
+          "alt": "yamaha r15 v4 in Racing Blue",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-r15v4.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/metallic_black.webp"
+        },
+        {
+          "name": "Dark Knight",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/dark_knight.webp"
+        },
+        {
+          "name": "Monster Energy Yamaha Motogp Edition",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/motogp.webp"
+        },
+        {
+          "name": "Intensity White",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/white(quickShifter).webp"
+        },
+        {
+          "name": "Matte Pearl White",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/matte_pearl_white.webp"
+        },
+        {
+          "name": "Racing Blue",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/r_series_all/r15v4/color/racing_blue.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Metallic Black",
+          "priceExShowroom": 176350
+        },
+        {
+          "name": "Dark Knight",
+          "priceExShowroom": 176350
+        },
+        {
+          "name": "Monster Energy Yamaha Motogp Edition",
+          "priceExShowroom": 177550
+        },
+        {
+          "name": "Intensity White (With Quickshifter)",
+          "priceExShowroom": 181000
+        },
+        {
+          "name": "Intensity White (Without Quickshifter)",
+          "priceExShowroom": 176350
+        },
+        {
+          "name": "Matte Pearl White (With Quickshifter)",
+          "priceExShowroom": 181000
+        },
+        {
+          "name": "Matte Pearl White (Without Quickshifter)",
+          "priceExShowroom": 176350
+        },
+        {
+          "name": "Racing Blue (With Quickshifter)",
+          "priceExShowroom": 181000
+        },
+        {
+          "name": "Racing Blue (Without Quickshifter)",
+          "priceExShowroom": 176350
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "155 CC",
+          "Max Power": "13.5kW(18.4PS)/10000 RPM",
+          "Transmission": "Constant mesh, 6-speed",
+          "Max Torque": "14.2 Nm (1.4 kgfm) @7,500 RPM"
+        },
+        "Dimensions": {
+          "Length": "1,990 mm",
+          "Width": "725 mm",
+          "Height": "1,135 mm",
+          "Ground Clearance": "170 mm",
+          "Kerb Weight": "141 kg",
+          "Seat Height": "815 mm",
+          "Wheelbase": "1,325 mm",
+          "Fuel Tank Capacity": "11 L",
+          "Tyre Size": "Front: 100/80-17M/C 52P - Tubeless, Rear: 140/70R17M/C 66H - Radial Tubeless"
+        },
+        "Safety": {
+          "ABS": "Dual Channel",
+          "Traction Control": "Traction control system: Equipped"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Y-Connect (Smartphone Bluetooth Connectivity): Equipped*"
+        }
+      }
+    },
+    {
+      "slug": "yamaha-rayzr-125",
+      "found": true,
+      "sourceUrl": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html",
+      "notes": "Page title: \"Yamaha Ray ZR 125 FI Hybrid Price in India, Specs & Features\". Prices are Delhi ex-showroom from the site's statewiseprice-getpricebymodel-<product-ref>-delhi endpoint used by the Colour & Price widget; one variant per colour button (price is per product ref). Specs from the page's embedded specificationsArray JSON. Mapped to the Ray ZR 125 Fi Hybrid page; Street Rally has its own page and is not merged.",
+      "images": [
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/metallic_black_drum.webp",
+          "type": "exterior",
+          "alt": "yamaha rayzr 125 in Metallic Black",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/vermillion_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha rayzr 125 in Ice Fluo Vermillion",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html"
+        },
+        {
+          "url": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/dark_matte_blue_disc.webp",
+          "type": "exterior",
+          "alt": "yamaha rayzr 125 in Dark Matte Blue",
+          "sourcePage": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Black",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/metallic_black_drum.webp"
+        },
+        {
+          "name": "Ice Fluo Vermillion",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/vermillion_disc.webp"
+        },
+        {
+          "name": "Dark Matte Blue",
+          "imageUrl": "https://www.yamaha-motor-india.com/theme/v4/images/webp_images/rayzr_all/ray-zr125fi-hybrid/color/dark_matte_blue_disc.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "RayZR Drum - Metallic Black",
+          "priceExShowroom": 81480
+        },
+        {
+          "name": "RayZR Disc - Ice Fluo Vermillion",
+          "priceExShowroom": 89280
+        },
+        {
+          "name": "RayZR Disc - Metallic Black",
+          "priceExShowroom": 89280
+        },
+        {
+          "name": "RayZR Disc - Dark Matte Blue",
+          "priceExShowroom": 89280
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "125 cc",
+          "Max Torque": "10.3 N.m(1.1kgf.m)/5000 r/min",
+          "Max Power": "6.0kW(8.2PS)/6500r/min",
+          "Transmission": "V-Belt Automatic"
+        },
+        "Dimensions": {
+          "Seat Height": "785 mm",
+          "Wheelbase": "1280 mm",
+          "Ground Clearance": "145 mm",
+          "Kerb Weight": "99 kg",
+          "Fuel Tank Capacity": "5.2 L",
+          "Tyre Size": "Front: 90/90-12 Tubeless, Rear: 110/90-10 Tubeless",
+          "Length": "1,880 mm",
+          "Width": "685 mm",
+          "Height": "1,190 mm"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Disc: Digital / Drum : Analogue",
+          "Connected Car Tech": "Y-Connect: Equipped (Only Disc Variants)"
+        }
+      }
+    }
+  ]
+}

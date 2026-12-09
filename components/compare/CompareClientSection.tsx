@@ -139,14 +139,14 @@ function computeScores(vehicles: CompareVehicle[]) {
 // ── Score bar ─────────────────────────────────────────────────────────────────
 
 function ScoreBar({ score }: { score: number | null }) {
-  if (score === null) return <span className="text-xs text-gray-300 font-medium">—</span>;
+  if (score === null) return <span className="text-xs text-slate-300 font-medium">—</span>;
   const color = score >= 80 ? "bg-green-500" : score >= 55 ? "bg-blue-500" : "bg-amber-400";
   return (
     <div className="flex items-center gap-2 min-w-[100px]">
-      <div className="flex-1 bg-gray-100 rounded-full h-1.5 overflow-hidden">
+      <div className="flex-1 bg-slate-100 rounded-full h-1.5 overflow-hidden">
         <div className={`h-full rounded-full ${color} transition-all duration-700`} style={{ width: `${score}%` }} />
       </div>
-      <span className={`text-xs font-bold w-7 text-right ${score >= 80 ? "text-green-600" : score >= 55 ? "text-blue-600" : "text-amber-600"}`}>{score}</span>
+      <span className={`text-xs font-bold w-7 text-right ${score >= 80 ? "text-green-600" : score >= 55 ? "text-blue-700" : "text-amber-600"}`}>{score}</span>
     </div>
   );
 }
@@ -166,8 +166,8 @@ function AIVerdict({ vehicles }: { vehicles: CompareVehicle[] }) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        vehicle1: `${vehicles[0].brand.name} ${vehicles[0].name}`,
-        vehicle2: `${vehicles[1].brand.name} ${vehicles[1].name}`,
+        id1: vehicles[0].id,
+        id2: vehicles[1].id,
       }),
     })
       .then((r) => r.json())
@@ -182,7 +182,7 @@ function AIVerdict({ vehicles }: { vehicles: CompareVehicle[] }) {
   return (
     <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-2xl p-4">
       <div className="flex items-center gap-2 mb-2">
-        <div className="w-6 h-6 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+        <div className="w-6 h-6 bg-blue-700 rounded-lg flex items-center justify-center flex-shrink-0">
           <Sparkles className="w-3.5 h-3.5 text-white" />
         </div>
         <p className="font-bold text-blue-900 text-sm">AI Verdict</p>
@@ -216,20 +216,20 @@ function ScoreSection({ vehicles }: { vehicles: CompareVehicle[] }) {
   if (!hasAnyScore) return null;
 
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="bg-slate-50 px-5 py-3 border-b border-gray-100 flex items-center gap-2">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+      <div className="bg-slate-50 px-5 py-3 border-b border-slate-100 flex items-center gap-2">
         <Trophy className="w-4 h-4 text-amber-500" />
         <h3 className="font-bold text-slate-800 text-sm">Score Summary</h3>
-        <span className="text-[10px] text-gray-400 ml-1">Based on actual specs &amp; features</span>
+        <span className="text-[10px] text-slate-400 ml-1">Based on actual specs &amp; features</span>
       </div>
       <div className="overflow-x-auto">
         <table className="w-full">
           <thead>
-            <tr className="border-b border-gray-100">
-              <th className="text-left py-2.5 px-5 text-[11px] font-semibold text-gray-400 w-40">Metric</th>
+            <tr className="border-b border-slate-100">
+              <th className="text-left py-2.5 px-5 text-[11px] font-semibold text-slate-400 w-40">Metric</th>
               {vehicles.map((v) => (
                 <th key={v.id} className="py-2.5 px-4 text-center">
-                  <p className="text-[10px] text-gray-400 truncate">{v.brand.name}</p>
+                  <p className="text-[10px] text-slate-400 truncate">{v.brand.name}</p>
                   <p className="font-bold text-xs text-slate-800 truncate">{v.name}</p>
                 </th>
               ))}
@@ -237,11 +237,11 @@ function ScoreSection({ vehicles }: { vehicles: CompareVehicle[] }) {
           </thead>
           <tbody>
             {SCORE_LABELS.map(({ key, label, icon }, ri) => (
-              <tr key={key} className={`border-b border-gray-50 ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
+              <tr key={key} className={`border-b border-slate-50 ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
                 <td className="py-3 px-5">
                   <div className="flex items-center gap-1.5">
                     <span className="text-base">{icon}</span>
-                    <span className="text-xs font-medium text-gray-600">{label}</span>
+                    <span className="text-xs font-medium text-slate-600">{label}</span>
                   </div>
                 </td>
                 {vehicles.map((v, i) => (
@@ -254,7 +254,7 @@ function ScoreSection({ vehicles }: { vehicles: CompareVehicle[] }) {
           </tbody>
         </table>
       </div>
-      <p className="px-5 py-2 text-[10px] text-gray-400 border-t border-gray-100">
+      <p className="px-5 py-2 text-[10px] text-slate-400 border-t border-slate-100">
         Scores are relative — 100 means best in this comparison for that metric.
       </p>
     </div>
@@ -298,7 +298,7 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
   ];
 
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden no-print">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden no-print">
       <button
         onClick={() => setOpen((p) => !p)}
         className="w-full flex items-center justify-between px-5 py-3.5 hover:bg-slate-50/60 transition-colors"
@@ -308,13 +308,13 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
             <Calculator className="w-3.5 h-3.5 text-green-700" />
           </div>
           <p className="font-bold text-sm text-slate-800">EMI Calculator</p>
-          {!open && <span className="hidden sm:inline text-[10px] text-gray-400">Adjust down payment, rate &amp; tenure</span>}
+          {!open && <span className="hidden sm:inline text-[10px] text-slate-400">Adjust down payment, rate &amp; tenure</span>}
         </div>
-        {open ? <ChevronUp className="w-4 h-4 text-gray-400" /> : <ChevronDown className="w-4 h-4 text-gray-400" />}
+        {open ? <ChevronUp className="w-4 h-4 text-slate-400" /> : <ChevronDown className="w-4 h-4 text-slate-400" />}
       </button>
 
       {open && (
-        <div className="border-t border-gray-100">
+        <div className="border-t border-slate-100">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 px-5 py-4 bg-slate-50">
             <div>
               <div className="flex justify-between mb-1.5">
@@ -324,18 +324,18 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
               <input
                 type="range" min={10} max={50} step={5} value={downPct}
                 onChange={(e) => setDownPct(+e.target.value)}
-                className="w-full accent-blue-600 h-1.5 cursor-pointer"
+                className="w-full accent-blue-700 h-1.5 cursor-pointer"
               />
               <div className="flex justify-between mt-0.5">
-                <span className="text-[9px] text-gray-400">10%</span>
-                <span className="text-[9px] text-gray-400">50%</span>
+                <span className="text-[9px] text-slate-400">10%</span>
+                <span className="text-[9px] text-slate-400">50%</span>
               </div>
             </div>
             <div>
               <label className="text-xs font-semibold text-slate-700 block mb-1.5">Interest Rate</label>
               <select
                 value={rate} onChange={(e) => setRate(+e.target.value)}
-                className="w-full text-xs border border-gray-200 rounded-lg px-3 py-2 bg-white focus:outline-none focus:border-blue-400 font-semibold text-slate-700"
+                className="w-full text-xs border border-slate-200 rounded-lg px-3 py-2 bg-white focus:outline-none focus:border-blue-400 font-semibold text-slate-700"
               >
                 {EMI_RATES.map((r) => <option key={r} value={r}>{r}% p.a.</option>)}
               </select>
@@ -344,7 +344,7 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
               <label className="text-xs font-semibold text-slate-700 block mb-1.5">Loan Tenure</label>
               <select
                 value={tenure} onChange={(e) => setTenure(+e.target.value)}
-                className="w-full text-xs border border-gray-200 rounded-lg px-3 py-2 bg-white focus:outline-none focus:border-blue-400 font-semibold text-slate-700"
+                className="w-full text-xs border border-slate-200 rounded-lg px-3 py-2 bg-white focus:outline-none focus:border-blue-400 font-semibold text-slate-700"
               >
                 {EMI_TENURES.map((t) => <option key={t.v} value={t.v}>{t.v} months ({t.l})</option>)}
               </select>
@@ -354,11 +354,11 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
-                <tr className="border-b border-gray-100 bg-white">
-                  <th className="text-left py-2.5 px-5 text-xs font-medium text-gray-400">Details</th>
+                <tr className="border-b border-slate-100 bg-white">
+                  <th className="text-left py-2.5 px-5 text-xs font-medium text-slate-400">Details</th>
                   {vehicles.map((v) => (
                     <th key={v.id} className="py-2.5 px-4 text-center">
-                      <p className="text-[9px] text-gray-400">{v.brand.name}</p>
+                      <p className="text-[9px] text-slate-400">{v.brand.name}</p>
                       <p className="font-bold text-xs text-slate-800">{v.name}</p>
                     </th>
                   ))}
@@ -366,10 +366,10 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
               </thead>
               <tbody>
                 {rows.map((row, ri) => (
-                  <tr key={row.key} className={`border-b border-gray-50 ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
-                    <td className="py-3 px-5 text-xs font-medium text-gray-500">{row.label}</td>
+                  <tr key={row.key} className={`border-b border-slate-50 ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
+                    <td className="py-3 px-5 text-xs font-medium text-slate-500">{row.label}</td>
                     {vehicles.map((v) => {
-                      if (!v.priceMin) return <td key={v.id} className="py-3 px-4 text-center text-xs text-gray-300">—</td>;
+                      if (!v.priceMin) return <td key={v.id} className="py-3 px-4 text-center text-xs text-slate-300">—</td>;
                       const d = calcEMIDetails(v.priceMin, downPct, rate, tenure);
                       return (
                         <td key={v.id} className="py-3 px-4 text-center">
@@ -384,7 +384,7 @@ function EMICalcSection({ vehicles }: { vehicles: CompareVehicle[] }) {
               </tbody>
             </table>
           </div>
-          <p className="px-5 py-2.5 text-[10px] text-gray-400 border-t border-gray-100">
+          <p className="px-5 py-2.5 text-[10px] text-slate-400 border-t border-slate-100">
             * EMI calculated on ex-showroom price. On-road price includes RTO, insurance &amp; accessories. Consult dealer for actual EMI.
           </p>
         </div>
@@ -445,13 +445,13 @@ function LeadModal({
     <div className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center p-0 sm:p-4">
       <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={onClose} />
       <div className="relative bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl w-full sm:max-w-sm z-10">
-        <div className="flex items-center justify-between px-5 py-4 border-b border-gray-100">
+        <div className="flex items-center justify-between px-5 py-4 border-b border-slate-100">
           <div>
             <p className="font-black text-slate-900 text-base">{title}</p>
-            <p className="text-xs text-gray-500">{vehicle.brand.name} {vehicle.name} · {fmtPrice(vehicle)}</p>
+            <p className="text-xs text-slate-500">{vehicle.brand.name} {vehicle.name} · {fmtPrice(vehicle)}</p>
           </div>
-          <button onClick={onClose} className="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition-colors">
-            <X className="w-4 h-4 text-gray-500" />
+          <button onClick={onClose} className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center hover:bg-slate-200 transition-colors">
+            <X className="w-4 h-4 text-slate-500" />
           </button>
         </div>
 
@@ -463,36 +463,36 @@ function LeadModal({
             <p className="font-bold text-slate-900 text-base mb-1">
               {intent === "quote" ? "Request Submitted!" : "Test Drive Booked!"}
             </p>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-slate-500">
               {intent === "quote"
                 ? "A dealer will contact you within 24 hours with the best price."
                 : "A dealer will confirm your test drive slot within 24 hours."}
             </p>
-            <button onClick={onClose} className="mt-5 text-sm text-blue-600 font-semibold hover:underline">Close</button>
+            <button onClick={onClose} className="mt-5 text-sm text-blue-700 font-semibold hover:underline">Close</button>
           </div>
         ) : (
           <form onSubmit={submit} className="p-5 space-y-3">
             <div className="relative">
-              <User className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <User className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
               <input
                 value={name} onChange={(e) => setName(e.target.value)}
                 placeholder="Your Name" autoComplete="name"
-                className="w-full pl-9 pr-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-100"
+                className="w-full pl-9 pr-4 py-3 text-sm border border-slate-200 rounded-xl focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-100"
               />
             </div>
             <div className="relative">
-              <Phone className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <Phone className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
               <input
                 value={phone} onChange={(e) => setPhone(e.target.value)}
                 placeholder="Mobile Number (10 digits)" type="tel" maxLength={10} autoComplete="tel"
-                className="w-full pl-9 pr-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-100"
+                className="w-full pl-9 pr-4 py-3 text-sm border border-slate-200 rounded-xl focus:outline-none focus:border-blue-400 focus:ring-1 focus:ring-blue-100"
               />
             </div>
             <div className="relative">
-              <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
               <select
                 value={city} onChange={(e) => setCity(e.target.value)}
-                className="w-full pl-9 pr-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:border-blue-400 bg-white appearance-none text-slate-700"
+                className="w-full pl-9 pr-4 py-3 text-sm border border-slate-200 rounded-xl focus:outline-none focus:border-blue-400 bg-white appearance-none text-slate-700"
               >
                 <option value="">Select Your City</option>
                 {LEAD_CITIES.map((c) => <option key={c} value={c}>{c}</option>)}
@@ -501,13 +501,13 @@ function LeadModal({
             {error && <p className="text-xs text-red-500 font-medium">{error}</p>}
             <button
               type="submit" disabled={loading}
-              className="w-full bg-blue-600 hover:bg-blue-700 disabled:opacity-60 text-white font-bold py-3 rounded-xl text-sm transition-colors flex items-center justify-center gap-2"
+              className="w-full bg-blue-700 hover:bg-blue-800 disabled:opacity-60 text-white font-bold py-3 rounded-xl text-sm transition-colors flex items-center justify-center gap-2"
             >
               {loading
                 ? <><div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" /> Processing…</>
                 : cta}
             </button>
-            <p className="text-[10px] text-gray-400 text-center">
+            <p className="text-[10px] text-slate-400 text-center">
               By submitting, you agree to be contacted by authorised dealers. No spam.
             </p>
           </form>
@@ -538,7 +538,7 @@ function VehicleHeaderCard({
         <Image src={img} alt={v.name} fill className="object-contain" sizes="200px" />
       </div>
 
-      <p className="text-[10px] text-gray-400 mb-0.5">{v.brand.name}</p>
+      <p className="text-[10px] text-slate-400 mb-0.5">{v.brand.name}</p>
       <p className="font-bold text-slate-900 text-sm leading-tight mb-1">{v.name}</p>
       <p className="font-black text-blue-700 text-base mb-2">{fmtPrice(v)}</p>
 
@@ -547,13 +547,13 @@ function VehicleHeaderCard({
         <div className="relative w-full mb-3">
           <button
             onClick={() => setShowVariants((p) => !p)}
-            className="w-full flex items-center justify-between gap-1 text-[10px] bg-slate-50 border border-gray-200 hover:border-blue-300 text-slate-700 rounded-lg px-2.5 py-1.5 transition-colors"
+            className="w-full flex items-center justify-between gap-1 text-[10px] bg-slate-50 border border-slate-200 hover:border-blue-300 text-slate-700 rounded-lg px-2.5 py-1.5 transition-colors"
           >
             <span className="truncate font-semibold">{variant?.name || "Base"}</span>
-            <ChevronDown className={`w-3 h-3 flex-shrink-0 text-gray-400 transition-transform ${showVariants ? "rotate-180" : ""}`} />
+            <ChevronDown className={`w-3 h-3 flex-shrink-0 text-slate-400 transition-transform ${showVariants ? "rotate-180" : ""}`} />
           </button>
           {showVariants && (
-            <div className="absolute top-full left-0 right-0 bg-white border border-gray-200 rounded-xl shadow-xl z-30 mt-1 max-h-40 overflow-y-auto">
+            <div className="absolute top-full left-0 right-0 bg-white border border-slate-200 rounded-xl shadow-xl z-30 mt-1 max-h-40 overflow-y-auto">
               {v.variants.map((va, idx) => (
                 <button
                   key={va.id}
@@ -561,7 +561,7 @@ function VehicleHeaderCard({
                   className={`w-full text-left px-3 py-2 text-[10px] hover:bg-blue-50 transition-colors ${idx === variantIdx ? "text-blue-700 font-bold bg-blue-50/60" : "text-slate-700 font-medium"}`}
                 >
                   <p className="truncate">{va.name}</p>
-                  {va.priceDisplay && <p className="text-[9px] text-blue-600 font-semibold">{va.priceDisplay}</p>}
+                  {va.priceDisplay && <p className="text-[9px] text-blue-700 font-semibold">{va.priceDisplay}</p>}
                 </button>
               ))}
             </div>
@@ -572,18 +572,18 @@ function VehicleHeaderCard({
       {/* Spec pills */}
       <div className="flex flex-wrap gap-1 justify-center mb-3">
         {variant?.fuelType && (
-          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-gray-100 px-1.5 py-0.5 rounded-full text-gray-500">
+          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-slate-100 px-1.5 py-0.5 rounded-full text-slate-500">
             <FuelIcon fuel={variant.fuelType} cn="w-2.5 h-2.5" />{variant.fuelType}
           </span>
         )}
         {variant?.transmission && (
-          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-gray-100 px-1.5 py-0.5 rounded-full text-gray-500">
-            <Settings2 className="w-2.5 h-2.5 text-gray-400" />{variant.transmission}
+          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-slate-100 px-1.5 py-0.5 rounded-full text-slate-500">
+            <Settings2 className="w-2.5 h-2.5 text-slate-400" />{variant.transmission}
           </span>
         )}
         {(variant?.mileage || variant?.range) && (
-          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-gray-100 px-1.5 py-0.5 rounded-full text-gray-500">
-            {v.isElectric ? <BatteryCharging className="w-2.5 h-2.5 text-teal-500" /> : <Gauge className="w-2.5 h-2.5 text-gray-400" />}
+          <span className="flex items-center gap-0.5 text-[9px] bg-slate-50 border border-slate-100 px-1.5 py-0.5 rounded-full text-slate-500">
+            {v.isElectric ? <BatteryCharging className="w-2.5 h-2.5 text-teal-500" /> : <Gauge className="w-2.5 h-2.5 text-slate-400" />}
             {v.isElectric ? variant?.range : variant?.mileage}
           </span>
         )}
@@ -592,7 +592,7 @@ function VehicleHeaderCard({
       {/* View details */}
       <Link
         href={`/${typeToPath(v.type)}/${v.brand.slug}/${v.slug}`}
-        className="w-full block text-center bg-blue-600 hover:bg-blue-700 text-white rounded-xl py-2 text-[10px] font-bold transition-colors mb-2"
+        className="w-full block text-center bg-blue-700 hover:bg-blue-800 text-white rounded-xl py-2 text-[10px] font-bold transition-colors mb-2"
       >
         View Details
       </Link>
@@ -608,7 +608,7 @@ function VehicleHeaderCard({
           </button>
           <button
             onClick={() => onGetQuote("test_drive")}
-            className="flex-1 text-[9px] border border-blue-200 text-blue-600 hover:bg-blue-50 rounded-lg py-1.5 font-bold transition-colors"
+            className="flex-1 text-[9px] border border-blue-200 text-blue-700 hover:bg-blue-50 rounded-lg py-1.5 font-bold transition-colors"
           >
             Test Drive
           </button>
@@ -642,7 +642,7 @@ function SpecTable({
 
   if (!groups.length) {
     return (
-      <div className="p-10 text-center text-sm text-gray-400">
+      <div className="p-10 text-center text-sm text-slate-400">
         No spec data yet. Add specs via the admin panel.
       </div>
     );
@@ -679,15 +679,15 @@ function SpecTable({
                 const winnerIdx = getWinnerIdx(vals, item.name);
                 return (
                   <tr key={item.name}
-                    className={`border-b border-gray-100 transition-colors ${rowIdx % 2 === 0 ? "bg-white hover:bg-blue-50/20" : "bg-slate-50/50 hover:bg-blue-50/30"}`}>
-                    <td className="py-3 px-5 text-xs font-medium text-gray-500 align-middle sticky left-0 bg-inherit"
+                    className={`border-b border-slate-100 transition-colors ${rowIdx % 2 === 0 ? "bg-white hover:bg-blue-50/20" : "bg-slate-50/50 hover:bg-blue-50/30"}`}>
+                    <td className="py-3 px-5 text-xs font-medium text-slate-500 align-middle sticky left-0 bg-inherit"
                       style={{ minWidth: 160, maxWidth: 200 }}>
                       {item.name}
                     </td>
                     {vals.map((val, i) => (
                       <td key={i}
                         className={`py-3 px-4 text-center text-xs font-semibold align-middle
-                          ${val === "—" ? "text-gray-300"
+                          ${val === "—" ? "text-slate-300"
                             : highlightDiffs && !allSame ? "text-amber-700 bg-amber-50/60"
                             : "text-slate-800"}`}>
                         <span>{val}</span>
@@ -717,32 +717,32 @@ function ProsConsSection({ vehicles }: { vehicles: CompareVehicle[] }) {
   const hasCons = vehicles.some((v) => safeArr(v.cons).length > 0);
   if (!hasPros && !hasCons) return null;
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="px-5 py-3.5 border-b border-gray-100 flex items-center gap-3">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+      <div className="px-5 py-3.5 border-b border-slate-100 flex items-center gap-3">
         <h3 className="font-bold text-slate-800 text-sm flex-1">Pros &amp; Cons</h3>
-        <div className="flex rounded-lg overflow-hidden border border-gray-200 text-xs">
+        <div className="flex rounded-lg overflow-hidden border border-slate-200 text-xs">
           <button onClick={() => setTab("pros")}
-            className={`px-3 py-1.5 font-semibold transition-colors ${tab === "pros" ? "bg-green-600 text-white" : "text-gray-500 hover:bg-gray-50"}`}>
+            className={`px-3 py-1.5 font-semibold transition-colors ${tab === "pros" ? "bg-green-600 text-white" : "text-slate-500 hover:bg-slate-50"}`}>
             Pros
           </button>
           <button onClick={() => setTab("cons")}
-            className={`px-3 py-1.5 font-semibold transition-colors ${tab === "cons" ? "bg-red-500 text-white" : "text-gray-500 hover:bg-gray-50"}`}>
+            className={`px-3 py-1.5 font-semibold transition-colors ${tab === "cons" ? "bg-red-500 text-white" : "text-slate-500 hover:bg-slate-50"}`}>
             Cons
           </button>
         </div>
       </div>
-      <div className="grid divide-x divide-gray-100" style={{ gridTemplateColumns: `repeat(${vehicles.length}, 1fr)` }}>
+      <div className="grid divide-x divide-slate-100" style={{ gridTemplateColumns: `repeat(${vehicles.length}, 1fr)` }}>
         {vehicles.map((v) => {
           const items = safeArr(tab === "pros" ? v.pros : v.cons);
           return (
             <div key={v.id} className="p-4">
               <p className="font-bold text-xs text-slate-700 mb-3 truncate">{v.name}</p>
               {items.length === 0
-                ? <p className="text-xs text-gray-400 italic">No data</p>
+                ? <p className="text-xs text-slate-400 italic">No data</p>
                 : (
                   <ul className="space-y-2">
                     {items.map((item, i) => (
-                      <li key={i} className="flex items-start gap-2 text-xs text-gray-600">
+                      <li key={i} className="flex items-start gap-2 text-xs text-slate-600">
                         <span className={`w-4 h-4 rounded-full flex-shrink-0 mt-0.5 flex items-center justify-center ${tab === "pros" ? "bg-green-100 text-green-600" : "bg-red-100 text-red-500"}`}>
                           {tab === "pros" ? <Check className="w-2.5 h-2.5" /> : <Minus className="w-2.5 h-2.5" />}
                         </span>
@@ -771,15 +771,15 @@ function FeaturesSection({ vehicles }: { vehicles: CompareVehicle[] }) {
   }
   if (!catMap.size) return null;
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="px-5 py-3.5 border-b border-gray-100">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+      <div className="px-5 py-3.5 border-b border-slate-100">
         <h3 className="font-bold text-slate-800 text-sm">Features Comparison</h3>
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
-            <tr className="border-b border-gray-100 bg-slate-50">
-              <th className="text-left py-2.5 px-5 text-xs font-medium text-gray-400 sticky left-0 bg-slate-50" style={{ minWidth: 160 }}>Feature</th>
+            <tr className="border-b border-slate-100 bg-slate-50">
+              <th className="text-left py-2.5 px-5 text-xs font-medium text-slate-400 sticky left-0 bg-slate-50" style={{ minWidth: 160 }}>Feature</th>
               {vehicles.map((v) => <th key={v.id} className="py-2.5 px-4 text-center text-xs font-bold text-slate-800">{v.name}</th>)}
             </tr>
           </thead>
@@ -792,17 +792,17 @@ function FeaturesSection({ vehicles }: { vehicles: CompareVehicle[] }) {
                 </td>
               </tr>
               {Array.from(names).map((name, ri) => (
-                <tr key={name} className={`border-b border-gray-50 hover:bg-blue-50/20 transition-colors ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
-                  <td className="py-2.5 px-5 text-xs text-gray-500 font-medium sticky left-0 bg-inherit">{name}</td>
+                <tr key={name} className={`border-b border-slate-50 hover:bg-blue-50/20 transition-colors ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
+                  <td className="py-2.5 px-5 text-xs text-slate-500 font-medium sticky left-0 bg-inherit">{name}</td>
                   {vehicles.map((v) => {
                     const f = v.features.find((f) => f.category === cat && f.name === name);
                     return (
                       <td key={v.id} className="py-2.5 px-4 text-center">
                         {f === undefined
-                          ? <span className="text-gray-300 text-xs">—</span>
+                          ? <span className="text-slate-300 text-xs">—</span>
                           : f.available
                           ? <span className="inline-flex items-center justify-center w-5 h-5 bg-green-100 rounded-full"><Check className="w-3 h-3 text-green-600" /></span>
-                          : <span className="inline-flex items-center justify-center w-5 h-5 bg-gray-100 rounded-full"><X className="w-3 h-3 text-gray-400" /></span>}
+                          : <span className="inline-flex items-center justify-center w-5 h-5 bg-slate-100 rounded-full"><X className="w-3 h-3 text-slate-400" /></span>}
                       </td>
                     );
                   })}
@@ -840,11 +840,11 @@ function ShareBar({ vehicles, shareUrl }: { vehicles: CompareVehicle[]; shareUrl
         <Share2 className="w-3 h-3" /> <span className="hidden sm:inline">WhatsApp</span>
       </button>
       <button onClick={copyLink}
-        className="flex items-center gap-1 text-[10px] sm:text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-gray-200 rounded-full px-2.5 sm:px-3 py-1.5 font-semibold transition-colors">
+        className="flex items-center gap-1 text-[10px] sm:text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200 rounded-full px-2.5 sm:px-3 py-1.5 font-semibold transition-colors">
         <Copy className="w-3 h-3" /> {copied ? "Copied!" : <span className="hidden sm:inline">Copy Link</span>}
       </button>
       <button onClick={printPage}
-        className="flex items-center gap-1 text-[10px] sm:text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-gray-200 rounded-full px-2.5 sm:px-3 py-1.5 font-semibold transition-colors no-print">
+        className="flex items-center gap-1 text-[10px] sm:text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200 rounded-full px-2.5 sm:px-3 py-1.5 font-semibold transition-colors no-print">
         <Printer className="w-3 h-3" /> <span className="hidden sm:inline">Print</span>
       </button>
     </div>
@@ -857,10 +857,10 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: () =
   return (
     <label className="flex items-center gap-2 cursor-pointer select-none">
       <button role="checkbox" aria-checked={checked} onClick={onChange}
-        className={`w-4 h-4 rounded border-2 flex items-center justify-center flex-shrink-0 transition-colors ${checked ? "bg-blue-600 border-blue-600" : "border-gray-300 bg-white"}`}>
+        className={`w-4 h-4 rounded border-2 flex items-center justify-center flex-shrink-0 transition-colors ${checked ? "bg-blue-700 border-blue-700" : "border-slate-300 bg-white"}`}>
         {checked && <Check className="w-2.5 h-2.5 text-white" />}
       </button>
-      <span className="text-xs text-gray-700 font-medium">{label}</span>
+      <span className="text-xs text-slate-700 font-medium">{label}</span>
     </label>
   );
 }
@@ -891,11 +891,11 @@ function FloatingMobileNav({
     <>
       <div ref={sentinelRef} className="h-px" />
       {visible && groups.length > 0 && (
-        <div className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-100 shadow-lg no-print">
+        <div className="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-slate-100 shadow-lg no-print">
           <div className="flex overflow-x-auto gap-1 px-3 py-2" style={{ scrollbarWidth: "none" }}>
             <button
               onClick={() => onGroupChange(null)}
-              className={`flex-shrink-0 text-[10px] font-bold px-3 py-1.5 rounded-full transition-colors ${activeGroup === null ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-600"}`}
+              className={`flex-shrink-0 text-[10px] font-bold px-3 py-1.5 rounded-full transition-colors ${activeGroup === null ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-600"}`}
             >
               All
             </button>
@@ -903,7 +903,7 @@ function FloatingMobileNav({
               <button
                 key={g.name}
                 onClick={() => onGroupChange(g.name)}
-                className={`flex-shrink-0 text-[10px] font-bold px-3 py-1.5 rounded-full whitespace-nowrap transition-colors ${activeGroup === g.name ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-600"}`}
+                className={`flex-shrink-0 text-[10px] font-bold px-3 py-1.5 rounded-full whitespace-nowrap transition-colors ${activeGroup === g.name ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-600"}`}
               >
                 {g.name}
               </button>
@@ -960,8 +960,8 @@ export function CompareClientSection({
       <div className="space-y-4">
 
         {/* Vehicle header cards */}
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-          <div className="px-5 py-3 border-b border-gray-100 flex items-center justify-between">
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+          <div className="px-5 py-3 border-b border-slate-100 flex items-center justify-between">
             <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Comparing {vehicles.length} Vehicles</p>
             <ShareBar vehicles={vehicles} shareUrl={shareUrl} />
           </div>
@@ -982,11 +982,11 @@ export function CompareClientSection({
             </div>
           </div>
           {vehicles.length > 1 && (
-            <p className="sm:hidden text-center text-[10px] text-gray-400 pb-2">← Swipe to see all vehicles →</p>
+            <p className="sm:hidden text-center text-[10px] text-slate-400 pb-2">← Swipe to see all vehicles →</p>
           )}
 
           {/* Desktop: side by side */}
-          <div className="hidden sm:flex divide-x divide-gray-100">
+          <div className="hidden sm:flex divide-x divide-slate-100">
             {vehicles.map((v, i) => (
               <div key={v.id} className="flex-1 min-w-0 relative">
                 {i > 0 && (
@@ -1015,16 +1015,16 @@ export function CompareClientSection({
         <EMICalcSection vehicles={vehicles} />
 
         {/* Controls */}
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
           {allGroups.length > 0 && (
-            <div className="flex overflow-x-auto border-b border-gray-100" style={{ scrollbarWidth: "none" }}>
+            <div className="flex overflow-x-auto border-b border-slate-100" style={{ scrollbarWidth: "none" }}>
               <button onClick={() => setActiveGroup(null)}
-                className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 transition-colors ${activeGroup === null ? "border-blue-600 text-blue-600 bg-blue-50/40" : "border-transparent text-gray-500 hover:text-slate-700"}`}>
+                className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 transition-colors ${activeGroup === null ? "border-blue-700 text-blue-700 bg-blue-50/40" : "border-transparent text-slate-500 hover:text-slate-700"}`}>
                 All Specs
               </button>
               {allGroups.map((g) => (
                 <button key={g.name} onClick={() => setActiveGroup(g.name)}
-                  className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${activeGroup === g.name ? "border-blue-600 text-blue-600 bg-blue-50/40" : "border-transparent text-gray-500 hover:text-slate-700"}`}>
+                  className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${activeGroup === g.name ? "border-blue-700 text-blue-700 bg-blue-50/40" : "border-transparent text-slate-500 hover:text-slate-700"}`}>
                   {g.name}
                 </button>
               ))}
@@ -1038,7 +1038,7 @@ export function CompareClientSection({
                 Differences shown in amber
               </span>
             )}
-            <span className="ml-auto flex items-center gap-1 text-[10px] text-gray-400">
+            <span className="ml-auto flex items-center gap-1 text-[10px] text-slate-400">
               <Trophy className="w-3 h-3 text-green-500" />
               <span className="text-green-700 font-semibold">Best</span> = winner in that spec
             </span>
@@ -1046,13 +1046,13 @@ export function CompareClientSection({
         </div>
 
         {/* Sticky column header + spec table */}
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
           <div className="sticky top-16 z-20 bg-white border-b-2 border-blue-700 shadow-sm">
             <div className="grid" style={{ gridTemplateColumns: `180px repeat(${vehicles.length}, 1fr)` }}>
-              <div className="py-3 px-5 text-[10px] font-bold text-gray-400 uppercase tracking-wider">Specification</div>
+              <div className="py-3 px-5 text-[10px] font-bold text-slate-400 uppercase tracking-wider">Specification</div>
               {vehicles.map((v) => (
-                <div key={v.id} className="py-3 px-3 text-center border-l border-gray-100">
-                  <p className="text-[9px] text-gray-400 truncate">{v.brand.name}</p>
+                <div key={v.id} className="py-3 px-3 text-center border-l border-slate-100">
+                  <p className="text-[9px] text-slate-400 truncate">{v.brand.name}</p>
                   <p className="font-bold text-xs text-slate-900 truncate">{v.name}</p>
                   <p className="text-xs text-blue-700 font-black">{fmtPrice(v)}</p>
                 </div>

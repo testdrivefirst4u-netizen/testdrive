@@ -1,0 +1,332 @@
+{
+  "brand": "ola-electric",
+  "oemSite": "https://www.olaelectric.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "ola-electric-s1-pro",
+      "found": true,
+      "sourceUrl": "https://www.olaelectric.com/s1pro-gen3",
+      "notes": "Prices are the OEM \"Introductory Price\" from the page spec sheet (stated as ex-showroom). Model-level specs are for S1 Pro+ 5.2 kWh; per-variant power/range in variants. Colour images are the static colour renders used by the page 3D viewer.",
+      "images": [
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_porcelain_white_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Porcelain White",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_jetblack_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Jet Black",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_silver_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Silver",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_passion_red_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Passion Red",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_stellar_blue_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Stellar Blue",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_midnight_blue_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 Pro in Midnight Blue",
+          "sourcePage": "https://www.olaelectric.com/s1pro-gen3"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Porcelain White",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_porcelain_white_scooter.webp"
+        },
+        {
+          "name": "Jet Black",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_jetblack_scooter.webp"
+        },
+        {
+          "name": "Silver",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_silver_scooter.webp"
+        },
+        {
+          "name": "Passion Red",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_passion_red_scooter.webp"
+        },
+        {
+          "name": "Stellar Blue",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_stellar_blue_scooter.webp"
+        },
+        {
+          "name": "Midnight Blue",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1progen3_midnight_blue_scooter.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "S1 Pro 3kWh",
+          "priceExShowroom": 130999,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "176 km (IDC)"
+        },
+        {
+          "name": "S1 Pro 4kWh",
+          "priceExShowroom": 140999,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "242 km (IDC)"
+        },
+        {
+          "name": "S1 Pro+ 4kWh",
+          "priceExShowroom": 149999,
+          "fuelType": "Electric",
+          "power": "13 kW (peak)",
+          "range": "242 km (IDC)"
+        },
+        {
+          "name": "S1 Pro+ 5.2 kWh",
+          "priceExShowroom": 179999,
+          "fuelType": "Electric",
+          "power": "13 kW (peak)",
+          "range": "320 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "130 km/h",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Claimed Range": "320 km (IDC)",
+          "AC Charging Time": "4 hrs 30 mins (0-80%)",
+          "Motor Power": "13 kW (peak)",
+          "Battery Capacity": "S1 Pro 3kWh, S1 Pro 4kWh, S1 Pro+ 4kWh, S1 Pro+ 5.2 kWh"
+        }
+      }
+    },
+    {
+      "slug": "ola-electric-s1-x",
+      "found": true,
+      "sourceUrl": "https://www.olaelectric.com/s1x-gen3",
+      "notes": "Prices are the OEM \"Introductory Price\" from the page spec sheet (stated as ex-showroom). Model-level specs are for S1 X+ 5.2 kWh; per-variant power/range in variants. Colour images are the static colour renders used by the page 3D viewer.",
+      "images": [
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_porcelain_white_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 X in Porcelain White",
+          "sourcePage": "https://www.olaelectric.com/s1x-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_jetblack_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 X in Jet Black",
+          "sourcePage": "https://www.olaelectric.com/s1x-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_silver_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 X in Silver",
+          "sourcePage": "https://www.olaelectric.com/s1x-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_passion_red_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 X in Passion Red",
+          "sourcePage": "https://www.olaelectric.com/s1x-gen3"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_midnight_blue_scooter.webp",
+          "type": "exterior",
+          "alt": "Ola S1 X in Midnight Blue",
+          "sourcePage": "https://www.olaelectric.com/s1x-gen3"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Porcelain White",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_porcelain_white_scooter.webp"
+        },
+        {
+          "name": "Jet Black",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_jetblack_scooter.webp"
+        },
+        {
+          "name": "Silver",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_silver_scooter.webp"
+        },
+        {
+          "name": "Passion Red",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_passion_red_scooter.webp"
+        },
+        {
+          "name": "Midnight Blue",
+          "imageUrl": "https://cdn.olaelectric.com/sites/evdp/pages/gen3/scooter/s1xgen3_midnight_blue_scooter.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "S1 X 2kWh",
+          "priceExShowroom": 80999,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "108 km (IDC)"
+        },
+        {
+          "name": "S1 X 3kWh",
+          "priceExShowroom": 99999,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "176 km (IDC)"
+        },
+        {
+          "name": "S1 X 4kWh",
+          "priceExShowroom": 113999,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "242 km (IDC)"
+        },
+        {
+          "name": "S1 X+ 4 kWh",
+          "priceExShowroom": 121999,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "242 km (IDC)"
+        },
+        {
+          "name": "S1 X+ 5.2 kWh",
+          "priceExShowroom": 163999,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "320 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "125 km/h",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Claimed Range": "320 km (IDC)",
+          "AC Charging Time": "4 hrs 30 mins (0-80%)",
+          "Motor Power": "11 kW (peak)",
+          "Battery Capacity": "S1 X 2kWh, S1 X 3kWh, S1 X 4kWh, S1 X+ 4 kWh, S1 X+ 5.2 kWh"
+        }
+      }
+    },
+    {
+      "slug": "ola-electric-roadster-x",
+      "found": true,
+      "sourceUrl": "https://www.olaelectric.com/motorcycles/roadster-x",
+      "notes": "Prices are the OEM spec-sheet \"From\" prices (stated as ex-showroom). Model-level specs are for Roadster X 4.5 kWh; X+ variants included as listed on the Roadster X page. Colour picker is a 360 PNG sequence, so no per-colour still image recorded.",
+      "images": [
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/roadster-x/blue_theme/mrx_product_image_01.webp",
+          "type": "exterior",
+          "alt": "Ola Roadster X product image",
+          "sourcePage": "https://www.olaelectric.com/motorcycles/roadster-x"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/roadster-x/blue_theme/mrx_product_image_02.webp",
+          "type": "exterior",
+          "alt": "Ola Roadster X product image",
+          "sourcePage": "https://www.olaelectric.com/motorcycles/roadster-x"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/roadster-x/blue_theme/mrx_dfd_web_image_01_blue_v4.webp",
+          "type": "gallery",
+          "alt": "Ola Roadster X design detail",
+          "sourcePage": "https://www.olaelectric.com/motorcycles/roadster-x"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/roadster-x/blue_theme/mrx_dfd_web_image_02_blue_v2.webp",
+          "type": "gallery",
+          "alt": "Ola Roadster X design detail",
+          "sourcePage": "https://www.olaelectric.com/motorcycles/roadster-x"
+        },
+        {
+          "url": "https://cdn.olaelectric.com/sites/evdp/pages/roadster-x/blue_theme/mrx_dfd_web_image_03_blue_v2.webp",
+          "type": "gallery",
+          "alt": "Ola Roadster X design detail",
+          "sourcePage": "https://www.olaelectric.com/motorcycles/roadster-x"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Stellar Blue"
+        },
+        {
+          "name": "Metallic Black"
+        },
+        {
+          "name": "Ceramic White"
+        },
+        {
+          "name": "Industrial Silver"
+        },
+        {
+          "name": "Pine Green"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Roadster X 2.5 kWh",
+          "priceExShowroom": 95280,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "140 km (IDC)"
+        },
+        {
+          "name": "Roadster X 3.5 kWh",
+          "priceExShowroom": 114999,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "196 km (IDC)"
+        },
+        {
+          "name": "Roadster X 4.5 kWh",
+          "priceExShowroom": 120999,
+          "fuelType": "Electric",
+          "power": "7 kW (peak)",
+          "range": "252 km (IDC)"
+        },
+        {
+          "name": "Roadster X+ 4.5 kWh",
+          "priceExShowroom": 123999,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "252 km (IDC)"
+        },
+        {
+          "name": "Roadster X+ 9.1 kWh",
+          "priceExShowroom": 190000,
+          "fuelType": "Electric",
+          "power": "11 kW (peak)",
+          "range": "up to 500 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "118 km/h",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "2.5 / 3.5 / 4.5 kWh (Roadster X); 4.5 / 9.1 kWh (Roadster X+)",
+          "Claimed Range": "252 km (IDC)",
+          "AC Charging Time": "5.9 hrs (0-80%)",
+          "Motor Power": "7 kW (peak)"
+        }
+      }
+    }
+  ]
+}

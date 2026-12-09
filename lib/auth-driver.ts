@@ -2,6 +2,7 @@ import NextAuth from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
 import bcrypt from "bcryptjs";
 import prisma from "@/lib/prisma";
+import { revalidateToken } from "@/lib/session-guard";
 import { driverAuthConfig } from "@/lib/auth-driver.config";
 
 export const {
@@ -11,6 +12,14 @@ export const {
   auth:     driverAuth,
 } = NextAuth({
   ...driverAuthConfig,
+  callbacks: {
+    ...driverAuthConfig.callbacks,
+    // Re-check the user every few minutes: ends sessions after a password change, deactivation or role change.
+    async jwt(params) {
+      const token = await driverAuthConfig.callbacks!.jwt!(params);
+      return token ? revalidateToken(token, ["DRIVER"]) : null;
+    },
+  },
   session: {
     strategy: "jwt",
     maxAge:   30 * 24 * 60 * 60, // 30 days

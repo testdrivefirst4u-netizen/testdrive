@@ -1,0 +1,3969 @@
+{
+  "brand": "hyundai",
+  "oemSite": "https://www.hyundai.com/in/en",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "hyundai-alcazar",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/alcazar/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). No machine-readable spec table in the Alcazar e-brochure; dimensions/fuel tank from the Alcazar pages text, displacement from page structured data. Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarboldkvtab2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Alcazar exterior - alcazarboldkvtab2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarboldkvmob2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Alcazar exterior - alcazarboldkvmob2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarboldkvpc2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Alcazar exterior - alcazarboldkvpc2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazar-skidplatebumper.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Alcazar exterior - alcazar skidplatebumper",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazar-alloy.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Alcazar exterior - alcazar alloy",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarinteriorinnerkv-pc.jpg",
+          "type": "interior",
+          "alt": "Hyundai Alcazar interior - alcazarinteriorinnerkv pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Interior/pc/smriti_feature.jpg",
+          "type": "interior",
+          "alt": "Hyundai Alcazar interior - smriti feature",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarmetalpedals.jpg",
+          "type": "interior",
+          "alt": "Hyundai Alcazar interior - alcazarmetalpedals",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarknightfrontseat.jpg",
+          "type": "interior",
+          "alt": "Hyundai Alcazar interior - alcazarknightfrontseat",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/booking-open/1strowand2ndrowcharge.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Alcazar image - 1strowand2ndrowcharge",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/booking-open/Magneticpad.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Alcazar image - Magneticpad",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/alcazar/interior"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pewter Silver"
+        },
+        {
+          "name": "Mystic Jadeite Green"
+        },
+        {
+          "name": "Timeless Black"
+        },
+        {
+          "name": "Mystic Jadeite Green Dual Tone"
+        },
+        {
+          "name": "Astra White"
+        },
+        {
+          "name": "Timeless Black Dual Tone"
+        },
+        {
+          "name": "Burnished Copper"
+        },
+        {
+          "name": "Evergreen Dual Tone"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Alcazar 1.5T MT Executive 7S",
+          "priceExShowroom": 1452700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 MT DSL Executive 7S",
+          "priceExShowroom": 1551800,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T MT Prestige 7S",
+          "priceExShowroom": 1683300,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 MT DSL Corporate 7S",
+          "priceExShowroom": 1746300,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Prestige 7S",
+          "priceExShowroom": 1810300,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Corporate 7S",
+          "priceExShowroom": 1883300,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T MT Platinum 7S",
+          "priceExShowroom": 1903300,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 MT DSL Platinum 7S",
+          "priceExShowroom": 1903300,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Signature 7S",
+          "priceExShowroom": 2097800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature 7S",
+          "priceExShowroom": 2097800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Signature 7S Knight Edition",
+          "priceExShowroom": 2111800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature 7S Knight Edition",
+          "priceExShowroom": 2111800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Signature 7S DT",
+          "priceExShowroom": 2112800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Platinum 7S DT",
+          "priceExShowroom": 2112800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature 7S DT",
+          "priceExShowroom": 2112800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Signature 6S",
+          "priceExShowroom": 2116800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature 6S",
+          "priceExShowroom": 2116800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature 6S DT",
+          "priceExShowroom": 2124800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5T DCT Signature 6S DT",
+          "priceExShowroom": 2131800,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Platinum 6S DT",
+          "priceExShowroom": 2131800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature Lounge",
+          "priceExShowroom": 2182700,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        },
+        {
+          "name": "Alcazar 1.5 AT DSL Signature Lounge DT",
+          "priceExShowroom": 2197700,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "6-speed manual / 7-speed DCT (1.5 Turbo GDi petrol); 6-speed manual / 6-speed automatic (1.5 CRDi diesel)",
+          "Fuel Type": "Petrol / Diesel",
+          "Engine Displacement": "1999 cc"
+        },
+        "Dimensions": {
+          "Length": "4560 mm",
+          "Width": "1800 mm",
+          "Height": "1710 mm",
+          "Fuel Tank Capacity": "50 L",
+          "Seating Capacity": "7"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround view Monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Dual zone automatic temperature control (DATC)",
+          "Ventilated Seats": "Front row",
+          "Cruise Control": "Smart Cruise Control with Stop & Go (SCC with S&G)",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Yes",
+          "Power Seats": "Driver seat electric 8 way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "29.46 cm (11.6\") Touchscreen Rear Seat Entertainment System (Passenger Side)",
+          "Speakers": "Bose premium sound 8 speaker system with front central speaker & sub-woofer",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "26.03 cm (10.25”) Multi display digital cluster",
+          "Navigation": "26.03 cm (10.25”) HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-aura",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/aura/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/aura.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Exterior/1600x580.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - 1600x580",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Highlights/pc/aura-front.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - aura front",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Exterior/1120x600_1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - 1120x600 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Exterior/1120x600_3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - 1120x600 3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Exterior/1120x600_2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - 1120x600 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Exterior/1120x600_4.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Aura exterior - 1120x600 4",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Interior/Pc/interior_pc1.jpg",
+          "type": "interior",
+          "alt": "Hyundai Aura interior - interior pc1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Interior/Pc/interior_mid_2tab.jpg",
+          "type": "interior",
+          "alt": "Hyundai Aura interior - interior mid 2tab",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Interior/Pc/interior_mid_2mob.jpg",
+          "type": "interior",
+          "alt": "Hyundai Aura interior - interior mid 2mob",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Interior/Pc/interior_mid_2pc.jpg",
+          "type": "interior",
+          "alt": "Hyundai Aura interior - interior mid 2pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Highlights/pc/aurainner-pc.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Aura image - aurainner pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Highlights/pc/tyre-revised.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Aura image - tyre revised",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/aura/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Typhoon Silver"
+        },
+        {
+          "name": "Starry Night"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Titan Grey"
+        }
+      ],
+      "variants": [
+        {
+          "name": "AURA 1.2 Kappa MT E",
+          "priceExShowroom": 599990,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 Kappa MT S",
+          "priceExShowroom": 699500,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 Kappa MT SX",
+          "priceExShowroom": 778700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 MT S CNG",
+          "priceExShowroom": 790700,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 MT Corporate CNG",
+          "priceExShowroom": 799700,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 Kappa MT SX(O)",
+          "priceExShowroom": 824700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 Kappa AMT SX+",
+          "priceExShowroom": 843700,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "AURA 1.2 MT SX CNG",
+          "priceExShowroom": 868700,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW (83 PS) @ 6000 rpm (petrol) / 50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "Max Torque": "113.8 Nm @ 4000 rpm (petrol) / 95.2 Nm @ 4000 rpm (CNG)",
+          "Transmission": "5-speed manual / Smart auto AMT",
+          "Fuel Type": "Petrol / CNG"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1680 mm",
+          "Height": "1520 mm",
+          "Wheelbase": "2450 mm",
+          "Fuel Tank Capacity": "37 L (CNG: 65 L water equivalent)",
+          "Tyre Size": "165/70 R14, 175/60 R15"
+        },
+        "Safety": {
+          "Airbags": "Driver",
+          "ABS": "Yes (with EBD)"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-creta",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/creta/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Highlights/home/cretakingknightinnerkv-pc.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - cretakingknightinnerkv pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-top-1600x580.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big top 1600x580",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-front-2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big 1120x600 front 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-front-3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big 1120x600 front 3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-front-4-rev_Front%20turn%20signal%20with%20sequential%20function.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big 1120x600 front 4 rev Front turn signal with sequential function",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-side-1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big 1120x600 side 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Exterior/pc/Hyundai-creta-suv-exterior-big-1120x600-side-2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta exterior - Hyundai creta suv exterior big 1120x600 side 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Interior/pc/Hyundai-creta-suv-interior-big-1120x600-1.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta interior - Hyundai creta suv interior big 1120x600 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Interior/pc/Hyundai-creta-suv-interior-big-1120x600-2.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta interior - Hyundai creta suv interior big 1120x600 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Highlights/pc/knightkingdashboard.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta interior - knightkingdashboard",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Highlights/pc/cretaknightkingfrontseatsunshade.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta interior - cretaknightkingfrontseatsunshade",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Creta/Highlights/knightking/cretakingmountain.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Creta image - cretakingmountain",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta/exterior"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Abyss Black"
+        },
+        {
+          "name": "King Limited Edition - Abyss Black Matte"
+        },
+        {
+          "name": "Abyss Black Matte"
+        },
+        {
+          "name": "Titan Grey Matte"
+        },
+        {
+          "name": "Starry Night"
+        },
+        {
+          "name": "Robust Emerald Pearl"
+        },
+        {
+          "name": "Titan Grey"
+        },
+        {
+          "name": "Atlas White with Abyss Black"
+        },
+        {
+          "name": "Atlas White"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Creta 1.5 MPi MT E",
+          "priceExShowroom": 1095700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT EX",
+          "priceExShowroom": 1211700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL E",
+          "priceExShowroom": 1269000,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT EX(O)",
+          "priceExShowroom": 1319200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL EX",
+          "priceExShowroom": 1381000,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT S(O)",
+          "priceExShowroom": 1425700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT S(O) Knight Edition",
+          "priceExShowroom": 1444200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT EX(O)",
+          "priceExShowroom": 1454700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL EX(O)",
+          "priceExShowroom": 1488200,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT SX",
+          "priceExShowroom": 1509400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT SX DT",
+          "priceExShowroom": 1524400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT S(O)",
+          "priceExShowroom": 1570700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL S(O)",
+          "priceExShowroom": 1599700,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL S(O) Knight Edition",
+          "priceExShowroom": 1618200,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL EX(O)",
+          "priceExShowroom": 1623200,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT SX Premium",
+          "priceExShowroom": 1639200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT SX Premium DT",
+          "priceExShowroom": 1654200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT King",
+          "priceExShowroom": 1727800,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi MT King DT",
+          "priceExShowroom": 1742800,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL S(O)",
+          "priceExShowroom": 1744700,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT SX Premium",
+          "priceExShowroom": 1783700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT SX Premium DT",
+          "priceExShowroom": 1798700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL SX Premium",
+          "priceExShowroom": 1807700,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL SX Premium DT",
+          "priceExShowroom": 1822700,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT King",
+          "priceExShowroom": 1868800,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT King Knight Edition",
+          "priceExShowroom": 1883300,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT King DT",
+          "priceExShowroom": 1883800,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL King",
+          "priceExShowroom": 1895300,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi MT DSL King DT",
+          "priceExShowroom": 1910300,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT King Lounge",
+          "priceExShowroom": 1921700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 MPi IVT King Lounge DT",
+          "priceExShowroom": 1936700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL King",
+          "priceExShowroom": 1983300,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 Turbo DCT King",
+          "priceExShowroom": 1991300,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL King DT",
+          "priceExShowroom": 1998300,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 Turbo DCT King DT",
+          "priceExShowroom": 2006300,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL King Knight Edition",
+          "priceExShowroom": 2016800,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL King Lounge",
+          "priceExShowroom": 2033200,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta 1.5 CRDi AT DSL King Lounge DT",
+          "priceExShowroom": 2048200,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1497 cc / 1493 cc / 1482 cc",
+          "Max Power": "84.4 kW (115 PS) @ 6300 rpm (1.5 MPi petrol) / 85 kW (116 PS) @ 4000 rpm (1.5 CRDi diesel) / 117.5 kW (160 PS) @ 5500 rpm (1.5 Turbo GDi petrol)",
+          "Max Torque": "143.8 Nm @ 4500 rpm / 250 Nm @ 1500-2750 rpm / 253 Nm @ 1500-3500 rpm",
+          "Transmission": "6-speed manual, iVT (petrol); 6-speed manual, 6-speed automatic (diesel); 7-speed DCT (turbo petrol)",
+          "Fuel Type": "Petrol / Diesel"
+        },
+        "Dimensions": {
+          "Length": "4330 mm",
+          "Width": "1790 mm",
+          "Height": "1635 mm (with roof rails)",
+          "Wheelbase": "2610 mm",
+          "Fuel Tank Capacity": "50 L",
+          "Tyre Size": "205/65 R16, 215/60 R17, 215/55 R18",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround view monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Smart panoramic sunroof",
+          "Climate Control": "Dual zone automatic temperature control (DATC)",
+          "Ventilated Seats": "Front row ventilated seats",
+          "Cruise Control": "Cruise control",
+          "Keyless Entry": "Smart key with push button start and motion sensor",
+          "Push Button Start": "Yes",
+          "Power Seats": "Electric 8 way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (10.25\") HD audio video navigation system",
+          "Speakers": "Bose premium sound 8 speaker system with front central speaker & sub-woofer",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "26.03 cm (10.25\") Multi display digital cluster",
+          "Navigation": "26.03 cm (10.25\") HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-creta-electric",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-ev.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaelectricwheels.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - cretaelectricwheels",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaelectric-orvm.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - cretaelectric orvm",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/exterior/creta-electric-front-1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - creta electric front 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/exterior/creta-electric-front-2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - creta electric front 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/exterior/creta-electric-front-3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - creta electric front 3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/exterior/creta-electric-front-4.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta Electric exterior - creta electric front 4",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/interior/cretaelectricinteriorbig.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta Electric interior - cretaelectricinteriorbig",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaev-dashboardoverview.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta Electric interior - cretaev dashboardoverview",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaelectricsportypedal.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta Electric interior - cretaelectricsportypedal",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaev-wirelesscharger.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta Electric interior - cretaev wirelesscharger",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaelectricbigknight.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Creta Electric image - cretaelectricbigknight",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-electric/highlights/pc/cretaev-allblack.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Creta Electric image - cretaev allblack",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-electric/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Fiery Red"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Starry Night"
+        },
+        {
+          "name": "Titanium Black"
+        },
+        {
+          "name": "Ecotronic Grey"
+        },
+        {
+          "name": "Golden Bronze"
+        },
+        {
+          "name": "Titanium Black Matte"
+        },
+        {
+          "name": "Atlas White with Black Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Creta 42 kWh Executive",
+          "priceExShowroom": 1802800,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Executive Tech",
+          "priceExShowroom": 1899900,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Premium",
+          "priceExShowroom": 1999900,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Executive (O) LR",
+          "priceExShowroom": 1999900,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 42 kWh Premium Dual Tone",
+          "priceExShowroom": 2015500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Premium [HC]",
+          "priceExShowroom": 2073500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Premium (HC) Dual Tone",
+          "priceExShowroom": 2088500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence",
+          "priceExShowroom": 2130500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence Knight Edition",
+          "priceExShowroom": 2145400,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence Dual Tone",
+          "priceExShowroom": 2145500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence Dual Tone Knight Edition",
+          "priceExShowroom": 2160400,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Smart (O) LR",
+          "priceExShowroom": 2193700,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence (HC)",
+          "priceExShowroom": 2203500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence (HC) Knight Edition",
+          "priceExShowroom": 2218400,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence (HC) Dual Tone",
+          "priceExShowroom": 2218500,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Smart (O) LR [HC]",
+          "priceExShowroom": 2226700,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 42 kWh Excellence (HC) Dual Tone Knight Edition",
+          "priceExShowroom": 2233400,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "42 kWh battery",
+          "power": "99 kW (135 PS)",
+          "range": "420 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR Knight Edition",
+          "priceExShowroom": 2382100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR Dual Tone Knight Edition",
+          "priceExShowroom": 2397100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR",
+          "priceExShowroom": 2407200,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR Dual Tone",
+          "priceExShowroom": 2422200,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR Lounge",
+          "priceExShowroom": 2434100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR [HC]",
+          "priceExShowroom": 2440200,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR Lounge Dual Tone",
+          "priceExShowroom": 2449100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR (HC) Knight Edition",
+          "priceExShowroom": 2455100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR (HC) Dual Tone",
+          "priceExShowroom": 2455200,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR (HC) Dual Tone Knight Edition",
+          "priceExShowroom": 2470100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR ( HC) Lounge",
+          "priceExShowroom": 2507100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        },
+        {
+          "name": "Creta 51.4 kWh Excellence LR ( HC) Lounge Dual Tone",
+          "priceExShowroom": 2522100,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "51.4 kWh battery",
+          "power": "126 kW (171 PS)",
+          "range": "510 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "Single speed reduction gear",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "42 kWh / 51.4 kWh",
+          "Claimed Range": "420 km (42 kWh) / 510 km (51.4 kWh), MIDC Part 1 + Part 2",
+          "DC Fast Charging Time": "39 min (10-80%)",
+          "AC Charging Time": "6 hrs (42 kWh) / 7 hrs 15 min (51.4 kWh), 10-100% with 7.4 kW AC charger",
+          "Motor Power": "99 kW (135 PS) / 126 kW (171 PS)"
+        },
+        "Dimensions": {
+          "Length": "4340 mm",
+          "Width": "1790 mm",
+          "Height": "1655 mm (with roof rails)",
+          "Wheelbase": "2610 mm",
+          "Tyre Size": "215/60 R17"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround view Monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Voice enabled smart panoramic sunroof",
+          "Climate Control": "Dual Zone Automatic Temperature Control (DATC) with touch function",
+          "Ventilated Seats": "Front row ventilated seats",
+          "Cruise Control": "Smart Cruise Control with Stop & Go (SCC with S&G)",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Yes",
+          "Power Seats": "Electric 8 way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (10.25”) HD audio video navigation system",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple Carplay",
+          "Speakers": "Bose premium sound 8 speaker system with front central speaker & sub-woofer",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "26.03 cm (10.25\") Multi display digital cluster",
+          "Navigation": "26.03 cm (10.25”) HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "creta-n-line",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/creta-n-line.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/pc/innerkv-PC_revised.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta N Line exterior - innerkv PC revised",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/knight/cretanlinediffuserdesign.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta N Line exterior - cretanlinediffuserdesign",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/knight/cretanlinefrontgrilsplitter.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta N Line exterior - cretanlinefrontgrilsplitter",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/knight/cretanlinetailight.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta N Line exterior - cretanlinetailight",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/knight/cretanlinehorizonlamp.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Creta N Line exterior - cretanlinehorizonlamp",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/Interior/pc/front.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta N Line interior - front",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/Interior/pc/side.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta N Line interior - side",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/Interior/pc/rear.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta N Line interior - rear",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/Interior/pc/CRETA%20N%20Line%20-%20interior%20-top%20big%20image.jpg",
+          "type": "interior",
+          "alt": "Hyundai Creta N Line interior - CRETA N Line   interior  top big image",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/pc/cretanlineinner-pc.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Creta N Line image - cretanlineinner pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/creta-n-line/highlights/knight/cretanlinebig3.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Creta N Line image - cretanlinebig3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/creta-n-line/exterior"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ecotronic Grey Matte"
+        },
+        {
+          "name": "Titanium Black"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Titanium Black Matte"
+        },
+        {
+          "name": "Atlas White with Black Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Creta N Line 1.5 Turbo MT N10",
+          "priceExShowroom": 1903300,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta N Line 1.5 Turbo MT N10 DT",
+          "priceExShowroom": 1918300,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta N Line 1.5 Turbo DCT N10",
+          "priceExShowroom": 1994990,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "Creta N Line 1.5 Turbo DCT N10 DT",
+          "priceExShowroom": 2009990,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1482 cc",
+          "Max Power": "117.5 kW (160 PS) @ 5500 rpm",
+          "Max Torque": "253 Nm @ 1500-3500 rpm",
+          "Transmission": "6-speed manual / 7-speed DCT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4330 mm",
+          "Width": "1790 mm",
+          "Height": "1635 mm (with roof rails)",
+          "Wheelbase": "2610 mm",
+          "Fuel Tank Capacity": "50 L",
+          "Tyre Size": "215/55 R18"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround view monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Smart panoramic sunroof",
+          "Climate Control": "Dual zone automatic temperature control (DATC)",
+          "Ventilated Seats": "Front row ventilated seats",
+          "Cruise Control": "Cruise control",
+          "Keyless Entry": "Smart key with push button start and motion sensor",
+          "Push Button Start": "Yes",
+          "Power Seats": "Electric 8 way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (10.25\") HD audio video navigation system",
+          "Speakers": "Bose premium sound 8 speaker system with front central speaker & sub-woofer",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "26.03 cm (10.25\") Multi display digital cluster",
+          "Navigation": "26.03 cm (10.25\") HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-exter",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/exter/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/exter.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/Highlights/externewinnerkv-pc.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - externewinnerkv pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/exterior/ext-bold-grille.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - ext bold grille",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/exterior/ext-led.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - ext led",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/exterior/ext-rear-spoiler.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - ext rear spoiler",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/exterior/ext-bold-skid-plates.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - ext bold skid plates",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/exterior/ext-wheel-arch.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Exter exterior - ext wheel arch",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/interior/exter-int-bigimage-pc.jpg",
+          "type": "interior",
+          "alt": "Hyundai Exter interior - exter int bigimage pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/3D-carbon-pattern-dashboard-finish.jpg",
+          "type": "interior",
+          "alt": "Hyundai Exter interior - 3D carbon pattern dashboard finish",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/folding-driver-armrest.jpg",
+          "type": "interior",
+          "alt": "Hyundai Exter interior - folding driver armrest",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/interior/exter-dcut.jpg",
+          "type": "interior",
+          "alt": "Hyundai Exter interior - exter dcut",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/golden-bronze-metallic.png",
+          "type": "gallery",
+          "alt": "Hyundai Exter image - golden bronze metallic",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/titanium-black-pearl.png",
+          "type": "gallery",
+          "alt": "Hyundai Exter image - titanium black pearl",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/exter/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Abyss Black Knight"
+        },
+        {
+          "name": "Abyss black"
+        },
+        {
+          "name": "Ranger Khaki",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/ranger-khaki.png"
+        },
+        {
+          "name": "Starry Night",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/starry-night.png"
+        },
+        {
+          "name": "Atlas White",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/atlas-white.png"
+        },
+        {
+          "name": "Titan Grey",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/titan-grey.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "EXTER 1.2 Kappa MT HX 2",
+          "priceExShowroom": 580600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 3",
+          "priceExShowroom": 636600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 3",
+          "priceExShowroom": 699900,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 2",
+          "priceExShowroom": 704400,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 4",
+          "priceExShowroom": 734600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 3",
+          "priceExShowroom": 754100,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6",
+          "priceExShowroom": 805600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 4+",
+          "priceExShowroom": 816600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6 Knight Edition",
+          "priceExShowroom": 820500,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6 DT",
+          "priceExShowroom": 820600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 4",
+          "priceExShowroom": 837100,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 8",
+          "priceExShowroom": 846600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 6",
+          "priceExShowroom": 865600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 6 Knight Edition",
+          "priceExShowroom": 880500,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 6 DT",
+          "priceExShowroom": 880600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6",
+          "priceExShowroom": 904100,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 8",
+          "priceExShowroom": 918600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6 Knight Edition",
+          "priceExShowroom": 919000,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 6 DT",
+          "priceExShowroom": 919100,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa MT HX 8",
+          "priceExShowroom": 951100,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 10",
+          "priceExShowroom": 952600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 10 Knight Edition",
+          "priceExShowroom": 967500,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "EXTER 1.2 Kappa AMT HX 10 DT",
+          "priceExShowroom": 967600,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW (83 PS) @ 6000 rpm (petrol) / 50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "Max Torque": "113.8 Nm @ 4000 rpm (petrol) / 95.2 Nm @ 4000 rpm (CNG)",
+          "Transmission": "5-speed manual / Smart auto AMT",
+          "Fuel Type": "Petrol / CNG"
+        },
+        "Dimensions": {
+          "Length": "3830 mm",
+          "Width": "1723 mm",
+          "Height": "1643 mm",
+          "Wheelbase": "2450 mm",
+          "Fuel Tank Capacity": "37 L (CNG: 60 L water equivalent)",
+          "Tyre Size": "165/70 R14, 175/65 R15",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Rear parking camera",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric sunroof",
+          "Climate Control": "Fully automatic temperature control",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm (8\") HD audio video navigation system",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay**",
+          "Speakers": "Front & rear speakers",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "Digital cluster with colour TFT MID",
+          "Navigation": "20.32 cm (8\") HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-grand-i10-nios",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/grand-i10-nios.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Highlights/Grandi10niosnew/innerkvnioscng-PC.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - innerkvnioscng PC",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Exterior/pc/Ext_1120x600.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - Ext 1120x600",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Exterior/pc/Ext_1120x600_1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - Ext 1120x600 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Exterior/pc/Exterior_Front_1120x600.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - Exterior Front 1120x600",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Exterior/pc/Ext_1120x600_3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - Ext 1120x600 3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Exterior/pc/Exterior_1120x600_Diamond%20cut%20alloy%20wheels.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Grand i10 NIOS exterior - Exterior 1120x600 Diamond cut alloy wheels",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Interior/pc/Dual%20tone%20grey%20interiors_1120x600.jpg",
+          "type": "interior",
+          "alt": "Hyundai Grand i10 NIOS interior - Dual tone grey interiors 1120x600",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Interior/pc/Sporty-Black-Interiors-with-Red-Inserts_712x384.jpg",
+          "type": "interior",
+          "alt": "Hyundai Grand i10 NIOS interior - Sporty Black Interiors with Red Inserts 712x384",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Interior/pc/Sporty-Black-Interiors-with-Red-Inserts_290x155.jpg",
+          "type": "interior",
+          "alt": "Hyundai Grand i10 NIOS interior - Sporty Black Interiors with Red Inserts 290x155",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Interior/pc/Sporty-Black-Interiors-with-Red-Inserts_1120x600.jpg",
+          "type": "interior",
+          "alt": "Hyundai Grand i10 NIOS interior - Sporty Black Interiors with Red Inserts 1120x600",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Highlights/pc/niosafetypc1.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Grand i10 NIOS image - niosafetypc1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Grand-i10-Nios/Highlights/Grandi10niosnew/nios-vibe-pc.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Grand i10 NIOS image - nios vibe pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/grand-i10-nios/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Fiery Red"
+        },
+        {
+          "name": "Titanium Black"
+        },
+        {
+          "name": "Titan Grey Matte"
+        },
+        {
+          "name": "Typhoon Silver"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Titan Grey"
+        },
+        {
+          "name": "Aqua Teal"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa MT Era",
+          "priceExShowroom": 559700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa MT Magna",
+          "priceExShowroom": 638900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 MT Corporate",
+          "priceExShowroom": 661900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa MT Sportz",
+          "priceExShowroom": 694400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 MT Sportz Vibe",
+          "priceExShowroom": 717300,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 MT Sportz(O)",
+          "priceExShowroom": 719400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 AMT Corporate",
+          "priceExShowroom": 722900,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Dual MT Magna CNG",
+          "priceExShowroom": 735200,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa AMT Sportz",
+          "priceExShowroom": 746400,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa MT Asta",
+          "priceExShowroom": 758600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 AMT Sportz Vibe",
+          "priceExShowroom": 769300,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 AMT Sportz(O)",
+          "priceExShowroom": 773400,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 AMT Sportz(O) Vibe",
+          "priceExShowroom": 781300,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Dual MT Sportz CNG",
+          "priceExShowroom": 785200,
+          "fuelType": "CNG",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "torque": "95.2 Nm @ 4000 rpm (CNG)",
+          "range": null
+        },
+        {
+          "name": "Grand i10 NIOS 1.2 Kappa AMT Asta",
+          "priceExShowroom": 810500,
+          "fuelType": "Petrol",
+          "transmission": "AMT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "113.8 Nm @ 4000 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW (83 PS) @ 6000 rpm (petrol) / 50.5 kW (69 PS) @ 6000 rpm (CNG)",
+          "Max Torque": "113.8 Nm @ 4000 rpm (petrol) / 95.2 Nm @ 4000 rpm (CNG)",
+          "Transmission": "5-speed manual / Smart auto AMT",
+          "Fuel Type": "Petrol / CNG"
+        },
+        "Dimensions": {
+          "Length": "3815 mm",
+          "Width": "1680 mm",
+          "Height": "1520 mm",
+          "Wheelbase": "2450 mm",
+          "Fuel Tank Capacity": "37 L (CNG: 60 L water equivalent)",
+          "Tyre Size": "165/70 R14, 175/60 R15"
+        },
+        "Safety": {
+          "Airbags": "Driver",
+          "ABS": "Yes (with EBD)",
+          "Rear Camera": "Rear camera with static guidelines",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Keyless Entry",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.25 cm (8\") touchscreen display audio with smart phone navigation",
+          "Apple CarPlay / Android Auto": "Android Auto & Apple CarPlay",
+          "Speakers": "Front & rear speakers",
+          "Navigation": "20.25 cm (8\") touchscreen display audio with smart phone navigation"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-ioniq-5",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/ioniq-5.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site). Price API variant label says \"72.6 kWh\" while the brochure and price page state 84 kWh; recorded 84 kWh.",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/headlamps.jpg",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - headlamps",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/tail-lights.jpg",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - tail lights",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/flush-door.jpg",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - flush door",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/aero-alloy.jpg",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - aero alloy",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/ioniq-front.png",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - ioniq front",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/exterior/ioniq-side.png",
+          "type": "exterior",
+          "alt": "Hyundai IONIQ 5 exterior - ioniq side",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/interior/interiortab1-ioniq.jpg",
+          "type": "interior",
+          "alt": "Hyundai IONIQ 5 interior - interiortab1 ioniq",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/interior/ioniq-sunroof.jpg",
+          "type": "interior",
+          "alt": "Hyundai IONIQ 5 interior - ioniq sunroof",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/interior/ioniq-dashboard.jpg",
+          "type": "interior",
+          "alt": "Hyundai IONIQ 5 interior - ioniq dashboard",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/interior/ioniq-steering.jpg",
+          "type": "interior",
+          "alt": "Hyundai IONIQ 5 interior - ioniq steering",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/highlights/feature-collage-1.jpg",
+          "type": "gallery",
+          "alt": "Hyundai IONIQ 5 image - feature collage 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/highlights/feature-collage-2.jpg",
+          "type": "gallery",
+          "alt": "Hyundai IONIQ 5 image - feature collage 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/ioniq-5/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Midnight Black Pearl",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/Color/midnight-black-pearl.jpg"
+        },
+        {
+          "name": "Titan Grey",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/Color/titan-grey.jpg"
+        },
+        {
+          "name": "Optic White",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/Color/optic-white.jpg"
+        },
+        {
+          "name": "Gravity Gold Matte",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/ioniq-5/Color/gravity-gold-matte.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "IONIQ 5",
+          "priceExShowroom": 5570600,
+          "fuelType": "Electric",
+          "transmission": "Automatic (single speed)",
+          "engine": "84 kWh battery",
+          "power": "168 kW (228.5 PS)",
+          "range": "690 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "Single speed reduction gear",
+          "Drivetrain": "Rear wheel drive (RWD)",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "84 kWh",
+          "Claimed Range": "Up to 690 km (ARAI, as stated on price page)",
+          "DC Fast Charging Time": "18 min (10-80%, 350 kW charger)",
+          "AC Charging Time": "7 h 35 min (10-100%, 11 kW AC charger)",
+          "Motor Power": "168 kW (228.5 PS)"
+        },
+        "Dimensions": {
+          "Length": "4655 mm",
+          "Width": "1890 mm",
+          "Height": "1625 mm (without shark fin antenna)",
+          "Wheelbase": "3000 mm",
+          "Tyre Size": "255/45 R20"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-tucson",
+      "found": false,
+      "notes": "not listed on OEM India site (find-a-car/tucson redirects to the Hyundai India blog; model absent from site navigation and price API)",
+      "images": [],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    },
+    {
+      "slug": "hyundai-venue",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/venue/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/venue.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue/venue-inner-kv-banner.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venue inner kv banner",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venuefirstbigimage1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venuefirstbigimage1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextfront1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venueextfront1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextfront2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venueextfront2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextside1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venueextside1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextside2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venueextside2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Exterior/pc/venueextrear1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue exterior - venueextrear1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Interior/pc/venueintbigimg-1.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue interior - venueintbigimg 1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Interior/pc/venueintbigimg-2.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue interior - venueintbigimg 2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Interior/pc/venueintimg1.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue interior - venueintimg1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Interior/pc/venueintimg2.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue interior - venueintimg2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/titanium-black-knight.png",
+          "type": "gallery",
+          "alt": "Hyundai Venue image - titanium black knight",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mystic sapphire",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/mystic-sapphire.jpg"
+        },
+        {
+          "name": "Hazel blue",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/hazel-blue.jpg"
+        },
+        {
+          "name": "Dragon red",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/dragon-red.jpg"
+        },
+        {
+          "name": "Atlas white",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/atlas-white.jpg"
+        },
+        {
+          "name": "Titan grey",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/titan-grey.jpg"
+        },
+        {
+          "name": "Abyss black",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Venue/Color/abyss-black.jpg"
+        },
+        {
+          "name": "Atlas white with abyss black roof"
+        },
+        {
+          "name": "Hazel blue with abyss black roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "VENUE 1.2 Kappa MT HX2",
+          "priceExShowroom": 799900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo MT HX2",
+          "priceExShowroom": 896100,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX4",
+          "priceExShowroom": 903400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX5",
+          "priceExShowroom": 958100,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX5 Knight",
+          "priceExShowroom": 973000,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo MT HX5",
+          "priceExShowroom": 995600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX 5+",
+          "priceExShowroom": 999900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi MT DSL HX2",
+          "priceExShowroom": 999900,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX 5+ DT",
+          "priceExShowroom": 1020400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX6T",
+          "priceExShowroom": 1091500,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX5",
+          "priceExShowroom": 1097100,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX6T Knight",
+          "priceExShowroom": 1106400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi MT DSL HX5",
+          "priceExShowroom": 1107600,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX6T DT",
+          "priceExShowroom": 1109500,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.2 Kappa MT HX6T DT Knight",
+          "priceExShowroom": 1124400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi MT DSL HX5 Knight",
+          "priceExShowroom": 1126500,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo MT HX8",
+          "priceExShowroom": 1196900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX5",
+          "priceExShowroom": 1202100,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo MT HX8 DT",
+          "priceExShowroom": 1214900,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX6",
+          "priceExShowroom": 1223000,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX6 DT",
+          "priceExShowroom": 1241000,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi MT DSL HX7",
+          "priceExShowroom": 1289800,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX8",
+          "priceExShowroom": 1305400,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi MT DSL HX7 DT",
+          "priceExShowroom": 1307800,
+          "fuelType": "Diesel",
+          "transmission": "MT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX8 DT",
+          "priceExShowroom": 1323400,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX 8",
+          "priceExShowroom": 1384600,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX 8 Knight",
+          "priceExShowroom": 1399500,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX 8 DT",
+          "priceExShowroom": 1402600,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX 8 DT Knight",
+          "priceExShowroom": 1417500,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX10",
+          "priceExShowroom": 1470300,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX10 Knight",
+          "priceExShowroom": 1484400,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX10 DT",
+          "priceExShowroom": 1488300,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.0 Turbo DCT HX10 DT Knight",
+          "priceExShowroom": 1502400,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX10",
+          "priceExShowroom": 1572700,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE 1.5 CRDi AT DSL HX10 DT",
+          "priceExShowroom": 1590700,
+          "fuelType": "Diesel",
+          "transmission": "AT",
+          "engine": "1493 cc",
+          "power": "85 kW (116 PS) @ 4000 rpm",
+          "torque": "250 Nm @ 1500-2750 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc / 998 cc / 1493 cc",
+          "Max Power": "61 kW (83 PS) @ 6000 rpm (1.2 MPi) / 88.3 kW (120 PS) @ 6000 rpm (1.0 Turbo GDi) / 85 kW (116 PS) @ 4000 rpm (1.5 CRDi)",
+          "Max Torque": "114.7 Nm @ 4200 rpm / 172 Nm @ 1500-4000 rpm / 250 Nm @ 1500-2750 rpm",
+          "Transmission": "5-speed manual (1.2); 6-speed manual, 7-speed DCT (1.0 turbo); 6-speed manual, 6-speed automatic (diesel)",
+          "Fuel Type": "Petrol / Diesel"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1800 mm",
+          "Height": "1665 mm (with roof rails)",
+          "Wheelbase": "2520 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Tyre Size": "195/65 R15, 215/60 R16",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround View Monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Smart electric sunroof",
+          "Climate Control": "Fully automatic temperature control",
+          "Ventilated Seats": "Front row ventilated seats",
+          "Cruise Control": "Smart Cruise Control with Stop & Go (SCC with S&G)",
+          "Power Seats": "Electric 4-way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (12.3”) ccNC navigation system",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "Bose premium sound 8 speaker system",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "31.24 cm (12.3”) Full digital display cluster",
+          "Navigation": "31.24 cm (12.3”) ccNC navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-venue-n-line",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/venue-n-line.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/quad-beam-led.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - quad beam led",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/diamond-cut-alloy-wheel.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - diamond cut alloy wheel",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/high-mounted-stop-lamp.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - high mounted stop lamp",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/LED_sequential_lights.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - LED sequential lights",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/bridge-type-roof-rails.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - bridge type roof rails",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/exterior/dark-chrome-radiator-grille-with-N-Line-emblem.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Venue N Line exterior - dark chrome radiator grille with N Line emblem",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/interior/N-Line-exclusive-steering-wheel.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue N Line interior - N Line exclusive steering wheel",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/interior/sporty-black-leather-seats-with-N-branding.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue N Line interior - sporty black leather seats with N branding",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/interior/crashpad-with-VENUE-branding.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue N Line interior - crashpad with VENUE branding",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/interior/sporty-metal-pedals.jpg",
+          "type": "interior",
+          "alt": "Hyundai Venue N Line interior - sporty metal pedals",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/pre-booking/led-sequential-turn-indicators.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Venue N Line image - led sequential turn indicators",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/pre-booking/twin-tip-exhaust.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Venue N Line image - twin tip exhaust",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/venue-n-line/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Dragon Red",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/dragon-red.jpg"
+        },
+        {
+          "name": "Dragon Red Dual Tone",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/dragon-red-dual-tone.jpg"
+        },
+        {
+          "name": "Hazel Blue",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/hazel-blue.jpg"
+        },
+        {
+          "name": "Atlas White Dual Tone",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/atlas-white-dual-tone.jpg"
+        },
+        {
+          "name": "Abyss Black",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/abyss-black.jpg"
+        },
+        {
+          "name": "Atlas White",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/atlas-white.jpg"
+        },
+        {
+          "name": "Hazel Blue Dual Tone",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/hazel-blue-dual-tone.jpg"
+        },
+        {
+          "name": "Titan Grey",
+          "imageUrl": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/venue-n-line/color/titan-grey.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "VENUE N Line 1.0 Turbo MT N6",
+          "priceExShowroom": 1068600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE N Line 1.0 Turbo MT N6 DT",
+          "priceExShowroom": 1086600,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE N Line 1.0 Turbo DCT N6",
+          "priceExShowroom": 1158600,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE N Line 1.0 Turbo DCT N6 DT",
+          "priceExShowroom": 1176600,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE N Line 1.0 Turbo DCT N10",
+          "priceExShowroom": 1551200,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "VENUE N Line 1.0 Turbo DCT N10 DT",
+          "priceExShowroom": 1569200,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc",
+          "Max Power": "88.3 kW (120 PS) @ 6000 rpm",
+          "Max Torque": "172 Nm @ 1500-4000 rpm",
+          "Transmission": "6-speed manual / 7-speed DCT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1800 mm",
+          "Height": "1665 mm (with roof rails)",
+          "Wheelbase": "2520 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Tyre Size": "215/55 R17",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Hyundai SmartSense (on select variants)",
+          "Rear Camera": "Surround View Monitor (SVM)",
+          "ISOFIX": "Yes",
+          "Traction Control": "Traction control modes (Sand, Mud, Snow)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Voice enabled smart electric sunroof",
+          "Climate Control": "Fully automatic temperature control",
+          "Ventilated Seats": "Front row ventilated seats",
+          "Cruise Control": "Smart Cruise Control with Stop & Go (SCC with S&G)",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Yes",
+          "Power Seats": "Electric 4-way"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (12.3”) ccNC navigation system",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "Bose premium sound 8 speaker system",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "31.24 cm (12.3”) Full Digital display cluster",
+          "Navigation": "31.24 cm (12.3”) ccNC navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-verna",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/verna/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/verna.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/dual_led-projector-headlamp.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - dual led projector headlamp",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/black_chrome-radiator-grille.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - black chrome radiator grille",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/diamond_cut-alloys.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - diamond cut alloys",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/bold_bumper-design.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - bold bumper design",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/aerodynamic-rear-spoiler.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - aerodynamic rear spoiler",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Exterior/verna_front.jpg",
+          "type": "exterior",
+          "alt": "Hyundai Verna exterior - verna front",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Interior/verna-interior-dashboard.jpg",
+          "type": "interior",
+          "alt": "Hyundai Verna interior - verna interior dashboard",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Interior/dashboard.jpg",
+          "type": "interior",
+          "alt": "Hyundai Verna interior - dashboard",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Interior/integrated_displays.jpg",
+          "type": "interior",
+          "alt": "Hyundai Verna interior - integrated displays",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Interior/d_cut-steering-wheel.jpg",
+          "type": "interior",
+          "alt": "Hyundai Verna interior - d cut steering wheel",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Convenience/surround_view-monitor.jpg",
+          "type": "gallery",
+          "alt": "Hyundai Verna image - surround view monitor",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Verna/Highlights/abyss-black_5.png",
+          "type": "gallery",
+          "alt": "Hyundai Verna image - abyss black 5",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/verna/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Polar White"
+        },
+        {
+          "name": "Ebony Black"
+        },
+        {
+          "name": "Silver Metallic"
+        },
+        {
+          "name": "Fiery Red Metallic"
+        },
+        {
+          "name": "Diamond Silver"
+        }
+      ],
+      "variants": [
+        {
+          "name": "VERNA 1.5 MPi MT HX 2",
+          "priceExShowroom": 1099200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 4",
+          "priceExShowroom": 1232700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 6",
+          "priceExShowroom": 1326700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 6 DT",
+          "priceExShowroom": 1341700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 6+",
+          "priceExShowroom": 1388700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 6+ DT",
+          "priceExShowroom": 1403700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 6",
+          "priceExShowroom": 1447700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 6 DT",
+          "priceExShowroom": 1462700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 8",
+          "priceExShowroom": 1495700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 6+",
+          "priceExShowroom": 1504700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi MT HX 8 DT",
+          "priceExShowroom": 1510700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 6+ DT",
+          "priceExShowroom": 1519700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 8",
+          "priceExShowroom": 1616700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 8 DT",
+          "priceExShowroom": 1631700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi MT HX 8",
+          "priceExShowroom": 1635700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi MT HX 8 DT",
+          "priceExShowroom": 1650700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 10",
+          "priceExShowroom": 1722700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 MPi IVT HX 10 DT",
+          "priceExShowroom": 1737700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1497 cc",
+          "power": "84.4 kW (115 PS) @ 6300 rpm",
+          "torque": "143.8 Nm @ 4500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi DCT HX 8",
+          "priceExShowroom": 1764700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi DCT HX 8 DT",
+          "priceExShowroom": 1779700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi DCT HX 10",
+          "priceExShowroom": 1832700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        },
+        {
+          "name": "VERNA 1.5 Turbo GDi DCT HX 10 DT",
+          "priceExShowroom": 1847700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "1482 cc",
+          "power": "117.5 kW (160 PS) @ 5500 rpm",
+          "torque": "253 Nm @ 1500-3500 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1497 cc / 1482 cc",
+          "Max Power": "84.4 kW (115 PS) @ 6300 rpm (1.5 MPi) / 117.5 kW (160 PS) @ 5500 rpm (1.5 Turbo GDi)",
+          "Max Torque": "143.8 Nm @ 4500 rpm / 253 Nm @ 1500-3500 rpm",
+          "Transmission": "6-speed manual & iVT (MPi); 6-speed manual & 7-speed DCT (Turbo)",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "4565 mm",
+          "Width": "1765 mm",
+          "Height": "1475 mm",
+          "Wheelbase": "2670 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Tyre Size": "185/65 R15, 205/55 R16",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain, Center side",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Surround view monitor (SVM)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Electric sunroof",
+          "Climate Control": "Fully automatic temperature control",
+          "Ventilated Seats": "Front ventilated seats",
+          "Cruise Control": "Cruise control",
+          "Keyless Entry": "Smart key with push button start",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (10.25\") HD audio video navigation system",
+          "Speakers": "Front & rear speakers",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "26.03 cm (10.25\") Multi display digital cluster",
+          "Navigation": "26.03 cm (10.25\") HD audio video navigation system"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-i20",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/i20/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from page structured data (no swatch hex or per-colour images exposed; 360 colour API returns empty).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Exterior/pc/i20pe_exttab11.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20pe exttab11",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Exterior/pc/i20pe_exttab1.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20pe exttab1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Exterior/pc/i20pe_exttab2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20pe exttab2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Exterior/pc/i20pe_exttab3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20pe exttab3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Highlights/knight/i20sidestudiobig.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20sidestudiobig",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Exterior/pc/i20pe_exttab5.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 exterior - i20pe exttab5",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Highlights/knight/i20interiorbig1.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 interior - i20interiorbig1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Interior/pc/big-image1.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 interior - big image1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Interior/pc/i20peint2.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 interior - i20peint2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Interior/pc/smart_entry_with_push_button_startstop.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 interior - smart entry with push button startstop",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Highlights/knight/i20finbig.jpg",
+          "type": "gallery",
+          "alt": "Hyundai i20 image - i20finbig",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20/Highlights/knight/i20knightbig.jpg",
+          "type": "gallery",
+          "alt": "Hyundai i20 image - i20knightbig",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Amazon Grey"
+        },
+        {
+          "name": "Titan Grey"
+        },
+        {
+          "name": "Fiery Red"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Atlas White with Abyss Black"
+        },
+        {
+          "name": "Starry Night"
+        },
+        {
+          "name": "Titan Grey Matte"
+        },
+        {
+          "name": "Abyss Black - Knight"
+        }
+      ],
+      "variants": [
+        {
+          "name": "i20 1.2 Kappa MT ERA",
+          "priceExShowroom": 599700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT Magna Executive",
+          "priceExShowroom": 676100,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT Magna",
+          "priceExShowroom": 706400,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT Sportz",
+          "priceExShowroom": 786700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT Sportz (O)",
+          "priceExShowroom": 840200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT Sportz (O) Knight Edition",
+          "priceExShowroom": 849200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT ASTA",
+          "priceExShowroom": 872700,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT Sportz",
+          "priceExShowroom": 887700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT ASTA (O)",
+          "priceExShowroom": 926200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT Sportz (O)",
+          "priceExShowroom": 932200,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa MT ASTA (O) DT",
+          "priceExShowroom": 941200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "1197 cc",
+          "power": "61 kW (83 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT ASTA (O)",
+          "priceExShowroom": 1045200,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT ASTA (O) Knight Edition",
+          "priceExShowroom": 1054700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT ASTA (O) DT",
+          "priceExShowroom": 1060200,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 1.2 Kappa IVT ASTA (O) DT Knight Edition",
+          "priceExShowroom": 1069700,
+          "fuelType": "Petrol",
+          "transmission": "IVT",
+          "engine": "1197 cc",
+          "power": "64.7 kW (88 PS) @ 6000 rpm",
+          "torque": "114.7 Nm @ 4200 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW (83 PS) @ 6000 rpm (MT) / 64.7 kW (88 PS) @ 6000 rpm (iVT)",
+          "Max Torque": "114.7 Nm @ 4200 rpm",
+          "Transmission": "5-speed manual / iVT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1775 mm",
+          "Height": "1505 mm",
+          "Wheelbase": "2580 mm",
+          "Fuel Tank Capacity": "37 L",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Driver & passenger, Side & curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Rear camera with dynamic guidelines",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Smart electric sunroof",
+          "Climate Control": "FATC with digital display",
+          "Cruise Control": "Cruise Control",
+          "Keyless Entry": "Smart Key",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm (8\") touchscreen infotainment system",
+          "Apple CarPlay / Android Auto": "Wireless Apple Carplay & Android Auto",
+          "Speakers": "Bose Premium 7 Speaker System",
+          "Connected Car Tech": "Hyundai Bluelink",
+          "Instrument Cluster": "Digital cluster with TFT multi information display (MID)"
+        }
+      }
+    },
+    {
+      "slug": "hyundai-i20-n-line",
+      "found": true,
+      "sourceUrl": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights",
+      "notes": "Variant prices are ex-showroom New Delhi from the site price API (api.hyundai.co.in getPriceByModelAndCity). Engine/dimension specs from the official e-brochure (https://www.hyundai.com/content/dam/hyundai/in/en/data/brochure/i20-n-line.pdf). Safety/comfort/infotainment values are from the features page trim table (feature present on at least one trim; label as on top trim where available). Colour names from the e-brochure colour page (no hex or per-colour images exposed on the site).",
+      "images": [
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/pc/i20nlineinnerkv-pc.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20nlineinnerkv pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/knight/i20nlineexteriorkv2.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20nlineexteriorkv2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/pc/i20-nline-Highlight-big-section-pc3.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20 nline Highlight big section pc3",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/knight/i20nlineexteriorkv.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20nlineexteriorkv",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/pc/i20nlineautoheadlamps.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20nlineautoheadlamps",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/knight/i20nlinefrontgrille.jpg",
+          "type": "exterior",
+          "alt": "Hyundai i20 N Line exterior - i20nlinefrontgrille",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Interior/pc/i20-nline-Interior-big1.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 N Line interior - i20 nline Interior big1",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Interior/pc/i20-nline-Interior-big2.jpg",
+          "type": "interior",
+          "alt": "Hyundai i20 N Line interior - i20 nline Interior big2",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/interior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/knight/i20nlinezshapeline.jpg",
+          "type": "gallery",
+          "alt": "Hyundai i20 N Line image - i20nlinezshapeline",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/exterior"
+        },
+        {
+          "url": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/i20-n-line/Highlights/pc/i20-n-line5pc.jpg",
+          "type": "gallery",
+          "alt": "Hyundai i20 N Line image - i20 n line5pc",
+          "sourcePage": "https://www.hyundai.com/in/en/find-a-car/i20-n-line/highlights"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Thunder Blue with Black Roof"
+        },
+        {
+          "name": "Atlas White with Black Roof"
+        },
+        {
+          "name": "Titanium Black"
+        },
+        {
+          "name": "Atlas White"
+        },
+        {
+          "name": "Starry Night"
+        },
+        {
+          "name": "Titan Grey"
+        }
+      ],
+      "variants": [
+        {
+          "name": "i20 N Line 1.0 Turbo MT N 6",
+          "priceExShowroom": 937200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 N Line 1.0 Turbo MT N 8",
+          "priceExShowroom": 1068200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 N Line 1.0 Turbo MT N 8 DT",
+          "priceExShowroom": 1083200,
+          "fuelType": "Petrol",
+          "transmission": "MT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 N Line 1.0 Turbo DCT N 8",
+          "priceExShowroom": 1168700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        },
+        {
+          "name": "i20 N Line 1.0 Turbo DCT N 8 DT",
+          "priceExShowroom": 1183700,
+          "fuelType": "Petrol",
+          "transmission": "DCT",
+          "engine": "998 cc",
+          "power": "88.3 kW (120 PS) @ 6000 rpm",
+          "torque": "172 Nm @ 1500-4000 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc",
+          "Max Power": "88.3 kW (120 PS) @ 6000 rpm",
+          "Max Torque": "172 Nm @ 1500-4000 rpm",
+          "Transmission": "6-speed manual / 7-speed DCT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1775 mm",
+          "Height": "1505 mm",
+          "Wheelbase": "2580 mm",
+          "Fuel Tank Capacity": "37 L",
+          "Tyre Size": "195/55 R16"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Smart electric sunroof",
+          "Climate Control": "FATC with digital display",
+          "Cruise Control": "Cruise control",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm (8\") touchscreen infotainment system",
+          "Apple CarPlay / Android Auto": "S^",
+          "Speakers": "Front & rear speakers",
+          "Instrument Cluster": "Digital cluster with TFT multi information display (MID)"
+        }
+      }
+    }
+  ]
+}

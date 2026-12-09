@@ -1,0 +1,2089 @@
+{
+  "brand": "toyota",
+  "oemSite": "https://www.toyotabharat.com",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "toyota-camry",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/camry/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from /showroom/camry/specifications.html and e-brochure-camry-hybrid.pdf.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/exterior_img1-1199-x478.webp",
+          "type": "exterior",
+          "alt": "Toyota Camry exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/exterior_thumb1-389x264.webp",
+          "type": "exterior",
+          "alt": "Toyota Camry exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/exterior_thumb2-389x264.webp",
+          "type": "exterior",
+          "alt": "Toyota Camry exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/exterior_thumb3-389x264.webp",
+          "type": "exterior",
+          "alt": "Toyota Camry exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/performance-banner-1199x478.webp",
+          "type": "exterior",
+          "alt": "Toyota Camry exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/interior_img1-1199-x478.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/interior_thumb1-389x264.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/interior_thumb2-389x264.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/interior_thumb3-389x264.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/comfort-banner-1199x478.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/new-camry/convenience_img1-1199-x478.webp",
+          "type": "interior",
+          "alt": "Toyota Camry interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/camry/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Attitude Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/attitude-black-1920x850.webp"
+        },
+        {
+          "name": "Cement Grey",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/cement-grey-1920x850.webp"
+        },
+        {
+          "name": "Dark Blue",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/dark-blue-1920x850.webp"
+        },
+        {
+          "name": "Emotional Red",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/emotional-red-1920x850.webp"
+        },
+        {
+          "name": "Platinum White",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/platinum-white-1920x850.webp"
+        },
+        {
+          "name": "Precious Metal",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/new-camry/precious-metal-1920x850.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Elegant",
+          "priceExShowroom": 4869000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "Sprint Edition",
+          "priceExShowroom": 4869000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2,487 cm³",
+          "Max Power": "137 kW (187 PS) @ 6,000 rpm (engine); 169 kW (230 PS) total hybrid system output",
+          "Max Torque": "221 Nm @ 3600-5200 rpm (engine); motor 208 Nm",
+          "Transmission": "e-CVT (Electronic - Continuously Variable Transmission)",
+          "Fuel Type": "Petrol Hybrid",
+          "Mileage": "25.49 km/l",
+          "Emission Standard": "BS6 Ph2"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "Li-ion, 251.6 V (nominal)",
+          "Motor Power": "100 kW (136 PS)",
+          "Motor Torque": "208 Nm (21.2 kg-m)"
+        },
+        "Dimensions": {
+          "Length": "4920 mm",
+          "Width": "1840 mm",
+          "Height": "1455 mm",
+          "Wheelbase": "2825 mm",
+          "Fuel Tank Capacity": "50 L",
+          "Kerb Weight": "1645 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "235/45R18",
+          "Gross Vehicle Weight": "2100 kg"
+        },
+        "Safety": {
+          "Airbags": "9",
+          "ABS": "ABS with EBD and brake assist",
+          "Electronic Stability Control": "Vehicle stability and traction control (with off switch)",
+          "ADAS": "Toyota Safety Sense 3.0 (LTA, LDA, PCS, DRCC, AHB)",
+          "Rear Camera": "360-degree panoramic view monitor",
+          "ISOFIX": "ISOFIX and top tether anchor",
+          "Traction Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Moon roof with tilt and slide",
+          "Climate Control": "3-zone climate control",
+          "Ventilated Seats": "Front",
+          "Cruise Control": "Dynamic radar cruise control (full-speed range)",
+          "Keyless Entry": "Smart entry system",
+          "Push Button Start": "Yes",
+          "Power Seats": "10-way power adjust driver & passenger with lumbar support (driver memory)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm",
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay & Android Auto",
+          "Speakers": "9 (JBL)",
+          "Connected Car Tech": "Toyota i-Connect (DCM)",
+          "Instrument Cluster": "31.24 cm Multi-Information Display",
+          "Navigation": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "toyota-fortuner",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Legender is listed separately on the OEM price list and is not included. Specs from the specification tables on the model page.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature01.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature02.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature03.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature04.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature05.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-exterior-feature06.webp",
+          "type": "exterior",
+          "alt": "Toyota Fortuner exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-interior-feature02.webp",
+          "type": "interior",
+          "alt": "Toyota Fortuner interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-interior-feature03.webp",
+          "type": "interior",
+          "alt": "Toyota Fortuner interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-interior-feature04.webp",
+          "type": "interior",
+          "alt": "Toyota Fortuner interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-interior-feature05.webp",
+          "type": "interior",
+          "alt": "Toyota Fortuner interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-gallery01.webp",
+          "type": "gallery",
+          "alt": "Toyota Fortuner gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/fortuner-gallery02.webp",
+          "type": "gallery",
+          "alt": "Toyota Fortuner gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/fortuner/index-fortuner.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Platinum White Pearl",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-001.webp"
+        },
+        {
+          "name": "Sparkling Black Crystal Shine",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-01.webp"
+        },
+        {
+          "name": "Super White",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-03.webp"
+        },
+        {
+          "name": "Attitude Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-04.webp"
+        },
+        {
+          "name": "Avant-Garde Bronze",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-05.webp"
+        },
+        {
+          "name": "Silver Metallic",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/car-08.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "(2.7L) 4x2 AT",
+          "priceExShowroom": 3511000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "(2.8L) 4x2 MT",
+          "priceExShowroom": 3575000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "(2.8L) 4x2 AT",
+          "priceExShowroom": 3799000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "(2.8L) 4x4 MT",
+          "priceExShowroom": 3974000,
+          "fuelType": "Diesel",
+          "transmission": "Manual"
+        },
+        {
+          "name": "4X4 AT Neo Drive 48V",
+          "priceExShowroom": 4355000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "GR-S (2.8L) 4x4 AT",
+          "priceExShowroom": 5097000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2755 cc (Diesel); 2694 cc (Petrol)",
+          "Max Power": "150 kW (204 PS) (Diesel); 122 kW (166 PS) (Petrol)",
+          "Max Torque": "420 Nm (Diesel MT); 500 Nm (Diesel AT); 245 Nm (Petrol)",
+          "Transmission": "6MT with iMT / 6AT (Diesel); 5MT (Petrol, per spec table)",
+          "Fuel Type": "Diesel / Petrol",
+          "Drivetrain": "2WD / 4WD (Diesel); 2WD (Petrol)",
+          "Emission Standard": "BS6 Phase 2"
+        },
+        "Dimensions": {
+          "Length": "4795 mm",
+          "Width": "1855 mm",
+          "Height": "1835 mm",
+          "Wheelbase": "2745 mm",
+          "Fuel Tank Capacity": "80 L",
+          "Seating Capacity": "7",
+          "Tyre Size": "265/65 R17 (2WD); 265/60 R18 (Diesel 4WD)",
+          "Gross Vehicle Weight": "2610 kg (Diesel 2WD), 2735 kg (Diesel 4WD), 2510 kg (Petrol 2WD)"
+        },
+        "Safety": {
+          "Airbags": "7",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "VSC with Brake Assist",
+          "Rear Camera": "Back monitor with front and rear sensors",
+          "ISOFIX": "ISOFIX + tether anchor on 2nd row",
+          "Traction Control": "TRC; A-TRC"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic climate control (dual A/C) with auto rear cooler",
+          "Ventilated Seats": "Front",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "SMART entry",
+          "Push Button Start": "Yes",
+          "Power Seats": "Power adjust driver and front passenger seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "8.0 inch display audio",
+          "Apple CarPlay / Android Auto": "Android Auto / Apple CarPlay",
+          "Speakers": "11 JBL incl. subwoofer (Diesel 4WD); 6 (others)",
+          "Connected Car Tech": "Connected car technology (geo-fencing, real-time tracking, SOS)",
+          "Instrument Cluster": "Optitron combimeter with large TFT MID"
+        }
+      }
+    },
+    {
+      "slug": "toyota-glanza",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/glanza/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from the specification tables on the model page. Colour names, swatch hex and images from the site colors.js.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/opulent_red_2000x1138px.webp",
+          "type": "exterior",
+          "alt": "Toyota Glanza in Sportin Red",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/exterior/exterior-feature-1-925X740.webp",
+          "type": "exterior",
+          "alt": "Toyota Glanza exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/exterior/exterior-feature-2-925X740.webp",
+          "type": "exterior",
+          "alt": "Toyota Glanza exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/exterior/exterior-feature-3-925X740.webp",
+          "type": "exterior",
+          "alt": "Toyota Glanza exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-1-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-2-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-3-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-4-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-5-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/glanza-v3/interior/interior-feature-6-925X740.webp",
+          "type": "interior",
+          "alt": "Toyota Glanza interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/glanza/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sportin Red",
+          "hex": "#B22222",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/opulent_red_2000x1138px.webp"
+        },
+        {
+          "name": "Café White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/arctic_white_2000x1138px.webp"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#000000",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/bluish_black_2000x1138px.webp"
+        },
+        {
+          "name": "Digital Teal Green",
+          "hex": "#008080",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/digital_teal_2000x1138px.webp"
+        },
+        {
+          "name": "Gaming Grey",
+          "hex": "#808080",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/grandeur_grey_2000x1138px.webp"
+        },
+        {
+          "name": "Insta Blue",
+          "hex": "#191970",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/midnight_blue_2000x1138px.webp"
+        },
+        {
+          "name": "Enticing Silver",
+          "hex": "#C0C0C0",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/glanza-v3/colors/splendid_silver_2000x1138px.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "E MT",
+          "priceExShowroom": 699000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT",
+          "priceExShowroom": 771000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S AMT",
+          "priceExShowroom": 831000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "G MT",
+          "priceExShowroom": 873000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT CNG",
+          "priceExShowroom": 876000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S AMT CNG",
+          "priceExShowroom": 931000,
+          "fuelType": "CNG",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "G AMT",
+          "priceExShowroom": 933000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "G MT CNG",
+          "priceExShowroom": 968000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "V MT",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G AMT CNG",
+          "priceExShowroom": 1023000,
+          "fuelType": "CNG",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "V(O) MT",
+          "priceExShowroom": 1049000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "V AMT",
+          "priceExShowroom": 1059000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "V(O) AMT",
+          "priceExShowroom": 1098000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1,197 cc, 3 cylinders",
+          "Max Power": "61 kW @ 5700 rpm (Petrol); 51.3 kW @ 5700 rpm (CNG mode)",
+          "Max Torque": "112.4 Nm @ 4500 rpm (Petrol); 101.8 Nm @ 2900 rpm (CNG mode)",
+          "Transmission": "MT / AMT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "MT 23.80 km/L, AMT 24.77 km/L (Petrol); MT 33.61 km/kg, AMT 34.47 km/kg (CNG)",
+          "Emission Standard": "BS6 Phase 2"
+        },
+        "Dimensions": {
+          "Length": "3,990 mm",
+          "Width": "1,745 mm",
+          "Height": "1,530 mm",
+          "Wheelbase": "2,520 mm",
+          "Fuel Tank Capacity": "37 L (Petrol); CNG 55 L water equivalent",
+          "Kerb Weight": "950-990 kg (Petrol); 1045-1060 kg (CNG)",
+          "Seating Capacity": "5",
+          "Tyre Size": "195/55 R16 (G, V, V(O)); 185/65 R15 (E, S)",
+          "Gross Vehicle Weight": "1410 kg (Petrol); 1480 kg (CNG)"
+        },
+        "Safety": {
+          "Airbags": "6 (standard)",
+          "ABS": "ABS / EBD",
+          "Electronic Stability Control": "Vehicle Stability Control (ESP)",
+          "ADAS": "V(O) only: LDW, LKA/LDP, High Beam Assist, AEB, Adaptive Cruise Control",
+          "Rear Camera": "Rear view camera (G); 360 degree camera (V, V(O))",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Auto AC (G and above); manual digital AC (E, S)",
+          "Ventilated Seats": "V, V(O)",
+          "Cruise Control": "V; adaptive cruise control on V(O)",
+          "Keyless Entry": "Remote keyless entry",
+          "Push Button Start": "G and above"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm (G and above); 17.78 cm (S)",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "4 + 2 tweeters (G and above); 4 (S)",
+          "Connected Car Tech": "Remote check & control, vehicle safety & security, service connect (G and above)",
+          "Instrument Cluster": "10.67 cm colour TFT (G and above); monochrome (E, S)"
+        }
+      }
+    },
+    {
+      "slug": "toyota-hilux",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/hilux/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from the specification tables on the model page.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-01.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-02.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-03.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-04.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-05.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-06.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/exterior/img-exterior-feature-07.webp",
+          "type": "exterior",
+          "alt": "Toyota Hilux exterior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/interior/img-interior-feature-01.webp",
+          "type": "interior",
+          "alt": "Toyota Hilux interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/interior/img-interior-feature-02.webp",
+          "type": "interior",
+          "alt": "Toyota Hilux interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/interior/img-interior-feature-03.webp",
+          "type": "interior",
+          "alt": "Toyota Hilux interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/interior/img-interior-feature-04.webp",
+          "type": "interior",
+          "alt": "Toyota Hilux interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/hilux-v1/interior/img-interior-feature-05.webp",
+          "type": "interior",
+          "alt": "Toyota Hilux interior feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/hilux/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sulphur Metallic",
+          "hex": "#DDB614",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-sulphur-metallic-1349x759.webp"
+        },
+        {
+          "name": "Emotional Red",
+          "hex": "#952025",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-emotional-red-1349x759.webp"
+        },
+        {
+          "name": "Platinum Pearl White Metallic",
+          "hex": "#DDDDDA",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-platinum-pearl-white-metallic-1349x759.webp"
+        },
+        {
+          "name": "Ash",
+          "hex": "#97989A",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-ash-1349x759.webp"
+        },
+        {
+          "name": "Super White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-super-white-1349x759.webp"
+        },
+        {
+          "name": "Attitude Black",
+          "hex": "#000000",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/hilux-v1/colors/car-attitude-black-1349x759.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "4x2 GX AT",
+          "priceExShowroom": 3199000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "4x4 GX AT",
+          "priceExShowroom": 3369000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "4x4 VX AT",
+          "priceExShowroom": 3669000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2755 cc",
+          "Max Power": "150 kW",
+          "Max Torque": "500 Nm",
+          "Transmission": "6-speed automatic",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "4x2 (GX 4x2); 4x4 (GX 4x4, VX 4x4)"
+        },
+        "Dimensions": {
+          "Length": "5320 mm",
+          "Width": "1855 mm",
+          "Height": "1815 mm",
+          "Wheelbase": "3085 mm",
+          "Fuel Tank Capacity": "80 L",
+          "Seating Capacity": "5",
+          "Tyre Size": "265/65 R17",
+          "Gross Vehicle Weight": "2650 kg / 2750 kg"
+        },
+        "Safety": {
+          "Airbags": "7",
+          "ABS": "Yes",
+          "Electronic Stability Control": "VSC with Brake Assist",
+          "Rear Camera": "Back camera (GX); Panoramic View Monitor (VX)",
+          "ISOFIX": "ISOFIX + tether anchorage on 2nd row",
+          "Traction Control": "Multi Terrain Select (VX)"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Manual air conditioning",
+          "Cruise Control": "VX only",
+          "Keyless Entry": "Smart entry (VX)",
+          "Push Button Start": "VX only"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless (VX)",
+          "Speakers": "4 (GX)",
+          "Connected Car Tech": "Toyota i-Connect (VX)",
+          "Instrument Cluster": "TFT multi-information display"
+        }
+      }
+    },
+    {
+      "slug": "toyota-innova-crysta",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/innova-crysta/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. G grade is listed with no price (0 in the API), so its price is omitted. Specs from the model page tables and inc-specsheet.pdf; dimensions are not published there.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/unmatched-design1600x1000.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/design-feature-large01.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta design feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/design-feature-large02.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta design feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/design-feature-large03.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta design feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/design-feature-large04.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta design feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/design-feature-large05.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Crysta design feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/comfort-feature-large01.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Crysta comfort feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/comfort-feature-large02.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Crysta comfort feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/comfort-feature-large03.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Crysta comfort feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/comfort-feature-large04.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Crysta comfort feature",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/gallery01-646x405.webp",
+          "type": "gallery",
+          "alt": "Toyota Innova Crysta gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-mmc/gallery02-646x405.webp",
+          "type": "gallery",
+          "alt": "Toyota Innova Crysta gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova-crysta/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Garnet Red",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/car-02-1600x900.webp"
+        },
+        {
+          "name": "Avant-Garde Bronze Metallic",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/avant-garde-bronze-1600x600.webp"
+        },
+        {
+          "name": "Silver Metallic",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/silver-color-1600x600.webp"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/white-pearl-crystal-color-1600x600.webp"
+        },
+        {
+          "name": "Super White",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/super-white-color-1600x600.webp"
+        },
+        {
+          "name": "Attitude Black Mica",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-mmc/attitude-black-color-1600x600.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "G (7S)",
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "G (8S)",
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX (7S)",
+          "priceExShowroom": 1995000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX FLT (7S)",
+          "priceExShowroom": 1995000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX (8S)",
+          "priceExShowroom": 1999000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX FLT (8S)",
+          "priceExShowroom": 1999000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX+ (7S)",
+          "priceExShowroom": 2173000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "GX+ (8S)",
+          "priceExShowroom": 2179000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "VX (7S)",
+          "priceExShowroom": 2562000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "VX (8S)",
+          "priceExShowroom": 2567000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        },
+        {
+          "name": "ZX (7S)",
+          "priceExShowroom": 2737000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (5-speed)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2393 cc",
+          "Max Power": "110 kW (150 PS)",
+          "Max Torque": "343 Nm",
+          "Transmission": "5-speed manual",
+          "Fuel Type": "Diesel",
+          "Emission Standard": "BS6 Phase 2"
+        },
+        "Dimensions": {
+          "Seating Capacity": "7 / 8 (ZX: 7)",
+          "Tyre Size": "205/65 R16 (G, GX, GX+, VX); 215/55 R17 (ZX)"
+        },
+        "Safety": {
+          "Airbags": "3 (G, GX, GX+); 7 (VX, ZX)",
+          "ABS": "ABS with EBD & BA",
+          "Electronic Stability Control": "Vehicle Stability Control",
+          "Rear Camera": "Back monitor (GX+ and above)"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic climate control (VX, ZX); manual (others)",
+          "Cruise Control": "VX, ZX",
+          "Keyless Entry": "Smart entry (VX, ZX)",
+          "Push Button Start": "VX, ZX",
+          "Power Seats": "8-way power adjust driver seat (ZX)"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "GX and above",
+          "Instrument Cluster": "TFT MID (VX, ZX); dot-type MID (others)"
+        }
+      }
+    },
+    {
+      "slug": "toyota-innova-hycross",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/innova/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from the site spec data file innova-hycross-v2-specs-data.js; its own comment says length is to be confirmed by TKM.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/v3-design-kv1-front-v2-1920x1080.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/design-imposing-grille-v2-720x405.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/design-headlamps-drls-720x405.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/design-led-tail-lamps-v2-720x405.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/design-alloy-wheels-720x405.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/design-roof-spoiler-720x405.webp",
+          "type": "exterior",
+          "alt": "Toyota Innova Hycross exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/v3-comfort-cabin-1920x955.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/v3-comfort-ottoman-1920x900.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/comfort-quilted-seats-v2-720x405.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/v3-convenience-dashboard-v2-1920x1089.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/conv-touchscreen-audio-720x405.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/comfort-boot-space-v2-720x405.webp",
+          "type": "interior",
+          "alt": "Toyota Innova Hycross interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/innova/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Blackish Ageha Glass Flake",
+          "hex": "#1B2030",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-blackish-ageha-1600x910.webp"
+        },
+        {
+          "name": "Attitude Black Mica",
+          "hex": "#17181A",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-attitude-black-1600x910.webp"
+        },
+        {
+          "name": "Silver Metallic",
+          "hex": "#B8BCC2",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-silver-metallic-1600x910.webp"
+        },
+        {
+          "name": "Platinum White Pearl",
+          "hex": "#ECEBE6",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-platinum-white-pearl-1600x910.webp"
+        },
+        {
+          "name": "Super White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/innova-hycross-v2/colour-super-white-1600x910.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Innova Hycross GX [7S]",
+          "priceExShowroom": 1959000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)"
+        },
+        {
+          "name": "Innova Hycross GX [8S]",
+          "priceExShowroom": 1964000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (CVT)"
+        },
+        {
+          "name": "Innova Hycross G-SLF 7S",
+          "priceExShowroom": 1999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross G-SLF 8S",
+          "priceExShowroom": 1999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross Hybrid GX [7S]",
+          "priceExShowroom": 2399000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross Hybrid GX [8S]",
+          "priceExShowroom": 2404000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross Hybrid VX [7S]",
+          "priceExShowroom": 2879000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross Hybrid VX [8S]",
+          "priceExShowroom": 2884000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "Innova Hycross Hybrid ZX",
+          "priceExShowroom": 3199000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1987 cc",
+          "Max Power": "147 kW (197.13 HP) @ 6000 rpm (hybrid); 127 kW @ 6600 rpm (petrol GX)",
+          "Transmission": "e-Drive (hybrid); Direct Shift CVT (petrol)",
+          "Fuel Type": "Petrol Hybrid / Petrol"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "168-cell Ni-MH hybrid battery",
+          "Motor Torque": "206 Nm"
+        },
+        "Dimensions": {
+          "Length": "4755 mm",
+          "Width": "1846-1850 mm",
+          "Height": "1786-1792 mm",
+          "Wheelbase": "2850 mm",
+          "Fuel Tank Capacity": "52 L",
+          "Seating Capacity": "7 / 8 (ZX: 7)",
+          "Tyre Size": "225/50 R18 (ZX); 215/60 R17 (VX); 205/65 R17 (others)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Vehicle Stability Control + Hill Start Assist",
+          "ADAS": "Toyota Safety Sense (ZX)",
+          "Rear Camera": "Panoramic view monitor (ZX, VX); reverse camera (GX)",
+          "ISOFIX": "ISOFIX x2 + tether anchor"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic sunroof (ZX, VX)",
+          "Climate Control": "Automatic (ZX, VX); manual (others)",
+          "Ventilated Seats": "Front (ZX)",
+          "Cruise Control": "Adaptive (ZX); cruise control (VX)",
+          "Keyless Entry": "Smart entry (all except G-SLF)",
+          "Push Button Start": "Yes",
+          "Power Seats": "8-way power driver seat with memory (ZX)"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless (ZX, VX)",
+          "Speakers": "9 JBL incl. subwoofer (ZX); 6 (VX); 4 (others)",
+          "Connected Car Tech": "Toyota i-Connect telematics",
+          "Instrument Cluster": "31.2 cm TFT (ZX, VX); 17.8 cm TFT (others)"
+        }
+      }
+    },
+    {
+      "slug": "toyota-land-cruiser-300",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/lc300/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from e-brochure-lc-300.pdf (ZX / GR-S columns). Colours from lc300-colours.js (ZX images).",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-gallery-01-1800x800.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-gallery-02-1800x800.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-gallery-03-1800x800.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-int-gallery-01-1800x800.webp",
+          "type": "interior",
+          "alt": "Toyota Land Cruiser 300 interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-int-gallery-02-1800x800.webp",
+          "type": "interior",
+          "alt": "Toyota Land Cruiser 300 interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-int-gallery-03-1800x800.webp",
+          "type": "interior",
+          "alt": "Toyota Land Cruiser 300 interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-head-lights-desktop-900x600.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior detail",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-body-desktop-900x600.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior detail",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-wheel-desktop-900x600.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior detail",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-ext-rear-desktop-900x600.webp",
+          "type": "exterior",
+          "alt": "Toyota Land Cruiser 300 exterior detail",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-int-body-desktop-900x600.webp",
+          "type": "interior",
+          "alt": "Toyota Land Cruiser 300 interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-int-drive-mode-desktop-900x600.webp",
+          "type": "interior",
+          "alt": "Toyota Land Cruiser 300 drive mode selector",
+          "sourcePage": "https://www.toyotabharat.com/showroom/lc300/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Attitude Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-LX-EXT-B-1250x750.webp"
+        },
+        {
+          "name": "Precious White Pearl",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/lc300/lc300-LX-EXT-W-1250x750.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "ZX (Int. Color - Black)",
+          "priceExShowroom": 21775000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "ZX (Int. Color - Brown)",
+          "priceExShowroom": 21775000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "GR-S (Int. Color - Black and Dark Red)",
+          "priceExShowroom": 22493300,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "GR-S (Int. Color - Black)",
+          "priceExShowroom": 22493300,
+          "fuelType": "Diesel",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "3.3 litre, 6 cylinders (diesel)",
+          "Max Power": "227 kW @ 4000 rpm",
+          "Max Torque": "700 Nm @ 1600-2600 rpm",
+          "Transmission": "10-speed automatic with manual shift mode",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "AWD"
+        },
+        "Dimensions": {
+          "Length": "4985 mm (ZX); 4965 mm (GR-S)",
+          "Width": "1980 mm (ZX); 1990 mm (GR-S)",
+          "Height": "1955 mm",
+          "Wheelbase": "2850 mm",
+          "Fuel Tank Capacity": "80 L",
+          "Seating Capacity": "5",
+          "Tyre Size": "265/55R20 (ZX); 265/65R18 (GR-S)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Sunroof with jam protection",
+          "Keyless Entry": "Smart entry system",
+          "Push Button Start": "Yes",
+          "Power Seats": "8-way power adjustable front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm display audio",
+          "Speakers": "14 (JBL)"
+        }
+      }
+    },
+    {
+      "slug": "toyota-rumion",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/rumion/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from e-brochure-rumion.pdf.",
+      "images": [
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/style-img02.webp",
+          "type": "exterior",
+          "alt": "Toyota Rumion exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/style-img03.webp",
+          "type": "exterior",
+          "alt": "Toyota Rumion exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/performance-img01.webp",
+          "type": "gallery",
+          "alt": "Toyota Rumion gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/performance-img02.webp",
+          "type": "gallery",
+          "alt": "Toyota Rumion gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/space-img01.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/space-img02.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/space-img03.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/space-img04.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/tech-img01.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/tech-img02.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/tech-img03.webp",
+          "type": "interior",
+          "alt": "Toyota Rumion interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        },
+        {
+          "url": "https://static.toyotabharat.com/images/showroom/rumion/safety-img01.webp",
+          "type": "gallery",
+          "alt": "Toyota Rumion gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/rumion/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Spunky Blue",
+          "hex": "#1464A3",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/spunky-blue.webp"
+        },
+        {
+          "name": "Rustic Brown",
+          "hex": "#6D2829",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/rustic-brown.webp"
+        },
+        {
+          "name": "Iconic Grey",
+          "hex": "#2D2D30",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/iconic-grey.webp"
+        },
+        {
+          "name": "Cafe White",
+          "hex": "#CBC9C6",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/cafe-white.webp"
+        },
+        {
+          "name": "Enticing Silver",
+          "hex": "#646569",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/enticing-silver.webp"
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "#272727",
+          "imageUrl": "https://static.toyotabharat.com/images/showroom/rumion/car-color/monotone/midnight-black.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "E MT NEODRIVE",
+          "priceExShowroom": 979000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT NEO DRIVE",
+          "priceExShowroom": 1077000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT CNG",
+          "priceExShowroom": 1169000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G MT NEO DRIVE",
+          "priceExShowroom": 1193000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S AT NEO DRIVE",
+          "priceExShowroom": 1235000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "V MT NEO DRIVE",
+          "priceExShowroom": 1270000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G AT NEODRIVE",
+          "priceExShowroom": 1344000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "V AT NEO DRIVE",
+          "priceExShowroom": 1421000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc",
+          "Max Power": "75.8 kW @ 6000 rpm (Petrol); 64.6 kW @ 5500 rpm (CNG mode)",
+          "Max Torque": "139.0 Nm @ 4300 rpm (Petrol); 121.5 Nm @ 4200 rpm (CNG mode)",
+          "Transmission": "5MT / 6AT (Petrol); 5MT (CNG)",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "20.51 km/l (MT), 20.11 km/l (AT), 26.11 km/kg (CNG)",
+          "Emission Standard": "BS 6 (Phase 2)"
+        },
+        "Dimensions": {
+          "Length": "4460 mm",
+          "Width": "1735 mm",
+          "Height": "1690 mm",
+          "Wheelbase": "2740 mm",
+          "Fuel Tank Capacity": "45 L (Petrol); CNG 60 L water equivalent",
+          "Kerb Weight": "1175-1200 kg (MT), 1215-1225 kg (AT), 1270 kg (CNG)",
+          "Seating Capacity": "7",
+          "Gross Vehicle Weight": "1760 kg (MT), 1785 kg (AT), 1820 kg (CNG)"
+        },
+        "Safety": {
+          "Airbags": "6 (standard)",
+          "ABS": "ABS with EBD & brake assist",
+          "Electronic Stability Control": "ESP",
+          "ISOFIX": "ISOFIX (2nd row)"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "AT grades",
+          "Keyless Entry": "Remote keyless entry",
+          "Push Button Start": "Engine push start/stop with smart key"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm SmartPlay Cast",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "4",
+          "Connected Car Tech": "Remote check & control (climate control, lock/unlock, find my car, immobilisation, tow alert, remote start/stop)"
+        }
+      }
+    },
+    {
+      "slug": "toyota-urban-cruiser-hyryder",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs from e-brochure-urbancruiser-hyryder-spec.pdf; that brochure also lists an AWD 5MT option that is not on the current price list.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/exterior-1.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/led-projector-headlamp.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/panoramic-roof.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/led-tail-lamp.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/dual-tone-body-colour.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/exterior/sleek-&-dynamic-r-17-alloy-wheels.webp",
+          "type": "exterior",
+          "alt": "Toyota Urban Cruiser Hyryder exterior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/front-interior-1-new.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/Stunning-Black-and-Brown-Interiors.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/hyryder-ventilated-seats.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/HEAD-UP-DISPLAY.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/9-INCH-SMART-PLAY-CAST-AUDIO.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/interior/Soft-touch-Instrument-Panel.webp",
+          "type": "interior",
+          "alt": "Toyota Urban Cruiser Hyryder interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-hyryder/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Cafe White",
+          "hex": "#CBC9C6",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cafe-white.webp"
+        },
+        {
+          "name": "Enticing Silver",
+          "hex": "#646569",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/enticing-silver.webp"
+        },
+        {
+          "name": "Gaming Grey",
+          "hex": "#2D2D30",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/gaming-grey.webp"
+        },
+        {
+          "name": "Sportin Red",
+          "hex": "#6D2829",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/sporting-red.webp"
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "#272727",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/midnight-black.webp"
+        },
+        {
+          "name": "Cave Black",
+          "hex": "#2A251F",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cave-black.webp"
+        },
+        {
+          "name": "Speedy Blue",
+          "hex": "#1464A3",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/speedy-blue.webp"
+        },
+        {
+          "name": "Cafe White X Midnight Black",
+          "hex": "#8A8987",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/cafe-white-midnight-black.webp"
+        },
+        {
+          "name": "Sportin Red X Midnight Black",
+          "hex": "#613232",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/sporting-red-midnight-black.webp"
+        },
+        {
+          "name": "Enticing Silver X Midnight Black",
+          "hex": "#6C6D72",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/enticing-silver-midnight.webp"
+        },
+        {
+          "name": "Speedy Blue X Midnight Black",
+          "hex": "#113762",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/urbancruiser-hyryder/colors/speedy-blue-midnight-black.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "S MT 2WD NEODRIVE",
+          "priceExShowroom": 1282000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT 2WD CNG",
+          "priceExShowroom": 1371000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S AT 2WD NEODRIVE",
+          "priceExShowroom": 1417000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "G(O) MT 2WD NEODRIVE",
+          "priceExShowroom": 1487000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G MT 2WD CNG",
+          "priceExShowroom": 1572000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G(O) AT 2WD NEODRIVE",
+          "priceExShowroom": 1618000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "V MT 2WD NEODRIVE",
+          "priceExShowroom": 1642000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S e-Drive 2WD HYBRID",
+          "priceExShowroom": 1718000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "V AT 2WD NEODRIVE",
+          "priceExShowroom": 1767000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "G(O) e-Drive 2WD HYBRID",
+          "priceExShowroom": 1924000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        },
+        {
+          "name": "V e-Drive 2WD HYBRID",
+          "priceExShowroom": 1999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic (e-Drive)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc (Neo Drive / CNG); 1490 cc (Hybrid)",
+          "Max Power": "75.8 kW (103.06 PS) @ 6000 rpm (Neo Drive); 74 kW (100.6 PS) gasoline / 64.6 kW (87.8 PS) CNG mode; Hybrid engine 68 kW (92.45 PS) @ 5500 rpm, total system 85 kW (115.56 PS)",
+          "Max Torque": "136.8 Nm @ 4400 rpm (Neo Drive); 136 Nm @ 4400 rpm gasoline mode (CNG); 122 Nm @ 4400-4800 rpm (Hybrid engine)",
+          "Transmission": "5MT / 6AT (Neo Drive); 5MT (CNG); e-Drive (Hybrid)",
+          "Fuel Type": "Petrol / CNG / Petrol Hybrid",
+          "Mileage": "27.97 km/l (Hybrid); 21.12 km/l 2WD 5MT, 20.58 km/l 2WD 6AT (Neo Drive); 26.6 km/kg (CNG)"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "Lithium-ion, 177.6 V nominal (Hybrid)",
+          "Motor Power": "59 kW (80.2 PS) @ 3995 rpm"
+        },
+        "Dimensions": {
+          "Length": "4365 mm",
+          "Width": "1795 mm",
+          "Height": "1645 mm",
+          "Wheelbase": "2600 mm",
+          "Kerb Weight": "1265-1295 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17"
+        },
+        "Safety": {
+          "Airbags": "6"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm (9 inch) or 17.78 cm (7 inch) depending on grade"
+        }
+      }
+    },
+    {
+      "slug": "toyota-urban-cruiser-taisor",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. Specs read from the e-brochure-uc-taisor.pdf spec table (its text layout is partly scrambled; only clearly attributable values kept). Images and colours from the page scripts (d27-gallery.js, d27-colors.js).",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_1_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_2_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_3_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_4_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_5_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_6_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/gallery/d27_Gallery_7_1400x600px.webp",
+          "type": "gallery",
+          "alt": "Toyota Urban Cruiser Taisor gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/features/style/D27_TRAPEZOIDAL_PREMIUM_FRONT_GRILLE_WITH_CHROME_GARNISH_1020x600px.webp",
+          "type": "exterior",
+          "alt": "Taisor front grille",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/features/style/D27_SCINTILLATING_LED_HEADLAMPS_1020x600px.webp",
+          "type": "exterior",
+          "alt": "Taisor LED headlamps",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/features/style/D27_STYLISH_CONNECTED_LED_TAIL_LAMP_1020x600px.webp",
+          "type": "exterior",
+          "alt": "Taisor connected LED tail lamp",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/features/style/D27_SLEEK_AND_SPORTY_16_MACHINED_ALLOY_WHEEL_1020x600px.webp",
+          "type": "exterior",
+          "alt": "Taisor 16-inch alloy wheel",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/d27/features/realm/D27_STEERING_MOUNTED_CONTROLS_1020x600px.webp",
+          "type": "interior",
+          "alt": "Taisor steering mounted controls",
+          "sourcePage": "https://www.toyotabharat.com/showroom/urbancruiser-taisor/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Lucent Orange",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Lucent_Orange_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Café White",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Cafe_white_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Enticing Silver",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Enticing_silver_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Gaming Grey",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Gaming_grey_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Sportin Red",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Sportin_red_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Bluish Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Blueish_Black_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Sportin Red X Midnight Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Sportin_red_dualtone_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Enticing Silver X Midnight Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Enticing_silver_dual_tone_All_color_1920x625px.webp"
+        },
+        {
+          "name": "Café White X Midnight Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/d27/colors/D27_Cafe_white_dual_tone_All_color_1920x625px.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "E MT",
+          "priceExShowroom": 743000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S MT",
+          "priceExShowroom": 833000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "E MT (CNG)",
+          "priceExShowroom": 845000,
+          "fuelType": "CNG",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S+ MT",
+          "priceExShowroom": 868000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "S AMT",
+          "priceExShowroom": 894000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "S+ AMT",
+          "priceExShowroom": 929000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AMT)"
+        },
+        {
+          "name": "G 1.0L Turbo MT",
+          "priceExShowroom": 1045000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "V 1.0L Turbo MT",
+          "priceExShowroom": 1136000,
+          "fuelType": "Petrol",
+          "transmission": "Manual"
+        },
+        {
+          "name": "G 1.0L Turbo AT",
+          "priceExShowroom": 1186000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)"
+        },
+        {
+          "name": "V 1.0L Turbo AT",
+          "priceExShowroom": 1278000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc (1.2L K-Series); 998 cc (1.0L K-Series Turbo)",
+          "Max Power": "66 kW (89.73 PS) (1.2 Petrol); 57 kW (77.5 PS) (CNG); 73.6 kW (100.06 PS) (1.0 Turbo)",
+          "Max Torque": "113 Nm (1.2 Petrol); 98.5 Nm (CNG); 147.6 Nm (1.0 Turbo)",
+          "Transmission": "5MT / 5AMT (1.2); 5MT / 6AT (1.0 Turbo)",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "1.2: 5AMT 22.79 km/l, 5MT 21.71 km/l; Turbo: 6AT 19.86 km/l, 5MT 21.18 km/l; CNG 28.51 km/kg"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1765 mm",
+          "Height": "1550 mm",
+          "Wheelbase": "2520 mm",
+          "Boot Space": "308 L",
+          "Fuel Tank Capacity": "37 L (Petrol); CNG 55 L water equivalent",
+          "Seating Capacity": "5",
+          "Tyre Size": "195/60 R16 (top grades)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD",
+          "Rear Camera": "Rear view camera; 360 view camera on top grade",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Yes (Turbo grades)",
+          "Push Button Start": "Engine push start/stop with smart key"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm (9 inch) top grade; 17.78 cm (7 inch)",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "4 + 2 tweeters"
+        }
+      }
+    },
+    {
+      "slug": "toyota-vellfire",
+      "found": true,
+      "sourceUrl": "https://www.toyotabharat.com/showroom/vellfire/",
+      "notes": "Prices are Delhi ex-showroom from the toyotabharat.com price list API (dealer: Espirit Toyota, Delhi); colour-premium duplicate rows omitted. The model page shows only headline specs; the e-brochure is an image flipbook with no text, so detailed specs are not available.",
+      "images": [
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/gallery/popup-img-01.webp",
+          "type": "gallery",
+          "alt": "Toyota Vellfire gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/gallery/popup-img-02.webp",
+          "type": "gallery",
+          "alt": "Toyota Vellfire gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/gallery/popup-img-03.webp",
+          "type": "gallery",
+          "alt": "Toyota Vellfire gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/gallery/popup-img-04.webp",
+          "type": "gallery",
+          "alt": "Toyota Vellfire gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/gallery/popup-img-05.webp",
+          "type": "gallery",
+          "alt": "Toyota Vellfire gallery",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/comfort/exquisite-interiors-800x450-1.webp",
+          "type": "interior",
+          "alt": "Toyota Vellfire interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/comfort/exquisite-interiors-800x450-2.webp",
+          "type": "interior",
+          "alt": "Toyota Vellfire interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/comfort/exquisite-interiors-800x450-3.webp",
+          "type": "interior",
+          "alt": "Toyota Vellfire interior",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/design/led-lamps.webp",
+          "type": "exterior",
+          "alt": "Toyota Vellfire LED lamps",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        },
+        {
+          "url": "https://static3.toyotabharat.com/images/showroom/vellfire/design/alloys.webp",
+          "type": "exterior",
+          "alt": "Toyota Vellfire alloy wheels",
+          "sourcePage": "https://www.toyotabharat.com/showroom/vellfire/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Platinum White Pearl",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-white.webp"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-black.webp"
+        },
+        {
+          "name": "Precious Metal",
+          "imageUrl": "https://static3.toyotabharat.com/images/showroom/vellfire/colors/new-vellfire-white-2.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Hi (Int. Color - Black)",
+          "priceExShowroom": 11999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "VIP – Executive Lounge (Int. Color - Sunset Brown)",
+          "priceExShowroom": 12999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "VIP – Executive Lounge (Int. Color - Black)",
+          "priceExShowroom": 12999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        },
+        {
+          "name": "VIP – Executive Lounge (Int. Color - Beige)",
+          "priceExShowroom": 12999000,
+          "fuelType": "Petrol Hybrid",
+          "transmission": "Automatic"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.5 litre",
+          "Fuel Type": "Petrol Hybrid (Toyota Hybrid System)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ADAS": "Pre-Collision Safety System, Lane Trace Assist, Adaptive Cruise Control, Adaptive High Beam"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual sunroof",
+          "Cruise Control": "Adaptive cruise control"
+        }
+      }
+    }
+  ]
+}

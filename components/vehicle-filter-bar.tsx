@@ -154,8 +154,8 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
             onClick={() => onChange({ ...filters, priceRange: active ? [0, 200] : [b.min, b.max] })}
             className={`h-9 px-4 rounded-full text-sm font-medium border transition-all duration-150 whitespace-nowrap ${
               active
-                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
-                : "bg-white text-slate-700 border-gray-200 hover:border-blue-400 hover:text-blue-700"
+                ? "bg-blue-700 text-white border-blue-700 shadow-sm"
+                : "bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-800"
             }`}
           >
             {b.label}
@@ -174,8 +174,8 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
             onClick={() => onChange({ ...filters, selectedBodyTypes: toggleArr(selected, bt) })}
             className={`h-9 px-4 rounded-full text-sm font-medium border transition-all duration-150 whitespace-nowrap ${
               active
-                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
-                : "bg-white text-slate-700 border-gray-200 hover:border-blue-400 hover:text-blue-700"
+                ? "bg-blue-700 text-white border-blue-700 shadow-sm"
+                : "bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-800"
             }`}
           >
             {bt}
@@ -194,8 +194,8 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
             onClick={() => onChange({ ...filters, selectedFuelTypes: toggleArr(selected, ft) })}
             className={`h-9 px-4 rounded-full text-sm font-medium border transition-all duration-150 whitespace-nowrap ${
               active
-                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
-                : "bg-white text-slate-700 border-gray-200 hover:border-blue-400 hover:text-blue-700"
+                ? "bg-blue-700 text-white border-blue-700 shadow-sm"
+                : "bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-800"
             }`}
           >
             {ft}
@@ -214,8 +214,8 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
             onClick={() => onChange({ ...filters, selectedTransmissions: toggleArr(selected, t) })}
             className={`h-9 px-4 rounded-full text-sm font-medium border transition-all duration-150 whitespace-nowrap ${
               active
-                ? "bg-blue-600 text-white border-blue-600 shadow-sm"
-                : "bg-white text-slate-700 border-gray-200 hover:border-blue-400 hover:text-blue-700"
+                ? "bg-blue-700 text-white border-blue-700 shadow-sm"
+                : "bg-white text-slate-700 border-slate-200 hover:border-blue-400 hover:text-blue-800"
             }`}
           >
             {t}
@@ -228,7 +228,7 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
       return SEATING.map((s) => (
         <button
           key={s}
-          className="h-9 px-4 rounded-full text-sm font-medium border border-gray-200 bg-white text-slate-700 hover:border-blue-400 hover:text-blue-700 transition-all whitespace-nowrap"
+          className="h-9 px-4 rounded-full text-sm font-medium border border-slate-200 bg-white text-slate-700 hover:border-blue-400 hover:text-blue-800 transition-all whitespace-nowrap"
         >
           {s}
         </button>
@@ -239,7 +239,7 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
   }
 
   return (
-    <div className="bg-white border-b border-gray-100">
+    <div className="bg-white border-b border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-5 pb-4">
 
         {/* Header row */}
@@ -259,7 +259,7 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
         </div>
 
         {/* Tab bar — underline style */}
-        <div className="flex overflow-x-auto no-scrollbar border-b border-gray-100 mb-4">
+        <div className="flex overflow-x-auto no-scrollbar border-b border-slate-100 mb-4">
           {tabs.map((tab) => {
             const isActive = tab.key === activeTab;
             const hasDot =
@@ -279,10 +279,10 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
                 <tab.Icon className="w-3.5 h-3.5" />
                 {tab.label}
                 {hasDot && (
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-600 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" />
                 )}
                 {isActive && (
-                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600 rounded-t-sm" />
+                  <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-700 rounded-t-sm" />
                 )}
               </button>
             );
@@ -296,7 +296,7 @@ export function VehicleFilterBar({ category, filters, onChange }: VehicleFilterB
 
         {/* Active filter chips summary */}
         {totalActive > 0 && (
-          <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-gray-100">
+          <div className="flex flex-wrap gap-1.5 mt-3 pt-3 border-t border-slate-100">
             {budgetActive && (
               <span className="inline-flex items-center gap-1 text-[11px] font-bold text-blue-700 bg-blue-50 border border-blue-100 px-2.5 py-1 rounded-full">
                 {pMin === 0 ? `Under ₹${pMax}L` : pMax >= 200 ? `₹${pMin}L+` : `₹${pMin}L – ₹${pMax}L`}

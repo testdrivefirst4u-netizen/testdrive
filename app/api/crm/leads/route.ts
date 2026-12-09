@@ -1,11 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
+import { hasRole, CRM_ROLES } from "@/lib/roles";
 import { prisma } from "@/lib/prisma";
 import { assignLead } from "@/lib/crm/assignment-engine";
 
 export async function GET(req: NextRequest) {
   const session = await auth();
-  if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  if (!session || !hasRole(session, CRM_ROLES)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const role   = (session.user as any).role as string;
   const userId = (session.user as any).id as string;
 
@@ -64,6 +65,8 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  const session = await auth();
+  if (!session || !hasRole(session, CRM_ROLES)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const body = await req.json();
   const { autoAssign = true, ...data } = body;
 

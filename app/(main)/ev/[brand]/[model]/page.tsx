@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { ViewPing } from "@/components/view-ping";
 import type { Metadata } from "next";
 import prisma from "@/lib/prisma";
 import { VehicleDetailPage } from "@/components/vehicle-detail-page";
@@ -58,9 +59,6 @@ export default async function EVDetailPage({ params }: Props) {
   const vehicle = await getVehicle(brand, model);
   if (!vehicle) notFound();
 
-  prisma.vehicle
-    .update({ where: { id: vehicle.id }, data: { viewCount: { increment: 1 } } })
-    .catch(() => {});
 
   const similar = await prisma.vehicle.findMany({
     where: { type: "EV", status: "PUBLISHED", id: { not: vehicle.id } },
@@ -75,6 +73,7 @@ export default async function EVDetailPage({ params }: Props) {
       priceMin: vehicle.priceMin, priceMax: vehicle.priceMax,
       image: vehicle.images[0]?.url,
       url: `/ev/${brand}/${model}`,
+      discontinued: (vehicle as any).availabilityStatus === "discontinued",
     }),
     breadcrumbJsonLd([
       { name: "Home",              url: "/" },
@@ -88,7 +87,8 @@ export default async function EVDetailPage({ params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <ViewPing kind="vehicle" ids={[vehicle.id]} />
       <VehicleDetailPage vehicle={vehicle as any} similar={similar as any} vehicleType="ev" />
     </>
   );

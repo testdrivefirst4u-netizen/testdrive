@@ -64,50 +64,50 @@ export default function ContactPage() {
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-10">
 
           {/* Form */}
-          <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-7">
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-7">
             {sent ? (
               <div className="text-center py-10">
                 <div className="w-16 h-16 bg-green-50 border-2 border-green-200 rounded-full flex items-center justify-center mx-auto mb-4">
                   <CheckCircle2 className="w-8 h-8 text-green-500" />
                 </div>
-                <h2 className="text-xl font-bold text-gray-900 mb-2">Message Sent!</h2>
-                <p className="text-gray-500 text-sm mb-6">We&apos;ll get back to you within 24 hours.</p>
+                <h2 className="text-xl font-bold text-slate-900 mb-2">Message Sent!</h2>
+                <p className="text-slate-500 text-sm mb-6">We&apos;ll get back to you within 24 hours.</p>
                 <button onClick={() => { setSent(false); setForm({ ...EMPTY }); }}
-                  className="text-sm font-semibold text-blue-600 hover:text-blue-700 underline">
+                  className="text-sm font-semibold text-blue-700 hover:text-blue-800 underline">
                   Send another message
                 </button>
               </div>
             ) : (
               <>
                 <div className="flex items-center gap-2 mb-6">
-                  <MessageSquare className="w-5 h-5 text-blue-600" />
-                  <h2 className="text-lg font-bold text-gray-900">Send a Message</h2>
+                  <MessageSquare className="w-5 h-5 text-blue-700" />
+                  <h2 className="text-lg font-bold text-slate-900">Send a Message</h2>
                 </div>
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">Name *</label>
+                      <label className="block text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">Name *</label>
                       <input required type="text" placeholder="Rahul Sharma" value={form.name}
                         onChange={(e) => setForm({ ...form, name: e.target.value })}
-                        className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                        className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">Phone *</label>
+                      <label className="block text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">Phone *</label>
                       <input required type="tel" placeholder="9876543210" value={form.phone}
                         onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                        className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                        className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
                     </div>
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">Email</label>
+                    <label className="block text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">Email</label>
                     <input type="email" placeholder="you@email.com" value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
+                      className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all" />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">Subject *</label>
+                    <label className="block text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">Subject *</label>
                     <select required value={form.subject} onChange={(e) => setForm({ ...form, subject: e.target.value })}
-                      className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all bg-white appearance-none">
+                      className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all bg-white appearance-none">
                       <option value="">Select a subject</option>
                       <option>General Inquiry</option>
                       <option>Test Drive Booking</option>
@@ -120,21 +120,21 @@ export default function ContactPage() {
                   </div>
                   {brands.length > 0 && (
                     <div>
-                      <label className="flex items-center gap-1.5 text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">
+                      <label className="flex items-center gap-1.5 text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">
                         <Tag className="w-3 h-3 text-blue-500" /> Brand
                       </label>
                       <select value={form.brandId} onChange={(e) => setForm({ ...form, brandId: e.target.value })}
-                        className="w-full h-11 px-4 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all bg-white appearance-none">
+                        className="w-full h-11 px-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all bg-white appearance-none">
                         <option value="">Select brand (optional)</option>
                         {brands.map(b => <option key={b.id} value={b.id}>{b.name}</option>)}
                       </select>
                     </div>
                   )}
                   <div>
-                    <label className="block text-xs font-semibold text-gray-600 mb-1.5 uppercase tracking-wide">Message *</label>
+                    <label className="block text-xs font-semibold text-slate-600 mb-1.5 uppercase tracking-wide">Message *</label>
                     <textarea required rows={5} placeholder="How can we help you?" value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all resize-none" />
+                      className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm transition-all resize-none" />
                   </div>
 
                   {error && (
@@ -142,7 +142,7 @@ export default function ContactPage() {
                   )}
 
                   <button type="submit" disabled={loading}
-                    className="w-full h-12 bg-blue-700 hover:bg-blue-600 disabled:bg-blue-400 text-white font-bold rounded-xl transition-all flex items-center justify-center gap-2 text-sm">
+                    className="w-full h-12 bg-blue-700 hover:bg-blue-800 disabled:bg-blue-400 text-white font-bold rounded-xl transition-all flex items-center justify-center gap-2 text-sm">
                     {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
                     {loading ? "Sending…" : "Send Message"}
                   </button>
@@ -154,20 +154,19 @@ export default function ContactPage() {
           {/* Sidebar */}
           <aside className="space-y-5">
             {[
-              { Icon: Phone, label: "Helpline", value: "1800-123-4567", sub: "Mon–Sat, 9am–7pm", href: "tel:+911800123456", color: "text-blue-600 bg-blue-50" },
               { Icon: Mail,  label: "Email",    value: "support@broaddcast.com", sub: "Reply within 24 hours", href: "mailto:support@broaddcast.com", color: "text-purple-600 bg-purple-50" },
               { Icon: MapPin,label: "Office",   value: "Hyderabad, Telangana", sub: "Broaddcast Technologies", href: "#", color: "text-green-600 bg-green-50" },
               { Icon: Clock, label: "Hours",    value: "Mon – Sat", sub: "9:00 AM to 7:00 PM IST", href: "#", color: "text-orange-600 bg-orange-50" },
             ].map(({ Icon, label, value, sub, href, color }) => (
               <a key={label} href={href}
-                className="flex items-start gap-4 bg-white rounded-2xl border border-gray-100 shadow-sm p-5 hover:shadow-md transition-shadow group">
+                className="flex items-start gap-4 bg-white rounded-2xl border border-slate-100 shadow-sm p-5 hover:shadow-md transition-shadow group">
                 <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${color}`}>
                   <Icon className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 font-medium uppercase tracking-wide">{label}</p>
-                  <p className="font-bold text-gray-900 text-sm group-hover:text-blue-700 transition-colors">{value}</p>
-                  <p className="text-xs text-gray-400 mt-0.5">{sub}</p>
+                  <p className="text-xs text-slate-400 font-medium uppercase tracking-wide">{label}</p>
+                  <p className="font-bold text-slate-900 text-sm group-hover:text-blue-700 transition-colors">{value}</p>
+                  <p className="text-xs text-slate-400 mt-0.5">{sub}</p>
                 </div>
               </a>
             ))}

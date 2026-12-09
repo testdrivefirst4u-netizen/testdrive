@@ -1,10 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { auth } from "@/lib/auth";
+import { hasRole, ADMIN_ROLES } from "@/lib/roles";
 
 export async function POST(req: NextRequest) {
   const session = await auth();
-  if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  if (!session || !hasRole(session, ADMIN_ROLES)) return NextResponse.json({ error: "Forbidden" }, { status: 403 });
 
   const { ids, action, dealerId, status } = await req.json();
 

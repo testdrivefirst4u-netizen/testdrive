@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -14,13 +14,13 @@ export default function Loading() {
       </div>
 
       {/* Comparison columns */}
-      <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr_1fr] gap-0 bg-white rounded-3xl border border-gray-100 overflow-hidden">
+      <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr_1fr] gap-0 bg-white rounded-3xl border border-slate-100 overflow-hidden">
         {/* Column headers */}
-        <div className="hidden lg:block border-r border-gray-100 p-5">
+        <div className="hidden lg:block border-r border-slate-100 p-5">
           <S c="h-5 w-20" />
         </div>
         {[1,2].map(i => (
-          <div key={i} className="border-b lg:border-b-0 lg:border-r border-gray-100 p-5 space-y-3 last:border-r-0">
+          <div key={i} className="border-b lg:border-b-0 lg:border-r border-slate-100 p-5 space-y-3 last:border-r-0">
             <S c="h-48 w-full rounded-2xl" />
             <S c="h-5 w-16" />
             <S c="h-6 w-3/4" />
@@ -35,11 +35,11 @@ export default function Loading() {
         {/* Spec rows */}
         {Array.from({ length: 12 }).map((_, row) => (
           <>
-            <div key={`label-${row}`} className="hidden lg:flex items-center px-5 py-3.5 border-t border-gray-50">
+            <div key={`label-${row}`} className="hidden lg:flex items-center px-5 py-3.5 border-t border-slate-50">
               <S c="h-3.5 w-28" />
             </div>
             {[0,1].map(col => (
-              <div key={`${row}-${col}`} className="flex items-center justify-between lg:justify-start px-5 py-3.5 border-t border-gray-50 lg:border-l border-gray-100 last:border-r-0">
+              <div key={`${row}-${col}`} className="flex items-center justify-between lg:justify-start px-5 py-3.5 border-t border-slate-50 lg:border-l border-slate-100 last:border-r-0">
                 <span className="lg:hidden"><S c="h-3.5 w-20" /></span>
                 <S c="h-3.5 w-24" />
               </div>

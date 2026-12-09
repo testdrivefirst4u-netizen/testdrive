@@ -88,7 +88,7 @@ export function CompareBar() {
               {vehicles.length >= 2 && (
                 <Link
                   href={compareUrl}
-                  className="flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold px-4 py-2 rounded-xl transition-colors shadow-lg shadow-blue-900/30"
+                  className="flex items-center gap-1.5 bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold px-4 py-2 rounded-xl transition-colors shadow-lg shadow-blue-900/30"
                 >
                   Compare Now
                   <ArrowRight className="w-4 h-4" />

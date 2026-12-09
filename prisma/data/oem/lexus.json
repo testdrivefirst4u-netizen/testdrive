@@ -1,0 +1,787 @@
+{
+  "brand": "lexus",
+  "oemSite": "https://www.lexusindia.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "lexus-nx",
+      "found": true,
+      "sourceUrl": "https://www.lexusindia.co.in/models/nx/",
+      "notes": "Prices are ex-showroom \"INR\" figures from the Pricing section of the official model page. Variant model NX 350h.",
+      "images": [
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/Front-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/side-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/back-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-titanium-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h in Sonic Titanium",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-chrome-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h in Sonic Chrome",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-red-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h in Radiant Red",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-white-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h in White Nova",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-black-des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus NX 350h in Graphite Black",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-interior-hazel-des_3x.webp",
+          "type": "interior",
+          "alt": "Lexus NX 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-interior-white-des_3x.webp",
+          "type": "interior",
+          "alt": "Lexus NX 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/Overtrail-interior-monolith-des_3x.webp",
+          "type": "interior",
+          "alt": "Lexus NX 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/fsport-interior-blue-des_3x.webp",
+          "type": "interior",
+          "alt": "Lexus NX 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/nx/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sonic Titanium",
+          "hex": "#B8B7B3",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-titanium-des_3x.webp"
+        },
+        {
+          "name": "Sonic Chrome",
+          "hex": "#6B6D72",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-chrome-des_3x.webp"
+        },
+        {
+          "name": "Radiant Red",
+          "hex": "#C51F24",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-red-des_3x.webp"
+        },
+        {
+          "name": "White Nova",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-white-des_3x.webp"
+        },
+        {
+          "name": "Graphite Black",
+          "hex": "#000000",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/ExquisiteLuxury-exterior-black-des_3x.webp"
+        },
+        {
+          "name": "Moon Desert",
+          "hex": "#B5A27E",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/Overtrail-exterior-moon-des_3x.webp"
+        },
+        {
+          "name": "Heat Blue",
+          "hex": "#303FC7",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/fsport-exterior-blue-des_3x.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "NX 350h EXQUISITE",
+          "priceExShowroom": 6793000,
+          "fuelType": "Hybrid",
+          "transmission": null,
+          "engine": "2.5L Hybrid",
+          "power": "176 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "NX 350h OVERTRAIL",
+          "priceExShowroom": 7179000,
+          "fuelType": "Hybrid",
+          "transmission": null,
+          "engine": "2.5L Hybrid",
+          "power": "176 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "NX 350h LUXURY",
+          "priceExShowroom": 7270000,
+          "fuelType": "Hybrid",
+          "transmission": null,
+          "engine": "2.5L Hybrid",
+          "power": "176 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "NX 350h F SPORT",
+          "priceExShowroom": 7488000,
+          "fuelType": "Hybrid",
+          "transmission": null,
+          "engine": "2.5L Hybrid",
+          "power": "176 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.5L",
+          "Max Power": "176 kW (total system output)",
+          "Fuel Type": "Petrol hybrid (self-charging)",
+          "Drivetrain": "E-Four AWD"
+        },
+        "Dimensions": {
+          "Seating Capacity": "5",
+          "Tyre Size": "235/50 R20; 235/60 R18 (Overtrail)"
+        },
+        "Safety": {
+          "Airbags": "8 SRS airbags"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic roof",
+          "Ventilated Seats": "Ventilated front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "14-inch",
+          "Speakers": "10-speaker Lexus Premium Audio (Exquisite); 17-speaker Mark Levinson (Overtrail, Luxury, F Sport)"
+        }
+      }
+    },
+    {
+      "slug": "lexus-es",
+      "found": true,
+      "sourceUrl": "https://www.lexusindia.co.in/models/es/",
+      "notes": "Prices are ex-showroom \"INR\" figures from the Pricing section of the official model page. Prices are for the ES 350h (Exquisite, Luxury). The page also presents an ES 500e, but no price or specification table for it was shown.",
+      "images": [
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/white.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in White Nova",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-titanium.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in Sonic Titanium",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/black-graphite.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in Graphite Black",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-copper.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in Sonic Copper",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sou.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in Sou",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-shrome.jpg",
+          "type": "exterior",
+          "alt": "Lexus ES 350h in Sonic Chrome",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/350h_Interior_White_desktop_1920x908_v1.jpg",
+          "type": "interior",
+          "alt": "Lexus ES 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/desktop-beige.jpg",
+          "type": "interior",
+          "alt": "Lexus ES 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery.jpg",
+          "type": "gallery",
+          "alt": "Lexus ES 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery-1.jpg",
+          "type": "gallery",
+          "alt": "Lexus ES 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery-2.jpg",
+          "type": "gallery",
+          "alt": "Lexus ES 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/gallery-3.jpg",
+          "type": "gallery",
+          "alt": "Lexus ES 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/es/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "White Nova",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/white.jpg"
+        },
+        {
+          "name": "Sonic Titanium",
+          "hex": "#BFBDB9",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-titanium.jpg"
+        },
+        {
+          "name": "Graphite Black",
+          "hex": "#282B2F",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/black-graphite.jpg"
+        },
+        {
+          "name": "Sonic Copper",
+          "hex": "#C2826C",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-copper.jpg"
+        },
+        {
+          "name": "Sou",
+          "hex": "#B0C1F2",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sou.jpg"
+        },
+        {
+          "name": "Sonic Chrome",
+          "hex": "#686875",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/07/sonic-shrome.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "ES 350h EXQUISITE",
+          "priceExShowroom": 6610000,
+          "fuelType": "Hybrid",
+          "transmission": "E-CVT",
+          "engine": "2.5L 4-cylinder naturally aspirated hybrid",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "ES 350h LUXURY",
+          "priceExShowroom": 7180000,
+          "fuelType": "Hybrid",
+          "transmission": "E-CVT",
+          "engine": "2.5L 4-cylinder naturally aspirated hybrid",
+          "power": null,
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.5L",
+          "Transmission": "E-CVT",
+          "Fuel Type": "Petrol strong hybrid",
+          "Drivetrain": "FWD"
+        },
+        "Dimensions": {
+          "Tyre Size": "19-inch alloy wheels"
+        },
+        "Safety": {
+          "Airbags": "8 SRS airbags",
+          "ADAS": "Lexus Safety System+ 4.0 (PCS, DRCC, LTA, LDA, Driver Monitor, SEA)",
+          "Rear Camera": "Panoramic View Monitor"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "14-inch",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "17-speaker Mark Levinson",
+          "Instrument Cluster": "12.3-inch LCD meter"
+        }
+      }
+    },
+    {
+      "slug": "lexus-lm",
+      "found": true,
+      "sourceUrl": "https://www.lexusindia.co.in/models/lm/",
+      "notes": "Prices are ex-showroom \"INR\" figures from the Pricing section of the official model page. Variant model LM 350h.",
+      "images": [
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/front_des_3x-2.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/side_des_3x-2.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/rear_des_3x-1.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_black_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_titanium_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_white_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_red_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus LM 350h",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_7seater_black_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus LM 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_7seater_white_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus LM 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_4seater_black_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus LM 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_4seater_white_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus LM 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/48_inch_des_3x.webp",
+          "type": "interior",
+          "alt": "Lexus LM 350h interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lm/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Graphite Black",
+          "hex": "#000000",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_black_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Titanium",
+          "hex": "#E7E5E2",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_titanium_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Quartz",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_white_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Agate",
+          "hex": "#662628",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_7seater_red_des_1_5x.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "LM 350h 7-SEATER VIP",
+          "priceExShowroom": 22738000,
+          "fuelType": "Hybrid",
+          "transmission": "CVT",
+          "engine": "2.5L 4-Cylinder Hybrid",
+          "power": "182 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "LM 350h 4-SEATER ULTRA LUXURY",
+          "priceExShowroom": 28424000,
+          "fuelType": "Hybrid",
+          "transmission": "CVT",
+          "engine": "2.5L 4-Cylinder Hybrid",
+          "power": "182 kW (total system output)",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.5L",
+          "Max Power": "182 kW (total system output)",
+          "Transmission": "CVT",
+          "Fuel Type": "Petrol hybrid",
+          "Drivetrain": "E-Four AWD"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "60 L",
+          "Seating Capacity": "7 (7-Seater VIP) / 4 (4-Seater Ultra Luxury)",
+          "Tyre Size": "225/55R19"
+        },
+        "Infotainment": {
+          "Speakers": "Mark Levinson 3D surround: 21 speakers (7-Seater), 23 speakers (4-Seater)",
+          "Touchscreen Size": "48-inch wide rear display (4-Seater)"
+        }
+      }
+    },
+    {
+      "slug": "lexus-lx",
+      "found": true,
+      "sourceUrl": "https://www.lexusindia.co.in/models/lx/",
+      "notes": "Prices are ex-showroom \"INR\" figures from the Pricing section of the official model page. Variant model LX 500d. Some LX page images are AI-generated renders (file names \"Gemini_Generated_Image\") and were excluded.",
+      "images": [
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_black_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus LX 500d in Graphite Black",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_titanium_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus LX 500d in Sonic Titanium",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_white_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus LX 500d in Sonic Quartz",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/LXC2109-1.webp",
+          "type": "exterior",
+          "alt": "Lexus LX 500d",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/LXC2107-1.webp",
+          "type": "exterior",
+          "alt": "Lexus LX 500d",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/2025-Lexus-LX-Overtrail-Dashboard-014-2.webp",
+          "type": "interior",
+          "alt": "Lexus LX 500d interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/lx/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Graphite Black",
+          "hex": "#000000",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_black_des_3x.webp"
+        },
+        {
+          "name": "Sonic Titanium",
+          "hex": "#D2D1CC",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_titanium_des_3x.webp"
+        },
+        {
+          "name": "Sonic Quartz",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_urban_white_des_3x.webp"
+        },
+        {
+          "name": "Moon Desert",
+          "hex": "#A2927D"
+        }
+      ],
+      "variants": [
+        {
+          "name": "LX 500d URBAN",
+          "priceExShowroom": 29125000,
+          "fuelType": "Diesel",
+          "transmission": "Direct Shift-10AT",
+          "engine": "3.3L V6 Twin-Turbo Diesel",
+          "power": "227 kW (304 hp)",
+          "torque": "700 Nm",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "LX 500d OVERTRAIL",
+          "priceExShowroom": 30291000,
+          "fuelType": "Diesel",
+          "transmission": "Direct Shift-10AT",
+          "engine": "3.3L V6 Twin-Turbo Diesel",
+          "power": "227 kW (304 hp)",
+          "torque": "700 Nm",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "3.3L",
+          "Max Power": "227 kW (304 hp)",
+          "Max Torque": "700 Nm",
+          "Transmission": "Direct Shift-10AT",
+          "Fuel Type": "Diesel"
+        },
+        "Dimensions": {
+          "Wheelbase": "2,850 mm",
+          "Tyre Size": "22-inch forged aluminium (Urban); 18-inch matte gray metallic (Overtrail)"
+        },
+        "Safety": {
+          "Airbags": "8 SRS airbags"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "12.3-inch",
+          "Speakers": "25-speaker Mark Levinson"
+        }
+      }
+    },
+    {
+      "slug": "lexus-rx",
+      "found": true,
+      "sourceUrl": "https://www.lexusindia.co.in/models/rx-350h/",
+      "notes": "Prices are ex-showroom \"INR\" figures from the Pricing section of the official model page. RX 350h and RX 500h have separate model pages (rx-350h, rx-500h); specs below are from the 350h specification table, with 500h values noted where different.",
+      "images": [
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/front_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/side_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/rear_des_3x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_red_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Red Mica Crystal Shine",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_iridium_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Sonic Iridium",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_quartz_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Sonic Quartz",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_blue_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Deep Blue Mica",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_chrome_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Sonic Chrome",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_black_des_1_5x.webp",
+          "type": "exterior",
+          "alt": "Lexus RX 350h in Graphite Black",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_black_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus RX interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_whitel_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus RX interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        },
+        {
+          "url": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/interior_sepia_des_1_5x.webp",
+          "type": "interior",
+          "alt": "Lexus RX interior",
+          "sourcePage": "https://www.lexusindia.co.in/models/rx-350h/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Red Mica Crystal Shine",
+          "hex": "#C11E33",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_red_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Iridium",
+          "hex": "#BDC1C7",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_iridium_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Quartz",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_quartz_des_1_5x.webp"
+        },
+        {
+          "name": "Deep Blue Mica",
+          "hex": "#203F88",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_blue_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Chrome",
+          "hex": "#535765",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_chrome_des_1_5x.webp"
+        },
+        {
+          "name": "Graphite Black",
+          "hex": "#000000",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_black_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Copper",
+          "hex": "#C27964",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_copper_des_1_5x.webp"
+        },
+        {
+          "name": "Sonic Titanium",
+          "hex": "#8A8A87",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_titanium_des_1_5x.webp"
+        },
+        {
+          "name": "Heat Blue Contrast",
+          "hex": "#143994",
+          "imageUrl": "https://www.lexusindia.co.in/wp-content/uploads/2026/09/exterior_blue_des_1_5x-1.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "RX 350h EXQUISITE",
+          "priceExShowroom": 9044000,
+          "fuelType": "Hybrid",
+          "transmission": null,
+          "engine": "2.5L 4-cylinder hybrid (2,487 cc), E-Four AWD",
+          "power": "181 kW (total system output)",
+          "torque": "238 Nm (engine)",
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "RX 500h F SPORT+",
+          "priceExShowroom": 11055000,
+          "fuelType": "Hybrid",
+          "transmission": "6-speed Automatic",
+          "engine": "2.4L turbo hybrid (2,393 cc), DIRECT4 AWD",
+          "power": "273 kW (total system output)",
+          "torque": "460 Nm (engine)",
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2,487 cc (RX 350h); 2,393 cc (RX 500h)",
+          "Max Power": "181 kW system (RX 350h); 273 kW system (RX 500h)",
+          "Max Torque": "238 Nm @ 4,300–4,500 rpm engine (RX 350h); 460 Nm @ 2,000–3,000 rpm engine (RX 500h)",
+          "Transmission": "6-speed Automatic (RX 500h)",
+          "Fuel Type": "Petrol hybrid",
+          "Top Speed": "200 km/h (RX 350h); 210 km/h (RX 500h)",
+          "Drivetrain": "E-Four AWD (RX 350h); DIRECT4 AWD (RX 500h)"
+        },
+        "Dimensions": {
+          "Length": "4,890 mm",
+          "Width": "1,920 mm",
+          "Height": "1,695 mm",
+          "Wheelbase": "2,850 mm",
+          "Fuel Tank Capacity": "65 L",
+          "Kerb Weight": "1,965–2,025 kg (RX 350h); 2,100–2,140 kg (RX 500h)",
+          "Gross Vehicle Weight": "2,660 kg (RX 350h); 2,750 kg (RX 500h)",
+          "Tyre Size": "235/50 R21"
+        },
+        "Safety": {
+          "Airbags": "8 SRS airbags"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic roof with power sunshade",
+          "Ventilated Seats": "Front and rear heated and ventilated seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "14-inch",
+          "Speakers": "21-speaker Mark Levinson"
+        }
+      }
+    }
+  ]
+}

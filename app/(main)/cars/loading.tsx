@@ -1,8 +1,8 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 function VehicleCardSkeleton() {
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm">
+    <div className="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm">
       <S c="h-44 w-full rounded-none" />
       <div className="p-3.5 space-y-2.5">
         <div className="flex gap-1.5">
@@ -41,7 +41,7 @@ export default function Loading() {
         {/* Filter sidebar */}
         <div className="hidden lg:block w-64 shrink-0 space-y-4">
           {Array.from({ length: 5 }).map((_, i) => (
-            <div key={i} className="bg-white rounded-2xl border border-gray-100 p-4 space-y-3">
+            <div key={i} className="bg-white rounded-2xl border border-slate-100 p-4 space-y-3">
               <S c="h-4 w-24" />
               <div className="space-y-2">
                 {Array.from({ length: 4 }).map((_, j) => (

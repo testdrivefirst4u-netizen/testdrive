@@ -1,0 +1,677 @@
+{
+  "brand": "audi",
+  "oemSite": "https://www.audi.in/en/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "audi-a4",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/a4/a4-sedan/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:9350e9b9-58da-41cd-94bd-3c9e554c93dd/as/1920X1080px.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi A4",
+          "sourcePage": "https://www.audi.in/en/models/a4/a4-sedan/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:49ab5129-1e30-4381-a151-9c853b4a5070/as/a4.png?width=1920",
+          "type": "exterior",
+          "alt": "Audi A4",
+          "sourcePage": "https://www.audi.in/en/models/a4/a4-sedan/"
+        },
+        {
+          "url": "https://d2s7bcsv0cr99y.cloudfront.net/eyJiIjoiemFsYS1pbi1wcm9kdWN0aW9uIiwiayI6ImFjY291bnQtMTkvMTc1ODg3NjY4ODQ3OF81MjkzMTczL2E0XzIwMjUucG5nIiwidyI6MTA4MCwiaCI6MTA4MCwiZiI6IndlYnAiLCJmaXQiOiJpbnNpZGUiLCJmbCI6ZmFsc2V9/9Q5Kda5IgLlnanlz-tMeXbZO8niN0n0gse6VAogy5LY/a4_2025.webp",
+          "type": "exterior",
+          "alt": "Audi A4",
+          "sourcePage": "https://myaudi.in/en/vehicleSales/models"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Navarra Blue Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Progressive red, metallic"
+        },
+        {
+          "name": "Manhattan Gray Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Premium",
+          "priceExShowroom": 4688000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "150 kW",
+          "torque": "320 Nm"
+        },
+        {
+          "name": "Premium Plus C7R",
+          "priceExShowroom": 5184999,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "150 kW",
+          "torque": "320 Nm"
+        },
+        {
+          "name": "Technology C7R",
+          "priceExShowroom": 5583000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "150 kW",
+          "torque": "320 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "204 hp (150 kW) @ 4475-6000 rpm",
+          "Max Torque": "320 Nm @ 1450-4475 rpm",
+          "Transmission": "7-speed S tronic",
+          "Fuel Type": "Petrol",
+          "Top Speed": "241 km/h",
+          "Drivetrain": "Front wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4762 mm",
+          "Wheelbase": "2826 mm",
+          "Fuel Tank Capacity": "54 l",
+          "Kerb Weight": "1555/1560 kg",
+          "Gross Vehicle Weight": "2060 kg",
+          "Tyre Size": "R17 (43.18 cm) alloy wheels"
+        }
+      }
+    },
+    {
+      "slug": "audi-a6",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/a6/a6/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:aa15dfbe-835f-4209-8632-aa854977e624/as/1920x1080-audi-a6-sedan-turntable-fallback-2021.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi A6",
+          "sourcePage": "https://www.audi.in/en/models/a6/a6/"
+        },
+        {
+          "url": "https://d2s7bcsv0cr99y.cloudfront.net/eyJiIjoiemFsYS1pbi1wcm9kdWN0aW9uIiwiayI6ImFjY291bnQtMTkvMTc1ODg3Njk5ODQ3MF84MjgxMzYvYTZfMjAyNS5wbmciLCJ3IjoxMDgwLCJoIjoxMDgwLCJmIjoid2VicCIsImZpdCI6Imluc2lkZSIsImZsIjpmYWxzZX0/bCAJr6gy33aQW-u3fniFyk8VTHLi67bgd1sT7Am47Kw/a6_2025.webp",
+          "type": "exterior",
+          "alt": "Audi A6",
+          "sourcePage": "https://myaudi.in/en/vehicleSales/models"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Firmament Blue Metallic"
+        },
+        {
+          "name": "Manhattan Gray Metallic"
+        },
+        {
+          "name": "Chronos Gray Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Premium Plus",
+          "priceExShowroom": 6481000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "195 kW",
+          "torque": "370 Nm"
+        },
+        {
+          "name": "Technology",
+          "priceExShowroom": 7166000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "195 kW (265 PS)",
+          "torque": "370 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "195 kW / 265 hp @ 5250-6500 rpm",
+          "Max Torque": "370 Nm @ 1600-4500 rpm",
+          "Transmission": "7-speed S tronic",
+          "Fuel Type": "Petrol (RON 95)",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "Front-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4939 mm",
+          "Wheelbase": "2930 mm",
+          "Fuel Tank Capacity": "73 l",
+          "Kerb Weight": "1730/1750 kg",
+          "Gross Vehicle Weight": "2240 kg"
+        }
+      }
+    },
+    {
+      "slug": "audi-q3",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/q3/q3-suv/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Both the All-New Q3 (MY2026, variant \"Nova\") and the Q3 MY2025 are listed on myaudi.in; specs are for the All-New Q3 from its official brochure.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:d1dd9643-a7b1-4d1b-8e1f-46a85f051ff3/as/STAGE-A250799_L-6.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:82e6a6f3-1fc0-495e-a758-de7fa8515d7c/as/Q3_2025_8073_2_EN_V2-S-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:951873c8-d353-4460-8f9f-8a1ff6640a6a/as/Q3_2025_8070_1-S-L-3.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:8c344b5c-a95b-4c8d-abec-fbdef175b46e/as/Q3_2025_8069_1-S-L-3.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:f1402d3a-dcab-4076-9457-710fac4b9387/as/Q3eh_2025_8078_EN-S.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:bcf7602d-08cf-4426-b8f4-3e094cf4a18f/as/A250804_Stage-S-2.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:ae07c827-fd7d-427f-a586-dfe779487a66/as/SOFT_HIGHLIGHTS_DESIGN-A250804_540x600x2-2.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:8307dd98-cb4b-416d-b081-8ff66d4c6e92/as/A251306_large-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:1de8a020-a356-450d-8de1-013c780590e8/as/Q3_2025_8076_2_EN_V2-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:51c7a240-447d-4393-b085-7554e85434d7/as/Image-EdSOFT_HIGHLIGHTS_FAHRERLEBNIS-A250802_large_800x600.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:3cf08db3-2b6b-4e64-9282-62abe82521f3/as/Image-EdSOFT_HIGHLIGHTS_FAHRERLEBNIS-A250802_large_800-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q3",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:a347119e-0d09-4020-8817-f6ca92f57d89/as/SonosSoundSystem.jpg?width=1920",
+          "type": "interior",
+          "alt": "Audi Q3 interior",
+          "sourcePage": "https://www.audi.in/en/models/q3/q3-suv/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Navarra Blue Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Tambora Grey"
+        },
+        {
+          "name": "Sage Green Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Nova (All-New Q3, MY2026)",
+          "priceExShowroom": 5199000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed S tronic",
+          "engine": "1984 cc",
+          "power": "150 kW",
+          "torque": "320 Nm"
+        },
+        {
+          "name": "Premium (Q3 MY2025)",
+          "priceExShowroom": 4367000,
+          "fuelType": "Petrol",
+          "transmission": null,
+          "engine": "1984 cm3",
+          "power": "140 kW",
+          "torque": "320 Nm"
+        },
+        {
+          "name": "Premium Plus (Q3 MY2025)",
+          "priceExShowroom": 4819000,
+          "fuelType": "Petrol",
+          "transmission": null,
+          "engine": "1984 cm3",
+          "power": "140 kW",
+          "torque": "320 Nm"
+        },
+        {
+          "name": "Technology (Q3 MY2025)",
+          "priceExShowroom": 5299999,
+          "fuelType": "Petrol",
+          "transmission": null,
+          "engine": "1984 cm3",
+          "power": "140 kW (190 PS)",
+          "torque": "320 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "150 kW @ 4500-6000 rpm",
+          "Max Torque": "320 Nm @ 1500-4400 rpm",
+          "Transmission": "7-speed S tronic",
+          "Fuel Type": "Petrol",
+          "Top Speed": "229 km/h",
+          "Drivetrain": "quattro permanent all-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4531 mm",
+          "Wheelbase": "2681 mm"
+        },
+        "Infotainment": {
+          "Speakers": "12 (Sonos)"
+        }
+      }
+    },
+    {
+      "slug": "audi-q5",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/q5/q5/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:5364a243-eeb9-4cf0-83a6-914f45bf366a/as/1920x1920-q5_2020_2145.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:708b6e70-6bfa-46c4-9b15-8bddde3150f7/as/1920x1920-Q5_2020_2158.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:a95c1593-d1e3-4f43-a36d-b43eb67a898f/as/124_Q5-Launch_1920x1920_Wothout-text.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:217d24b3-4446-4c9f-9d26-ab3c8515fc50/as/Q5_2020_2147-s.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:3fcffe24-d25d-47f3-8507-e641af48b6c9/as/Q5_2020_2147-m.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:366ad99e-0ebf-43c3-896e-7a8ee038ba84/as/Q5_2020_2147-xl.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:d1ca5743-c5e8-4b9c-adb1-ca1dada94aa5/as/1920x1080-q5_2020_2146.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:d399b247-f731-45be-b39c-d4e5990ec018/as/1920x1080-q5_2020_2148.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:06684308-9f46-4c3f-b721-f4b7630a53d9/as/1920x1080-Q5_as_2020_2229.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q5",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:db9490f4-ec88-4bf9-b32b-d5b2a4d0c245/as/audiq5_interior_810.jpg?width=1920",
+          "type": "interior",
+          "alt": "Audi Q5 interior",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:446ec772-346b-47e3-a556-dce029585d3c/as/audi_q5_interior_1920.jpg?width=1920",
+          "type": "interior",
+          "alt": "Audi Q5 interior",
+          "sourcePage": "https://www.audi.in/en/models/q5/q5/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Navarra Blue Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Manhattan Gray Metallic"
+        },
+        {
+          "name": "District Green Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Premium Plus",
+          "priceExShowroom": 6555000,
+          "fuelType": "Petrol",
+          "transmission": null,
+          "engine": "1984 cc",
+          "power": "195 kW",
+          "torque": "370 Nm"
+        },
+        {
+          "name": "Technology",
+          "priceExShowroom": 7073001,
+          "fuelType": "Petrol",
+          "transmission": null,
+          "engine": "1984 cc",
+          "power": "195 kW (265 PS)",
+          "torque": "370 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "265 hp (195 kW) @ 5250-6500 rpm",
+          "Max Torque": "370 Nm @ 1600-4300 rpm",
+          "Fuel Type": "Petrol",
+          "Top Speed": "240 km/h",
+          "Drivetrain": "quattro all-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4682 mm",
+          "Width": "1893 mm",
+          "Height": "1655 mm",
+          "Wheelbase": "2827 mm"
+        }
+      }
+    },
+    {
+      "slug": "audi-q7",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/q7/q7-suv2025/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:5ec0efb4-7a63-46b3-afa3-289a43b43177/as/Q7_2023_5398_DE-crop-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:9441c901-8afe-4a92-a134-9513ca6975f0/as/Q7_2023_5396-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:a79fc4a0-8592-41f4-b4b2-5b7c28ddde18/as/Q7_2023_5391-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:9ace2b6c-6b2b-43e6-bcf8-5657cf2ab854/as/Q7_2023_5406-L-crop.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:730955d7-e28a-4fa8-93e5-d03fd5c6c865/as/AudiQ7Launch1920x1080.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:15d5bead-3914-4b66-b449-99ea2e72bc9a/as/r_2023_5503-XS.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:c9900a8b-3b38-4de2-a3e8-2aca8dd02e65/as/r_2023_5503-S-crop.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:2a83e5e5-9e8e-49d3-9b77-e536f4b3e28f/as/r_2023_5503-M.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:93cdb5d0-32b5-4eee-afa5-38898442c43f/as/r_2023_5503-XL-crop.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:342b1ef9-a5b0-454f-866e-77ada0af3b52/as/q7_2023_5404-S-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q7",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:515acdc1-bdb9-42d5-8e51-d93c019374fb/as/interior1.jpg?width=1920",
+          "type": "interior",
+          "alt": "Audi Q7 interior",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:78755bbe-1592-4c01-9fb7-6f1b8b8a61b7/as/sound.jpg?width=1920",
+          "type": "interior",
+          "alt": "Audi Q7 interior",
+          "sourcePage": "https://www.audi.in/en/models/q7/q7-suv2025/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Sakhir Gold Metallic"
+        },
+        {
+          "name": "Samurai Gray Metallic"
+        },
+        {
+          "name": "Waitomo Blue Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Premium Plus",
+          "priceExShowroom": 8716999,
+          "fuelType": "Petrol",
+          "transmission": "8-speed tiptronic",
+          "engine": "2995 cc",
+          "power": "250 kW",
+          "torque": "500 Nm"
+        },
+        {
+          "name": "Technology",
+          "priceExShowroom": 9615000,
+          "fuelType": "Petrol",
+          "transmission": "8-speed tiptronic",
+          "engine": "2995 cc",
+          "power": "250 kW",
+          "torque": "500 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2995 cc (V6)",
+          "Max Power": "250 kW (340 PS) @ 5200-6400 rpm",
+          "Max Torque": "500 Nm @ 1370-4500 rpm",
+          "Transmission": "8-speed tiptronic",
+          "Fuel Type": "Petrol",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "quattro all-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "5072 mm",
+          "Width": "1970 mm",
+          "Height": "1705 mm",
+          "Wheelbase": "3000 mm"
+        }
+      }
+    },
+    {
+      "slug": "audi-q8",
+      "found": true,
+      "sourceUrl": "https://www.audi.in/en/models/q8/q8-suv/",
+      "notes": "Variant prices from Audi India's official online sales portal myaudi.in (vehicleSales configure pages linked from audi.in \"Configure Now\"). Q8 MY2026 variant shown; brochure PDF is image-only so specs come from the myaudi.in variant card.",
+      "images": [
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:8a67a659-a7b8-46d3-a2aa-c6c037991d91/as/Q8_2023_5485-S-L-1.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q8",
+          "sourcePage": "https://www.audi.in/en/models/q8/q8-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:5c820bf5-c0e9-41c2-86a7-6931db510a50/as/Q8_2023_5500-S-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q8",
+          "sourcePage": "https://www.audi.in/en/models/q8/q8-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:4fe6763d-57d6-46c5-843f-f80b82fb4967/as/Q8_2023_5484-S-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q8",
+          "sourcePage": "https://www.audi.in/en/models/q8/q8-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:85c63342-0fc8-4099-bec0-ae9b4e6474b7/as/Q8_2023_5476-new-crop-L.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q8",
+          "sourcePage": "https://www.audi.in/en/models/q8/q8-suv/"
+        },
+        {
+          "url": "https://emea-dam.audi.com/adobe/assets/urn:aaid:aem:f22be823-0a82-464e-bea4-7e6455b4d824/as/Q8_2023_5476-S.jpg?width=1920",
+          "type": "exterior",
+          "alt": "Audi Q8",
+          "sourcePage": "https://www.audi.in/en/models/q8/q8-suv/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mythos Black Metallic"
+        },
+        {
+          "name": "Glacier White Metallic"
+        },
+        {
+          "name": "Sakhir Gold Metallic"
+        },
+        {
+          "name": "Samurai Gray Metallic"
+        },
+        {
+          "name": "Tamarind Brown Metallic"
+        },
+        {
+          "name": "Vicugna Beige Metallic"
+        },
+        {
+          "name": "Waitomo Blue Metallic"
+        },
+        {
+          "name": "Satellite Silver Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "55 TFSI quattro triptronic",
+          "priceExShowroom": 11310000,
+          "fuelType": "Petrol",
+          "transmission": "tiptronic",
+          "engine": "2995 cc",
+          "power": "250 kW",
+          "torque": "500 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2995 cc",
+          "Max Power": "250 kW",
+          "Max Torque": "500 Nm @ 1370-4500 rpm",
+          "Transmission": "tiptronic",
+          "Fuel Type": "Petrol",
+          "Drivetrain": "quattro"
+        }
+      }
+    },
+    {
+      "slug": "audi-q8-e-tron",
+      "found": false,
+      "notes": "not listed on OEM India site (audi.in model navigation and myaudi.in sales portal list no Q8 e-tron)"
+    }
+  ]
+}

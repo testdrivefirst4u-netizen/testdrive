@@ -10,6 +10,15 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb"
+import type { Metadata } from "next"
+import { buildMetadata } from "@/lib/seo"
+
+export const metadata: Metadata = buildMetadata({
+  title: "Used Car Inspection - Book a Pre-Purchase Check",
+  description:
+    "Book a used car inspection before you buy or sell. Compare inspection packages covering engine, body, electricals and documents, with a detailed report.",
+  canonicalPath: "/used-cars/inspection",
+})
 
 const inspectionFeatures = [
   {
@@ -98,12 +107,12 @@ export default function CarInspectionPage() {
       <div className="max-w-6xl mx-auto">
         {/* Hero Section */}
         <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-gray-800 mb-4">Professional Car Inspection</h1>
-          <p className="text-xl text-gray-600 mb-8">
+          <h1 className="text-4xl font-bold text-slate-800 mb-4">Professional Car Inspection</h1>
+          <p className="text-xl text-slate-600 mb-8">
             Get a comprehensive inspection report before buying or selling your car
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
+            <Button size="lg" className="bg-blue-700 hover:bg-blue-800">
               Book Inspection Now
             </Button>
             <Button size="lg" variant="outline">
@@ -119,9 +128,9 @@ export default function CarInspectionPage() {
             {inspectionFeatures.map((feature, index) => (
               <Card key={index} className="text-center">
                 <CardContent className="p-6">
-                  <feature.icon className="w-12 h-12 mx-auto text-blue-600 mb-4" />
+                  <feature.icon className="w-12 h-12 mx-auto text-blue-700 mb-4" />
                   <h3 className="font-semibold text-lg mb-2">{feature.title}</h3>
-                  <p className="text-gray-600 text-sm">{feature.description}</p>
+                  <p className="text-slate-600 text-sm">{feature.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -139,10 +148,10 @@ export default function CarInspectionPage() {
                 {inspectionProcess.map((process, index) => (
                   <div key={index} className="text-center">
                     <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <span className="text-2xl font-bold text-blue-600">{process.step}</span>
+                      <span className="text-2xl font-bold text-blue-700">{process.step}</span>
                     </div>
                     <h3 className="font-semibold mb-2">{process.title}</h3>
-                    <p className="text-gray-600 text-sm">{process.description}</p>
+                    <p className="text-slate-600 text-sm">{process.description}</p>
                   </div>
                 ))}
               </div>
@@ -176,8 +185,8 @@ export default function CarInspectionPage() {
               <CardContent className="space-y-6">
                 <div className="border rounded-lg p-4">
                   <h3 className="font-semibold text-lg mb-2">Basic Inspection</h3>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">₹2,999</p>
-                  <ul className="text-sm text-gray-600 space-y-1 mb-4">
+                  <p className="text-2xl font-bold text-blue-700 mb-2">₹2,999</p>
+                  <ul className="text-sm text-slate-600 space-y-1 mb-4">
                     <li>• 150+ Point Inspection</li>
                     <li>• Basic Report with Photos</li>
                     <li>• 24 Hour Delivery</li>
@@ -190,8 +199,8 @@ export default function CarInspectionPage() {
                     Most Popular
                   </div>
                   <h3 className="font-semibold text-lg mb-2">Premium Inspection</h3>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">₹4,999</p>
-                  <ul className="text-sm text-gray-600 space-y-1 mb-4">
+                  <p className="text-2xl font-bold text-blue-700 mb-2">₹4,999</p>
+                  <ul className="text-sm text-slate-600 space-y-1 mb-4">
                     <li>• 200+ Point Inspection</li>
                     <li>• Detailed Report with HD Photos</li>
                     <li>• Market Valuation Report</li>
@@ -203,8 +212,8 @@ export default function CarInspectionPage() {
 
                 <div className="border rounded-lg p-4">
                   <h3 className="font-semibold text-lg mb-2">Comprehensive Inspection</h3>
-                  <p className="text-2xl font-bold text-blue-600 mb-2">₹7,999</p>
-                  <ul className="text-sm text-gray-600 space-y-1 mb-4">
+                  <p className="text-2xl font-bold text-blue-700 mb-2">₹7,999</p>
+                  <ul className="text-sm text-slate-600 space-y-1 mb-4">
                     <li>• 250+ Point Inspection</li>
                     <li>• Complete Diagnostic Report</li>
                     <li>• Market Valuation & Trends</li>
@@ -222,12 +231,9 @@ export default function CarInspectionPage() {
         {/* CTA Section */}
         <section className="text-center bg-blue-50 rounded-lg p-8">
           <h2 className="text-2xl font-bold mb-4">Ready to Get Your Car Inspected?</h2>
-          <p className="text-gray-600 mb-6">Book your professional car inspection today and make informed decisions</p>
+          <p className="text-slate-600 mb-6">Book your professional car inspection today and make informed decisions</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg">Book Inspection Now</Button>
-            <Button size="lg" variant="outline">
-              Call: +91 1800-123-4567
-            </Button>
           </div>
         </section>
       </div>

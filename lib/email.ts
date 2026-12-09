@@ -60,7 +60,7 @@ export async function sendLeadEmail(lead: LeadEmailData) {
   <div class="card">
     <div class="head">
       <h1>New Lead Received 🚗</h1>
-      <p>Walley — India's Automotive Marketplace</p>
+      <p>TestDriveFirst — India's Automotive Marketplace</p>
     </div>
     <div class="body">
       <div class="badge">&#128197; ${new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" })}</div>
@@ -78,14 +78,14 @@ export async function sendLeadEmail(lead: LeadEmailData) {
       <div class="row"><span class="label">Source</span><span class="val">${lead.source || "Offer Popup"}</span></div>
     </div>
     <div class="foot">
-      <p>This lead was captured via <strong>Walley</strong>. Log in to <a href="${getSiteUrl()}/admin/leads" style="color:#1d4ed8;">admin dashboard</a> to manage leads.</p>
+      <p>This lead was captured via <strong>TestDriveFirst</strong>. Log in to <a href="${getSiteUrl()}/admin/leads" style="color:#1d4ed8;">admin dashboard</a> to manage leads.</p>
     </div>
   </div>
 </body>
 </html>`;
 
   await transporter.sendMail({
-    from: `"Walley Leads" <${process.env.EMAIL_USER}>`,
+    from: `"TestDriveFirst Leads" <${process.env.EMAIL_USER}>`,
     to,
     subject,
     html,

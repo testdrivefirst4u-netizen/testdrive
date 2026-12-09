@@ -10,12 +10,14 @@ import {
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 import { FindCarsFilter } from "@/components/find-cars-filter";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "New Car Launches 2025-26 in India | Prices & Reviews | Walley",
+export const metadata: Metadata = buildMetadata({
+  title: "New Car Launches 2025-26 in India | Prices & Reviews | TestDriveFirst",
   description:
-    "Explore all new car launches in India 2025–26. Get prices, specs, expert reviews and compare the latest models from Tata, Maruti, Hyundai, Mahindra & more.",
-};
+    "Explore new car launches in India 2025–26. Get prices and specs and compare the latest models from Tata, Maruti, Hyundai, Mahindra & more.",
+  canonicalPath: "/new-car-launches",
+});
 
 /* ── Static launch data ─────────────────────────────────── */
 
@@ -151,7 +153,7 @@ function LaunchCard({ car }: { car: CarLaunch }) {
   return (
     <Link
       href={`/cars/${car.slug}`}
-      className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:border-blue-200 hover:shadow-lg hover:shadow-blue-500/5 transition-all duration-200 flex flex-col"
+      className="group bg-white border border-slate-100 rounded-2xl overflow-hidden hover:border-blue-200 hover:shadow-lg hover:shadow-blue-500/5 transition-all duration-200 flex flex-col"
     >
       {/* Image */}
       <div className="relative overflow-hidden bg-slate-50">
@@ -174,7 +176,7 @@ function LaunchCard({ car }: { car: CarLaunch }) {
 
       {/* Content */}
       <div className="p-4 flex flex-col flex-1">
-        <p className="text-[11px] font-bold text-blue-600 uppercase tracking-wider mb-1">{car.brand}</p>
+        <p className="text-[11px] font-bold text-blue-700 uppercase tracking-wider mb-1">{car.brand}</p>
         <h3 className="font-bold text-slate-900 text-base leading-snug group-hover:text-blue-700 transition-colors mb-2">
           {car.name}
         </h3>
@@ -182,13 +184,13 @@ function LaunchCard({ car }: { car: CarLaunch }) {
         {/* Tags */}
         <div className="flex flex-wrap gap-1.5 mb-3">
           {car.tags.map((tag) => (
-            <span key={tag} className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-full">
+            <span key={tag} className="flex items-center gap-1 text-[10px] font-semibold text-slate-500 bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full">
               <Tag className="w-2.5 h-2.5" /> {tag}
             </span>
           ))}
         </div>
 
-        <div className="mt-auto pt-2 border-t border-gray-100 flex items-center justify-between">
+        <div className="mt-auto pt-2 border-t border-slate-100 flex items-center justify-between">
           <div>
             <p className="text-[10px] text-slate-400 font-medium">Ex-Showroom</p>
             <p className="text-base font-extrabold text-slate-900">{car.price}</p>
@@ -212,19 +214,19 @@ export default function NewCarLaunchesPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-slate-50">
 
       {/* ── Page header ──────────────────────────────── */}
-      <div className="bg-white border-b border-gray-100">
+      <div className="bg-white border-b border-slate-100">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-5">
           <Breadcrumb className="mb-4">
             <BreadcrumbList>
               <BreadcrumbItem>
-                <BreadcrumbLink href="/" className="text-slate-500 hover:text-blue-700 text-sm">Home</BreadcrumbLink>
+                <BreadcrumbLink href="/" className="text-slate-500 hover:text-blue-800 text-sm">Home</BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
-                <BreadcrumbLink href="/cars" className="text-slate-500 hover:text-blue-700 text-sm">Cars</BreadcrumbLink>
+                <BreadcrumbLink href="/cars" className="text-slate-500 hover:text-blue-800 text-sm">Cars</BreadcrumbLink>
               </BreadcrumbItem>
               <BreadcrumbSeparator />
               <BreadcrumbItem>
@@ -292,7 +294,7 @@ export default function NewCarLaunchesPage() {
         <div className="mt-8 flex justify-center">
           <Link
             href="/cars"
-            className="flex items-center gap-2 h-11 px-8 bg-white border-2 border-gray-200 hover:border-blue-500 text-slate-700 hover:text-blue-700 font-bold text-sm rounded-xl transition-all"
+            className="flex items-center gap-2 h-11 px-8 bg-white border-2 border-slate-200 hover:border-blue-500 text-slate-700 hover:text-blue-800 font-bold text-sm rounded-xl transition-all"
           >
             View All Cars <ArrowRight className="w-4 h-4" />
           </Link>
@@ -300,9 +302,9 @@ export default function NewCarLaunchesPage() {
       </div>
 
       {/* ── Quick links bar ──────────────────────────── */}
-      <div className="bg-white border-t border-gray-100 py-6">
+      <div className="bg-white border-t border-slate-100 py-6">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
-          <p className="text-[11px] font-black text-gray-400 uppercase tracking-widest mb-3">Browse by Category</p>
+          <p className="text-[11px] font-black text-slate-400 uppercase tracking-widest mb-3">Browse by Category</p>
           <div className="flex flex-wrap gap-2">
             {[
               { label: "Popular Cars",      href: "/cars?sort=popularity"     },
@@ -321,7 +323,7 @@ export default function NewCarLaunchesPage() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="flex items-center gap-1 text-xs text-slate-600 hover:text-blue-700 font-medium bg-slate-50 hover:bg-blue-50 border border-gray-100 hover:border-blue-200 px-3 py-1.5 rounded-full transition-all"
+                className="flex items-center gap-1 text-xs text-slate-600 hover:text-blue-800 font-medium bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-200 px-3 py-1.5 rounded-full transition-all"
               >
                 {l.label} <ChevronRight className="w-3 h-3" />
               </Link>

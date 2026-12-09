@@ -1,0 +1,339 @@
+{
+  "brand": "mini",
+  "oemSite": "https://www.mini.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "mini-cooper-s",
+      "found": true,
+      "sourceUrl": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html",
+      "notes": "Trim prices (Essential, Classic, Favoured) from the models-page price data on mini.in (fsm_tp_product_cards JSON the page loads), effective 2026-12-08. Technical data, colours and equipment from the official \"MINI Cooper\" specification sheet PDF linked on the model page (Feb 2026; that sheet lists Essential at ₹44,45,000 plus Classic/Favoured pack upgrades). The site's technical-data page shows placeholders, so it was not used.",
+      "images": [
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-stage-wide.webp.asset.1753881317080.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper 3-Door",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-gallery-exterior.webp",
+          "type": "exterior",
+          "alt": "Frontal view of a parked MINI Cooper in Ocean Wave Green with white roof",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-go-kart.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper go-kart feeling",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-iconic-design.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper iconic design",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-campaign-wide.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper 3-Door",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-gallery-welcome.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper with open door and MINI logo welcome light",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-gallery-rear.webp",
+          "type": "exterior",
+          "alt": "MINI Cooper rear light detail",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-standard-equipment.webp",
+          "type": "interior",
+          "alt": "MINI Cooper standard equipment",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-gallery-display.webp",
+          "type": "interior",
+          "alt": "MINI Cooper OLED display with navigation",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/cooper/3-door/bodytype-hub/mini-F66-gallery-wireless-charge.webp",
+          "type": "interior",
+          "alt": "MINI Cooper wireless charging",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/mini-cooper-3-door.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "British Racing Green"
+        },
+        {
+          "name": "Chilli Red"
+        },
+        {
+          "name": "Nanuq White"
+        },
+        {
+          "name": "Melting Silver"
+        },
+        {
+          "name": "Midnight Black"
+        },
+        {
+          "name": "Blazing Blue"
+        },
+        {
+          "name": "Icy Sunshine Blue"
+        },
+        {
+          "name": "Indigo Sunset Blue"
+        },
+        {
+          "name": "Ocean Wave Green"
+        },
+        {
+          "name": "Sunny Side Yellow"
+        }
+      ],
+      "variants": [
+        {
+          "name": "MINI Cooper S Essential Trim",
+          "priceExShowroom": 4445000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed Steptronic dual-clutch",
+          "engine": "1998 cc 4-cylinder TwinPower Turbo",
+          "power": "204 hp (150 kW)",
+          "torque": "300 Nm @ 1450–4500 rpm",
+          "mileage": "16.82 km/l",
+          "range": null
+        },
+        {
+          "name": "MINI Cooper S Classic Trim",
+          "priceExShowroom": 5040000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed Steptronic dual-clutch",
+          "engine": "1998 cc 4-cylinder TwinPower Turbo",
+          "power": "204 hp (150 kW)",
+          "torque": "300 Nm @ 1450–4500 rpm",
+          "mileage": "16.82 km/l",
+          "range": null
+        },
+        {
+          "name": "MINI Cooper S Favoured Trim",
+          "priceExShowroom": 5325000,
+          "fuelType": "Petrol",
+          "transmission": "7-speed Steptronic dual-clutch",
+          "engine": "1998 cc 4-cylinder TwinPower Turbo",
+          "power": "204 hp (150 kW)",
+          "torque": "300 Nm @ 1450–4500 rpm",
+          "mileage": "16.82 km/l",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1998 cc",
+          "Max Power": "204 hp (150 kW)",
+          "Max Torque": "300 Nm @ 1450–4500 rpm",
+          "Transmission": "7-speed Steptronic with double clutch",
+          "Fuel Type": "Petrol",
+          "Mileage": "16.82 km/l",
+          "Top Speed": "242 km/h"
+        },
+        "Dimensions": {
+          "Tyre Size": "17-inch wheels (Essential/Classic); 18-inch (Favoured option)"
+        },
+        "Safety": {
+          "Airbags": "Front and passenger airbags",
+          "ABS": "Yes",
+          "Electronic Stability Control": "Dynamic Stability Control (DSC) incl. DTC",
+          "ADAS": "ADAS Level 1 (front collision warning, lane departure warning, attentiveness assistant, speed warning, reversing assistant)",
+          "Rear Camera": "Yes",
+          "Traction Control": "DTC (Dynamic Traction Control)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic glass roof",
+          "Climate Control": "Automatic air conditioning",
+          "Cruise Control": "Cruise control with braking function",
+          "Keyless Entry": "Comfort Access System (Classic and Favoured trims)",
+          "Power Seats": "Electric driver and front passenger seats with memory (Favoured trim)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "240 mm OLED touchscreen",
+          "Apple CarPlay / Android Auto": "Yes / Yes",
+          "Connected Car Tech": "MINI Connected, remote services, Digital Key Plus",
+          "Navigation": "MINI Navigation System Base with 2D maps",
+          "Speakers": "Harman Kardon surround sound (Classic and Favoured trims)"
+        }
+      }
+    },
+    {
+      "slug": "mini-countryman-electric",
+      "found": true,
+      "sourceUrl": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html",
+      "notes": "Price is the \"from\" ex-showroom price on mini.in (stage price JSON the page loads, model MINI Countryman E, Essential trim; includes AC wallbox installation per the spec sheet). The spec sheet lists Classic pack +₹2,95,000 and Favoured pack +₹7,55,000 as upgrades. Specs from the official \"The MINI Countryman E\" specification sheet PDF (April 2026) linked on the model page: it gives 66.45 kWh gross and 501 km WLTP, while the model page highlights show 64.6 kWh and 462 km (range-and-charging page: 399–462 km). The spec-sheet figures are used here.",
+      "images": [
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-stage-wide.webp.asset.1753880112663.webp",
+          "type": "exterior",
+          "alt": "All-electric MINI Countryman",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-gallery-side-view.webp",
+          "type": "exterior",
+          "alt": "Side view of a charging all-electric MINI Countryman in Smokey Green with Vibrant Silver roof",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-campaign-wide.webp",
+          "type": "exterior",
+          "alt": "All-electric MINI Countryman",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-electric-car.webp",
+          "type": "exterior",
+          "alt": "All-electric MINI Countryman",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-all-wheel-drive.webp",
+          "type": "exterior",
+          "alt": "MINI Countryman ALL4",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-gallery-garage.webp",
+          "type": "exterior",
+          "alt": "Rear view of charging all-electric MINI Countryman in Smokey Green",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-gallery-headlights.webp",
+          "type": "exterior",
+          "alt": "All-electric MINI Countryman headlight detail",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-bootspace.webp",
+          "type": "exterior",
+          "alt": "All-electric MINI Countryman boot space",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-gallery-dashboard.webp",
+          "type": "interior",
+          "alt": "Top view of the all-electric MINI Countryman dashboard",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-seating.webp",
+          "type": "interior",
+          "alt": "All-electric MINI Countryman elevated seating",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-standard-equipment.webp",
+          "type": "interior",
+          "alt": "All-electric MINI Countryman standard equipment",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        },
+        {
+          "url": "https://www.mini.in/content/dam/MINI/common/Range/new-generation/countryman/bev/bodytype-hub/mini-U25-BEV-trail-mode.webp",
+          "type": "interior",
+          "alt": "All-electric MINI Countryman Trail Mode",
+          "sourcePage": "https://www.mini.in/en_IN/home/range/all-electric-mini-countryman.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "British Racing Green"
+        },
+        {
+          "name": "Chilli Red"
+        },
+        {
+          "name": "Nanuq White"
+        },
+        {
+          "name": "Melting Silver"
+        },
+        {
+          "name": "Midnight Black"
+        },
+        {
+          "name": "Blazing Blue"
+        },
+        {
+          "name": "Indigo Sunset Blue"
+        },
+        {
+          "name": "Slate Blue"
+        },
+        {
+          "name": "Smokey Green"
+        }
+      ],
+      "variants": [
+        {
+          "name": "MINI Countryman E Essential Trim",
+          "priceExShowroom": 5565000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": "Single electric motor, FWD",
+          "power": "204 hp (150 kW)",
+          "torque": "250 Nm",
+          "mileage": null,
+          "range": "501 km (WLTP, spec sheet)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric",
+          "Drivetrain": "FWD"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "66.45 kWh (gross)",
+          "Claimed Range": "501 km (WLTP combined)",
+          "DC Fast Charging Time": "29 min (10–80%, 130 kW)",
+          "AC Charging Time": "6 h 15 min (0–100%, 11 kW)",
+          "Motor Power": "204 hp (150 kW)",
+          "Motor Torque": "250 Nm"
+        },
+        "Dimensions": {
+          "Tyre Size": "17-inch wheels; 19-inch (Favoured pack)"
+        },
+        "Safety": {
+          "Airbags": "Front and passenger airbags",
+          "ABS": "Yes",
+          "Electronic Stability Control": "Dynamic Stability Control (DSC) incl. DTC",
+          "ADAS": "ADAS Level 1 (front collision warning, lane departure warning, attentiveness assistant, speed warning, reversing assistant)",
+          "Rear Camera": "Yes (360° camera with Favoured pack)",
+          "Traction Control": "DTC (Dynamic Traction Control)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic glass roof",
+          "Climate Control": "Automatic air conditioning",
+          "Cruise Control": "Cruise control with braking function",
+          "Keyless Entry": "Comfort Access System (Classic and Favoured packs)",
+          "Power Seats": "Electric driver and front passenger seats with memory"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "240 mm OLED touchscreen",
+          "Apple CarPlay / Android Auto": "Yes / Yes",
+          "Connected Car Tech": "MINI Connected, remote services, Digital Key Plus",
+          "Navigation": "MINI Navigation System Base with 2D maps",
+          "Speakers": "Harman Kardon surround sound (Favoured pack)"
+        }
+      }
+    }
+  ]
+}

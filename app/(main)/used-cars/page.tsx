@@ -8,14 +8,24 @@ import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = buildMetadata({
+  title: "Buy & Sell Used Cars in India - Certified Pre-Owned Vehicles",
+  description:
+    "Buy and sell used cars in India. Browse certified pre-owned vehicles, check your car's value, book an inspection and explore used car loans and insurance.",
+  keywords:
+    "used cars india, second hand cars, certified pre-owned cars, buy used cars, sell used car, car valuation india",
+  canonicalPath: "/used-cars",
+});
 
 const QUICK_LINKS = [
   { icon: Search, label: "Explore Used Cars", desc: "Browse certified pre-owned vehicles", href: "/used-cars/explore", color: "bg-blue-50 text-blue-700 border-blue-100" },
   { icon: Tag, label: "Sell Your Car", desc: "Get best price for your vehicle", href: "/used-cars/sell", color: "bg-emerald-50 text-emerald-700 border-emerald-100" },
   { icon: Calculator, label: "Car Valuation", desc: "Know your car's current market value", href: "/used-cars/valuation", color: "bg-amber-50 text-amber-700 border-amber-100" },
-  { icon: Shield, label: "abSure Certified", desc: "130-point inspected & certified cars", href: "/used-cars/absure", color: "bg-purple-50 text-purple-700 border-purple-100" },
   { icon: Car, label: "Used Car Loan", desc: "Loans from ₹1L at low interest", href: "/used-cars/loan", color: "bg-teal-50 text-teal-700 border-teal-100" },
-  { icon: MapPin, label: "Find Dealers", desc: "Certified used car dealers near you", href: "/used-cars/dealers", color: "bg-rose-50 text-rose-700 border-rose-100" },
+  { icon: MapPin, label: "Find Dealers", desc: "Coming soon", href: "/used-cars/dealers", color: "bg-rose-50 text-rose-700 border-rose-100" },
   { icon: FileText, label: "My Listings", desc: "Manage your car listings", href: "/used-cars/my-listings", color: "bg-indigo-50 text-indigo-700 border-indigo-100" },
   { icon: Wrench, label: "Car Inspection", desc: "Book a pre-purchase inspection", href: "/used-cars/inspection", color: "bg-orange-50 text-orange-700 border-orange-100" },
 ];
@@ -99,13 +109,13 @@ export default function UsedCarsPage() {
 
       {/* Why buy used cars section */}
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 pb-10">
-        <div className="bg-white border border-gray-100 rounded-3xl p-6 sm:p-8">
+        <div className="bg-white border border-slate-100 rounded-3xl p-6 sm:p-8">
           <div className="flex items-end justify-between mb-6">
             <div>
               <p className="text-emerald-700 font-semibold text-xs uppercase tracking-widest mb-1">Our Promise</p>
               <h2 className="text-xl font-bold text-slate-900">Why Buy From Us?</h2>
             </div>
-            <Link href="/used-cars/absure" className="flex items-center gap-1 text-emerald-700 font-semibold text-sm hover:gap-2 transition-all">
+            <Link href="/used-cars/explore" className="flex items-center gap-1 text-emerald-700 font-semibold text-sm hover:gap-2 transition-all">
               Learn More <ChevronRight className="w-4 h-4" />
             </Link>
           </div>
@@ -120,7 +130,7 @@ export default function UsedCarsPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-sm text-slate-900 mb-1">{w.title}</p>
-                    <p className="text-xs text-gray-500 leading-snug">{w.desc}</p>
+                    <p className="text-xs text-slate-500 leading-snug">{w.desc}</p>
                   </div>
                 </div>
               );

@@ -13,7 +13,18 @@ const config: Config = {
   		screens: {
   			xs: "360px",
   		},
+  		fontFamily: {
+  			sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+  			heading: ["var(--font-heading)", "var(--font-sans)", "system-ui", "sans-serif"],
+  		},
   		colors: {
+  			/* Design A: one accent (#1D4ED8), slate-900 ink, #F3F6FC light sections */
+  			brand: {
+  				DEFAULT: '#1D4ED8',
+  				hover: '#1E40AF',
+  				ink: '#0F172A',
+  			},
+  			surface: 'hsl(var(--surface))',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
@@ -68,7 +79,8 @@ const config: Config = {
   		borderRadius: {
   			lg: 'var(--radius)',
   			md: 'calc(var(--radius) - 2px)',
-  			sm: 'calc(var(--radius) - 4px)'
+  			sm: 'calc(var(--radius) - 4px)',
+  			card: '16px'
   		},
   		keyframes: {
   			'accordion-down': {

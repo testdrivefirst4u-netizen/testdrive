@@ -1,15 +1,6 @@
-import type { Metadata } from "next";
-import { buildMetadata } from "@/lib/seo";
-
-export const metadata: Metadata = buildMetadata({
-  title: "Buy & Sell Used Cars in India - Certified Pre-Owned Vehicles",
-  description:
-    "Buy and sell used cars in India at the best prices. Browse 50,000+ certified pre-owned vehicles with inspection reports, warranty, and easy financing options.",
-  keywords:
-    "used cars india, second hand cars, certified pre-owned cars, buy used cars, sell used car, car valuation india",
-  canonicalPath: "/used-cars",
-});
-
+// No metadata here on purpose: a layout's canonical is inherited by every child route,
+// which made all /used-cars/* subpages canonicalise to /used-cars. Each page (or its own
+// sibling layout.tsx for "use client" pages) now declares its own metadata + canonical.
 export default function UsedCarsLayout({ children }: { children: React.ReactNode }) {
   return children;
 }

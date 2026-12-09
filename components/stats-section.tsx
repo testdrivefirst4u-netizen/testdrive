@@ -1,55 +1,12 @@
-"use client";
+import { Car, Scale, Calculator, CalendarCheck } from "lucide-react";
 
-import { useEffect, useRef, useState } from "react";
-import { Car, Users, Award, TrendingUp } from "lucide-react";
-
-const STATS = [
-  { icon: Car, value: 50000, label: "Cars Listed", suffix: "+" },
-  { icon: Users, value: 1000000, label: "Happy Customers", suffix: "+" },
-  { icon: Award, value: 500, label: "Trusted Dealers", suffix: "+" },
-  { icon: TrendingUp, value: 98, label: "Satisfaction Rate", suffix: "%" },
+// Honest, non-numeric value propositions (previously hard-coded, unverified stats).
+const FEATURES = [
+  { icon: Car,           title: "Explore Vehicles",  desc: "Browse new cars, bikes, EVs and commercial vehicles with prices and specs." },
+  { icon: Scale,         title: "Compare Side by Side", desc: "Compare prices, features and specifications before you decide." },
+  { icon: Calculator,    title: "Plan Your Budget",  desc: "Use the EMI calculator to estimate monthly payments." },
+  { icon: CalendarCheck, title: "Book a Test Drive", desc: "Request a test drive at home or at a nearby dealer." },
 ];
-
-function AnimatedCounter({ value, suffix = "" }: { value: number; suffix?: string }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const started = useRef(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !started.current) {
-          started.current = true;
-          const steps = 60;
-          const increment = value / steps;
-          let current = 0;
-          const timer = setInterval(() => {
-            current += increment;
-            if (current >= value) {
-              setCount(value);
-              clearInterval(timer);
-            } else {
-              setCount(Math.floor(current));
-            }
-          }, 2000 / steps);
-        }
-      },
-      { threshold: 0.3 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [value]);
-
-  return (
-    <span ref={ref} className="text-3xl md:text-4xl font-bold text-slate-900">
-      {count >= 1000000 ? `${(count / 1000000).toFixed(1)}M` : count.toLocaleString("en-IN")}
-      {suffix}
-    </span>
-  );
-}
 
 export function StatsSection() {
   return (
@@ -57,26 +14,26 @@ export function StatsSection() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
         <div className="text-center mb-10">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
-            Trusted by Millions Across India
+            Research, Compare and Test Drive
           </h2>
           <p className="text-blue-200 max-w-xl mx-auto text-sm">
-            Join India's fastest-growing automotive marketplace with verified dealers and satisfied customers
+            Compare prices, specs and book a test drive at home
           </p>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-          {STATS.map((stat) => {
-            const Icon = stat.icon;
+          {FEATURES.map((f) => {
+            const Icon = f.icon;
             return (
               <div
-                key={stat.label}
+                key={f.title}
                 className="group text-center bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-all duration-300"
               >
-                <div className="w-12 h-12 rounded-xl bg-blue-600/30 border border-blue-500/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-12 h-12 rounded-xl bg-blue-700/30 border border-blue-500/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                   <Icon className="w-6 h-6 text-blue-200" />
                 </div>
-                <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-                <p className="text-blue-200 mt-1.5 text-sm font-medium">{stat.label}</p>
+                <p className="text-lg font-bold text-white">{f.title}</p>
+                <p className="text-blue-200 mt-1.5 text-sm">{f.desc}</p>
               </div>
             );
           })}

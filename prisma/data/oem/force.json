@@ -1,0 +1,490 @@
+{
+  "brand": "force",
+  "oemSite": "https://www.forcemotors.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "force-traveller",
+      "found": true,
+      "sourceUrl": "https://www.forcemotors.com/vehicles/traveller-3350wb/",
+      "notes": "Variants and ex-showroom prices from https://www.forcemotors.com/prices/ (Traveller N passenger, T1/T2 standard 3050/3350/3700/4020 mm WB). Model-level specs are for Traveller N 3350WB (FM 2.6 CR diesel); CNG variants listed with fuelType CNG per OEM description.",
+      "images": [
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-Wider-Body-SWB-12D13D-Banner_1.webp",
+          "type": "exterior",
+          "alt": "Force Traveller N",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-3050WB-9D-12D-13D%E2%80%931_1.webp",
+          "type": "exterior",
+          "alt": "Force Traveller N banner image",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/14D-3350-WB-1.png",
+          "type": "exterior",
+          "alt": "Force Traveller N 3350WB 14+D",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-Passenger-Interior-new-1.jpg",
+          "type": "interior",
+          "alt": "Force Traveller N passenger interior",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-Passenger-Interior-new-2.jpg",
+          "type": "interior",
+          "alt": "Force Traveller N passenger interior",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-Passenger-Interior-new-3.jpg",
+          "type": "interior",
+          "alt": "Force Traveller N passenger interior",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        },
+        {
+          "url": "https://www.forcemotors.com/wp-content/uploads/2025/02/Traveller-Passenger-Interior-new-4.jpg",
+          "type": "interior",
+          "alt": "Force Traveller N passenger interior",
+          "sourcePage": "https://www.forcemotors.com/vehicles/traveller-3350wb/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "T1 (N) MB 3050 HR FM2.6BSVI.2 PS 13D ABS",
+          "priceExShowroom": 1570522,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3050 HR FM2.6BSVI.2 AC PS 9D ABS",
+          "priceExShowroom": 1746507,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3050 HR FM2.6 BSVI.2 AC PS 9D ABS- SLD GLASS",
+          "priceExShowroom": 1746507,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3050 HR FM2.6 BSVI.2 PS 9D ABS",
+          "priceExShowroom": 1631354,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3050 HR FM2.6 BSVI.2 PS 13D ABS",
+          "priceExShowroom": 1542459,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3350 FM2.6CR BSVI.2 PS ABS 14D",
+          "priceExShowroom": 1796656,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350 FM2.6 BSVI.2 FG32 ACPS 9D ABS",
+          "priceExShowroom": 2031985,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350FM2.6BSVI.2 G32 PS AC 12D ABS",
+          "priceExShowroom": 2024046,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350FM2.6BSVI.2 G32 PS AC 13D ABS",
+          "priceExShowroom": 2015350,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350 FM2.6BSVI.2 FG32 AC PS 13D ABS ST. GL",
+          "priceExShowroom": 2021390,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350 FM2.6CR BSVI.2 FG32 PS 14D ABS",
+          "priceExShowroom": 1847481,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3350 FM2.6CR BSVI.2 PS 12D HB ABS",
+          "priceExShowroom": 1850562,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3350 FM2.6CR BSVI.2 PS 12D ABS HB",
+          "priceExShowroom": 1799981,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3700 FM2.6CR BSVI.2 17D HB PS ABS",
+          "priceExShowroom": 2035828,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3700 FM2.6CR BSVI.2 PS 17D HB ABS",
+          "priceExShowroom": 2008068,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3700FM2.6CRBSVI.2 AC PS 17D ABS",
+          "priceExShowroom": 2204923,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3700 FM2.6CR BSVI.2 PS 12D HB ABS",
+          "priceExShowroom": 2032605,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 3700 FM2.6CR BSVI.2 AC PS 12D ABS",
+          "priceExShowroom": 2283445,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3700 FM2.6 BSVI.2 AC PS 12D ABS SG",
+          "priceExShowroom": 2242309,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 3700 FM2.6 BSVI.2 PS 12D HB ABS SG",
+          "priceExShowroom": 2062424,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 4020FM2.6CRBSVI.2 PS 20D HB ABS",
+          "priceExShowroom": 2109703,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 4020 FM2.6CR BSVI.2 PS 20D HB ABS",
+          "priceExShowroom": 2071996,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 4020 BSVI.2 AC PS 16D HB ABS",
+          "priceExShowroom": 2232865,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 4020 FM2.6 CR BSVI.2ACPS20D HB ABS",
+          "priceExShowroom": 2270667,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB ECO 4020 FM2.6 BSVI.2 AC PS 20D HB ABS",
+          "priceExShowroom": 2232959,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 4020 FM2.6 CR BSVI.2 AC PS 19D HB ABS",
+          "priceExShowroom": 2270667,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T1 (N) MB 4020 FM2.6 CNG BSVI.2 PS 20D HBABS",
+          "priceExShowroom": 2266804,
+          "fuelType": "CNG"
+        },
+        {
+          "name": "T1 (N) MB 4020 FM2.6 CR BSVI.2 PS 19D HB ABS",
+          "priceExShowroom": 2109703,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB ECO 3350 FM2.6CR BSVI.2 PS 12D ABS HB",
+          "priceExShowroom": 1817323,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB3350 FM2.6CR BSVI.2 PS12DHB ABS",
+          "priceExShowroom": 1866268,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 3350 FM2.6 CR BSVI.2 AC PS 12D HB ABS",
+          "priceExShowroom": 2097571,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB3350 FM2.6CR BSVI.2 PS13D HB ABS",
+          "priceExShowroom": 1861471,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB ECO 4020 FM2.6CR BSVI.2 PS 19D ABS",
+          "priceExShowroom": 2117880,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6TCIC CNG BSVI.2 PS 22D ABS",
+          "priceExShowroom": 2298612,
+          "fuelType": "CNG"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6BSVI.2 PS 22D ABS",
+          "priceExShowroom": 2181695,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6CR BSVI.2 PS AC 22D ABS",
+          "priceExShowroom": 2424612,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020FM2.6BSVI.2 PS25D ESP TYP2",
+          "priceExShowroom": 2235168,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6CR BSVI.2 AC PC 19D ABS",
+          "priceExShowroom": 2394879,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6 BSVI.2 PS AC 25D ESP TYP2 SG",
+          "priceExShowroom": 2497566,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6 CNG BSVI.2 PS 25D ESP TY2",
+          "priceExShowroom": 2352539,
+          "fuelType": "CNG"
+        },
+        {
+          "name": "T2 (N) MB 4020 FM2.6 BSVI.2 PS AC 25D ESP TYP2",
+          "priceExShowroom": 2497566,
+          "fuelType": "Diesel",
+          "engine": "2596 cc"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2596 cc",
+          "Max Power": "85kW (114hp) @ 2950 rpm",
+          "Max Torque": "350 Nm @ 1400 - 2200 rpm",
+          "Fuel Type": "Diesel",
+          "Emission Standard": "BS-VI Stage 2"
+        },
+        "Dimensions": {
+          "Length": "5585 mm",
+          "Width": "1925 mm",
+          "Height": "2615 mm",
+          "Wheelbase": "3350 mm",
+          "Ground Clearance": "200 mm",
+          "Gross Vehicle Weight": "3965 kg",
+          "Seating Capacity": "12/13/14+D",
+          "Tyre Size": "215/75 R15"
+        },
+        "Safety": {
+          "ABS": "ABS, EBD, Disc Brakes"
+        }
+      }
+    },
+    {
+      "slug": "force-urbania",
+      "found": true,
+      "sourceUrl": "https://forceurbania.co.in/",
+      "notes": "Official Urbania microsite (linked from forcemotors.com). Variants and ex-showroom prices from https://www.forcemotors.com/prices/ (Urbania DX). Specs from microsite text: FM 2.6 CR ED TCIC diesel, 134 hp, 350 Nm; wheelbases 3350/3615/4400 mm.",
+      "images": [
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2026/07/9-1.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2026/07/8-1.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/exterior-1-1.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/exterior-2-2.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/7-2.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/1-4.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/2-4.jpg",
+          "type": "exterior",
+          "alt": "Force Urbania exterior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/1-5.jpg",
+          "type": "interior",
+          "alt": "Force Urbania interior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/interior-2-1.jpg",
+          "type": "interior",
+          "alt": "Force Urbania interior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/2-5.jpg",
+          "type": "interior",
+          "alt": "Force Urbania interior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/3-6.jpg",
+          "type": "interior",
+          "alt": "Force Urbania interior",
+          "sourcePage": "https://forceurbania.co.in/"
+        },
+        {
+          "url": "https://forceurbania.co.in/wp-content/uploads/2022/10/4-8.jpg",
+          "type": "interior",
+          "alt": "Force Urbania interior",
+          "sourcePage": "https://forceurbania.co.in/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Urbania DX 3350WB 100kW BSVI.2 AC PS ESP 10D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 2951433,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 3615WB 100kW BSVI.2 AC PS ESP 13D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 3216236,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 4400WB 100kW BSVI.2 AC PS ESP 16D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 3502874,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 3615WB 100kW BSVI.2 AC PS ESP 12D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 3216236,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 3615WB 100kW BSVI.2 AC PS ESP 9D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 3206748,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 3350WB 100kW BSVI.2 AC PS ESP 9D IFS RHD SLD WI AIR BAG",
+          "priceExShowroom": 2951433,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 4400WB 100kW BSVI.2 AC PS ESP 13+D IFS RHD MSD WI AIR BAG",
+          "priceExShowroom": 3496299,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        },
+        {
+          "name": "Urbania DX 4400WB 100kW BSVI.2 AC PS ESP 12+D IFS RHD MSD WI AIR BAG",
+          "priceExShowroom": 3493718,
+          "fuelType": "Diesel",
+          "power": "134 hp",
+          "torque": "350 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "134 hp",
+          "Max Torque": "350 Nm",
+          "Fuel Type": "Diesel"
+        },
+        "Dimensions": {
+          "Wheelbase": "3350 mm (SWB) / 3615 mm (MWB) / 4400 mm (LWB)",
+          "Seating Capacity": "10+D (3350WB), 12+D (3615WB), 16+D (4400WB) layouts"
+        },
+        "Safety": {
+          "Airbags": "Driver and co-driver airbags",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "ESP with Hill Hold Assist",
+          "Rear Camera": "Camera-based reverse park assist with ultrasonic sensors"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "23 cm (9 inch) HD touchscreen",
+          "Instrument Cluster": "TFT digital instrument cluster",
+          "Speakers": "6/8 speaker DTS audio system",
+          "Apple CarPlay / Android Auto": "Apple CarPlay and Android Auto via USB mirroring"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Triple AC system with individual AC vents"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "brand": "new-models",
+  "oemSite": "multiple",
+  "scrapedAt": "2026-12-09",
+  "vehicles": [
+    {
+      "slug": "tata-aeris",
+      "found": true,
+      "sourceUrl": "https://tata.cars/aeris/ice.html",
+      "notes": "Official tata.cars model page (Overview/iCNG/Specs/Price tabs). Prices: New Delhi ex-showroom (city \"DELHI, DL\") from the site's own price endpoint tata.cars/aeris/ice/price.getpricefilteredresult.json, which backs the Price tab (\"Ex-showroom price* starts at\"); all 18 versions incl. the iCNG versions listed under the same model page. Specs from the Specifications tab data, CNG power/torque from the official Aeris brochure PDF (tata.cars/content/dam/.../aeris-brochure.pdf). Conflicts: the Specifications tab repeats 86 PS / 113 Nm for CNG versions, but the brochure and the price page's structured data say 75.5 PS / 96.5 Nm for CNG (brochure value used for CNG). Specs tab gives 3995 x 1677 x 1532 mm; the brochure table gives width 1684 mm and height 1536 mm (Specs-tab values used). No fuel-efficiency figure published. Colour hex values are the body colour from the hero colour picker (each colour is shown with a black roof, \"with Dual Tone\"); brochure says dual-tone black roof is only on Accomplished. Colour images are frame 0 of the site's 360° viewer.",
+      "images": [
+        {
+          "url": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/dandeli-drizzle/DandeliDrizzle-0.png",
+          "type": "exterior",
+          "alt": "Tata Aeris front three-quarter view (Dandeli Drizzle)",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/dandeli-drizzle/DandeliDrizzle-18.png",
+          "type": "exterior",
+          "alt": "Tata Aeris rear three-quarter view (Dandeli Drizzle)",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/exterior-petrol?wid=1600&fmt=jpg",
+          "type": "exterior",
+          "alt": "Tata Aeris side profile",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/signature-led-headlamps-drls?wid=1600&fmt=jpg",
+          "type": "exterior",
+          "alt": "Tata Aeris front with Signature LED headlamps and DRLs",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/led-connected-taillamps-petrol?wid=1600&fmt=jpg",
+          "type": "exterior",
+          "alt": "Tata Aeris rear with Infinity LED connected tail lamps",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/r15-diamond-aero-alloy-wheels?wid=1600&fmt=jpg",
+          "type": "exterior",
+          "alt": "Tata Aeris R15 Diamond Aero alloy wheel",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/segment-best-419l-bootspace?wid=1600&fmt=jpg",
+          "type": "exterior",
+          "alt": "Tata Aeris 419 L boot",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/premium-openview-dashboard?wid=1600&fmt=jpg",
+          "type": "interior",
+          "alt": "Tata Aeris OpenView dashboard",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/26-03cm-floating-infotainment-touchscreen?wid=1600&fmt=jpg",
+          "type": "interior",
+          "alt": "Tata Aeris 26.03 cm touchscreen infotainment",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/premium-ventilated-leatherette-seats-1?wid=1600&fmt=jpg",
+          "type": "interior",
+          "alt": "Tata Aeris AeroLux ventilated leatherette seats",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        },
+        {
+          "url": "https://s7ap1.scene7.com/is/image/tatamotors/rear-ac-vents-3?wid=1600&fmt=jpg",
+          "type": "interior",
+          "alt": "Tata Aeris rear AC vents",
+          "sourcePage": "https://tata.cars/aeris/ice.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Dandeli Drizzle",
+          "hex": "#6F7182",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/dandeli-drizzle/DandeliDrizzle-0.png"
+        },
+        {
+          "name": "Nitro Crimson",
+          "hex": "#5C121E",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/nitro-crimson/NitroCrimson-0.png"
+        },
+        {
+          "name": "Pristine White",
+          "hex": "#DCDDDF",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/pristine-white/PristineWhite-0.png"
+        },
+        {
+          "name": "Dune Glow",
+          "hex": "#D8CABA",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/dune-glow/DuneGlow-0.png"
+        },
+        {
+          "name": "Daytona Grey",
+          "hex": "#38393B",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/daytona-grey/DaytonaGrey-0.png"
+        },
+        {
+          "name": "Pure Grey",
+          "hex": "#808484",
+          "imageUrl": "https://tata.cars/content/dam/tml/pv/products/aeris/year-2026/ice/promoting-vc/360-exterior/pure-grey/PureGrey-0.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Smart",
+          "priceExShowroom": 529990,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Smart CNG",
+          "priceExShowroom": 630990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Pure",
+          "priceExShowroom": 621990,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Pure AMT",
+          "priceExShowroom": 676990,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Pure CNG",
+          "priceExShowroom": 722990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Pure CNG AMT",
+          "priceExShowroom": 777990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Pure+",
+          "priceExShowroom": 681990,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Pure+ AMT",
+          "priceExShowroom": 736990,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Pure+ CNG",
+          "priceExShowroom": 782990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Pure+ CNG AMT",
+          "priceExShowroom": 837990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Creative",
+          "priceExShowroom": 756990,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Creative AMT",
+          "priceExShowroom": 811990,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Creative CNG",
+          "priceExShowroom": 857990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Creative CNG AMT",
+          "priceExShowroom": 912990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Accomplished",
+          "priceExShowroom": 826990,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Accomplished AMT",
+          "priceExShowroom": 881990,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "86 PS @ 6000 rpm",
+          "torque": "113 Nm @ 3300 rpm"
+        },
+        {
+          "name": "Accomplished CNG",
+          "priceExShowroom": 927990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Manual (5-speed MT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        },
+        {
+          "name": "Accomplished CNG AMT",
+          "priceExShowroom": 982990,
+          "fuelType": "CNG (Petrol + CNG bi-fuel)",
+          "transmission": "Automatic (5-speed AMT)",
+          "engine": "1199 cc",
+          "power": "75.5 PS @ 6000 rpm",
+          "torque": "96.5 Nm @ 3500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1199 cc",
+          "Max Power": "86 PS @ 6000 rpm (Petrol); 75.5 PS @ 6000 rpm (CNG)",
+          "Max Torque": "113 Nm @ 3300 rpm (Petrol); 96.5 Nm @ 3500 rpm (CNG)",
+          "Transmission": "5-speed MT / 5-speed AMT",
+          "Fuel Type": "Petrol (E20) / Petrol + CNG bi-fuel"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1677 mm",
+          "Height": "1532 mm",
+          "Wheelbase": "2450 mm",
+          "Ground Clearance": "170 mm (unladen)",
+          "Boot Space": "419 L (petrol)",
+          "Fuel Tank Capacity": "35 L petrol; CNG tank 70 L (water capacity)",
+          "Seating Capacity": "5",
+          "Tyre Size": "175/65 R14 (Smart, Pure, all CNG); 175/60 R15 (Pure+, Creative, Accomplished petrol)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD & CSC",
+          "Electronic Stability Control": "ESP with Traction Control",
+          "Rear Camera": "HD reverse parking camera; 360° SVS HD camera on Creative and above",
+          "ISOFIX": "Yes",
+          "Traction Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Fully Automatic Temperature Control (Creative and above)",
+          "Ventilated Seats": "AeroLux ventilated leatherette seats (Accomplished)",
+          "Cruise Control": "Yes (Pure+ and above; not on CNG AMT per brochure)",
+          "Keyless Entry": "Passive Entry Passive Start (Creative and above)",
+          "Push Button Start": "Yes (Creative and above)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "26.03 cm (Creative and above); 20.32 cm (Pure+)",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "Up to 6 (4 speakers + 2 tweeters)",
+          "Connected Car Tech": "iRA with 35+ connected car features (Accomplished)",
+          "Instrument Cluster": "12.7 cm Digital Island Cluster",
+          "Navigation": "Shark fin antenna with GPS"
+        }
+      }
+    },
+    {
+      "slug": "mahindra-xuv-7xo",
+      "found": true,
+      "sourceUrl": "https://auto.mahindra.com/suv/xuv-7xo.html",
+      "notes": "Official Mahindra page (mahindraauto.com redirects to auto.mahindra.com). 27 variant cards with prices labelled \"Ex. showroom price\" on the model page; the site does not name a city for these prices (no city selector), so New Delhi is not confirmed. Prices shown are for monotone paint; the site's Product-Variation endpoint lists dual-tone (Stealth Black roof) paint at +₹15,000 on AX7L (₹25,94,000 vs ₹25,79,000), which is why the header range tops out at ₹25.94L. Specs from the official variant specification pages (AX7L Diesel AWD and AX7L Petrol for engine/top-end features; AX Petrol for base-trim contrasts). Conflict: hero banner says petrol 149.2 kW, variant spec page says 147 kW @ 5000 r/min (spec-page value used). Brochure PDF is image-only (no extractable text). Ground clearance, boot space, kerb weight and fuel efficiency are not published on the site. Colours/hex from the variant colour swatches; colour images from the site's Product-Variation JSON (AX7L renders).",
+      "images": [
+        {
+          "url": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw536c3d34/images/X7XO/hires/AX7L_1366x443_RubyVelvet.png?sw=1366&sh=443",
+          "type": "exterior",
+          "alt": "Mahindra XUV 7XO AX7L front three-quarter view (Ruby Velvet)",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw5551213d/XUV-7XO/exterior/grille.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XUV 7XO signature grille",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwca2ef936/XUV-7XO/exterior/tail-lamp.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XUV 7XO clear-lens LED tail lamp",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw4b0e96c5/XUV-7XO/exterior/Alloy-wheel.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XUV 7XO 19-inch alloy wheel",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw28882bd1/XUV-7XO/exterior/Da-Vinci.jpg",
+          "type": "exterior",
+          "alt": "Mahindra XUV 7XO off-road (DaVinci suspension)",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw1a50c4ce/XUV-7XO/exterior/Panaromic-sky-view.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO panoramic skyroof",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw2707cc2d/XUV-7XO/key-highlights/Desktop/BIS-Coast-to-Coast-31.2cm-HD-Triple-Screens-1920-X-960-R1.jpeg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO coast-to-coast triple screens",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw1158babc/XUV-7XO/interior/Leather-Interior.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO leatherette interior",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw6b126ffc/XUV-7XO/interior/intelli-control.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO Intelli Control rotary controller",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dweb129708/XUV-7XO/interior/Ambient-Lighting.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO multizone ambient lighting",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dwb27b1511/XUV-7XO/interior/Sun-Blind.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO retractable rear sunblind",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        },
+        {
+          "url": "https://auto.mahindra.com/on/demandware.static/-/Sites-amc-Library/default/dw1e9c14d5/XUV-7XO/key-highlights/Desktop/6-way-Powered-Co-driver-seat-with-4-way-Boss-mode-1920-X-960-R1.jpg",
+          "type": "interior",
+          "alt": "Mahindra XUV 7XO powered co-driver seat with Boss Mode",
+          "sourcePage": "https://auto.mahindra.com/suv/xuv-7xo.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Everest White",
+          "hex": "#BAB9B9",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw4c3f1b83/images/X7XO/hires/AX7L_1366x443_EverestWhite.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Nebula Blue",
+          "hex": "#0A161F",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwc336e24d/images/X7XO/hires/AX7L_1366x443_NebulaBlue.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "#171F3C",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8c867731/images/X7XO/hires/AX7L_1366x443_MidNightBlack.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Desert Myst",
+          "hex": "#DED6CE",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwcfcf0938/images/X7XO/hires/AX7L_1366x443_DesertMyst.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw5090da23/images/X7XO/hires/AX7L_1366x443_GalaxyGrey.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Ruby Velvet",
+          "hex": "#2D0406",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw536c3d34/images/X7XO/hires/AX7L_1366x443_RubyVelvet.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Stealth Black",
+          "hex": "#060505",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw840db8e9/images/X7XO/hires/AX7L_1366x443_StealthBlack.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Galaxy Grey with Stealth Black (dual-tone)",
+          "hex": "#575A63",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8bc44a1f/images/X7XO/hires/AX7L_DT_1366x443_GalaxyGrey_DT.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Desert Myst with Stealth Black (dual-tone)",
+          "hex": "#DED6CE",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw0dc498f5/images/X7XO/hires/AX7L_DT_1366x443_DesertMyst_DT.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Midnight Black with Stealth Black (dual-tone)",
+          "hex": "#171F3C",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dw8b6e4bf3/images/X7XO/hires/AX7L_DT_1366x443_MidNightBlack_DT.png?sw=1366&sh=443"
+        },
+        {
+          "name": "Everest White with Stealth Black (dual-tone)",
+          "hex": "#BAB9B9",
+          "imageUrl": "https://auto.mahindra.com/dw/image/v2/BKRC_PRD/on/demandware.static/-/Sites-mahindra-product-catalog/default/dwa3285b84/images/X7XO/hires/AX7L_DT_1366x443_EverestWhite_DT.png?sw=1366&sh=443"
+        }
+      ],
+      "variants": [
+        {
+          "name": "AX Diesel MT 7-Seater",
+          "priceExShowroom": 1536499,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX Petrol MT 7-Seater",
+          "priceExShowroom": 1399000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX3 Diesel AT 7-Seater",
+          "priceExShowroom": 1837999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX3 Petrol AT 7-Seater",
+          "priceExShowroom": 1788000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX3 Diesel MT 7-Seater",
+          "priceExShowroom": 1687499,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX3 Petrol MT 7-Seater",
+          "priceExShowroom": 1637000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX5 Diesel AT 7-Seater",
+          "priceExShowroom": 1988999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX5 Petrol AT 7-Seater",
+          "priceExShowroom": 1938499,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX5 Diesel MT 7-Seater",
+          "priceExShowroom": 1837999,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX5 Petrol MT 7-Seater",
+          "priceExShowroom": 1788000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7 Diesel AT 7-Seater",
+          "priceExShowroom": 2115500,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7 Petrol AT 7-Seater",
+          "priceExShowroom": 2068499,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7 Diesel MT 7-Seater",
+          "priceExShowroom": 1980000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX7 Petrol MT 7-Seater",
+          "priceExShowroom": 1925999,
+          "fuelType": "Petrol",
+          "transmission": "Manual (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7T Diesel AWD AT 7-Seater",
+          "priceExShowroom": 2399000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7T Diesel AT 6-Seater",
+          "priceExShowroom": 2344999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7T Diesel AT 7-Seater",
+          "priceExShowroom": 2324999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7T Petrol AT 6-Seater",
+          "priceExShowroom": 2295999,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7T Petrol AT 7-Seater",
+          "priceExShowroom": 2275999,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7T Diesel MT 6-Seater",
+          "priceExShowroom": 2198999,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX7T Diesel MT 7-Seater",
+          "priceExShowroom": 2179000,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        },
+        {
+          "name": "AX7L Diesel AWD AT 7-Seater",
+          "priceExShowroom": 2579000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7L Diesel AT 6-Seater",
+          "priceExShowroom": 2516000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7L Diesel AT 7-Seater",
+          "priceExShowroom": 2495999,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "450 Nm @ 1750-2800 r/min"
+        },
+        {
+          "name": "AX7L Petrol AT 6-Seater",
+          "priceExShowroom": 2463999,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7L Petrol AT 7-Seater",
+          "priceExShowroom": 2428999,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6-speed)",
+          "engine": "1997 cc",
+          "power": "147 kW @ 5000 r/min",
+          "torque": "380 Nm @ 1750-3000 r/min"
+        },
+        {
+          "name": "AX7L Diesel MT 7-Seater",
+          "priceExShowroom": 2340499,
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2184 cc",
+          "power": "137 kW @ 3500 r/min",
+          "torque": "420 Nm @ 1600-2800 r/min"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1997 cc (2.0L mStallion TGDi petrol); 2184 cc (2.2L mHawk diesel)",
+          "Max Power": "147 kW @ 5000 r/min (petrol); 137 kW @ 3500 r/min (diesel)",
+          "Max Torque": "380 Nm @ 1750-3000 r/min (petrol); 420 Nm MT / 450 Nm AT (diesel)",
+          "Transmission": "6-speed manual / 6-speed automatic",
+          "Fuel Type": "Petrol / Diesel",
+          "Drivetrain": "FWD; AWD on AX7T and AX7L Diesel AWD"
+        },
+        "Dimensions": {
+          "Length": "4695 mm",
+          "Width": "1890 mm",
+          "Height": "1755 mm",
+          "Wheelbase": "2750 mm",
+          "Fuel Tank Capacity": "60 L",
+          "Seating Capacity": "6 or 7",
+          "Tyre Size": "235/65 R17 (AX) to 235/55 R19 (AX7L)"
+        },
+        "Safety": {
+          "Airbags": "6 (AX); 7 incl. knee airbag (AX7L)",
+          "ABS": "Yes, with EBD",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Level 2 ADAS with Sense+ (AX7L: AEB, ACC, lane keep assist, blind spot monitor, etc.)",
+          "Rear Camera": "540° view camera (AX7L)",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic Skyroof (AX7L)",
+          "Climate Control": "Dual-zone fully automatic (AX7L); manual AC (AX)",
+          "Ventilated Seats": "Front and rear (AX7L)",
+          "Cruise Control": "Adaptive cruise control (AX7L); cruise control (AX)",
+          "Keyless Entry": "Approach unlock and walk-away lock",
+          "Push Button Start": "Yes",
+          "Power Seats": "6-way electric driver and co-driver seats, driver memory (AX7L)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (coast-to-coast triple screen)",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "16 Harman Kardon (AX7L); 6 (AX)",
+          "Connected Car Tech": "ADRENOX+ Connect",
+          "Instrument Cluster": "31.24 cm digital",
+          "Navigation": "Navigation with live traffic"
+        }
+      }
+    },
+    {
+      "slug": "mg-majestor",
+      "found": true,
+      "sourceUrl": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india",
+      "notes": "Official MG page (Gloster URL redirects here). Variants (Savvy 4X2 6-STR, Savvy 4X2 7-STR, Savvy 4X4 7-STR) from the page and its FAQ. Prices from the official brochure PDF linked on the page (s7ap1.scene7.com/is/content/mgmotor/.../MG Majestor - Brochure.pdf): \"SAVVY 4X2 (6-STR / 7-STR) 43.49* LAKH, SAVVY 4X4 (7-STR) 45.99* LAKH\"; the page itself shows only \"starting at ₹43.49* Lakh\" and a disclaimer that ex-showroom prices may vary across the Southern region; no city is named, so New Delhi is not confirmed. Specs from the brochure spec table plus page FAQ (ground clearance 219 mm, 12.3-inch screen, 6 airbags). Conflicts: page/FAQ say 215.5 PS, brochure says 158 kW (215 PS) — brochure value used; the page promotes \"JBL Studio 12 Sound\" while the brochure feature table lists an 8-speaker system and shows JBL Studio 12 as \"-\" for Savvy, so Speakers is left out. Engine displacement in cc is not published (only \"2.0L\"). Colour names/hex from the page colour picker; it uses videos, so no per-colour still image. NCAP: MG FAQ states the Majestor has not been crash-tested yet.",
+      "images": [
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/008-kmi-pdp-majestor?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor front three-quarter view",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/chooseyourmajestor-img-001?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor front view",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mlounge-img-007?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor side view with cabin cutaway",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/tallx-img-002?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor on the road",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/poweredbymhubrear-img-003?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor rear three-quarter view off-road",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/categoryshowcaseexterior-img-003?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor Mosaic Matrix grille",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/categoryshowcaseexterior-img-004?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "exterior",
+          "alt": "MG Majestor connected tail lamps",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mlounge-img-005?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "interior",
+          "alt": "MG Majestor dashboard",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mlounge-img-003?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "interior",
+          "alt": "MG Majestor front seats",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mlounge-img-002?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "interior",
+          "alt": "MG Majestor Galaxy View roof",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        },
+        {
+          "url": "https://mgmotor.scene7.com/is/image/mgmotor/mlounge-img-008?fmt=webp-alpha&resmode=bisharp&fit=constrain&qlt=90&hei=1080",
+          "type": "interior",
+          "alt": "MG Majestor boot space",
+          "sourcePage": "https://www.mgmotor.co.in/vehicles/mg-majestor-biggest-suv-india"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl White",
+          "hex": "#E9EAEB"
+        },
+        {
+          "name": "Concrete Grey",
+          "hex": "#9CA0A2"
+        },
+        {
+          "name": "Metal Ash",
+          "hex": "#5C6265"
+        },
+        {
+          "name": "Metal Black",
+          "hex": "#2E3234"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Savvy 4X2 6-Seater",
+          "priceExShowroom": 4349000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (8AT)",
+          "engine": "2.0L Twin Turbo Diesel",
+          "power": "158 kW (215 PS)",
+          "torque": "478.5 Nm"
+        },
+        {
+          "name": "Savvy 4X2 7-Seater",
+          "priceExShowroom": 4349000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (8AT)",
+          "engine": "2.0L Twin Turbo Diesel",
+          "power": "158 kW (215 PS)",
+          "torque": "478.5 Nm"
+        },
+        {
+          "name": "Savvy 4X4 7-Seater",
+          "priceExShowroom": 4599000,
+          "fuelType": "Diesel",
+          "transmission": "Automatic (8AT)",
+          "engine": "2.0L Twin Turbo Diesel",
+          "power": "158 kW (215 PS)",
+          "torque": "478.5 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2.0L Twin Turbo Diesel",
+          "Max Power": "158 kW (215 PS)",
+          "Max Torque": "478.5 Nm",
+          "Transmission": "8-speed automatic",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "RWD (4X2); 4WD with low range (4X4)"
+        },
+        "Dimensions": {
+          "Length": "5046 mm",
+          "Width": "2016 mm",
+          "Height": "1870 mm",
+          "Wheelbase": "2950 mm",
+          "Ground Clearance": "219 mm",
+          "Fuel Tank Capacity": "75 L",
+          "Seating Capacity": "6 or 7",
+          "Tyre Size": "265/55 R19"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS + EBD + Brake Assist",
+          "Electronic Stability Control": "ESP",
+          "NCAP Rating": "Not yet tested (per MG FAQ)",
+          "ADAS": "Level 2 ADAS (ACC, AEB, FCW, LKA, BSD, RCTA, etc.)",
+          "Rear Camera": "360 Around View HD camera",
+          "ISOFIX": "Yes",
+          "Traction Control": "Yes (TCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Galaxy View Roof",
+          "Climate Control": "3-zone auto AC",
+          "Ventilated Seats": "Ventiluxe front seats with multi-mode massage",
+          "Cruise Control": "Adaptive cruise control",
+          "Keyless Entry": "Smart entry",
+          "Push Button Start": "Yes",
+          "Power Seats": "12-way power driver (incl. 4-way lumbar, memory); 8-way power co-driver"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.24 cm (12.3-inch) HD",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Connected Car Tech": "i-SMART, 75+ connected car features",
+          "Instrument Cluster": "31.24 cm fully digital"
+        }
+      }
+    },
+    {
+      "slug": "bmw-m340i",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html",
+      "notes": "Official bmw.in 3 Series page, which now covers only the BMW M340i xDrive (single variant). Price ₹77,80,000 = bmw.in \"Price starting at\" (single variant, so used as priceExShowroom; BMW site T&C say prices exclude applicable taxes/levies; no city named). Conflict: the official digital brochure linked from that page (\"View Brochure\" -> bmwindia.com/M340i, BMW India's brochure site) returns price 7590000 from its compare endpoint (older figure; bmw.in value used). Specs from bmw.in page (275 kW/374 hp, 0-100 km/h 4.4 s, 13.02 km/l, CO2 182 g/km) and the digital brochure (2,998 cc, 6 cylinders, 500 Nm, 8-speed Steptronic Sport, xDrive, technical-data endpoint for equipment and colours). Configurator not used. Dimensions, kerb weight, boot space and tyre size are blank in the brochure data, so omitted. The brochure data marks Adaptive LED Headlights \"No\" while its equipment highlights mention them, so that item is left out. Colours from the brochure data; its colour images are paint swatches (not the car), so no colour imageUrl/hex. Two images (front three-quarter running shot, dashboard) are from the bmwindia.com brochure; the rest from bmw.in.",
+      "images": [
+        {
+          "url": "https://www.bmwindia.com/sites/default/files/2024-11/BMW_M340I_RUNNING_SHOT_KV_03.jpg",
+          "type": "exterior",
+          "alt": "BMW M340i front three-quarter view",
+          "sourcePage": "https://www.bmwindia.com/M340i"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-ext_1?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW M340i front view",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-ext_2?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW M340i side view",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-ext_3?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW M340i rear view",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/DI24_000211451-v5:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW M340i front three-quarter view, parked",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-dr_5:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW M340i 19-inch M alloy wheel and M Sport brake",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-dr_1:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "gallery",
+          "alt": "BMW M340i inline 6-cylinder engine",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-int_1:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW M340i cockpit with BMW Curved Display",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-int_2:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW M340i centre console",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-int_3:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW M340i Vernasca leather seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3-int_4:2to1?fmt=webp-alpha&wid=1600&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW M340i door trim",
+          "sourcePage": "https://www.bmw.in/en/all-models/3-series/sedan/2022/bmw-3-series-sedan-overview.html"
+        },
+        {
+          "url": "https://www.bmwindia.com/sites/default/files/2024-11/BMW_M340I_FRONT_DASHBOARD_COLLAPSED_03.jpg",
+          "type": "interior",
+          "alt": "BMW M340i dashboard",
+          "sourcePage": "https://www.bmwindia.com/M340i"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Arctic Race Blue Metallic"
+        },
+        {
+          "name": "Black Sapphire (Metallic)"
+        },
+        {
+          "name": "Dragon Fire Red Metallic"
+        },
+        {
+          "name": "Dravit Grey (Metallic)"
+        },
+        {
+          "name": "Tanzanite Blue (Metallic)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "M340i xDrive",
+          "priceExShowroom": 7780000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (8-speed Steptronic Sport)",
+          "engine": "2998 cc",
+          "power": "275 kW (374 hp) @ 5500-6500 rpm",
+          "torque": "500 Nm",
+          "mileage": "13.02 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2998 cc (inline 6-cylinder, M TwinPower Turbo)",
+          "Max Power": "275 kW (374 hp) @ 5500-6500 rpm",
+          "Max Torque": "500 Nm",
+          "Transmission": "8-speed Steptronic Sport automatic",
+          "Fuel Type": "Petrol",
+          "Mileage": "13.02 km/l",
+          "Drivetrain": "xDrive (all-wheel drive)"
+        },
+        "Dimensions": {
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Electronic Stability Control": "Dynamic Stability Control",
+          "Rear Camera": "Rear view camera (Parking Assistant); 360 camera"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Glass sunroof, electric",
+          "Climate Control": "3-zone automatic",
+          "Cruise Control": "Yes"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "Harman Kardon Surround Sound, 16 speakers, 464 W",
+          "Connected Car Tech": "BMW ConnectedDrive, My BMW App, BMW Digital Key Plus",
+          "Instrument Cluster": "BMW Curved Display (Live Cockpit Professional) with Head-Up Display",
+          "Navigation": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "volkswagen-tayron",
+      "found": true,
+      "sourceUrl": "https://www.volkswagen.co.in/en/models/tayron.html",
+      "notes": "Official volkswagen.co.in model page. Two variants: Tayron Life (5-seater) ₹41,99,000 and Tayron R-Line (7-seater) ₹47,74,000; the page FAQ calls the Life price \"ex-showroom\" but no city is named, so New Delhi is not confirmed. Specs from the page's Technical Specifications layer (volkswagen.co.in/.../tayron-technical-specifications/master.html); features, speakers, screens and colours from the official brochure PDF (volkswagen.co.in/idhub/content/dam/.../tayron-brochure.pdf); colour names also match the page's structured data. NCAP rating from the page meta description (\"5-Star Euro NCAP Safety Rating\"); not an Indian (BNCAP) test. Ground clearance and fuel efficiency not published. Colour swatches/images come from a separate visualizer app and were not used, so no hex or colour image. No studio shot on the page; first image is the page's front three-quarter outdoor shot. Image URLs are the page's signed asset URLs (largest size offered).",
+      "images": [
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/new-section-image-Life?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron Life front three-quarter view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/performance-main-1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron R-Line front three-quarter view",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/tayron-r-line?Zm10PXBuZy1hbHBoYSZ3aWQ9NTM0JmJmYz1vZmYmNDRhZQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron R-Line front three-quarter view on the road",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/illum-logo?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron illuminated logo",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/alloy-wheels-2?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron alloy wheel",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/iq-feature?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "exterior",
+          "alt": "Volkswagen Tayron LED tail lamps",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/infotainment_system?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen Tayron infotainment touchscreen",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/seats-main-new?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen Tayron leatherette seats",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/ambient-lighting-3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen Tayron ambient lighting",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/sunroof-11?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen Tayron panoramic sunroof",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        },
+        {
+          "url": "https://assets.volkswagen.com/is/image/volkswagenag/bootspace-main?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTEyMDAmaGVpPTEyMDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmN2RjOQ==",
+          "type": "interior",
+          "alt": "Volkswagen Tayron boot space",
+          "sourcePage": "https://www.volkswagen.co.in/en/models/tayron.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ultra Violet Metallic"
+        },
+        {
+          "name": "Grenadilla Black Metallic"
+        },
+        {
+          "name": "Oryx White Mother of Pearl Effect"
+        },
+        {
+          "name": "Dolphin Grey Metallic"
+        },
+        {
+          "name": "Oyster Silver Metallic"
+        },
+        {
+          "name": "Cipressino Green Metallic"
+        },
+        {
+          "name": "Nightshade Blue Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Tayron Life",
+          "priceExShowroom": 4199000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (7-speed DSG), 4MOTION AWD",
+          "engine": "1984 cc 2.0L TSI EVO",
+          "power": "204 PS (150 kW) @ 4500-6000 rpm",
+          "torque": "320 Nm @ 1500-4400 rpm"
+        },
+        {
+          "name": "Tayron R-Line",
+          "priceExShowroom": 4774000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (7-speed DSG), 4MOTION AWD",
+          "engine": "1984 cc 2.0L TSI EVO",
+          "power": "204 PS (150 kW) @ 4500-6000 rpm",
+          "torque": "320 Nm @ 1500-4400 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc (2.0L TSI EVO)",
+          "Max Power": "204 PS (150 kW) @ 4500-6000 rpm",
+          "Max Torque": "320 Nm @ 1500-4400 rpm",
+          "Transmission": "7-speed DSG",
+          "Fuel Type": "Petrol",
+          "Drivetrain": "4MOTION all-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4792 mm",
+          "Width": "1853 mm (Life); 1866 mm (R-Line)",
+          "Height": "1666 mm (Life); 1665 mm (R-Line)",
+          "Wheelbase": "2789 mm",
+          "Boot Space": "885 L, up to 2,090 L (Life); 345 L, up to 1,905 L (R-Line)",
+          "Fuel Tank Capacity": "61 L",
+          "Kerb Weight": "1,804 kg (Life); 1,864 kg (R-Line)",
+          "Seating Capacity": "5 (Life); 7 (R-Line)",
+          "Tyre Size": "235/55 R18 (Life); 255/45 R19 (R-Line)"
+        },
+        "Safety": {
+          "Airbags": "9",
+          "Electronic Stability Control": "Yes",
+          "NCAP Rating": "5-Star Euro NCAP (per VW India page)",
+          "ADAS": "Level 2 ADAS (14 features)",
+          "Rear Camera": "Rear-view camera with dynamic guidelines; 360° Area View",
+          "ISOFIX": "Yes (outer rear seats and front passenger seat)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic tilt and slide sunroof",
+          "Climate Control": "3-zone Air Care automatic climate control",
+          "Ventilated Seats": "Ventilated and heated front seats with massage",
+          "Cruise Control": "Adaptive cruise control",
+          "Keyless Entry": "Keyless Access",
+          "Push Button Start": "Yes (keyless starting)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "32.8 cm / 12.9-inch (Life); 38.1 cm / 15-inch (R-Line)",
+          "Apple CarPlay / Android Auto": "Wired and wireless App-Connect",
+          "Speakers": "8 (Life); 11 Harman Kardon (R-Line)",
+          "Instrument Cluster": "26.03 cm (10.25-inch) Digital Cockpit Pro"
+        }
+      }
+    }
+  ]
+}

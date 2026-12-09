@@ -1,12 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { assignDealer } from "@/lib/assign-dealer";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { pushLeadToCrm, buildCrmPayload } from "@/lib/crm-push";
 import { notifyDealerNewRequest, notifyCustomerRequestReceived } from "@/lib/notify";
 
+// Statuses where the dealer hasn't committed yet, so a re-booking may still change the slot.
+const REBOOKABLE = ["PENDING", "RESCHEDULE_PROPOSED", "CANCELLED"];
+
 async function upsertPendingVisit(leadId: string, dealerId: string, vehicleName: string, date?: string, time?: string) {
-  const scheduledAt = date ? new Date(`${date}T${time || "10:00"}:00`) : null;
+  const parsed = date ? new Date(`${date}T${time || "10:00"}:00`) : null;
+  const scheduledAt = parsed && !isNaN(parsed.getTime()) ? parsed : null;
+
+  // Never knock a SCHEDULED / EN_ROUTE / ARRIVED / COMPLETED visit back to PENDING from a
+  // public, unauthenticated form — anyone who knows the mobile number could do that.
+  const current = await prisma.testDriveVisit.findUnique({ where: { leadId }, select: { status: true } });
+  if (current && !REBOOKABLE.includes(current.status)) return false;
 
   // A request awaiting approval always resets back to PENDING — the dealer needs
   // to review the (possibly updated) date/time again, even if this lead re-books.
@@ -18,6 +27,7 @@ async function upsertPendingVisit(leadId: string, dealerId: string, vehicleName:
     },
     create: { leadId, dealerId, vehicleName, scheduledAt, status: "PENDING" },
   });
+  return true;
 }
 
 async function notifyDealerOfRequest(dealerId: string, params: {
@@ -40,7 +50,7 @@ async function notifyDealerOfRequest(dealerId: string, params: {
 
 export async function POST(req: NextRequest) {
   try {
-    const ip = req.headers.get("x-forwarded-for") ?? req.headers.get("x-real-ip") ?? "unknown";
+    const ip = clientIp(req);
     if (!rateLimit(`test-drive:${ip}`, 5, 10 * 60 * 1000)) {
       return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
     }
@@ -70,32 +80,43 @@ export async function POST(req: NextRequest) {
     });
 
     if (existing) {
-      const updated = await prisma.lead.update({
-        where: { id: existing.id },
+      // This request is unauthenticated: anyone who knows the mobile number can send it.
+      // So keep the customer's stored identity (name, email, address, location) untouched,
+      // record what was submitted as an activity for the dealer to verify, and only move the
+      // requested slot while the visit is still awaiting the dealer's approval.
+      const lead = await prisma.lead.findUnique({ where: { id: existing.id } });
+      if (!lead) return NextResponse.json({ success: true, updated: true });
+
+      await prisma.leadActivity.create({
         data: {
-          name,
-          vehicleName: model,
-          ...(emailClean && { email: emailClean }),
-          ...(city && { city }),
-          ...(date && { buyTime: date }),
-          ...(time && { preferredTime: time }),
-          ...(lat !== undefined && { latitude: lat }),
-          ...(lon !== undefined && { longitude: lon }),
-          ...(address && { address }),
-          status: "new",
+          leadId: lead.id,
+          type: "repeat_request",
+          content: `Repeat test-drive request for ${model}${date ? ` on ${date}${time ? ` ${time}` : ""}` : ""}. Submitted details differ from the lead? Verify with the customer by phone.`,
+          metadata: { name, email: emailClean ?? null, city: city ?? null, address: address ?? null, latitude: lat ?? null, longitude: lon ?? null, model, date: date ?? null, time: time ?? null },
         },
       });
-      pushLeadToCrm(updated.dealerId, buildCrmPayload(updated));
 
-      if (updated.dealerId) {
-        await upsertPendingVisit(updated.id, updated.dealerId, model, date, time);
-        await notifyDealerOfRequest(updated.dealerId, { name, mobileClean, model, date, time, address, city });
+      const slotUpdated = lead.dealerId
+        ? await upsertPendingVisit(lead.id, lead.dealerId, model, date, time)
+        : false;
+
+      if (slotUpdated) {
+        const updated = await prisma.lead.update({
+          where: { id: lead.id },
+          data: { vehicleName: model, ...(date && { buyTime: date }), ...(time && { preferredTime: time }) },
+        });
+        pushLeadToCrm(updated.dealerId, buildCrmPayload(updated));
       }
 
-      if (emailClean) {
+      if (lead.dealerId) {
+        await notifyDealerOfRequest(lead.dealerId, { name: lead.name, mobileClean, model, date, time, address: lead.address ?? undefined, city: lead.city ?? undefined });
+      }
+
+      // Confirm only to the email already on file — never to an address typed into a public form.
+      if (lead.email) {
         notifyCustomerRequestReceived({
-          customerEmail: emailClean,
-          customerName: name,
+          customerEmail: lead.email,
+          customerName: lead.name,
           vehicleName: model,
           requestedDate: date || null,
           requestedTime: time || null,

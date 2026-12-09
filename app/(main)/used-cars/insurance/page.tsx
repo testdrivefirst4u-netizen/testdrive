@@ -17,54 +17,6 @@ import {
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb"
 
-interface InsuranceQuote {
-  provider: string
-  logo: string
-  premium: number
-  coverage: string
-  rating: number
-  features: string[]
-  discount: number
-}
-
-const insuranceProviders: InsuranceQuote[] = [
-  {
-    provider: "HDFC ERGO",
-    logo: "/placeholder.svg?height=60&width=120",
-    premium: 12500,
-    coverage: "₹5,00,000",
-    rating: 4.5,
-    features: ["Zero Depreciation", "Engine Protection", "24x7 Roadside Assistance"],
-    discount: 15,
-  },
-  {
-    provider: "ICICI Lombard",
-    logo: "/placeholder.svg?height=60&width=120",
-    premium: 11800,
-    coverage: "₹5,00,000",
-    rating: 4.3,
-    features: ["Comprehensive Coverage", "Personal Accident Cover", "Return to Invoice"],
-    discount: 20,
-  },
-  {
-    provider: "Bajaj Allianz",
-    logo: "/placeholder.svg?height=60&width=120",
-    premium: 13200,
-    coverage: "₹5,00,000",
-    rating: 4.2,
-    features: ["Zero Depreciation", "Key Replacement", "Emergency Transport"],
-    discount: 10,
-  },
-  {
-    provider: "Tata AIG",
-    logo: "/placeholder.svg?height=60&width=120",
-    premium: 12000,
-    coverage: "₹5,00,000",
-    rating: 4.1,
-    features: ["Comprehensive Coverage", "NCB Protection", "Consumables Cover"],
-    discount: 18,
-  },
-]
 
 export default function CarInsurancePage() {
   const [formData, setFormData] = useState({
@@ -82,20 +34,43 @@ export default function CarInsurancePage() {
   })
 
   const [showQuotes, setShowQuotes] = useState(false)
-  const [selectedAddOns, setSelectedAddOns] = useState<string[]>([])
+  const [submitting, setSubmitting] = useState(false)
+  const [error, setError] = useState("")
 
-  const handleGetQuotes = () => {
-    setShowQuotes(true)
+  // No live insurer integration yet: send the details as a callback request instead of
+  // showing made-up quotes.
+  const handleGetQuotes = async () => {
+    setError("")
+    if (!formData.name.trim() || formData.phone.replace(/\D/g, "").length !== 10) {
+      setError("Enter your name and a 10-digit mobile number so we can call you back.")
+      return
+    }
+    setSubmitting(true)
+    try {
+      const res = await fetch("/api/form", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formData.name,
+          mobile: formData.phone,
+          city: formData.city || undefined,
+          carName: [formData.carBrand, formData.carModel, formData.carVariant].filter(Boolean).join(" ") || undefined,
+          source: "insurance_quote",
+        }),
+      })
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}))
+        setError(d.error || "Something went wrong. Please try again.")
+        return
+      }
+      setShowQuotes(true)
+    } catch {
+      setError("Something went wrong. Please try again.")
+    } finally {
+      setSubmitting(false)
+    }
   }
 
-  const addOnOptions = [
-    { id: "zero-dep", name: "Zero Depreciation Cover", price: 2500 },
-    { id: "engine-protect", name: "Engine Protection Cover", price: 1800 },
-    { id: "roadside", name: "24x7 Roadside Assistance", price: 800 },
-    { id: "key-replace", name: "Key Replacement Cover", price: 500 },
-    { id: "consumables", name: "Consumables Cover", price: 1200 },
-    { id: "return-invoice", name: "Return to Invoice Cover", price: 2000 },
-  ]
 
   const insuranceFeatures = [
     {
@@ -140,8 +115,8 @@ export default function CarInsurancePage() {
 
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-800 mb-4">Car Insurance</h1>
-          <p className="text-gray-600">Compare and buy the best car insurance policy for your vehicle</p>
+          <h1 className="text-3xl font-bold text-slate-800 mb-4">Car Insurance</h1>
+          <p className="text-slate-600">Compare and buy the best car insurance policy for your vehicle</p>
         </div>
 
         {/* Features */}
@@ -149,9 +124,9 @@ export default function CarInsurancePage() {
           {insuranceFeatures.map((feature, index) => (
             <Card key={index} className="text-center">
               <CardContent className="p-6">
-                <feature.icon className="w-12 h-12 mx-auto text-blue-600 mb-4" />
+                <feature.icon className="w-12 h-12 mx-auto text-blue-700 mb-4" />
                 <h3 className="font-semibold text-lg mb-2">{feature.title}</h3>
-                <p className="text-gray-600 text-sm">{feature.description}</p>
+                <p className="text-slate-600 text-sm">{feature.description}</p>
               </CardContent>
             </Card>
           ))}
@@ -345,150 +320,24 @@ export default function CarInsurancePage() {
                 </div>
               </div>
 
-              <Button onClick={handleGetQuotes} className="w-full mt-6" size="lg">
-                Get Insurance Quotes
+              {error && <p className="text-sm text-red-600 mt-4">{error}</p>}
+              <Button onClick={handleGetQuotes} disabled={submitting} className="w-full mt-6" size="lg">
+                {submitting ? "Sending…" : "Request Insurance Quotes"}
               </Button>
+              <p className="text-xs text-slate-500 mt-2 text-center">We&apos;ll call you back with quotes. No payment needed.</p>
             </CardContent>
           </Card>
         ) : (
-          /* Insurance Quotes */
-          <div className="space-y-6">
-            <div className="flex items-center justify-between">
-              <h2 className="text-2xl font-bold">Insurance Quotes for Your Car</h2>
-              <Button variant="outline" onClick={() => setShowQuotes(false)}>
-                Modify Details
-              </Button>
-            </div>
-
-            {/* Add-ons Selection */}
-            <Card>
-              <CardHeader>
-                <CardTitle>Select Add-on Covers</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {addOnOptions.map((addon) => (
-                    <div key={addon.id} className="flex items-center space-x-3 p-3 border rounded-lg">
-                      <Checkbox
-                        id={addon.id}
-                        checked={selectedAddOns.includes(addon.id)}
-                        onCheckedChange={(checked) => {
-                          if (checked) {
-                            setSelectedAddOns([...selectedAddOns, addon.id])
-                          } else {
-                            setSelectedAddOns(selectedAddOns.filter((id) => id !== addon.id))
-                          }
-                        }}
-                      />
-                      <div className="flex-1">
-                        <Label htmlFor={addon.id} className="font-medium cursor-pointer">
-                          {addon.name}
-                        </Label>
-                        <p className="text-sm text-gray-600">+₹{addon.price}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Insurance Quotes */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {insuranceProviders.map((provider, index) => (
-                <Card key={index} className="relative">
-                  {index === 1 && (
-                    <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-green-500 text-white px-3 py-1 rounded-full text-xs">
-                      Best Value
-                    </div>
-                  )}
-                  <CardContent className="p-6">
-                    <div className="flex items-center justify-between mb-4">
-                      <div className="flex items-center space-x-3">
-                        <div className="w-16 h-8 bg-gray-100 rounded flex items-center justify-center">
-                          <span className="text-xs font-medium">{provider.provider}</span>
-                        </div>
-                        <div className="flex items-center space-x-1">
-                          <Star className="w-4 h-4 text-yellow-400 fill-current" />
-                          <span className="text-sm font-medium">{provider.rating}</span>
-                        </div>
-                      </div>
-                      {provider.discount > 0 && (
-                        <span className="bg-red-100 text-red-800 text-xs px-2 py-1 rounded">
-                          {provider.discount}% OFF
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="mb-4">
-                      <div className="flex items-baseline space-x-2">
-                        <span className="text-2xl font-bold text-green-600">
-                          ₹
-                          {(
-                            provider.premium +
-                            selectedAddOns.reduce((sum, id) => {
-                              const addon = addOnOptions.find((a) => a.id === id)
-                              return sum + (addon?.price || 0)
-                            }, 0)
-                          ).toLocaleString()}
-                        </span>
-                        <span className="text-sm text-gray-500">/year</span>
-                      </div>
-                      <p className="text-sm text-gray-600">Coverage: {provider.coverage}</p>
-                    </div>
-
-                    <div className="space-y-2 mb-4">
-                      {provider.features.map((feature, idx) => (
-                        <div key={idx} className="flex items-center space-x-2">
-                          <CheckCircle className="w-4 h-4 text-green-600" />
-                          <span className="text-sm">{feature}</span>
-                        </div>
-                      ))}
-                    </div>
-
-                    <div className="flex space-x-2">
-                      <Button className="flex-1">Buy Now</Button>
-                      <Button variant="outline" className="flex-1">
-                        View Details
-                      </Button>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
+          <Card>
+            <CardContent className="p-8 text-center">
+              <CheckCircle className="w-10 h-10 text-green-600 mx-auto mb-3" />
+              <h2 className="text-xl font-bold mb-2">Request received</h2>
+              <p className="text-slate-600 text-sm mb-6">Thanks, {formData.name.split(" ")[0] || "there"}. We&apos;ll call you on {formData.phone} with insurance quotes for your car.</p>
+              <Button variant="outline" onClick={() => setShowQuotes(false)}>Edit details</Button>
+            </CardContent>
+          </Card>
         )}
 
-        {/* Why Choose Us */}
-        <Card className="mt-8">
-          <CardHeader>
-            <CardTitle className="text-center">Why Choose CarWale Insurance?</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Shield className="w-8 h-8 text-blue-600" />
-                </div>
-                <h3 className="font-semibold mb-2">Trusted Partners</h3>
-                <p className="text-gray-600 text-sm">We partner with top-rated insurance companies in India</p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <CreditCard className="w-8 h-8 text-blue-600" />
-                </div>
-                <h3 className="font-semibold mb-2">Best Prices</h3>
-                <p className="text-gray-600 text-sm">Compare quotes and get the best deals on car insurance</p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Phone className="w-8 h-8 text-blue-600" />
-                </div>
-                <h3 className="font-semibold mb-2">24x7 Support</h3>
-                <p className="text-gray-600 text-sm">Round-the-clock customer support for all your needs</p>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
       </div>
     </div>
   )

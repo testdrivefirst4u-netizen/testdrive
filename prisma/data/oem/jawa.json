@@ -1,0 +1,268 @@
+{
+  "brand": "jawa",
+  "oemSite": "https://www.jawayezdimotorcycles.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "jawa-jawa-350",
+      "found": true,
+      "sourceUrl": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition",
+      "notes": "Product HTML pages on jawayezdimotorcycles.com returned HTTP 429 (rate-limited) to our requests, so ex-showroom prices and full spec tables could not be read. Colours/colour images come from the official Shopify store data (/products.json; Shopify variants are colours, each priced at the ₹999 booking amount, not recorded). Specs only where stated in the official product description. OEM product title: \"Jawa 350\".",
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_6b98eb0b-727b-45b5-911c-1ddd4011b1ee.png?v=1754895633",
+          "type": "exterior",
+          "alt": "Jawa 350 in Chrome Maroon",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_adfd5cb9-f1db-426a-a8ab-7ee29c0f42fd.png?v=1754896546",
+          "type": "exterior",
+          "alt": "Jawa 350 in Mystic Orange - Jawa 350",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_2e7e75e8-fd32-4ef8-9c73-e88b28a9c183.png?v=1754895894",
+          "type": "exterior",
+          "alt": "Jawa 350 in Chrome Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_6e267894-9c5c-4f14-8a1b-cd8fc2f26ba3.jpg?v=1760363891",
+          "type": "exterior",
+          "alt": "Jawa 350 in Obsidian Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_935dba82-27f6-4586-9da8-8951df5e69d4.jpg?v=1760363891",
+          "type": "exterior",
+          "alt": "Jawa 350 in Chrome White",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_087164d5-23f2-40e8-a3f6-acb4d5fed62a.jpg?v=1760363891",
+          "type": "exterior",
+          "alt": "Jawa 350 in Deep Forest",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e73dfa26-fc6d-4556-9a57-f9b22e675596.jpg?v=1760363891",
+          "type": "exterior",
+          "alt": "Jawa 350 in Gray",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-350-legacy-edition"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Chrome Maroon",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_6b98eb0b-727b-45b5-911c-1ddd4011b1ee.png?v=1754895633"
+        },
+        {
+          "name": "Mystic Orange - Jawa 350",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_adfd5cb9-f1db-426a-a8ab-7ee29c0f42fd.png?v=1754896546"
+        },
+        {
+          "name": "Chrome Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/3_2e7e75e8-fd32-4ef8-9c73-e88b28a9c183.png?v=1754895894"
+        },
+        {
+          "name": "Obsidian Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_6e267894-9c5c-4f14-8a1b-cd8fc2f26ba3.jpg?v=1760363891"
+        },
+        {
+          "name": "Chrome White",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_935dba82-27f6-4586-9da8-8951df5e69d4.jpg?v=1760363891"
+        },
+        {
+          "name": "Deep Forest",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_087164d5-23f2-40e8-a3f6-acb4d5fed62a.jpg?v=1760363891"
+        },
+        {
+          "name": "Gray",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e73dfa26-fc6d-4556-9a57-f9b22e675596.jpg?v=1760363891"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Jawa 350"
+        }
+      ],
+      "specs": {}
+    },
+    {
+      "slug": "jawa-jawa-42",
+      "found": true,
+      "sourceUrl": "https://www.jawayezdimotorcycles.com/products/jawa-42",
+      "notes": "Product HTML pages on jawayezdimotorcycles.com returned HTTP 429 (rate-limited) to our requests, so ex-showroom prices and full spec tables could not be read. Colours/colour images come from the official Shopify store data (/products.json; Shopify variants are colours, each priced at the ₹999 booking amount, not recorded). Specs only where stated in the official product description. OEM product title: \"Jawa All Stars 42 OG\".",
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Green_-_360_Angles_3.png?v=1788938093",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in All Stars Battle Green",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Nebula_Blue_-_360_Angles_3.png?v=1788937770",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in All Stars Nebula Blue",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Moss_Grey_-_360_Angles_U__3.png?v=1793104932",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in All Stars Moss Grey",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Ivory_-_360_Angles_3.png?v=1788940966",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in All Stars Ivory",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Black_-_360_Angles_3.png?v=1788940665",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in All Stars Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Jawa_Orion_Red_Matte_42_Shopify_Website_360_Ang_3.png?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Orion Red Matte",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_c600be91-f3a7-4c34-8a00-9386188d624a.jpg?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Odyssey Black",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e1b6a477-87a1-46b3-be1c-2eb846a9bf0c.jpg?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Starship Blue Dual Tone",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_d3bed9d0-4738-494b-8eaf-c6f2f47130e7.jpg?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Voyager Red",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/7_9794cdf9-5394-4bde-9317-7a58a52256f2.png?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Sirius White",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_6e1d9e47-a31c-4071-bca3-873ceb36d697.jpg?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Cosmic Rock Dual Tone",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_ff5a3649-7cca-4d73-b1fc-4672f5ff4779.jpg?v=1760363831",
+          "type": "exterior",
+          "alt": "Jawa All Stars 42 OG in Infinity Black Matte Dual Tone",
+          "sourcePage": "https://www.jawayezdimotorcycles.com/products/jawa-42"
+        }
+      ],
+      "colours": [
+        {
+          "name": "All Stars Battle Green",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Green_-_360_Angles_3.png?v=1788938093"
+        },
+        {
+          "name": "All Stars Nebula Blue",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Nebula_Blue_-_360_Angles_3.png?v=1788937770"
+        },
+        {
+          "name": "All Stars Moss Grey",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Moss_Grey_-_360_Angles_U__3.png?v=1793104932"
+        },
+        {
+          "name": "All Stars Ivory",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Ivory_-_360_Angles_3.png?v=1788940966"
+        },
+        {
+          "name": "All Stars Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/42_Black_-_360_Angles_3.png?v=1788940665"
+        },
+        {
+          "name": "Orion Red Matte",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Jawa_Orion_Red_Matte_42_Shopify_Website_360_Ang_3.png?v=1760363831"
+        },
+        {
+          "name": "Odyssey Black",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_c600be91-f3a7-4c34-8a00-9386188d624a.jpg?v=1760363831"
+        },
+        {
+          "name": "Starship Blue Dual Tone",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_e1b6a477-87a1-46b3-be1c-2eb846a9bf0c.jpg?v=1760363831"
+        },
+        {
+          "name": "Voyager Red",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_d3bed9d0-4738-494b-8eaf-c6f2f47130e7.jpg?v=1760363831"
+        },
+        {
+          "name": "Sirius White",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/7_9794cdf9-5394-4bde-9317-7a58a52256f2.png?v=1760363831"
+        },
+        {
+          "name": "Cosmic Rock Dual Tone",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_6e1d9e47-a31c-4071-bca3-873ceb36d697.jpg?v=1760363831"
+        },
+        {
+          "name": "Infinity Black Matte Dual Tone",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_ff5a3649-7cca-4d73-b1fc-4672f5ff4779.jpg?v=1760363831"
+        },
+        {
+          "name": "Nebula Blue",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_17fda3b3-d935-47cc-b87b-ea48605f26bd.jpg?v=1760363831"
+        },
+        {
+          "name": "Asteroid Gray",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_4b7f5d43-8d2d-4529-a3c3-a4d7f051368f.jpg?v=1760363831"
+        },
+        {
+          "name": "Celestial Copper Matte",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_19b06db0-2b86-4979-b845-d50fdb9a36ec.jpg?v=1760363831"
+        },
+        {
+          "name": "Celestial Copper Dual Tone",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_ffa3dbbe-1bcc-46d2-ad61-4a3e06e81b80.jpg?v=1760363831"
+        },
+        {
+          "name": "Cosmic Carbon",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_7ad9adc9-5af4-4724-bb90-4aefa9adf310.jpg?v=1760363831"
+        },
+        {
+          "name": "Orion Red",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/6_73ee6654-7bcf-4fba-8108-6d96cf965e53.png?v=1760363831"
+        },
+        {
+          "name": "Vega White",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/0898/1014/1478/files/Model_4c4a4129-b830-48fc-9d13-bc4010e5306c.jpg?v=1760363831"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Jawa All Stars 42 OG",
+          "engine": "294.72 cc",
+          "transmission": "6-speed constant-mesh gearbox"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "294.72 cc",
+          "Transmission": "6-speed constant-mesh gearbox"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "13.2 L",
+          "Seat Height": "790 mm"
+        }
+      }
+    }
+  ]
+}

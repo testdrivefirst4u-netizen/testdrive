@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -27,7 +27,7 @@ export default function Loading() {
           </div>
 
           {/* Author / date strip */}
-          <div className="flex items-center gap-4 py-4 border-y border-gray-100">
+          <div className="flex items-center gap-4 py-4 border-y border-slate-100">
             <S c="h-10 w-10 rounded-full" />
             <div className="space-y-1.5">
               <S c="h-4 w-28" />
@@ -67,7 +67,7 @@ export default function Loading() {
 
         {/* Sidebar */}
         <aside className="space-y-6">
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-4">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-4">
             <S c="h-5 w-32" />
             {Array.from({ length: 4 }).map((_, i) => (
               <div key={i} className="flex gap-3">
@@ -81,7 +81,7 @@ export default function Loading() {
             ))}
           </div>
 
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-3">
             <S c="h-5 w-24" />
             {Array.from({ length: 6 }).map((_, i) => <S key={i} c="h-7 w-full rounded-xl" />)}
           </div>

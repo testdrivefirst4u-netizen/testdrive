@@ -1,0 +1,3420 @@
+{
+  "brands": [
+    {
+      "name": "AUDI",
+      "slug": "audi",
+      "vehicles": [
+        {
+          "slug": "audi-a4",
+          "name": "A4",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-a6",
+          "name": "A6",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-q3",
+          "name": "Q3",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-q5",
+          "name": "Q5",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-q7",
+          "name": "Q7",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-q8",
+          "name": "Q8",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "audi-q8-e-tron",
+          "name": "Q8 e-tron",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ashok Leyland",
+      "slug": "ashok-leyland",
+      "vehicles": [
+        {
+          "slug": "ashok-leyland-bada-dost",
+          "name": "Bada Dost",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ashok-leyland-dost-plus",
+          "name": "Dost+",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ather",
+      "slug": "ather",
+      "vehicles": [
+        {
+          "slug": "ather-450-apex",
+          "name": "450 Apex",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ather-450x",
+          "name": "450X",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ather-rizta",
+          "name": "Rizta",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "BMW",
+      "slug": "bmw",
+      "vehicles": [
+        {
+          "slug": "bmw-2-series-gran-coupe",
+          "name": "2 Series Gran Coupe",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-3-series-lwb",
+          "name": "3 Series LWB",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-5-series-lwb",
+          "name": "5 Series LWB",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-7-series",
+          "name": "7 Series",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-x1",
+          "name": "X1",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-x3",
+          "name": "X3",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-x5",
+          "name": "X5",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-x7",
+          "name": "X7",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-z4",
+          "name": "Z4",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-i4",
+          "name": "i4",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-i7",
+          "name": "i7",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-ix",
+          "name": "iX",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bmw-ix1-lwb",
+          "name": "iX1 LWB",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "BYD",
+      "slug": "byd",
+      "vehicles": [
+        {
+          "slug": "byd-atto-3",
+          "name": "Atto 3",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "byd-seal",
+          "name": "Seal",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "byd-sealion-7",
+          "name": "Sealion 7",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "byd-emax-7",
+          "name": "eMAX 7",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bajaj",
+      "slug": "bajaj",
+      "vehicles": [
+        {
+          "slug": "bajaj-avenger-cruise-220",
+          "name": "Avenger Cruise 220",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-chetak",
+          "name": "Chetak",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-dominar-400",
+          "name": "Dominar 400",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-freedom-125",
+          "name": "Freedom 125",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-platina-100",
+          "name": "Platina 100",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-pulsar-150",
+          "name": "Pulsar 150",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-pulsar-n160",
+          "name": "Pulsar N160",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-pulsar-n250",
+          "name": "Pulsar N250",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-pulsar-ns200",
+          "name": "Pulsar NS200",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "bajaj-pulsar-ns400z",
+          "name": "Pulsar NS400Z",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Citroen",
+      "slug": "citroen",
+      "vehicles": [
+        {
+          "slug": "citroen-aircross",
+          "name": "Aircross",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "citroen-basalt",
+          "name": "Basalt",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "citroen-c3",
+          "name": "C3",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "citroen-c5-aircross",
+          "name": "C5 Aircross",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "citroen-ec3",
+          "name": "eC3",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Force",
+      "slug": "force",
+      "vehicles": [
+        {
+          "slug": "force-traveller",
+          "name": "Traveller",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "force-urbania",
+          "name": "Urbania",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hero MotoCorp",
+      "slug": "hero-motocorp",
+      "vehicles": [
+        {
+          "slug": "hero-motocorp-destini-125",
+          "name": "Destini 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-glamour",
+          "name": "Glamour",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-hf-deluxe",
+          "name": "HF Deluxe",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-mavrick-440",
+          "name": "Mavrick 440",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-pleasure-plus",
+          "name": "Pleasure Plus",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-splendor-plus",
+          "name": "Splendor Plus",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-super-splendor-xtec",
+          "name": "Super Splendor XTEC",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-vida-v2",
+          "name": "Vida V2",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-xoom-110",
+          "name": "Xoom 110",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-xpulse-200-4v",
+          "name": "Xpulse 200 4V",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-xtreme-125r",
+          "name": "Xtreme 125R",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hero-motocorp-xtreme-160r-4v",
+          "name": "Xtreme 160R 4V",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Honda",
+      "slug": "honda",
+      "vehicles": [
+        {
+          "slug": "honda-activa-110",
+          "name": "Activa 110",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-activa-125",
+          "name": "Activa 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-activa-e",
+          "name": "Activa e",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-amaze",
+          "name": "Amaze",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-cb350-h-ness",
+          "name": "CB350 H'ness",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-cb350rs",
+          "name": "CB350RS",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-city",
+          "name": "City",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-city-e-hev",
+          "name": "City e:HEV",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-dio",
+          "name": "Dio",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-elevate",
+          "name": "Elevate",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-hornet-2-0",
+          "name": "Hornet 2.0",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-sp-125",
+          "name": "SP 125",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-shine-100",
+          "name": "Shine 100",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-shine-125",
+          "name": "Shine 125",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "honda-unicorn",
+          "name": "Unicorn",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hyundai",
+      "slug": "hyundai",
+      "vehicles": [
+        {
+          "slug": "hyundai-alcazar",
+          "name": "Alcazar",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 3,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-aura",
+          "name": "Aura",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 5,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-creta",
+          "name": "Creta",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 6,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-creta-electric",
+          "name": "Creta Electric",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 1,
+            "colours": 3,
+            "variants": 2,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "creta-n-line",
+          "name": "Creta N Line",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 3,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-exter",
+          "name": "Exter",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-grand-i10-nios",
+          "name": "Grand i10 NIOS",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-ioniq-5",
+          "name": "IONIQ 5",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 3,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-tucson",
+          "name": "Tucson",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-venue",
+          "name": "Venue",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 6,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-venue-n-line",
+          "name": "Venue N Line",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 2,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-verna",
+          "name": "Verna",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-i20",
+          "name": "i20",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 5,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "hyundai-i20-n-line",
+          "name": "i20 N Line",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 3,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jawa",
+      "slug": "jawa",
+      "vehicles": [
+        {
+          "slug": "jawa-jawa-350",
+          "name": "Jawa 350",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "jawa-jawa-42",
+          "name": "Jawa 42",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jeep",
+      "slug": "jeep",
+      "vehicles": [
+        {
+          "slug": "jeep-compass",
+          "name": "Compass",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "jeep-grand-cherokee",
+          "name": "Grand Cherokee",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "jeep-meridian",
+          "name": "Meridian",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "jeep-wrangler",
+          "name": "Wrangler",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "KTM",
+      "slug": "ktm",
+      "vehicles": [
+        {
+          "slug": "ktm-200-duke",
+          "name": "200 Duke",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ktm-250-duke",
+          "name": "250 Duke",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ktm-390-adventure",
+          "name": "390 Adventure",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ktm-390-duke",
+          "name": "390 Duke",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ktm-rc-390",
+          "name": "RC 390",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kia",
+      "slug": "kia",
+      "vehicles": [
+        {
+          "slug": "kia-carens-clavis",
+          "name": "Carens Clavis",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-carens-clavis-ev",
+          "name": "Carens Clavis EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-carnival",
+          "name": "Carnival",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-ev6",
+          "name": "EV6",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-ev9",
+          "name": "EV9",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-seltos",
+          "name": "Seltos",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-sonet",
+          "name": "Sonet",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "kia-syros",
+          "name": "Syros",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Land Rover",
+      "slug": "land-rover",
+      "vehicles": [
+        {
+          "slug": "land-rover-defender",
+          "name": "Defender",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "land-rover-discovery-sport",
+          "name": "Discovery Sport",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "land-rover-range-rover",
+          "name": "Range Rover",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "land-rover-range-rover-evoque",
+          "name": "Range Rover Evoque",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "land-rover-range-rover-sport",
+          "name": "Range Rover Sport",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "land-rover-range-rover-velar",
+          "name": "Range Rover Velar",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lexus",
+      "slug": "lexus",
+      "vehicles": [
+        {
+          "slug": "lexus-es",
+          "name": "ES",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "lexus-lm",
+          "name": "LM",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "lexus-lx",
+          "name": "LX",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "lexus-nx",
+          "name": "NX",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "lexus-rx",
+          "name": "RX",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "MG",
+      "slug": "mg",
+      "vehicles": [
+        {
+          "slug": "mg-astor",
+          "name": "Astor",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-comet-ev",
+          "name": "Comet EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-gloster",
+          "name": "Gloster",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-hector",
+          "name": "Hector",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-hector-plus",
+          "name": "Hector Plus",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-m9",
+          "name": "M9",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-windsor-ev",
+          "name": "Windsor EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mg-zs-ev",
+          "name": "ZS EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mahindra",
+      "slug": "mahindra",
+      "vehicles": [
+        {
+          "slug": "mahindra-be-6",
+          "name": "BE 6",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-bolero",
+          "name": "Bolero",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-bolero-maxx-pik-up",
+          "name": "Bolero MaXX Pik-Up",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-bolero-neo",
+          "name": "Bolero Neo",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-bolero-pik-up",
+          "name": "Bolero Pik-Up",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-jeeto",
+          "name": "Jeeto",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-scorpio-classic",
+          "name": "Scorpio Classic",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-scorpio-n",
+          "name": "Scorpio N",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-supro",
+          "name": "Supro",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-thar",
+          "name": "Thar",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-thar-roxx",
+          "name": "Thar Roxx",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-xev-9e",
+          "name": "XEV 9e",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-xuv-3xo",
+          "name": "XUV 3XO",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mahindra-xuv700",
+          "name": "XUV700",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maruti Suzuki",
+      "slug": "maruti-suzuki",
+      "vehicles": [
+        {
+          "slug": "maruti-suzuki-alto-k10",
+          "name": "Alto K10",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-baleno",
+          "name": "Baleno",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 7,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-brezza",
+          "name": "Brezza",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-celerio",
+          "name": "Celerio",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-dzire",
+          "name": "Dzire",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-eeco",
+          "name": "Eeco",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-eeco-cargo",
+          "name": "Eeco Cargo",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-ertiga",
+          "name": "Ertiga",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-fronx",
+          "name": "Fronx",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-grand-vitara",
+          "name": "Grand Vitara",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 5,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-ignis",
+          "name": "Ignis",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-invicto",
+          "name": "Invicto",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 5,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-jimny",
+          "name": "Jimny",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 4,
+            "variants": 2,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-s-presso",
+          "name": "S-Presso",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-super-carry",
+          "name": "Super Carry",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-swift",
+          "name": "Swift",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-victoris",
+          "name": "Victoris",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-wagon-r",
+          "name": "Wagon R",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-xl6",
+          "name": "XL6",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 1,
+            "colours": 6,
+            "variants": 4,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "maruti-suzuki-e-vitara",
+          "name": "e Vitara",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 1,
+            "colours": 3,
+            "variants": 3,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mercedes-Benz",
+      "slug": "mercedes-benz",
+      "vehicles": [
+        {
+          "slug": "mercedes-benz-c-class",
+          "name": "C-Class",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-e-class-lwb",
+          "name": "E-Class LWB",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-eqa",
+          "name": "EQA",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-eqb",
+          "name": "EQB",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-eqs-suv",
+          "name": "EQS SUV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-g-class",
+          "name": "G-Class",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-gla",
+          "name": "GLA",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-glc",
+          "name": "GLC",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-gle",
+          "name": "GLE",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-gls",
+          "name": "GLS",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mercedes-benz-s-class",
+          "name": "S-Class",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mini",
+      "slug": "mini",
+      "vehicles": [
+        {
+          "slug": "mini-cooper-s",
+          "name": "Cooper S",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "mini-countryman-electric",
+          "name": "Countryman Electric",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Nissan",
+      "slug": "nissan",
+      "vehicles": [
+        {
+          "slug": "nissan-magnite",
+          "name": "Magnite",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "nissan-x-trail",
+          "name": "X-Trail",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ola Electric",
+      "slug": "ola-electric",
+      "vehicles": [
+        {
+          "slug": "ola-electric-roadster-x",
+          "name": "Roadster X",
+          "type": "BIKE",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ola-electric-s1-pro",
+          "name": "S1 Pro",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "ola-electric-s1-x",
+          "name": "S1 X",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Porsche",
+      "slug": "porsche",
+      "vehicles": [
+        {
+          "slug": "porsche-911",
+          "name": "911",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "porsche-cayenne",
+          "name": "Cayenne",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "porsche-macan",
+          "name": "Macan",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "porsche-macan-electric",
+          "name": "Macan Electric",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "porsche-taycan",
+          "name": "Taycan",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Renault",
+      "slug": "renault",
+      "vehicles": [
+        {
+          "slug": "renault-kiger",
+          "name": "Kiger",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "renault-kwid",
+          "name": "Kwid",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "renault-triber",
+          "name": "Triber",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Royal Enfield",
+      "slug": "royal-enfield",
+      "vehicles": [
+        {
+          "slug": "royal-enfield-bullet-350",
+          "name": "Bullet 350",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-classic-350",
+          "name": "Classic 350",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-classic-650",
+          "name": "Classic 650",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-continental-gt-650",
+          "name": "Continental GT 650",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-guerrilla-450",
+          "name": "Guerrilla 450",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-himalayan-450",
+          "name": "Himalayan 450",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-hunter-350",
+          "name": "Hunter 350",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-interceptor-650",
+          "name": "Interceptor 650",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-meteor-350",
+          "name": "Meteor 350",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-scram-440",
+          "name": "Scram 440",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-shotgun-650",
+          "name": "Shotgun 650",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "royal-enfield-super-meteor-650",
+          "name": "Super Meteor 650",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Skoda",
+      "slug": "skoda",
+      "vehicles": [
+        {
+          "slug": "skoda-kodiaq",
+          "name": "Kodiaq",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "skoda-kushaq",
+          "name": "Kushaq",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "skoda-kylaq",
+          "name": "Kylaq",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "skoda-octavia-rs",
+          "name": "Octavia RS",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "skoda-slavia",
+          "name": "Slavia",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Suzuki",
+      "slug": "suzuki",
+      "vehicles": [
+        {
+          "slug": "suzuki-access-125",
+          "name": "Access 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "suzuki-avenis",
+          "name": "Avenis",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "suzuki-burgman-street-125",
+          "name": "Burgman Street 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "suzuki-gixxer",
+          "name": "Gixxer",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "suzuki-gixxer-sf-250",
+          "name": "Gixxer SF 250",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "suzuki-v-strom-sx",
+          "name": "V-Strom SX",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "TATA",
+      "slug": "tata",
+      "vehicles": [
+        {
+          "slug": "tata-ace-gold",
+          "name": "Ace Gold",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-altroz",
+          "name": "Altroz",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-curvv",
+          "name": "Curvv",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-curvv-ev",
+          "name": "Curvv EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-harrier",
+          "name": "Harrier",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-harrier-ev",
+          "name": "Harrier EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-intra-v30",
+          "name": "Intra V30",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-nexon",
+          "name": "Nexon",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-nexon-ev",
+          "name": "Nexon EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-punch",
+          "name": "Punch",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-punch-ev",
+          "name": "Punch EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-safari",
+          "name": "Safari",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-sierra",
+          "name": "Sierra",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-tiago",
+          "name": "Tiago",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-tiago-ev",
+          "name": "Tiago EV",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-tigor",
+          "name": "Tigor",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-winger",
+          "name": "Winger",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tata-yodha",
+          "name": "Yodha",
+          "type": "COMMERCIAL",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "TVS",
+      "slug": "tvs",
+      "vehicles": [
+        {
+          "slug": "tvs-apache-rr-310",
+          "name": "Apache RR 310",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-apache-rtr-160-4v",
+          "name": "Apache RTR 160 4V",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-apache-rtr-310",
+          "name": "Apache RTR 310",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-jupiter",
+          "name": "Jupiter",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-ntorq-125",
+          "name": "Ntorq 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-raider-125",
+          "name": "Raider 125",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-ronin",
+          "name": "Ronin",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-star-city-plus",
+          "name": "Star City Plus",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "tvs-iqube",
+          "name": "iQube",
+          "type": "SCOOTER",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Toyota",
+      "slug": "toyota",
+      "vehicles": [
+        {
+          "slug": "toyota-camry",
+          "name": "Camry",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-fortuner",
+          "name": "Fortuner",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-glanza",
+          "name": "Glanza",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-hilux",
+          "name": "Hilux",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-innova-crysta",
+          "name": "Innova Crysta",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-innova-hycross",
+          "name": "Innova Hycross",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-land-cruiser-300",
+          "name": "Land Cruiser 300",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-rumion",
+          "name": "Rumion",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-urban-cruiser-hyryder",
+          "name": "Urban Cruiser Hyryder",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-urban-cruiser-taisor",
+          "name": "Urban Cruiser Taisor",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "toyota-vellfire",
+          "name": "Vellfire",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Volkswagen",
+      "slug": "volkswagen",
+      "vehicles": [
+        {
+          "slug": "volkswagen-golf-gti",
+          "name": "Golf GTI",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volkswagen-taigun",
+          "name": "Taigun",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volkswagen-tiguan-r-line",
+          "name": "Tiguan R-Line",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volkswagen-virtus",
+          "name": "Virtus",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Volvo",
+      "slug": "volvo",
+      "vehicles": [
+        {
+          "slug": "volvo-ec40",
+          "name": "EC40",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volvo-ex30",
+          "name": "EX30",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volvo-ex40",
+          "name": "EX40",
+          "type": "EV",
+          "isElectric": true,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volvo-xc60",
+          "name": "XC60",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "volvo-xc90",
+          "name": "XC90",
+          "type": "CAR",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Yamaha",
+      "slug": "yamaha",
+      "vehicles": [
+        {
+          "slug": "yamaha-aerox-155",
+          "name": "Aerox 155",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-fz-s-fi",
+          "name": "FZ-S Fi",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-fz-x",
+          "name": "FZ-X",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-fascino-125",
+          "name": "Fascino 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-mt-15-v2",
+          "name": "MT-15 V2",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-r15-v4",
+          "name": "R15 V4",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yamaha-rayzr-125",
+          "name": "RayZR 125",
+          "type": "SCOOTER",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "Yezdi",
+      "slug": "yezdi",
+      "vehicles": [
+        {
+          "slug": "yezdi-adventure",
+          "name": "Adventure",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        },
+        {
+          "slug": "yezdi-roadster",
+          "name": "Roadster",
+          "type": "BIKE",
+          "isElectric": false,
+          "_count": {
+            "images": 0,
+            "colours": 0,
+            "variants": 0,
+            "specGroups": 0
+          }
+        }
+      ]
+    }
+  ],
+  "specGroups": [
+    {
+      "name": "Performance",
+      "slug": "performance",
+      "specItems": []
+    },
+    {
+      "name": "Battery & Range",
+      "slug": "battery-range",
+      "specItems": []
+    },
+    {
+      "name": "Dimensions",
+      "slug": "dimensions",
+      "specItems": []
+    },
+    {
+      "name": "Safety",
+      "slug": "safety",
+      "specItems": []
+    },
+    {
+      "name": "Comfort & Convenience",
+      "slug": "comfort-convenience",
+      "specItems": []
+    },
+    {
+      "name": "Infotainment",
+      "slug": "infotainment",
+      "specItems": []
+    }
+  ]
+}

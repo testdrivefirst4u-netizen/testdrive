@@ -1,0 +1,684 @@
+{
+  "brand": "byd",
+  "oemSite": "https://bydautoindia.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "byd-atto-3",
+      "found": true,
+      "sourceUrl": "https://bydautoindia.com/bydatto3",
+      "notes": "Data from bydautoindia.com CMS API (api.bydautoindia.com/page/bydatto3) rendered on the model page.",
+      "images": [
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293630918.png",
+          "type": "exterior",
+          "alt": "BYD ATTO 3 in Cosmos Black",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773298324744.webp",
+          "type": "exterior",
+          "alt": "BYD ATTO 3 exterior - Trend-leading Appearance From the low wind resistance A-pill",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773298341393.webp",
+          "type": "exterior",
+          "alt": "BYD ATTO 3 exterior - Power to Impress The BYD ATTO 3 represents Speed, Energy, an",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741689301693.jpg",
+          "type": "interior",
+          "alt": "BYD ATTO 3 interior - Rhythmic Interior The advanced intelligent cabin is styled w",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741689340227.jpg",
+          "type": "interior",
+          "alt": "BYD ATTO 3 interior - Modern, Sporty Premium Interior Step into the BYD ATTO 3 and",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741689373128.jpg",
+          "type": "interior",
+          "alt": "BYD ATTO 3 interior - Panoramic Sunroof with Electric Slide and Anti-pinch The Pan",
+          "sourcePage": "https://bydautoindia.com/bydatto3"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Cosmos Black",
+          "hex": "#1E2024",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293630918.png"
+        },
+        {
+          "name": "Ski White",
+          "hex": "#E9E9EA",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293694047.png"
+        },
+        {
+          "name": "Harbour Grey",
+          "hex": "#5E636D",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1773293669310.png"
+        },
+        {
+          "name": "Atlantis Grey",
+          "hex": "#273651",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1789966913654.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Dynamic",
+          "priceExShowroom": 2499000,
+          "fuelType": "Electric",
+          "range": "468 km (ARAI)",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Premium",
+          "priceExShowroom": 3035000,
+          "fuelType": "Electric",
+          "range": "521 km (ARAI)",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Superior",
+          "priceExShowroom": 3449000,
+          "fuelType": "Electric",
+          "range": "521 km (ARAI)",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "150 kW",
+          "Max Torque": "310 N.m",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "49.92 (Dynamic) / 60.48 (Premium) / 60.48 (Superior) kWh",
+          "Claimed Range": "468 (Dynamic) / 521 (Premium) / 521 (Superior) km",
+          "DC Fast Charging Time": "50 mins",
+          "Motor Power": "150 kW",
+          "Motor Torque": "310 N.m"
+        },
+        "Dimensions": {
+          "Length": "4,455 mm",
+          "Width": "1,875 mm",
+          "Height": "1,615 mm",
+          "Wheelbase": "2,720 mm",
+          "Ground Clearance": "175 mm",
+          "Boot Space": "440 L",
+          "Kerb Weight": "1,680 (Dynamic) / 1,750 (Premium) / 1,750 (Superior) kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17 (Dynamic) / 215/55 R18 (Premium) / 215/55 R18 (Superior)"
+        },
+        "Safety": {
+          "ABS": "Anti-Lock Braking System (ABS)",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "ADAS": "Automatic Emergency Braking System (AEB) (Superior)",
+          "Rear Camera": "360° View monitor",
+          "ISOFIX": "ISOFIX child restraint anchorage points (outer rear seats)",
+          "Traction Control": "Traction Control System (TCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic sunroof with electric slide and anti-trap",
+          "Climate Control": "Automatic air-conditioning",
+          "Ventilated Seats": "Ventilated Seats (Driver + Front Passenger) (Superior)",
+          "Cruise Control": "Stop & Go Full Speed Adaptive Cruise Control (ACC-S&G) (Superior)",
+          "Keyless Entry": "Keyless entry & Keyless start",
+          "Push Button Start": "Keyless entry & Keyless start",
+          "Power Seats": "6-way power adjustment - driver seat"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "12.8\" intelligent rotating touch screen",
+          "Apple CarPlay / Android Auto": "Apple CarPlay® and Android Auto™",
+          "Speakers": "6 speakers (Dynamic, Premium)",
+          "Instrument Cluster": "5\" digital instrument panel"
+        }
+      }
+    },
+    {
+      "slug": "byd-seal",
+      "found": true,
+      "sourceUrl": "https://bydautoindia.com/bydseal",
+      "notes": "Data from bydautoindia.com CMS API (api.bydautoindia.com/page/bydseal) rendered on the model page.",
+      "images": [
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741686908572.png",
+          "type": "exterior",
+          "alt": "BYD SEAL in Atlantis Gray",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685631524.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Fastback and Low-slung Shape BYD SEAL's golden ratio relatio",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685741900.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Double-U Floating LED Headlights Streamline & Slender LED le",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685768609.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Glistening “Ripple” Lamp Based on the ripple of an ocean wav",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685795928.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Boundless LED Tail Light The extremely narrow linear light s",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685814315.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - 19\" Precision Blade Wheel Hub Designed with large-area seali",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685838792.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Waterdrop-Shaped Side Mirrors Drawing inspiration from the o",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741685858446.jpg",
+          "type": "exterior",
+          "alt": "BYD SEAL exterior - Electronic Hidden Flush Door Handle Electronically retractab",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1719478851179.webp",
+          "type": "interior",
+          "alt": "BYD SEAL interior - Luxurious, Sporty, Spacious Interior Suedette interior and l",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1719478869736.webp",
+          "type": "interior",
+          "alt": "BYD SEAL interior - Luxurious, Sporty, Spacious Interior Suedette interior and l",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1719479056381.webp",
+          "type": "interior",
+          "alt": "BYD SEAL interior - Bolstered Sports Seats Seats offering versatility & sportine",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1719479071636.webp",
+          "type": "interior",
+          "alt": "BYD SEAL interior - Rear Row Comfortable & Luxurious Seat The rear row has spaci",
+          "sourcePage": "https://bydautoindia.com/bydseal"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Atlantis Gray",
+          "hex": "#273651",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741686908572.png"
+        },
+        {
+          "name": "Cosmos Black",
+          "hex": "#1C1F22",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741686969487.png"
+        },
+        {
+          "name": "Aurora White",
+          "hex": "#C6CED9",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741687034645.png"
+        },
+        {
+          "name": "Shark Gray",
+          "hex": "#57595B",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1741687079351.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Dynamic",
+          "priceExShowroom": 4150000,
+          "fuelType": "Electric",
+          "range": "510 km",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Premium",
+          "priceExShowroom": 4620000,
+          "fuelType": "Electric",
+          "range": "650 km",
+          "power": "230 kW",
+          "torque": "360 Nm"
+        },
+        {
+          "name": "Performance",
+          "priceExShowroom": 5365000,
+          "fuelType": "Electric",
+          "range": "580 km",
+          "power": "390 kW",
+          "torque": "670 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "150 (Dynamic) / 230 (Premium) / 390 (Performance) kW",
+          "Max Torque": "310 (Dynamic) / 360 (Premium) / 670 (Performance) N-m",
+          "Drivetrain": "Rear Drive (Dynamic) / Rear Drive (Premium) / All-Wheel Drive (Performance)",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "61.44 (Dynamic) / 82.56 (Premium) / 82.56 (Performance) kWh",
+          "Claimed Range": "510 (Dynamic) / 650 (Premium) / 580 (Performance) km",
+          "Motor Power": "150 (Dynamic) / 230 (Premium) / 390 (Performance) kW",
+          "Motor Torque": "310 (Dynamic) / 360 (Premium) / 670 (Performance) N-m"
+        },
+        "Dimensions": {
+          "Length": "4,800 mm",
+          "Width": "1,875 mm",
+          "Height": "1,460 mm",
+          "Wheelbase": "2,920 mm",
+          "Ground Clearance": "149 (Dynamic) / 149 (Premium) / 145 (Performance) mm",
+          "Boot Space": "400 L",
+          "Kerb Weight": "1,922 (Dynamic) / 2,055 (Premium) / 2,185 (Performance) kg",
+          "Tyre Size": "225/50 R18 (Dynamic) / 235/45 R19 (Premium) / 235/45 R19 (Performance)"
+        },
+        "Safety": {
+          "ADAS": "Automatic Emergency Braking (AEB)",
+          "Rear Camera": "360° Camera",
+          "ISOFIX": "ISOFIX Child restraint anchorage points",
+          "Traction Control": "Traction Control System (TCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Silver-plated panoramic glass roof",
+          "Climate Control": "Automatic dual-zone heat pump air-conditioning",
+          "Ventilated Seats": "Front seats ventilated & heated",
+          "Cruise Control": "Adaptive Cruise Control (ACC)",
+          "Keyless Entry": "Keyless entry & start",
+          "Power Seats": "Driver seat 8-way power adjustable"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "15.6 Inch(39.6cm) intelligent rotating touch screen display",
+          "Apple CarPlay / Android Auto": "Android Auto™ (wireless)",
+          "Speakers": "DYNAUDIO, 12 speakers",
+          "Instrument Cluster": "10.25-inch(26cm) LCD instrumentation"
+        }
+      }
+    },
+    {
+      "slug": "byd-sealion-7",
+      "found": true,
+      "sourceUrl": "https://bydautoindia.com/bydsealion7",
+      "notes": "Data from bydautoindia.com CMS API (api.bydautoindia.com/page/bydsealion7) rendered on the model page.",
+      "images": [
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737014896975.png",
+          "type": "exterior",
+          "alt": "BYD Sealion 7 in Atlantis Gray",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1787211142031.webp",
+          "type": "exterior",
+          "alt": "BYD Sealion 7 exterior - Dive into Opulence Step into a realm that showcases a blend ",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791879004552.jpeg",
+          "type": "exterior",
+          "alt": "BYD Sealion 7 exterior - Ocean Series Design Language Derived from the design concept",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1787211242344.jpeg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Immersive Interiors : Space To Live Your Life Inspired by th",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793721633.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Immersive Interiors : Space To Live Your Life Inspired by th",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793773009.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - DYNAUDIO 12 Speakers",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793783953.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Driver Fatigue Monitoring",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793794869.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - 50 Watt Wireless Charging",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1787211322577.jpeg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Enveloped In Elegance Indulge in the richness of premium Nap",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793836786.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Panoramic Glass Roof with Electric Sunshade",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1736961027586.webp",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Heads-Up Display",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1791793849361.jpg",
+          "type": "interior",
+          "alt": "BYD Sealion 7 interior - Premium Nappa Leather seats",
+          "sourcePage": "https://bydautoindia.com/bydsealion7"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Atlantis Gray",
+          "hex": "#273651",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737014896975.png"
+        },
+        {
+          "name": "Cosmos Black",
+          "hex": "#1C1F22",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737015048828.png"
+        },
+        {
+          "name": "Aurora White",
+          "hex": "#C6CED9",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737015147811.png"
+        },
+        {
+          "name": "Shark Gray",
+          "hex": "#57595B",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1737525327022.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Dynamic",
+          "priceExShowroom": 4190000,
+          "fuelType": "Electric",
+          "range": "520 km (NEDC)",
+          "power": "170 kW",
+          "torque": "380 Nm"
+        },
+        {
+          "name": "Premium",
+          "priceExShowroom": 4990000,
+          "fuelType": "Electric",
+          "range": "567 km (NEDC)",
+          "power": "230 kW",
+          "torque": "380 Nm"
+        },
+        {
+          "name": "Premium (with Rich Tan & Black Interiors)",
+          "priceExShowroom": 5060000,
+          "fuelType": "Electric",
+          "range": "567 km (NEDC)",
+          "power": "230 kW",
+          "torque": "380 Nm"
+        },
+        {
+          "name": "Performance",
+          "priceExShowroom": 5590000,
+          "fuelType": "Electric",
+          "range": "542 km (NEDC)",
+          "power": "390 kW",
+          "torque": "690 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "170 (Dynamic) / 230 (Premium) / 390 (Performance) kW",
+          "Max Torque": "380 (Dynamic) / 380 (Premium) / 690 (Performance) N.m.",
+          "Drivetrain": "Rear Wheel Drive (Dynamic) / Rear Wheel Drive (Premium) / All-Wheel Drive (Performance)",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "71.8 / 82.56 kWh",
+          "Claimed Range": "520 (Dynamic) / 567 (Premium) / 542 (Performance) km",
+          "Motor Power": "170 (Dynamic) / 230 (Premium) / 390 (Performance) kW",
+          "Motor Torque": "380 (Dynamic) / 380 (Premium) / 690 (Performance) N.m."
+        },
+        "Dimensions": {
+          "Length": "4,830 mm",
+          "Width": "1,925 mm",
+          "Height": "1,620 mm",
+          "Wheelbase": "2,930 mm",
+          "Boot Space": "500 L",
+          "Kerb Weight": "2,160 (Dynamic) / 2,225 (Premium) / 2,340 (Performance) kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "235/50 R19 (F) 255/45 R19 (R) (Dynamic) / 235/50 R19 (F) 255/45 R19 (R) (Premium) / 245/45 R20 (Performance)"
+        },
+        "Safety": {
+          "ADAS": "Automatic Emergency Braking (AEB)",
+          "Rear Camera": "360° Camera",
+          "ISOFIX": "ISOFIX Child restraint anchorage points",
+          "Traction Control": "Traction Control System (TCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic glass roof",
+          "Climate Control": "Automatic dual-zone heat pump air-conditioning",
+          "Ventilated Seats": "Front seats ventilated",
+          "Cruise Control": "Adaptive Cruise Control (ACC)",
+          "Keyless Entry": "Keyless entry & start",
+          "Power Seats": "Driver seat 8-way power adjustable"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "15.6-Inch (39.6 cm) Intelligent Rotating touch screen display",
+          "Apple CarPlay / Android Auto": "Apple CarPlay® (wireless) and Android Auto™ (wireless)",
+          "Speakers": "(10 speakers) (Dynamic) / DYNAUDIO, 12 speakers (Premium) / DYNAUDIO, 12 speakers (Performance)",
+          "Instrument Cluster": "10.25-inch (26.03 cm) LCD instrumentation"
+        }
+      }
+    },
+    {
+      "slug": "byd-emax-7",
+      "found": true,
+      "sourceUrl": "https://bydautoindia.com/bydemax7",
+      "notes": "Data from bydautoindia.com CMS API (api.bydautoindia.com/page/bydemax7) rendered on the model page.",
+      "images": [
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027032845.webp",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 in Quartz Blue",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727931787746.webp",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Your Electric Companion for Long-Range Comfort BYD eMAX 7 is",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727931927993.jpg",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Electric Elegance Experience electric elegance with the BYD ",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728275366799.webp",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Dragon Face Design",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727415562871.jpg",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Speedy Dynamic Wheel Hub",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727415596381.webp",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Crystal Diamond Floating LED Headlamps",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727932010171.webp",
+          "type": "exterior",
+          "alt": "BYD eMAX 7 exterior - Electric Elegance",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727932126068.webp",
+          "type": "interior",
+          "alt": "BYD eMAX 7 interior - Immersive Interiors The thoughtfully designed cabin offers a",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727415734399.jpg",
+          "type": "interior",
+          "alt": "BYD eMAX 7 interior - Modern Interiors with Intelligent Cockpit Experience the per",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727932210908.webp",
+          "type": "interior",
+          "alt": "BYD eMAX 7 interior - Seating & Comfort",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727415964774.jpg",
+          "type": "interior",
+          "alt": "BYD eMAX 7 interior - 6 Seater",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        },
+        {
+          "url": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1727415996048.jpg",
+          "type": "interior",
+          "alt": "BYD eMAX 7 interior - 7 Seater",
+          "sourcePage": "https://bydautoindia.com/bydemax7"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Quartz Blue",
+          "hex": "#273651",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027032845.webp"
+        },
+        {
+          "name": "Cosmos Black",
+          "hex": "#1C1F22",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027090625.webp"
+        },
+        {
+          "name": "Crystal White",
+          "hex": "#C6CED9",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027123541.webp"
+        },
+        {
+          "name": "Harbour Grey",
+          "hex": "#57595B",
+          "imageUrl": "https://byd-assets.s3.us-east-2.amazonaws.com/production/uploads/image-upload-1728027175115.webp"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Comfort 6 Seater",
+          "priceExShowroom": 2790000,
+          "fuelType": "Electric",
+          "range": "485 km (MIDC)",
+          "power": "120 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Comfort 7 Seater",
+          "priceExShowroom": 2830000,
+          "fuelType": "Electric",
+          "range": "485 km (MIDC)",
+          "power": "120 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Superior 6 Seater",
+          "priceExShowroom": 2930000,
+          "fuelType": "Electric",
+          "range": "530 km (NEDC)",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "Superior 7 Seater",
+          "priceExShowroom": 2990000,
+          "fuelType": "Electric",
+          "range": "530 km (NEDC)",
+          "power": "150 kW",
+          "torque": "310 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "120 (Comfort) / 150 (Superior) kW",
+          "Max Torque": "310 N·m",
+          "Top Speed": "180 km/h",
+          "Drivetrain": "Front-wheel drive",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "71.8 kWh",
+          "Claimed Range": "485(MIDC) (Comfort) / 530(NEDC) (Superior) km",
+          "Motor Power": "120 (Comfort) / 150 (Superior) kW",
+          "Motor Torque": "310 N·m"
+        },
+        "Dimensions": {
+          "Length": "4,710 mm",
+          "Width": "1,810 mm",
+          "Height": "1,690 mm",
+          "Wheelbase": "2,800 mm",
+          "Ground Clearance": "170 mm",
+          "Boot Space": "180 L",
+          "Kerb Weight": "1,880 (Comfort) / 1,895 (Superior) kg",
+          "Seating Capacity": "6|7",
+          "Tyre Size": "225/55 R17"
+        },
+        "Safety": {
+          "ABS": "Anti-Lock Braking System (ABS)",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "ADAS": "Autonomous Emergency Braking (AEB) (Superior)",
+          "Rear Camera": "360° view monitor",
+          "ISOFIX": "ISOFIX child restraint anchorage points",
+          "Traction Control": "Traction Control System (TCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic glass roof (Superior)",
+          "Climate Control": "Automatic air-conditioning",
+          "Ventilated Seats": "Ventilated - driver seat (Superior)",
+          "Cruise Control": "Cruise Control （CC） (Comfort)",
+          "Keyless Entry": "Keyless entry & Keyless start",
+          "Push Button Start": "Keyless entry & Keyless start"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "12.8-inch (32.5 cm) intelligent rotating touch screen",
+          "Apple CarPlay / Android Auto": "Apple CarPlay®",
+          "Speakers": "6 speakers",
+          "Instrument Cluster": "5-inch (12.7 cm) TFT full LCD combination instrument",
+          "Navigation": "Satellite navigation"
+        }
+      }
+    }
+  ]
+}

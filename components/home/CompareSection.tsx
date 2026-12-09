@@ -39,7 +39,7 @@ function PairCard({ a, b }: { a: V; b: V }) {
   return (
     <Link
       href={href}
-      className="flex-shrink-0 w-[290px] sm:w-[320px] bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:border-blue-200 transition-all duration-300 group block"
+      className="flex-shrink-0 w-[290px] sm:w-[320px] bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:border-blue-200 transition-all duration-300 group block"
     >
       <div className="relative flex gap-2 bg-slate-50 p-3 h-[96px]">
         <div className="flex-1 relative bg-white rounded-xl overflow-hidden shadow-sm">
@@ -55,17 +55,17 @@ function PairCard({ a, b }: { a: V; b: V }) {
       <div className="px-4 pb-4 pt-2.5">
         <div className="grid grid-cols-2 gap-2 mb-3">
           <div>
-            <p className="text-[10px] text-gray-400 truncate">{a.brand.name}</p>
+            <p className="text-[10px] text-slate-400 truncate">{a.brand.name}</p>
             <p className="font-bold text-sm text-slate-900 leading-tight truncate">{a.name}</p>
             <p className="text-xs text-blue-700 font-semibold">{fmtPrice(a)}</p>
           </div>
           <div className="text-right">
-            <p className="text-[10px] text-gray-400 truncate">{b.brand.name}</p>
+            <p className="text-[10px] text-slate-400 truncate">{b.brand.name}</p>
             <p className="font-bold text-sm text-slate-900 leading-tight truncate">{b.name}</p>
             <p className="text-xs text-blue-700 font-semibold">{fmtPrice(b)}</p>
           </div>
         </div>
-        <div className="flex items-center justify-center gap-1.5 text-blue-600 text-xs font-semibold group-hover:text-blue-700">
+        <div className="flex items-center justify-center gap-1.5 text-blue-700 text-xs font-semibold group-hover:text-blue-700">
           <ArrowLeftRight className="w-3 h-3" />
           Compare Now
         </div>
@@ -82,7 +82,7 @@ export async function CompareSection() {
   for (let i = 0; i + 1 < vehicles.length; i += 2) pairs.push([vehicles[i], vehicles[i + 1]]);
 
   return (
-    <section className="py-10 bg-white border-t border-gray-100">
+    <section className="py-10 bg-white border-t border-slate-100">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6">
         <div className="flex items-end justify-between mb-6">
           <div>

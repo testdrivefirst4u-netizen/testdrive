@@ -1,4 +1,4 @@
-const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-gray-200 rounded-xl ${c}`} />;
+const S = ({ c }: { c: string }) => <div className={`animate-pulse bg-slate-200 rounded-xl ${c}`} />;
 
 export default function Loading() {
   return (
@@ -14,7 +14,7 @@ export default function Loading() {
         {/* Left: gallery + info */}
         <div className="space-y-6">
           {/* Main image */}
-          <div className="relative bg-white rounded-3xl border border-gray-100 overflow-hidden">
+          <div className="relative bg-white rounded-3xl border border-slate-100 overflow-hidden">
             <S c="h-72 sm:h-96 w-full rounded-none" />
             {/* Thumbnails */}
             <div className="flex gap-2 p-4">
@@ -35,7 +35,7 @@ export default function Loading() {
           </div>
 
           {/* Variant tabs */}
-          <div className="bg-white rounded-2xl border border-gray-100 p-4 space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-100 p-4 space-y-3">
             <S c="h-5 w-28" />
             <div className="flex gap-2 flex-wrap">
               {Array.from({ length: 4 }).map((_, i) => (
@@ -46,9 +46,9 @@ export default function Loading() {
 
           {/* Specs sections */}
           {Array.from({ length: 3 }).map((_, gi) => (
-            <div key={gi} className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
-              <div className="px-5 py-4 border-b border-gray-100"><S c="h-5 w-36" /></div>
-              <div className="divide-y divide-gray-50">
+            <div key={gi} className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
+              <div className="px-5 py-4 border-b border-slate-100"><S c="h-5 w-36" /></div>
+              <div className="divide-y divide-slate-50">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <div key={i} className="flex items-center justify-between px-5 py-3.5">
                     <S c="h-3.5 w-32" />
@@ -60,10 +60,10 @@ export default function Loading() {
           ))}
 
           {/* FAQs */}
-          <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
-            <div className="px-5 py-4 border-b border-gray-100"><S c="h-5 w-24" /></div>
+          <div className="bg-white rounded-2xl border border-slate-100 overflow-hidden">
+            <div className="px-5 py-4 border-b border-slate-100"><S c="h-5 w-24" /></div>
             {Array.from({ length: 4 }).map((_, i) => (
-              <div key={i} className="flex items-center justify-between px-5 py-4 border-b border-gray-50">
+              <div key={i} className="flex items-center justify-between px-5 py-4 border-b border-slate-50">
                 <S c="h-4 w-3/4" />
                 <S c="h-4 w-4 rounded-full" />
               </div>
@@ -73,7 +73,7 @@ export default function Loading() {
 
         {/* Right: price + EMI + CTA */}
         <div className="space-y-5">
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-4 sticky top-4">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-4 sticky top-4">
             <div className="space-y-1">
               <S c="h-3.5 w-24" />
               <S c="h-8 w-40" />
@@ -91,7 +91,7 @@ export default function Loading() {
           </div>
 
           {/* Color options */}
-          <div className="bg-white rounded-2xl border border-gray-100 p-5 space-y-3">
+          <div className="bg-white rounded-2xl border border-slate-100 p-5 space-y-3">
             <S c="h-4 w-24" />
             <div className="flex gap-2 flex-wrap">
               {Array.from({ length: 6 }).map((_, i) => (

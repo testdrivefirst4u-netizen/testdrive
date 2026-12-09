@@ -1,0 +1,818 @@
+{
+  "brand": "suzuki",
+  "oemSite": "https://www.suzukimotorcycle.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "suzuki-access-125",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled",
+      "notes": "Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Metallic_Royal_Bronze_19112026.png",
+          "type": "exterior",
+          "alt": "Suzuki Access 125 in Metallic Royal Bronze (QS4)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-04.png",
+          "type": "exterior",
+          "alt": "Suzuki Access 125 in Metallic Mat Stellar Blue (YUA)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-03.png",
+          "type": "exterior",
+          "alt": "Suzuki Access 125 in Metallic Mat Black No. 2 (YKV)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-05.png",
+          "type": "exterior",
+          "alt": "Suzuki Access 125 in Pearl Grace White (Q1S)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met_Mat_Bordeaux_Red_19112026.png",
+          "type": "exterior",
+          "alt": "Suzuki Access 125 in Met. Mat Bordeaux Red (QMV)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/30/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-01.png",
+          "type": "gallery",
+          "alt": "Suzuki Access 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/30/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-02.png",
+          "type": "gallery",
+          "alt": "Suzuki Access 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/30/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-03.png",
+          "type": "gallery",
+          "alt": "Suzuki Access 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/30/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-04.png",
+          "type": "gallery",
+          "alt": "Suzuki Access 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/30/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-05.png",
+          "type": "gallery",
+          "alt": "Suzuki Access 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Mat Aqua Silver (Q2D)",
+          "hex": "#9AD8F1"
+        },
+        {
+          "name": "Metallic Royal Bronze (QS4)",
+          "hex": "#584931",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Metallic_Royal_Bronze_19112026.png"
+        },
+        {
+          "name": "Metallic Mat Stellar Blue (YUA)",
+          "hex": "#182F4C",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-04.png"
+        },
+        {
+          "name": "Metallic Mat Black No. 2 (YKV)",
+          "hex": "#000000",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-03.png"
+        },
+        {
+          "name": "Pearl Grace White (Q1S)",
+          "hex": "#CBC0AD",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/370-01-2025-Suzuki-Access-Website_Absolute-Side_620x428pix-05.png"
+        },
+        {
+          "name": "Solid Ice Green (QZA)",
+          "hex": "#70B1A3"
+        },
+        {
+          "name": "Met. Mat Bordeaux Red (QMV)",
+          "hex": "#51111C",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met_Mat_Bordeaux_Red_19112026.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Ride Connect Edition Disc Brake with Alloy Wheel",
+          "priceExShowroom": 92127,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        },
+        {
+          "name": "Special Edition Disc Brake Variant",
+          "priceExShowroom": 89929,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        },
+        {
+          "name": "Ride Connect TFT Edition",
+          "priceExShowroom": 93877,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        },
+        {
+          "name": "Ride Connect TFT ABS Edition",
+          "priceExShowroom": 103780,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        },
+        {
+          "name": "Ride Connect ABS Edition",
+          "priceExShowroom": 98432,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        },
+        {
+          "name": "Standard Edition Drum Brake Variant",
+          "priceExShowroom": 83086,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6500 rpm",
+          "torque": "10.2 Nm @ 5000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "124 cm³",
+          "Max Power": "6.2 kW @ 6500 rpm",
+          "Max Torque": "10.2 Nm @ 5000 rpm",
+          "Transmission": "CVT",
+          "Emission Standard": "OBD-2B / BS6 Phase 2"
+        },
+        "Dimensions": {
+          "Length": "1835 mm",
+          "Width": "680 mm (Std) | 690 mm (SE/RC/RC ABS/RCT ABS)",
+          "Height": "1155 mm",
+          "Wheelbase": "1260 mm",
+          "Ground Clearance": "160 mm",
+          "Kerb Weight": "107 kg (Std) | 106 kg (SE/RC/RC ABS/RCT ABS)",
+          "Fuel Tank Capacity": "5.3 L",
+          "Tyre Size": "Front: 90/90 - 12 54J; Rear: 90/100 – 10 53J"
+        }
+      }
+    },
+    {
+      "slug": "suzuki-avenis",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/avenis",
+      "notes": "Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-SPARKLE-BLACK-PEARL-MIRA-RED.png",
+          "type": "exterior",
+          "alt": "Suzuki Avenis in GLOSSY SPARKLE BLACK / PEARL MIRA RED",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/AVENIS-Glass-Sparkle-Black-650x428.png",
+          "type": "exterior",
+          "alt": "Suzuki Avenis in Met. Mat Platinum Silver No. 2 / Glass Sparkle Black",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-Sparkle-Black.png",
+          "type": "exterior",
+          "alt": "Suzuki Avenis in GLOSSY Sparkle Black",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-Sparkle-Black-Pearl-Glacier-White.png",
+          "type": "exterior",
+          "alt": "Suzuki Avenis in GLOSSY Sparkle Black / Pearl Glacier White",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Avenis-650x428pix-1.jpg",
+          "type": "exterior",
+          "alt": "Suzuki Avenis in Metallic Mat Black No.2 / Metallic Mat Titanium Silver HYR",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Angle-2---Red_right_side_view-2.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Angle-1---Red_right_isometric.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Angle-4---Black_Side_view-4.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Angle-6---Yellow_Side_view.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Angle-8---White_side_view.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Suzuki-Avenis-July-2024368199.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/33/Suzuki-Avenis-July-2024368239(base_exp_.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Avenis gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/avenis"
+        }
+      ],
+      "colours": [
+        {
+          "name": "GLOSSY SPARKLE BLACK / PEARL MIRA RED",
+          "hex": "#F60A12",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-SPARKLE-BLACK-PEARL-MIRA-RED.png"
+        },
+        {
+          "name": "Met. Mat Platinum Silver No. 2 / Glass Sparkle Black",
+          "hex": "#AAAAAA",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/AVENIS-Glass-Sparkle-Black-650x428.png"
+        },
+        {
+          "name": "GLOSSY Sparkle Black",
+          "hex": "#000000",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-Sparkle-Black.png"
+        },
+        {
+          "name": "GLOSSY Sparkle Black / Pearl Glacier White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/avenis-GLOSSY-Sparkle-Black-Pearl-Glacier-White.png"
+        },
+        {
+          "name": "Pearl Glacier White/ Metallic Oort Gray",
+          "hex": "#CCCCCC"
+        },
+        {
+          "name": "Metallic Mat Black No.2 / Metallic Mat Titanium Silver HYR",
+          "hex": "#3D3C41",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Avenis-650x428pix-1.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Avenis",
+          "priceExShowroom": 92942,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "8.7ps @ 6750 rpm",
+          "torque": "10Nm @ 5500 rpm"
+        },
+        {
+          "name": "Avenis Standard Edition",
+          "priceExShowroom": 91894,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "8.7ps @ 6750 rpm",
+          "torque": "10Nm @ 5500 rpm"
+        },
+        {
+          "name": "Avenis Special Edition",
+          "priceExShowroom": 93277,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "8.7ps @ 6750 rpm",
+          "torque": "10Nm @ 5500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "124 cm³",
+          "Max Power": "8.7ps @ 6750 rpm",
+          "Max Torque": "10Nm @ 5500 rpm",
+          "Transmission": "CVT",
+          "Emission Standard": "BS6 Phase 2B / OBD-2B"
+        },
+        "Dimensions": {
+          "Length": "1,895 mm",
+          "Width": "710 mm",
+          "Height": "1,175 mm",
+          "Wheelbase": "1,265 mm",
+          "Ground Clearance": "160 mm",
+          "Seat Height": "780 mm",
+          "Kerb Weight": "106 kg",
+          "Fuel Tank Capacity": "5.2 L",
+          "Tyre Size": "Front: 90/90 - 12 - Tubeless; Rear: 90/100 – 10 - Tubeless"
+        }
+      }
+    },
+    {
+      "slug": "suzuki-burgman-street-125",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/burgman-street",
+      "notes": "Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Grace-White-Met.-Mat-Luxe-Copper.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Prl. Grace White / Met. Mat Luxe Copper",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Black-No.-2-Met.-Mat-Luxe-Copper-2.jpg",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Mat Black No. 2 / Met. Mat Luxe Copper",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Stellar-Blue-Met.-Mat-Luxe-Copper.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Mat Stellar Blue / Met. Mat Luxe Copper",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Platinum-Silver-No.-2-Met.-Mat-Luxe-Copper.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Mat Platinum Silver No. 2 / Met. Mat Luxe Copper",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Royal-Bronze-Met.-Mat-Luxe-Copper.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Royal Bronze / Met. Mat Luxe Copper",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Mat-Shadow-Green.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Prl. Mat Shadow Green",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Grace-White.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Prl. Grace White",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Black-No.-2.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Mat Black No. 2",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Stellar-Blue.png",
+          "type": "exterior",
+          "alt": "Suzuki Burgman Street 125 in Met. Mat Stellar Blue",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/47/Prl.-Mat-Shadow-Green.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Burgman Street 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/47/Prl.-Grace-White.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Burgman Street 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/47/Prl.-Grace-White-Met.-Mat-Luxe-Copper.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Burgman Street 125 gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/burgman-street"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Prl. Grace White / Met. Mat Luxe Copper",
+          "hex": "#E4DDCE",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Grace-White-Met.-Mat-Luxe-Copper.png"
+        },
+        {
+          "name": "Met. Mat Black No. 2 / Met. Mat Luxe Copper",
+          "hex": "#1C1A1A",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Black-No.-2-Met.-Mat-Luxe-Copper-2.jpg"
+        },
+        {
+          "name": "Met. Mat Stellar Blue / Met. Mat Luxe Copper",
+          "hex": "#0D3761",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Stellar-Blue-Met.-Mat-Luxe-Copper.png"
+        },
+        {
+          "name": "Met. Mat Platinum Silver No. 2 / Met. Mat Luxe Copper",
+          "hex": "#848281",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Platinum-Silver-No.-2-Met.-Mat-Luxe-Copper.png"
+        },
+        {
+          "name": "Met. Royal Bronze / Met. Mat Luxe Copper",
+          "hex": "#554C48",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Royal-Bronze-Met.-Mat-Luxe-Copper.png"
+        },
+        {
+          "name": "Met. Royal Bronze",
+          "hex": "#554C48"
+        },
+        {
+          "name": "Prl. Mat Shadow Green",
+          "hex": "#002022",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Mat-Shadow-Green.png"
+        },
+        {
+          "name": "Prl. Grace White",
+          "hex": "#D4CBBC",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Prl.-Grace-White.png"
+        },
+        {
+          "name": "Met. Mat Black No. 2",
+          "hex": "#1C1A1A",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Black-No.-2.png"
+        },
+        {
+          "name": "Met. Mat Stellar Blue",
+          "hex": "#0D3761",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Met.-Mat-Stellar-Blue.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Ride Connect TFT Edition",
+          "priceExShowroom": 115720,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6,500 rpm",
+          "torque": "10.2 Nm @ 5,250 rpm"
+        },
+        {
+          "name": "Ride Connect Edition",
+          "priceExShowroom": 105444,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "124 cm³",
+          "power": "6.2 kW @ 6,500 rpm",
+          "torque": "10.2 Nm @ 5,250 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "124 cm³",
+          "Max Power": "6.2 kW @ 6,500 rpm",
+          "Max Torque": "10.2 Nm @ 5,250 rpm",
+          "Transmission": "CVT"
+        },
+        "Dimensions": {
+          "Length": "1,860 mm",
+          "Width": "700 mm",
+          "Height": "1,140 mm",
+          "Wheelbase": "1,285 mm",
+          "Ground Clearance": "160 mm",
+          "Seat Height": "775 mm",
+          "Kerb Weight": "114 kg (Ride Connect Edition) | 115 kg (Ride Connect TFT Edition)",
+          "Fuel Tank Capacity": "5.5 L",
+          "Tyre Size": "Front: 90/90-12 54J; Rear: 100/80-12 56J"
+        }
+      }
+    },
+    {
+      "slug": "suzuki-gixxer",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf",
+      "notes": "OEM page covers Gixxer SF and Gixxer together; only the naked Gixxer variant, colours and model-specific dimensions are recorded here. Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/23/540X420px_Pg-1_image-1.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Gixxer gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/23/540X420px_Pg-2_image-1.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Gixxer gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/23/540X420px_Pg-2_image-2.jpg",
+          "type": "gallery",
+          "alt": "Suzuki Gixxer gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf"
+        }
+      ],
+      "colours": [
+        {
+          "name": "YHG (Metallic Oort Gray) / QVN (Pearl Blaze Orange)",
+          "hex": "#7E7F83"
+        },
+        {
+          "name": "YSF (Met. Triton Blue) + YVB (Glass Sparkle Black)",
+          "hex": "#225593"
+        },
+        {
+          "name": "YVB (Glass Sparkle Black) + YHG (Met. Oort Gray)",
+          "hex": "#000000"
+        }
+      ],
+      "variants": [
+        {
+          "name": "GIXXER (OBD-2B)",
+          "priceExShowroom": 137221,
+          "fuelType": "Petrol",
+          "transmission": "5 Speed, MT",
+          "engine": "155 cm³",
+          "power": "13.6ps@8000rpm",
+          "torque": "13.8Nm@6000rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "155 cm³",
+          "Max Power": "13.6ps@8000rpm",
+          "Max Torque": "13.8Nm@6000rpm",
+          "Transmission": "5 Speed, MT",
+          "Emission Standard": "BS6 Phase 2"
+        },
+        "Dimensions": {
+          "Height": "1035mm",
+          "Seat Height": "795mm",
+          "Fuel Tank Capacity": "12 L",
+          "Width": "800mm",
+          "Length": "2020mm",
+          "Wheelbase": "1335mm",
+          "Ground Clearance": "160mm",
+          "Kerb Weight": "141Kg",
+          "Tyre Size": "Front: 100/80-17M/C 52P; Rear: 140/60R17M/C 63P"
+        },
+        "Safety": {
+          "ABS": "Single Channel ABS"
+        }
+      }
+    },
+    {
+      "slug": "suzuki-gixxer-sf-250",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf-250",
+      "notes": "OEM page covers Gixxer SF 250, Gixxer 250 and SF 250 FFV; Gixxer 250 (naked) data excluded. Specs are for the standard SF 250 (FFV figures: 27.9 PS @ 9,300 rpm (E85), 22.5 Nm @ 7,500 rpm, 163 kg kerb). Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Glass-Sparkle-Black-250_Side-Angle.jpg",
+          "type": "exterior",
+          "alt": "Suzuki Gixxer SF 250 in YVB (Glass Sparkle Black)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf-250"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/gixxer3-sf0250-1.png",
+          "type": "exterior",
+          "alt": "Suzuki Gixxer SF 250 in YSF (Metallic Triton Blue) / YWW (Pearl Glacier White)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf-250"
+        }
+      ],
+      "colours": [
+        {
+          "name": "YVB (Glass Sparkle Black) / YHG (Metallic Oort Gray)",
+          "hex": "#797071"
+        },
+        {
+          "name": "YVB (Glass Sparkle Black)",
+          "hex": "#000000",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Glass-Sparkle-Black-250_Side-Angle.jpg"
+        },
+        {
+          "name": "YSF (Metallic Triton Blue) / YWW (Pearl Glacier White)",
+          "hex": "#0185D2",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/gixxer3-sf0250-1.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "GIXXER SF 250 (OBD-2B)",
+          "priceExShowroom": 192768,
+          "fuelType": "Petrol",
+          "transmission": "6 Speed, MT",
+          "engine": "249cm³",
+          "power": "26.5 PS @ 9,300 rpm (E20)",
+          "torque": "22.2 Nm @ 7,300 rpm"
+        },
+        {
+          "name": "GIXXER SF 250 Special Edition (OBD-2B)",
+          "priceExShowroom": 193227,
+          "fuelType": "Petrol",
+          "transmission": "6 Speed, MT",
+          "engine": "249cm³",
+          "power": "26.5 PS @ 9,300 rpm (E20)",
+          "torque": "22.2 Nm @ 7,300 rpm"
+        },
+        {
+          "name": "GIXXER SF 250 FFV",
+          "priceExShowroom": 198476,
+          "fuelType": "Flex Fuel (E85)",
+          "transmission": "6 Speed, MT",
+          "engine": "249cm³",
+          "power": "27.9 PS @ 9,300 rpm (E85)",
+          "torque": "22.5 Nm @ 7,500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "249cm³",
+          "Max Power": "26.5 PS @ 9,300 rpm (E20)",
+          "Max Torque": "22.2 Nm @ 7,300 rpm",
+          "Transmission": "6 Speed, MT",
+          "Emission Standard": "BS6 Phase 2 / OBD-2B"
+        },
+        "Dimensions": {
+          "Length": "2010mm",
+          "Height": "1035mm",
+          "Ground Clearance": "165mm",
+          "Seat Height": "800mm",
+          "Fuel Tank Capacity": "12 L",
+          "Width": "740mm",
+          "Wheelbase": "1345mm",
+          "Kerb Weight": "161kg",
+          "Tyre Size": "Front: 110/70R17M/C 54S; Rear: 150/60R17M/C 66S"
+        },
+        "Safety": {
+          "ABS": "Dual Channel ABS"
+        }
+      }
+    },
+    {
+      "slug": "suzuki-v-strom-sx",
+      "found": true,
+      "sourceUrl": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx",
+      "notes": "Prices: ex-showroom Delhi from OEM price tool.",
+      "images": [
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/YU1-Champion-Yellow-No-2-YVB-Glass-Sparkle-Black.jpg",
+          "type": "exterior",
+          "alt": "Suzuki V-Strom SX in Champion Yellow No. 2 / Glass Sparkle Black (BT1)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/VStromSXBlue.jpg",
+          "type": "exterior",
+          "alt": "Suzuki V-Strom SX in QY1 (Pearl Fresh Blue) + YVB (Glass Sparkle Black)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/YWW-Pearl-Glacier-White-YUA-Met-Mat-Stellar-Blue.jpg",
+          "type": "exterior",
+          "alt": "Suzuki V-Strom SX in Pearl Glacier White + Metallic Matte Stellar Blue (CN1)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Glass-Sparkle-Black.jpg",
+          "type": "exterior",
+          "alt": "Suzuki V-Strom SX in Glass Sparkle Black (YVB)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/suzuki_v_storm_grey_625x428.png",
+          "type": "exterior",
+          "alt": "Suzuki V-Strom SX in Glass Sparkle Black / Metallic Matte Fibroin Gray (AR4)",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/Resize%20Images_540x420_Yellow.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/Resize%20Images_540x420_White.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/Resize%20Images_540x420_Black.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/VStrom%20Digital%20Images-2nd%20Part_520x420px-17-min.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/Resize%20Images_540x420_Blue.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/VStrom%20Digital%20Images-2nd%20Part_520x420px-23-min.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        },
+        {
+          "url": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/product-gallery-images/original/36/VStrom-Digital-Images-3rd-Part-520x420px-1.jpg",
+          "type": "gallery",
+          "alt": "Suzuki V-Strom SX gallery image",
+          "sourcePage": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Champion Yellow No. 2 / Glass Sparkle Black (BT1)",
+          "hex": "#E9D700",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/YU1-Champion-Yellow-No-2-YVB-Glass-Sparkle-Black.jpg"
+        },
+        {
+          "name": "QY1 (Pearl Fresh Blue) + YVB (Glass Sparkle Black)",
+          "hex": "#2644EB",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/VStromSXBlue.jpg"
+        },
+        {
+          "name": "Pearl Glacier White + Metallic Matte Stellar Blue (CN1)",
+          "hex": "#C1C0C8",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/YWW-Pearl-Glacier-White-YUA-Met-Mat-Stellar-Blue.jpg"
+        },
+        {
+          "name": "Glass Sparkle Black (YVB)",
+          "hex": "#000000",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/Glass-Sparkle-Black.jpg"
+        },
+        {
+          "name": "Glass Sparkle Black / Metallic Matte Fibroin Gray (AR4)",
+          "hex": "#A2A2A2",
+          "imageUrl": "https://s3.ap-south-1.amazonaws.com/suzuki-website-s3/public-live/uploads/color-images/original/suzuki_v_storm_grey_625x428.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "V-Strom SX",
+          "priceExShowroom": 202619,
+          "fuelType": "Petrol",
+          "transmission": "6-speed constant mesh",
+          "engine": "249cm³",
+          "power": "26.5ps@9300rpm",
+          "torque": "22.2Nm@7300rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "249cm³",
+          "Max Power": "26.5ps@9300rpm",
+          "Max Torque": "22.2Nm@7300rpm",
+          "Transmission": "6-speed constant mesh",
+          "Emission Standard": "BS6 Phase 2B"
+        },
+        "Dimensions": {
+          "Length": "2,180 mm",
+          "Width": "880 mm",
+          "Height": "1,355 mm",
+          "Wheelbase": "1,440 mm",
+          "Ground Clearance": "205 mm",
+          "Seat Height": "835 mm",
+          "Kerb Weight": "167 kg",
+          "Fuel Tank Capacity": "12 L",
+          "Tyre Size": "Front: 100/90-19M/C 57S, tubeless; Rear: 140/70-17M/C 66S, tubeless"
+        },
+        "Safety": {
+          "ABS": "Dual-channel ABS"
+        }
+      }
+    }
+  ]
+}

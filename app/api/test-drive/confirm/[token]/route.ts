@@ -3,7 +3,7 @@ import prisma from "@/lib/prisma";
 import { findAvailableDriver } from "@/lib/driver-assignment";
 import { notifyCustomerBookingConfirmed, notifyDealerNewRequest } from "@/lib/notify";
 import { sendPushToUser } from "@/lib/push";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
 
 async function getVisit(token: string) {
   return prisma.testDriveVisit.findUnique({
@@ -30,7 +30,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ tok
 }
 
 export async function POST(req: NextRequest, { params }: { params: Promise<{ token: string }> }) {
-  const ip = req.headers.get("x-forwarded-for") ?? req.headers.get("x-real-ip") ?? "unknown";
+  const ip = clientIp(req);
   if (!rateLimit(`confirm-reschedule:${ip}`, 10, 10 * 60 * 1000)) {
     return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
   }
@@ -42,7 +42,10 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ tok
     return NextResponse.json({ error: "This request is no longer awaiting confirmation" }, { status: 400 });
   }
 
-  const { action, date, time } = await req.json();
+  const { action, date, time } = await req.json().catch(() => ({}));
+  if (!["confirm", "decline", "propose"].includes(action)) {
+    return NextResponse.json({ error: "Unknown action" }, { status: 400 });
+  }
 
   if (action === "decline") {
     const updated = await prisma.testDriveVisit.update({ where: { id: visit.id }, data: { status: "CANCELLED" } });
@@ -51,11 +54,15 @@ export async function POST(req: NextRequest, { params }: { params: Promise<{ tok
   }
 
   if (action === "propose") {
-    if (!date || !time) {
-      return NextResponse.json({ error: "Date and time are required" }, { status: 400 });
+    if (typeof date !== "string" || typeof time !== "string" ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(date) || !/^([01]\d|2[0-3]):[0-5]\d$/.test(time)) {
+      return NextResponse.json({ error: "Pick a valid date and time" }, { status: 400 });
     }
-
     const scheduledAt = new Date(`${date}T${time}:00`);
+    const maxAhead = Date.now() + 90 * 24 * 60 * 60 * 1000;
+    if (isNaN(scheduledAt.getTime()) || scheduledAt.getTime() < Date.now() || scheduledAt.getTime() > maxAhead) {
+      return NextResponse.json({ error: "Pick a date within the next 90 days" }, { status: 400 });
+    }
     const updated = await prisma.testDriveVisit.update({
       where: { id: visit.id },
       data: { status: "PENDING", scheduledAt, proposedDate: null, proposedTime: null, rejectionReason: null },

@@ -6,12 +6,12 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222 47% 9%;
+    --foreground: 222 47% 11%;      /* #0F172A slate-900 */
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 9%;
+    --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 9%;
-    --primary: 221 83% 50%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 224 76% 48%;         /* #1D4ED8 blue-700 — the single brand accent */
     --primary-foreground: 210 40% 98%;
     --secondary: 215 25% 96%;
     --secondary-foreground: 222 47% 14%;
@@ -23,8 +23,9 @@
     --destructive-foreground: 210 40% 98%;
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 221 83% 53%;
-    --radius: 0.625rem;
+    --ring: 224 76% 48%;
+    --radius: 0.75rem;
+    --surface: 222 64% 97%;         /* #F3F6FC light section background */
 
     /* Custom brand tokens */
     --brand-blue: #1d4ed8;
@@ -70,8 +71,14 @@
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Headings use the display face everywhere */
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-heading), var(--font-sans), system-ui, sans-serif;
+    letter-spacing: -0.015em;
   }
 
   /* Premium scrollbar */
@@ -208,12 +215,12 @@
   /* Premium input focus ring */
   .input-premium {
     @apply border border-gray-200 rounded-xl px-3.5 h-11 text-sm transition-all duration-150;
-    @apply focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10;
+    @apply focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15;
   }
 
   /* Premium button */
   .btn-primary {
-    @apply bg-blue-700 hover:bg-blue-600 active:bg-blue-800 text-white font-semibold rounded-xl;
+    @apply bg-blue-700 hover:bg-blue-800 active:bg-blue-900 text-white font-semibold rounded-xl;
     @apply transition-all duration-150 hover:shadow-lg hover:shadow-blue-500/25;
     @apply flex items-center justify-center gap-2;
   }
@@ -224,12 +231,12 @@
   }
 
   .section-title {
-    @apply text-slate-900 font-bold text-xl sm:text-2xl;
+    @apply font-heading text-slate-900 font-bold tracking-tight text-2xl sm:text-3xl;
   }
 
   /* Vehicle card hover */
   .vehicle-card {
-    @apply bg-white border border-gray-100 rounded-2xl overflow-hidden;
+    @apply bg-white border border-slate-200 rounded-2xl overflow-hidden;
     @apply transition-all duration-250 hover:border-blue-200 hover:shadow-md;
     @apply cursor-pointer;
   }

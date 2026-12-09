@@ -4,14 +4,19 @@ import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
 
+// Never block /_next/ — Google needs the JS/CSS there to render pages.
 const DEFAULT_DISALLOW = [
-  "/admin/",
-  "/dealer/",
-  "/api/admin/",
-  "/api/dealer/",
-  "/api/auth/",
-  "/account/",
-  "/_next/",
+  "/admin",
+  "/dealer",
+  "/driver",
+  "/api/",
+  "/account",
+  "/test",
+  "/audi",
+  "/login",
+  "/register",
+  "/feedback/",
+  "/test-drive/confirm/",
 ];
 
 // AI/answer-engine crawlers, listed explicitly (rather than left to fall under the generic "*"
@@ -47,7 +52,8 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
       const disallow = lines.filter((l: string) => l.startsWith("Disallow:")).map((l: string) => l.replace("Disallow:", "").trim());
       const sitemap  = lines.find((l: string) => l.startsWith("Sitemap:"))?.replace("Sitemap:", "").trim();
       return {
-        rules: buildRules(disallow.length ? disallow : DEFAULT_DISALLOW),
+        // Admin-entered rules ADD to the defaults; they can never remove them.
+        rules: buildRules(Array.from(new Set([...DEFAULT_DISALLOW, ...disallow]))),
         sitemap: sitemap ? [sitemap, `${SITE_URL}/news-sitemap.xml`] : [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`],
       };
     }

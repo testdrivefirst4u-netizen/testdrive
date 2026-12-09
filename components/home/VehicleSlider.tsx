@@ -95,10 +95,10 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
     <div className="flex-shrink-0 w-[240px] sm:w-[260px] group">
       <Link
         href={href}
-        className="block rounded-2xl border border-gray-100 bg-white shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden"
+        className="block rounded-2xl border border-slate-100 bg-white shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden"
       >
         {/* Image */}
-        <div className="relative h-[148px] bg-gray-50 overflow-hidden">
+        <div className="relative h-[148px] bg-slate-50 overflow-hidden">
           <Image
             src={img} alt={v.name} fill
             className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -114,7 +114,7 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
               </Badge>
             )}
             {v.isPopular && !v.featured && (
-              <Badge className="bg-blue-600 text-white border-0 text-[10px] px-1.5 h-4">Popular</Badge>
+              <Badge className="bg-blue-700 text-white border-0 text-[10px] px-1.5 h-4">Popular</Badge>
             )}
             {v.isNew && (
               <Badge className="bg-emerald-500 text-white border-0 text-[10px] px-1.5 h-4">New</Badge>
@@ -137,7 +137,7 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
           >
             <Heart
               className={`w-3.5 h-3.5 transition-colors ${
-                wishlisted ? "text-white fill-white" : "text-gray-500"
+                wishlisted ? "text-white fill-white" : "text-slate-500"
               }`}
             />
           </button>
@@ -151,8 +151,8 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
 
         {/* Info */}
         <div className="p-3">
-          <p className="text-[11px] text-gray-400 mb-0.5 font-medium">{v.brand.name}</p>
-          <h3 className="font-bold text-gray-900 text-sm leading-tight mb-1 group-hover:text-blue-700 transition-colors line-clamp-1">
+          <p className="text-[11px] text-slate-400 mb-0.5 font-medium">{v.brand.name}</p>
+          <h3 className="font-bold text-slate-900 text-sm leading-tight mb-1 group-hover:text-blue-700 transition-colors line-clamp-1">
             {v.name}
           </h3>
           <p className="text-sm font-bold text-blue-700 mb-2.5">
@@ -162,19 +162,19 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
           {/* Spec pills */}
           <div className="flex gap-1 flex-wrap mb-2.5">
             {variant?.fuelType && (
-              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-full text-gray-500">
+              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full text-slate-500">
                 <FuelIcon fuelType={variant.fuelType} />
                 {variant.fuelType}
               </span>
             )}
             {variant?.transmission && (
-              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-full text-gray-500">
+              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full text-slate-500">
                 <Settings2 className="w-2.5 h-2.5" />
                 {variant.transmission}
               </span>
             )}
             {(variant?.mileage || variant?.range) && (
-              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-full text-gray-500">
+              <span className="flex items-center gap-1 text-[10px] bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-full text-slate-500">
                 {isEV
                   ? <BatteryCharging className="w-2.5 h-2.5" />
                   : <Gauge className="w-2.5 h-2.5" />}
@@ -188,10 +188,10 @@ function VehicleCard({ v }: { v: SliderVehicle }) {
             onClick={handleCompare}
             className={`w-full flex items-center justify-center gap-1.5 text-[11px] font-semibold py-1.5 rounded-xl border transition-all duration-150 ${
               inCompare
-                ? "bg-blue-600 text-white border-blue-600"
+                ? "bg-blue-700 text-white border-blue-700"
                 : canAdd
-                ? "border-gray-200 text-gray-500 hover:border-blue-300 hover:text-blue-600 hover:bg-blue-50"
-                : "border-gray-100 text-gray-300 cursor-not-allowed"
+                ? "border-slate-200 text-slate-500 hover:border-blue-300 hover:text-blue-800 hover:bg-blue-50"
+                : "border-slate-100 text-slate-300 cursor-not-allowed"
             }`}
           >
             <GitCompare className="w-3 h-3" />
@@ -208,15 +208,15 @@ export function VehicleSliderSkeleton() {
     <div className="flex gap-4 overflow-hidden">
       {Array.from({ length: 5 }).map((_, i) => (
         <div key={i} className="flex-shrink-0 w-[240px] sm:w-[260px]">
-          <div className="rounded-2xl border border-gray-100 overflow-hidden animate-pulse">
-            <div className="h-[148px] bg-gray-100" />
+          <div className="rounded-2xl border border-slate-100 overflow-hidden animate-pulse">
+            <div className="h-[148px] bg-slate-100" />
             <div className="p-3 space-y-2">
-              <div className="h-3 w-14 bg-gray-100 rounded" />
-              <div className="h-4 w-3/4 bg-gray-100 rounded" />
-              <div className="h-4 w-1/2 bg-gray-100 rounded" />
+              <div className="h-3 w-14 bg-slate-100 rounded" />
+              <div className="h-4 w-3/4 bg-slate-100 rounded" />
+              <div className="h-4 w-1/2 bg-slate-100 rounded" />
               <div className="flex gap-1">
-                <div className="h-4 w-16 bg-gray-100 rounded-full" />
-                <div className="h-4 w-16 bg-gray-100 rounded-full" />
+                <div className="h-4 w-16 bg-slate-100 rounded-full" />
+                <div className="h-4 w-16 bg-slate-100 rounded-full" />
               </div>
             </div>
           </div>
@@ -257,17 +257,17 @@ export function VehicleSlider({ vehicles }: { vehicles: SliderVehicle[] }) {
       {canLeft && (
         <button
           onClick={() => scroll("left")}
-          className="absolute -left-4 top-[60px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-gray-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/slider:opacity-100"
+          className="absolute -left-4 top-[60px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-slate-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/slider:opacity-100"
         >
-          <ChevronLeft className="w-5 h-5 text-gray-700" />
+          <ChevronLeft className="w-5 h-5 text-slate-700" />
         </button>
       )}
       {canRight && (
         <button
           onClick={() => scroll("right")}
-          className="absolute -right-4 top-[60px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-gray-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/slider:opacity-100"
+          className="absolute -right-4 top-[60px] z-10 w-9 h-9 bg-white shadow-lg rounded-full border border-slate-100 flex items-center justify-center hover:bg-blue-50 hover:border-blue-200 transition-all opacity-0 group-hover/slider:opacity-100"
         >
-          <ChevronRight className="w-5 h-5 text-gray-700" />
+          <ChevronRight className="w-5 h-5 text-slate-700" />
         </button>
       )}
       <div

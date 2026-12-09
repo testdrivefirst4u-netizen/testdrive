@@ -106,7 +106,8 @@ async function escalateOverdueTrips(notStartedGraceMinutes: number, stuckGraceMi
 
 export async function GET(req: NextRequest) {
   const cronSecret = process.env.CRON_SECRET;
-  if (cronSecret) {
+  if (!cronSecret) return NextResponse.json({ error: "CRON_SECRET not configured" }, { status: 401 });
+  {
     const auth = req.headers.get("authorization");
     if (auth !== `Bearer ${cronSecret}`) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });

@@ -1,0 +1,4398 @@
+{
+  "brand": "maruti-suzuki",
+  "oemSite": "https://www.marutisuzuki.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "maruti-suzuki-alto-k10",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/alto-k10",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alto K10 VXi+ (O) AGS\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_13.53.22_Alto_360_Red_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 in Metallic Sizzling Red",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:cb7f1281-70b3-40f0-8120-cd9199b02afe/as/grill_desk.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 exterior - grill desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:820db8e9-2a18-414b-a5c4-4ba8cbdb5a7d/as/Headlights_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 exterior - headlights desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:43f034cc-67a1-4c56-bc37-927a64eb48b8/as/Tailight_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 exterior - tailight desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:125c9cd0-f9b7-4d2b-af84-601fa433f20a/as/Wheel_Desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 exterior - wheel desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:0264f725-1cee-4e90-b236-dce3e6512f93/as/Altok10_2000x1348__3--point-ELR.png?width=2000&height=1348",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Alto K10 exterior - altok10 3 point elr",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b63dcd0b-6497-4754-8c11-2bbebdf8a2d4/as/Cabin_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Alto K10 interior - cabin desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:9ac41d44-5654-424b-9fec-cc7e37ef1a2c/as/steering_mounted_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Alto K10 interior - steering mounted desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:770aeaeb-f7e1-465d-ae87-f63ec288371a/as/Altok10_2000x1348__GEARSHOT.png?width=2000&height=1348",
+          "type": "interior",
+          "alt": "Maruti Suzuki Alto K10 interior - altok10 gearshot",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:0ffed74a-ed9d-43be-ab9a-f337d30e166a/as/Centre_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Alto K10 image - centre desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:c249c5f5-5296-4fea-9e63-f84b778ecde0/as/Speedometer_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Alto K10 image - speedometer desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/alto-k10"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Sizzling Red",
+          "hex": "#A10000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_13.53.22_Alto_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Silky Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_16.01.25_Alto_360_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Granite Grey",
+          "hex": "#222526",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.25_12.42.26_Alto_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Premium Earth Gold",
+          "hex": "#976C2D",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_14.55.09_Alto_360_Gold_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Speedy Blue",
+          "hex": "#1F47C2",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_14.24.28_Alto_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Solid White",
+          "hex": "#B7B7B7",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_15.33.16_Alto_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.30_14.38.18_Alto_360_BluishBlack_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Alto K10 Std (O)",
+          "priceExShowroom": 369900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.39 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 LXi (O) MT",
+          "priceExShowroom": 399900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.39 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 VXi (O) MT",
+          "priceExShowroom": 452400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.39 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 LXi (O) CNG",
+          "priceExShowroom": 484400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "CNG Mode: 41.7 kW @ 5300 rpm; Petrol Mode: 49.8 kW @ 5600 rpm",
+          "torque": "CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 91.1 Nm @ 3400 rpm",
+          "mileage": "33.40 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 VXi (O) AGS",
+          "priceExShowroom": 497400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.90 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 VXi+ (O) MT",
+          "priceExShowroom": 499900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.39 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 VXi (O) CNG",
+          "priceExShowroom": 534400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "CNG Mode: 41.7 kW @ 5300 rpm; Petrol Mode: 49.8 kW @ 5600 rpm",
+          "torque": "CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 91.1 Nm @ 3400 rpm",
+          "mileage": "33.85 kmpl",
+          "range": null
+        },
+        {
+          "name": "Alto K10 VXi+ (O) AGS",
+          "priceExShowroom": 544900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.90 kmpl",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc",
+          "Max Power": "50.4 kW @ 5600 rpm / CNG Mode: 41.7 kW @ 5300 rpm; Petrol Mode: 49.8 kW @ 5600 rpm",
+          "Max Torque": "91.1 Nm @ 3400 rpm / CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 91.1 Nm @ 3400 rpm",
+          "Transmission": "5MT / AGS",
+          "Fuel Type": "Petrol / Petrol-CNG",
+          "Mileage": "24.39 kmpl / 33.40 kmpl / 24.90 kmpl / 33.85 kmpl"
+        },
+        "Dimensions": {
+          "Length": "3530 mm",
+          "Width": "1490 mm",
+          "Height": "1520 mm",
+          "Wheelbase": "2380 mm",
+          "Boot Space": "214 L",
+          "Fuel Tank Capacity": "27 L",
+          "Seating Capacity": "5",
+          "Tyre Size": "145/80 R13"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "No",
+          "Keyless Entry": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm (SmartPlay Studio)",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-baleno",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/baleno",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha AGS\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_Blue_006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Baleno in Nexa Blue",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c8533989-3e9c-4c7f-b6dd-95753daaa621/as/NEXWave-Grille.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Baleno exterior - nexwave grille",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:69e85ba3-6812-43c4-baf1-29fd93e2e9ae/as/Fog-lammp.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Baleno exterior - fog lammp",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:aabb7e18-cf06-4224-a1e8-6462255e5e4b/as/Chrome-Fender-Garnish.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Baleno exterior - chrome fender garnish",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3da98644-7155-46b2-8af8-634c424adda9/as/NEXTR%C3%88-3-POINT-MATRIX-REAR-LAMPS-.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Baleno exterior - nextrè 3 point matrix rear lamps",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:68388ee2-1357-474b-8e5d-ea02027007d6/as/seat-upholestry.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Baleno interior - seat upholestry",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:43a65c7d-f100-44f0-aeb7-62ae0f071724/as/Ventilated-seats.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Baleno interior - ventilated seats",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:aa56bfa5-dce4-404f-971b-0495b037ef94/as/Ac-vents.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Baleno interior - ac vents",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3af4c928-aeac-48ab-a975-42a640318b87/as/wirless-charger-re.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Baleno interior - wirless charger re",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3f414b4a-751f-4bf4-95ce-40c53178cea0/as/antena.jpg?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Baleno image - antena",
+          "sourcePage": "https://www.nexaexperience.com/baleno"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Nexa Blue",
+          "hex": "#001E5B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_Blue_006?wid=1920"
+        },
+        {
+          "name": "Grandeur Grey",
+          "hex": "#303030",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_MagmaGrey_006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_White_02_006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#464D50",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_Silver_02_006?wid=1920"
+        },
+        {
+          "name": "Opulent Red",
+          "hex": "#870001",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_Red_006?wid=1920"
+        },
+        {
+          "name": "Enigmatic Teal Green",
+          "hex": "#069494",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_Teal_006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#181C28",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BALENO_360_STUDIO_BLACK_006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Sigma MT",
+          "priceExShowroom": 598900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "23.80 km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta MT",
+          "priceExShowroom": 699900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "23.80 km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta AGS",
+          "priceExShowroom": 749900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "24.77 km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta CNG",
+          "priceExShowroom": 792400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm (Petrol Mode) and 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm) (CNG Mode)",
+          "torque": "112.4@4500 (Gas Mode), 101.8@2900 (CNG Mode)",
+          "mileage": "33.61 km/kg*",
+          "range": null
+        },
+        {
+          "name": "Zeta MT",
+          "priceExShowroom": 799900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "23.80 km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta CNG + AGS",
+          "priceExShowroom": 842400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "Gas Mode: 61kW @ 5700 rpm (82.93 PS@5700 rpm) CNG Mode: 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm)",
+          "torque": "Gas Mode: 112.4Nm @ 4500 rpm CNG Mode: 101.8Nm @ 2900 rpm",
+          "mileage": "34.47km/kg*",
+          "range": null
+        },
+        {
+          "name": "Zeta AGS",
+          "priceExShowroom": 849900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "24.77 km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta CNG MT",
+          "priceExShowroom": 892400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm (Petrol Mode) and 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm) (CNG Mode)",
+          "torque": "112.4@4500 (Gas Mode), 101.8@2900 (CNG Mode)",
+          "mileage": "33.61 km/kg*",
+          "range": null
+        },
+        {
+          "name": "Alpha MT",
+          "priceExShowroom": 909900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "23.80 km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta CNG + AGS",
+          "priceExShowroom": 942400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "Gas Mode: 61kW @ 5700 rpm (82.93 PS@5700 rpm)CNG Mode: 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm)",
+          "torque": "Gas Mode: 112.4Nm @ 4500 rpmCNG Mode: 101.8Nm @ 2900 rpm",
+          "mileage": "34.47km/kg*",
+          "range": null
+        },
+        {
+          "name": "Alpha (O) MT",
+          "priceExShowroom": 949900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "23.80 km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha AGS",
+          "priceExShowroom": 959900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "24.77 km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha (O) AGS",
+          "priceExShowroom": 999000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": "1197 cc",
+          "power": "61 kW@5700 rpm or 82.93 PS@5700 rpm",
+          "torque": "112.4@4500",
+          "mileage": "24.77 km/l*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW@5700 rpm or 82.93 PS@5700 rpm / 61 kW@5700 rpm or 82.93 PS@5700 rpm (Petrol Mode) and 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm) (CNG Mode) / Gas Mode: 61kW @ 5700 rpm (82.93 PS@5700 rpm) CNG Mode: 51.3kW@ 5700 rpm (69.75 PS@ 5700rpm)",
+          "Max Torque": "112.4@4500 / 112.4@4500 (Gas Mode), 101.8@2900 (CNG Mode) / Gas Mode: 112.4Nm @ 4500 rpm CNG Mode: 101.8Nm @ 2900 rpm",
+          "Transmission": "Manual / Automatic",
+          "Fuel Type": "Petrol / Petrol-CNG",
+          "Mileage": "23.80 km/l* / 24.77 km/l* / 33.61 km/kg* / 34.47km/kg*",
+          "Drivetrain": "5MT / 5AMT / 2WD"
+        },
+        "Dimensions": {
+          "Length": "3990 mm",
+          "Width": "1745 mm",
+          "Height": "1530 mm",
+          "Wheelbase": "2520 mm",
+          "Boot Space": "318 L",
+          "Kerb Weight": "965-990 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "195/55 R16 (Alloy)"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "No",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm touch-screen",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "MID (TFT Colour Display)"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-brezza",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/brezza",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Brezza ZXI+ AT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/BB_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza in Sizzling Red with Bluish Black 4 roof",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:4511e1e0-c395-4366-84a5-07e684797dad/as/bt-Grille-2.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza exterior - bt grille 2",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:641e14f2-ec8a-483d-a1fd-98aea00c9abc/as/bt-Rear---Turbo-Black-Desktop-1.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza exterior - bt rear turbo black desktop 1",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f60d1e5b-cf62-4e3d-a740-0c9bf30b37de/as/TB-alloy-wheel.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza exterior - tb alloy wheel",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:5bf32406-dbd6-4a84-b99a-3b5e3f004125/as/TB-headlights.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza exterior - tb headlights",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:3ee1fc2e-d722-48e3-b686-57b51e454bde/as/deskrearcross.jpg?width=8333&height=5617",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Brezza exterior - deskrearcross",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f9714910-fa8e-43cd-b923-5a286ef1f7d2/as/TB-sunroof.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Brezza interior - tb sunroof",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:a8f6c3fd-79fa-4fc7-8e30-ac463c4a4311/as/TB-dashboard.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Brezza interior - tb dashboard",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:898e91d6-3d6f-4797-8e0d-abd8eaf8d1ed/as/bt-Ambient-Lighting-without-Screen.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Brezza interior - bt ambient lighting without screen",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:a28a4b24-4b11-4d7b-abad-b38ddaca5ba5/as/TB-charger.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Brezza interior - tb charger",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d97bc81d-8ed6-42f7-b07d-5f0ce32b5baa/as/TB-cladding.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Brezza image - tb cladding",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:88eb5a34-6769-4fe9-8435-714c88f6338d/as/TB-dual-tone.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Brezza image - tb dual tone",
+          "sourcePage": "https://www.marutisuzuki.com/arena/brezza"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sizzling Red with Bluish Black 4 roof",
+          "hex": "#990000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BB_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White with Bluish Black 4 Roof",
+          "hex": "#A0A19B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/PAWBB_0006?wid=1920"
+        },
+        {
+          "name": "Lustrous Beige with Bluish Black 4 roof",
+          "hex": "#9F957A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/LBBB_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/PAW_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#A5AFB1",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SS_0006?wid=1920"
+        },
+        {
+          "name": "Magma Gray",
+          "hex": "#555347",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/MG_0006?wid=1920"
+        },
+        {
+          "name": "Vivacious Orange",
+          "hex": "#732708",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/VO_0006?wid=1920"
+        },
+        {
+          "name": "Lustrous Beige",
+          "hex": "#9F957A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/LB_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Bluish Black 4",
+          "hex": "#0C0D11",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/PBB_0006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red",
+          "hex": "#990000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SR_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Brezza LXI Turbo MT",
+          "priceExShowroom": 754900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza LXI MT",
+          "priceExShowroom": 839900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza VXI Turbo MT",
+          "priceExShowroom": 869900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza VXI MT",
+          "priceExShowroom": 930900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza LXI CNG MT",
+          "priceExShowroom": 944900,
+          "fuelType": "CNG",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI Turbo MT",
+          "priceExShowroom": 998900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza VXI CNG MT",
+          "priceExShowroom": 999000,
+          "fuelType": "CNG",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI MT",
+          "priceExShowroom": 1059900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza VXI AT",
+          "priceExShowroom": 1060900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI+ Turbo MT",
+          "priceExShowroom": 1130900,
+          "fuelType": "Petrol",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI CNG MT",
+          "priceExShowroom": 1164900,
+          "fuelType": "CNG",
+          "transmission": "Manual",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI AT",
+          "priceExShowroom": 1189900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "range": null
+        },
+        {
+          "name": "Brezza ZXI+ AT",
+          "priceExShowroom": 1359900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Petrol / CNG"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-celerio",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/celerio",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Celerio ZXi+ MT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_14.11.03_Celerio_360_Blue_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio in Metallic Speedy Blue",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:65f06358-ac03-4b73-bed2-1debd0ac5ffd/as/wheel_img.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - wheel img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:117c51b8-df3a-45b1-bfab-9b6e81a2c41e/as/grill_desktop_img.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - grill desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:e7645181-37bf-4238-9c8c-935898ffaef9/as/Taillight_desktop_img.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - taillight desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d0b400e9-12e1-442d-92ae-54e75eaf6bcc/as/ORVM_desktop_img.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - orvm desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:1c817e45-31b9-46b1-b5e5-8259cce712ed/as/celerio_Door-Request-_desk_2000x1348.png?width=2000&height=1348",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - celerio door request desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:c00e3ad6-8a14-45c3-88f0-439f6685c00a/as/AR_BP_Maruti_Suzuki_Celerio_PUSH_START_STOP_BUTTON_IDLE_START_STOP_01-2000x1348.png?width=2000&height=1348",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Celerio exterior - ar bp maruti suzuki celerio push start stop button idle start stop 01",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:003558d5-d8c7-488c-ab1d-cf226642c72d/as/infotainment_desktop_img.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Celerio interior - infotainment desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f4ce54f2-1dbf-486a-b863-3e71aa7fc1b6/as/dashboard_desktop_img.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Celerio interior - dashboard desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:7c40e074-70ad-4c73-afae-74ce0c8c57cf/as/cabin_desktop_img.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Celerio interior - cabin desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:6efb5681-2d0d-46be-be84-65a23729d6c7/as/rearseat_desktop_img.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Celerio interior - rearseat desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b23c05ba-784a-42d7-8a4c-07612bce2da4/as/Center_desktop_img.png?width=1920&height=1080",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Celerio image - center desktop img",
+          "sourcePage": "https://www.marutisuzuki.com/arena/celerio"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Metallic Speedy Blue",
+          "hex": "#1F47C2",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_14.11.03_Celerio_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Glistening Grey",
+          "hex": "#4A4A4A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_15.46.47_Celerio_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_15.39.30_Celerio_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Silky Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_15.14.12_Celerio_360_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Solid Fire Red",
+          "hex": "#8E0D0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_14.52.55_Celerio_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Caffeine Brown",
+          "hex": "#28201D",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_14.35.09_Celerio_360_Brown_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.15_15.20.40_Celerio_360_BluishBlack_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Celerio LXi MT",
+          "priceExShowroom": 469900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "25.24 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio VXi MT",
+          "priceExShowroom": 518400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.97 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio VXi AGS",
+          "priceExShowroom": 563400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "26.00 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio ZXi MT",
+          "priceExShowroom": 573400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.97 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio VXi CNG",
+          "priceExShowroom": 597900,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "CNG Mode: 41.7kW (56.70Ps) @ 5300 rpm; Gasoline Mode: 49.8 kW (67.709 PS) @ 5600 rpm",
+          "torque": "CNG Mode: 82.1Nm @ 3400 rpm; Gasoline Mode: 91.1 Nm @ 3400 rpm",
+          "mileage": "34.43 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio ZXi AGS",
+          "priceExShowroom": 618400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "26.00 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio ZXi+ MT",
+          "priceExShowroom": 630400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.97 kmpl",
+          "range": null
+        },
+        {
+          "name": "Celerio ZXi+ AGS",
+          "priceExShowroom": 675400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "26.00 kmpl",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc",
+          "Max Power": "50.4 kW (68.5 PS) @ 5600 rpm / CNG Mode: 41.7kW (56.70Ps) @ 5300 rpm; Gasoline Mode: 49.8 kW (67.709 PS) @ 5600 rpm",
+          "Max Torque": "91.1 Nm @ 3400 rpm / CNG Mode: 82.1Nm @ 3400 rpm; Gasoline Mode: 91.1 Nm @ 3400 rpm",
+          "Transmission": "5MT / AGS",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "25.24 kmpl / 24.97 kmpl / 26.00 kmpl / 34.43 kmpl",
+          "Emission Standard": "BS VI + OBD II"
+        },
+        "Dimensions": {
+          "Length": "3695 mm",
+          "Width": "1655 mm",
+          "Height": "1555 mm",
+          "Wheelbase": "2435 mm",
+          "Boot Space": "292 L",
+          "Fuel Tank Capacity": "32 L",
+          "Kerb Weight": "830 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "175/60 R15"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-dzire",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/dzire",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Dzire ZXi+ AMT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.20_15.04.35_Dzire_360_Red_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Dzire in Gallant Red",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:bbeeeabc-1c4b-424a-a37b-a4941f3ac883/as/DRL_desktop.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Dzire exterior - drl desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:528c5c2b-4d2b-440c-b287-720983416144/as/Dzire_Desktop_Image_Front_02.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Dzire exterior - dzire desktop image front 02",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:bd720088-6f78-4213-8d60-8551bb2350a6/as/Taillight_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Dzire exterior - taillight desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:3f225ab8-5a33-4276-a62b-00deed3f6e51/as/AR_PK_SUZUKI_DZIRE_RHD_DOOR_BUTTON_V-3-2000x1348.png?width=2000&height=1348",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Dzire exterior - ar pk suzuki dzire rhd door button v 3",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:e60083f9-ddc3-4425-9b99-c94441d88d43/as/sunroof_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Dzire interior - sunroof desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:32565c34-681a-4ac4-b659-9d6280106807/as/Infotainment_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Dzire interior - infotainment desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:45037984-7427-48b7-a35c-ce1889cbbb1b/as/Automatic_climate_control_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Dzire interior - automatic climate control desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:1c61cf5e-82fd-4610-b12a-b7857935bcad/as/Climate_control_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Dzire interior - climate control desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:921155ab-71d6-450f-b014-09842a7f2d74/as/Tyre_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Dzire image - tyre desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:587dd515-4458-4aff-925b-b4e5e8d99f6b/as/Finn_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Dzire image - finn desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/dzire"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Gallant Red",
+          "hex": "#D2232B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.20_15.04.35_Dzire_360_Red_00006?wid=1920"
+        },
+        {
+          "name": "Alluring Blue",
+          "hex": "#415159",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_19.03.09_Dzire_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Nutmeg Brown",
+          "hex": "#54473C",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_19.24.56_Dzire_360_Brown_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_19.14.28_Dzire_360_BluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_20.10.25_Dzire_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Magma Grey",
+          "hex": "#2B2C31",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_19.36.38_Dzire_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.24_19.58.34_Dzire_360_Silver_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Dzire LXi MT",
+          "priceExShowroom": 633600,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "25.15Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire VXi MT",
+          "priceExShowroom": 730100,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "25.15Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire VXi AMT",
+          "priceExShowroom": 775100,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "26.13Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire VXi CNG",
+          "priceExShowroom": 821100,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW / 69.75 Ps @ 5700 rpm",
+          "torque": "101.8 Nm @ 2900 rpm",
+          "mileage": "35.63km/kg",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXi MT",
+          "priceExShowroom": 830700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "25.15Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire VXi CNG AGS",
+          "priceExShowroom": 863100,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW / 69.75 Ps @ 5700 rpm",
+          "torque": "101.8 Nm @ 2900 rpm",
+          "mileage": "36.47Km/Kg",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXi AMT",
+          "priceExShowroom": 875700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "26.13Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXi+ MT",
+          "priceExShowroom": 899300,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "25.15Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXi CNG",
+          "priceExShowroom": 921700,
+          "fuelType": "Petol + CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW / 69.75 Ps @ 5700 rpm",
+          "torque": "101.8 Nm @ 2900 rpm",
+          "mileage": "35.63Km/Kg",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXi+ AMT",
+          "priceExShowroom": 944300,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "61 kW / 82.93 Ps @ 5700 rpm",
+          "torque": "112.4 Nm @ 4500 rpm",
+          "mileage": "26.13Km/L",
+          "range": null
+        },
+        {
+          "name": "Dzire ZXI CNG AGS",
+          "priceExShowroom": 963700,
+          "fuelType": "Petol + CNG",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW / 69.75 Ps @ 5700 rpm",
+          "torque": "101.8 Nm @ 2900 rpm",
+          "mileage": "36.47Km/Kg",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "61 kW / 82.93 Ps @ 5700 rpm / 51.3 kW / 69.75 Ps @ 5700 rpm",
+          "Max Torque": "112.4 Nm @ 4500 rpm / 101.8 Nm @ 2900 rpm",
+          "Transmission": "5MT / 5AMT",
+          "Fuel Type": "Petrol / Petrol-CNG / Petol + CNG",
+          "Mileage": "25.15Km/L / 26.13Km/L / 35.63km/kg / 36.47Km/Kg"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1735 mm",
+          "Height": "1525 mm",
+          "Wheelbase": "2450 mm",
+          "Boot Space": "382 L",
+          "Fuel Tank Capacity": "37 L",
+          "Kerb Weight": "920-960 (kg)",
+          "Seating Capacity": "5",
+          "Tyre Size": "185/65 R15"
+        },
+        "Safety": {
+          "Airbags": "Front",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Yes",
+          "Climate Control": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "SmartPlay Pro + 22.86 cm Touch Screen",
+          "Apple CarPlay / Android Auto": "Wireless",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Coloured"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-eeco",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/eeco",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Eeco 5 Seater AC CNG\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.07.02_14.10.37_Eeco_360_Blue_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Eeco in Bluish Black",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b5462891-33a7-45b5-8674-20879201a797/as/headlamp_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Eeco exterior - headlamp desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:35aa98d6-a5a8-4bdc-8501-de61537e77fa/as/Tailight_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Eeco exterior - tailight desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:afffb7d4-a25b-4773-95b4-43e99d86269f/as/5_6_seat_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Eeco interior - 5 6 seat desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:6e59a949-ee56-4a02-8a1c-d464c2036937/as/bootspace_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Eeco interior - bootspace desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b0ce6bae-0697-44e3-866f-12c25ed35813/as/spacious_cabin_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Eeco interior - spacious cabin desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:82d6ca76-ba06-4ad9-9f83-e00f75c07c3c/as/exiting_new_color_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Eeco image - exiting new color desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:34abcf51-bfc4-46a5-a209-904e8133d88c/as/OVRM_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Eeco image - ovrm desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/eeco"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.07.02_14.10.37_Eeco_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Glistening Grey",
+          "hex": "#4A4A4A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.07.02_14.02.51_Eeco_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Solid White",
+          "hex": "#B7B7B7",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.07.02_13.48.15_Eeco_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Metallic Brisk Blue",
+          "hex": "#0D6DC3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.06.21_12.18.21_Eeco_360_Blue_PathTracer_0006-1?wid=1920"
+        },
+        {
+          "name": "Metallic Silky Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.07.02_13.55.47_Eeco_360_Silver_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Eeco 5 Seater Standard",
+          "priceExShowroom": 530900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60.5/6000",
+          "torque": "105.5/3000",
+          "mileage": "19.71 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Eeco 6 Seater Standard",
+          "priceExShowroom": 557400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60.5/6000",
+          "torque": "105.5/3000",
+          "mileage": "19.71 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Eeco 5 Seater AC",
+          "priceExShowroom": 563800,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60.5/6000",
+          "torque": "105.5/3000",
+          "mileage": "19.71 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Eeco 5 Seater AC CNG",
+          "priceExShowroom": 648300,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "52.7/6000",
+          "torque": "95/3000",
+          "mileage": "26.78 (km/l)*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "60.5/6000 / 52.7/6000",
+          "Max Torque": "105.5/3000 / 95/3000",
+          "Transmission": "5MT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "19.71 (km/l)* / 26.78 (km/l)*"
+        },
+        "Dimensions": {
+          "Length": "3675 mm",
+          "Width": "1475 mm",
+          "Height": "1825 mm",
+          "Wheelbase": "2350 mm",
+          "Fuel Tank Capacity": "65 L",
+          "Kerb Weight": "1085 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "155R13C 8PR"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "No"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-eeco-cargo",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzukicommercial.com/eeco-cargo",
+      "notes": "Commercial vehicle site (marutisuzukicommercial.com). Prices are ex-showroom Delhi (forCode 08) from the site pricing API; lowest of colour-type prices. Colour names resolved from Maruti colour codes on the same platform.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/Eeco%20Cargo?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Eeco Cargo exterior",
+          "sourcePage": "https://www.marutisuzukicommercial.com/eeco-cargo"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Solid White",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_AA_ECCO_CARGO_V4_00000?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Eeco Cargo Petrol",
+          "priceExShowroom": 553800,
+          "fuelType": "Petrol",
+          "engine": "1197 cc",
+          "power": "60.5 kW @ 6000 rpm",
+          "torque": "105.5 Nm @ 3000 rpm",
+          "range": null
+        },
+        {
+          "name": "Eeco Cargo CNG",
+          "priceExShowroom": 638300,
+          "fuelType": "CNG + Petrol",
+          "engine": "1197 cc",
+          "power": "CNG Mode: 52.7 kW @ 6000 rpm Petrol Model: 60.5 kW @ 6000 rpm",
+          "torque": "CNG Mode: 95 Nm @ 3000 rpm Petrol Model: 105.5 Nm @ 3000 rpm",
+          "range": null
+        },
+        {
+          "name": "Eeco Cargo CNG AC",
+          "priceExShowroom": 678000,
+          "fuelType": "CNG + Petrol",
+          "engine": "1197 cc",
+          "power": "CNG Mode: 52.7 kW @ 6000 rpm Petrol Model: 60.5 kW @ 6000 rpm",
+          "torque": "CNG Mode: 95 Nm @ 3000 rpm Petrol Model: 105.5 Nm @ 3000 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "60.5 kW @ 6000 rpm / CNG Mode: 52.7 kW @ 6000 rpm Petrol Model: 60.5 kW @ 6000 rpm",
+          "Max Torque": "105.5 Nm @ 3000 rpm / CNG Mode: 95 Nm @ 3000 rpm Petrol Model: 105.5 Nm @ 3000 rpm",
+          "Fuel Type": "Petrol / CNG + Petrol"
+        },
+        "Dimensions": {
+          "Length": "3675 mm",
+          "Width": "1475 mm",
+          "Height": "1825 mm",
+          "Kerb Weight": "915 kg",
+          "Seating Capacity": "2",
+          "Gross Vehicle Weight": "1540 kg"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-ertiga",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/ertiga",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Ertiga ZXi+ MT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_red_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga in Auburn Red",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:25689afa-3e3d-4980-913f-03f695a1a37f/as/Key-Visual_2000x1171.jpg?width=2000&height=1171",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga exterior - key visual",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:4bee897f-dff3-4f72-b772-0c06ebbca9c8/as/Dynamic-Chrome-Winged-Front-Grille_2560x1440.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga exterior - dynamic chrome winged front grille",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b23a1e0a-37c1-45c5-a03f-c6fb68cd4cba/as/3D-Origami-Style-LED-Tail-Lamps_2560x1440.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga exterior - 3d origami style led tail lamps",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:1bdf2177-5d54-442d-b189-0c006fa8d64e/as/Machined-Two-Tone-Alloy-Wheels_2560x1440.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga exterior - machined two tone alloy wheels",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:af1b5cdb-542f-464c-bae5-5598865055fc/as/New-Back-Door-Garnish-desktop-image.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Ertiga exterior - new back door garnish desktop image",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d54d22cf-6695-47ac-9a37-b1b23e54f805/as/Sculpted-Dashboard_2560x1440_v1.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Ertiga interior - sculpted dashboard v1",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:062a556a-6c3f-4b32-9f8e-5ed18f0a0726/as/Smart-Flexi-Seating.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Ertiga interior - smart flexi seating",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f6f48d85-1ad9-44a8-8af3-6b2eb55319d1/as/3rd-row-ac.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Ertiga interior - 3rd row ac",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b70b07f2-cb9b-43bd-bb16-7e52f99f1751/as/USB-Fast-Charger_2560x1440.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Ertiga interior - usb fast charger",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:c5beb4ff-d46c-45db-9c59-e28f07044343/as/New-OVRM-desktop-image.jpg?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Ertiga image - new ovrm desktop image",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:1ec89dd0-f4fc-4499-9401-1a69459f13e7/as/Desktop-Ertiga-Dual-tone-carousel-image.jpg?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Ertiga image - desktop ertiga dual tone carousel image",
+          "sourcePage": "https://www.marutisuzuki.com/arena/ertiga"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Auburn Red",
+          "hex": "#732112",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_red_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Metallic Dignity Brown",
+          "hex": "#1F1412",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_brown_00006?wid=1920"
+        },
+        {
+          "name": "Magma Grey",
+          "hex": "#2B2C31",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_grey_00006?wid=1920"
+        },
+        {
+          "name": "Prime Oxford Blue",
+          "hex": "#40519C",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_blue_00006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_white_00006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_silver_00006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/ertiga_360_V1_bluishblack_00006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Ertiga LXi MT",
+          "priceExShowroom": 895000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 rpm",
+          "torque": "136.8 Nm @ 4400 rpm",
+          "mileage": "20.51 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga VXi MT",
+          "priceExShowroom": 998800,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 rpm",
+          "torque": "136.8 Nm @ 4400 rpm",
+          "mileage": "20.51 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga VXi CNG",
+          "priceExShowroom": 1097300,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "CNG Mode: 64.6 kW @ 5500 rpm; Gasoline Mode: 74.0 kW @ 6000 rpm",
+          "torque": "CNG Mode: 121.5 Nm @ 4200 rpm; Gasoline Mode: 136.0 Nm @ 4400 rpm",
+          "mileage": "26.11 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "Ertiga ZXi MT",
+          "priceExShowroom": 1106500,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 rpm",
+          "torque": "136.8 Nm @ 4400 rpm",
+          "mileage": "20.51 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga VXi AT",
+          "priceExShowroom": 1133800,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 rpm",
+          "torque": "136.8 Nm @ 4400 rpm",
+          "mileage": "20.30 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga ZXi+ MT",
+          "priceExShowroom": 1184100,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 RPM",
+          "torque": "136.8 Nm @ 4400 RPM",
+          "mileage": "20.51 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga ZXi CNG",
+          "priceExShowroom": 1205000,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "CNG Mode: 64.6 kW @ 5500 rpm; Gasoline Mode: 74.0 kW @ 6000 rpm",
+          "torque": "CNG Mode: 121.5 Nm @ 4200 rpm; Gasoline Mode: 136.0 Nm @ 4400 rpm",
+          "mileage": "26.11 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "Ertiga ZXi AT",
+          "priceExShowroom": 1241500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 rpm",
+          "torque": "136.8 Nm @ 4400 rpm",
+          "mileage": "20.30 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Ertiga ZXi+ AT",
+          "priceExShowroom": 1319100,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW @ 6000 RPM",
+          "torque": "136.8 Nm @ 4400 RPM",
+          "mileage": "20.30 (km/l)",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc",
+          "Max Power": "75.8 kW @ 6000 rpm / CNG Mode: 64.6 kW @ 5500 rpm; Gasoline Mode: 74.0 kW @ 6000 rpm",
+          "Max Torque": "136.8 Nm @ 4400 rpm / CNG Mode: 121.5 Nm @ 4200 rpm; Gasoline Mode: 136.0 Nm @ 4400 rpm",
+          "Transmission": "5MT / 6AT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "20.51 (km/l) / 26.11 (km/kg) / 20.30 (km/l)",
+          "Drivetrain": "2WD, FF"
+        },
+        "Dimensions": {
+          "Length": "4395 mm",
+          "Width": "1735 mm",
+          "Height": "1690 mm",
+          "Wheelbase": "2740 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Kerb Weight": "1150-1205 kg",
+          "Seating Capacity": "7",
+          "Tyre Size": "185/65 R15"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "No",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm Smartplay Pro touch screen infotainment system",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-fronx",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/fronx",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha MT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.26_11.42.51_Fronx_360_Blue_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Fronx in NEXA Blue (Celestial)",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:70989fb0-505c-4da3-9138-d64aeff524f1/as/Fronx_Interior_Desktop_Image.png?width=1920&height=1080",
+          "type": "interior",
+          "alt": "Maruti Suzuki Fronx interior - fronx interior desktop image",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:18a0a5a8-a589-497c-a341-c5fe6c86ff5d/as/Fronx_image__HUD.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Fronx interior - fronx image hud",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f4289b2e-a7da-4a9e-8900-d83ead5bfd19/as/Fronx_performance_Paddle-Shifter.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Fronx interior - fronx performance paddle shifter",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:8f2a0648-8e42-48d1-9307-3c891264d0db/as/Fronx_Desktop_Auto-Gear-Shift.jpg?width=2000&height=1125",
+          "type": "interior",
+          "alt": "Maruti Suzuki Fronx interior - fronx desktop auto gear shift",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f5af81b2-f5f7-4d5d-92cf-6fd1a9293937/as/Fronx_Desktop_Advanced_K_Series.jpg?width=2000&height=1125",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Fronx image - fronx desktop advanced k series",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0f8e65d5-37c3-4b90-b776-1019a4f2e6fa/as/ThankyouRegister.jpg?width=2290&height=967",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Fronx image - thankyouregister",
+          "sourcePage": "https://www.nexaexperience.com/fronx"
+        }
+      ],
+      "colours": [
+        {
+          "name": "NEXA Blue (Celestial)",
+          "hex": "#163472",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.26_11.42.51_Fronx_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.10.30_Fronx_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.52.41_Fronx_360_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Grandeur Grey",
+          "hex": "#464848",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.26.01_Fronx_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Earthen Brown",
+          "hex": "#95897B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.08.17_Fronx_360_Brown_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.34.54_Fronx_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#171717",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_04.59.26_Fronx_360_BluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Earthen Brown with Bluish Black Roof",
+          "hex": "#95897B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.17.06_Fronx_360_BrownBluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver with Bluish Black Roof",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.01.39_Fronx_360_SilverBluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red + Black",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_05.43.48_Fronx_360_RedBlack_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Sigma MT",
+          "priceExShowroom": 694900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm",
+          "torque": "113@4400",
+          "mileage": "21.79 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta MT",
+          "priceExShowroom": 779900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm",
+          "torque": "113@4400",
+          "mileage": "21.79 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Sigma CNG",
+          "priceExShowroom": 798900,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm (Petrol) 57 kW@6000rpm*** or 77.5 Ps @6000 rpm (CNG)",
+          "torque": "113@4 400 (Petrol) 98.5@4 300 (CNG)***",
+          "mileage": "28.51 km/kg",
+          "range": null
+        },
+        {
+          "name": "Delta Plus",
+          "priceExShowroom": 819500,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm",
+          "torque": "113@4400",
+          "mileage": "21.79 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta AGS",
+          "priceExShowroom": 829900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm",
+          "torque": "113@4400",
+          "mileage": "22.89 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta Plus AGS",
+          "priceExShowroom": 869500,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm",
+          "torque": "113@4400",
+          "mileage": "22.89 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Delta CNG",
+          "priceExShowroom": 878900,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66 kW@6000rpm or 89.73 PS@6000rpm (Petrol) 57 kW@6000rpm*** or 77.5 Ps @6000 rpm (CNG)",
+          "torque": "113@4 400 (Petrol) 98.5@4 300 (CNG)***",
+          "mileage": "28.51 km/kg",
+          "range": null
+        },
+        {
+          "name": "Delta Plus DiTC",
+          "priceExShowroom": 901900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "torque": "147.6@2000-4500*",
+          "mileage": "21.5 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta MT",
+          "priceExShowroom": 980900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998",
+          "power": "73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "torque": "147.6@2000-4500*",
+          "mileage": "21.5 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha MT",
+          "priceExShowroom": 1065900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "torque": "147.6@2000-4500*",
+          "mileage": "21.5 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta AT",
+          "priceExShowroom": 1108900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "998 cc",
+          "power": "73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "torque": "147.6@2000-4500*",
+          "mileage": "20.01 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha AT",
+          "priceExShowroom": 1193900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "998 cc",
+          "power": "73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "torque": "147.6@2000-4500*",
+          "mileage": "20.01 Km/l*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc / 998 cc / 998",
+          "Max Power": "66 kW@6000rpm or 89.73 PS@6000rpm / 66 kW@6000rpm or 89.73 PS@6000rpm (Petrol) 57 kW@6000rpm*** or 77.5 Ps @6000 rpm (CNG) / 73.6 kW@5500rpm* or 100.06 PS@5500rpm*",
+          "Max Torque": "113@4400 / 113@4 400 (Petrol) 98.5@4 300 (CNG)*** / 147.6@2000-4500*",
+          "Transmission": "5MT / 5AMT / 6AT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "21.79 Km/l* / 28.51 km/kg / 22.89 Km/l* / 21.5 Km/l* / 20.01 Km/l*"
+        },
+        "Dimensions": {
+          "Length": "3995 mm",
+          "Width": "1765 mm",
+          "Height": "1550 mm",
+          "Wheelbase": "2520 mm",
+          "Boot Space": "308 L",
+          "Kerb Weight": "1015 - 1030 (MT)",
+          "Seating Capacity": "5",
+          "Tyre Size": "195/60 R16"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86cm (SmartPlay Pro+)",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-grand-vitara",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/grand-vitara",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha+(O)\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_02.22.34_GV_360_Blue_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Grand Vitara in NEXA Blue",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:14167f1f-230c-4307-9cca-c0038aef92d4/as/GV_Sunroof_Desktop_Image.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Grand Vitara interior - gv sunroof desktop image",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:ee357e3c-02c4-456f-8f59-8358b7f18aad/as/GV_Auto-Gear-Shot-1_v2.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Grand Vitara interior - gv auto gear shot 1 v2",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d91d1243-f765-4348-8a05-392c040240de/as/AR-AM-Rangeman-HUD-update-shot-v3.jpg?width=2000&height=1125",
+          "type": "interior",
+          "alt": "Maruti Suzuki Grand Vitara interior - ar am rangeman hud update shot v3",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c090fc33-f57d-4159-965e-bf947b1e0c44/as/GV_paddle_shifter_Desktop.jpg?width=2000&height=1125",
+          "type": "interior",
+          "alt": "Maruti Suzuki Grand Vitara interior - gv paddle shifter desktop",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:42999c52-634d-4d3b-8161-85376e29cb15/as/GV_EV-mode-1_v2.png?width=3000&height=1687",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Grand Vitara image - gv ev mode 1 v2",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:bf9da52d-c125-409a-a5c5-16a2aeff1dee/as/GV_Speedo-Meter-Desktop_Image.jpg?width=2000&height=1125",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Grand Vitara image - gv speedo meter desktop image",
+          "sourcePage": "https://www.nexaexperience.com/grand-vitara"
+        }
+      ],
+      "colours": [
+        {
+          "name": "NEXA Blue",
+          "hex": "#163472",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_02.22.34_GV_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_04.04.04_GV_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Grandeur Grey",
+          "hex": "#464848",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_03.17.32_GV_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "#171717",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_02.59.01_GV_360_Black_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_03.45.19_GV_360_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Chestnut Brown",
+          "hex": "#35312E",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_03.08.11_GV_360_Brown_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.01_03.26.43_GV_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Arctic White+Black",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.09_16.26.35_GV_360_WhiteBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver+Black",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.09_16.20.59_GV_360_SilverBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red+Black",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.09_16.15.04_GV_360_RedBlack_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Sigma MT",
+          "priceExShowroom": 1076500,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Delta MT",
+          "priceExShowroom": 1214700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Delta MT CNG",
+          "priceExShowroom": 1304700,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "CNG: 64.6 kW @ 5500 rpm Petrol: 75.8 kW @ 6000 rpm",
+          "torque": "CNG: 121.5 @ 4200 Petrol: 136 @ 4400",
+          "mileage": "26.6 (km/kg)*",
+          "range": null
+        },
+        {
+          "name": "Delta AT",
+          "priceExShowroom": 1349700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "20.58 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta MT",
+          "priceExShowroom": 1385000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta(O)",
+          "priceExShowroom": 1389100,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta MT CNG",
+          "priceExShowroom": 1465000,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "CNG: 64.6 kW @ 5500 rpm Petrol: 75.8 kW @ 6000 rpm",
+          "torque": "CNG: 121.5 @ 4200 Petrol: 136 @ 4400",
+          "mileage": "26.6 (km/kg)*",
+          "range": null
+        },
+        {
+          "name": "Zeta AT",
+          "priceExShowroom": 1520000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "20.58 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta(O) AT",
+          "priceExShowroom": 1524100,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "20.58 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha MT",
+          "priceExShowroom": 1534700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha(O)",
+          "priceExShowroom": 1538700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "21.11 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Delta+",
+          "priceExShowroom": 1668300,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "torque": "122 Nm @ 3800 - 4800",
+          "mileage": "27.97 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha AT",
+          "priceExShowroom": 1669700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "20.58 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha(O) AT",
+          "priceExShowroom": 1673700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "20.58 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta+",
+          "priceExShowroom": 1796600,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "torque": "122 Nm @ 3800 - 4800",
+          "mileage": "27.97 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha ALLGRIP",
+          "priceExShowroom": 1804700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "19.20 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Zeta+(O)",
+          "priceExShowroom": 1855300,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "torque": "122 Nm @ 3800 - 4800",
+          "mileage": "27.97 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha(O) ALLGRIP",
+          "priceExShowroom": 1862600,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000 [103.06 PS @ 6000 rpm]",
+          "torque": "139 @ 4300",
+          "mileage": "19.20 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha+",
+          "priceExShowroom": 1955200,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "torque": "122 Nm @ 3800 - 4800",
+          "mileage": "27.97 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "Alpha+(O)",
+          "priceExShowroom": 1962000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "torque": "122 Nm @ 3800 - 4800",
+          "mileage": "27.97 (km/l)*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc / 1490 cc",
+          "Max Power": "75.8 @ 6000 [103.06 PS @ 6000 rpm] / CNG: 64.6 kW @ 5500 rpm Petrol: 75.8 kW @ 6000 rpm / 68 kW @ 5500 rpm [92.45 PS @ 5500 rpm]",
+          "Max Torque": "139 @ 4300 / CNG: 121.5 @ 4200 Petrol: 136 @ 4400 / 122 Nm @ 3800 - 4800",
+          "Transmission": "5MT / 6AT / e-CVT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "21.11 (km/l)* / 26.6 (km/kg)* / 20.58 (km/l)* / 27.97 (km/l)* / 19.20 (km/l)*",
+          "Drivetrain": "2WD / 4WD"
+        },
+        "Dimensions": {
+          "Length": "4345 mm",
+          "Width": "1795 mm",
+          "Height": "1645 mm",
+          "Wheelbase": "2600 mm",
+          "Kerb Weight": "1270-1285* kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "SmartPlay Pro+",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Digital Instrument Cluster with 17.7 cm TFT"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-ignis",
+      "found": false,
+      "notes": "not listed on OEM India site (no Ignis model page or model data on nexaexperience.com / marutisuzuki.com)",
+      "images": [],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    },
+    {
+      "slug": "maruti-suzuki-invicto",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/invicto",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha Plus 7S\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.19.29_Invicto_360_Black_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Invicto in Magnificent Black",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:202b8357-b43c-4573-a4bf-7522e52d8ce0/as/Invicto_SunRoof_Image_Desktop.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Invicto interior - invicto sunroof image desktop",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d41abab2-f411-430a-974e-19395f81602b/as/Invicto_Powered-driver-seat-1_v2.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Invicto interior - invicto powered driver seat 1 v2",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:4d676f35-07af-4d48-8873-f79414a85df2/as/Invicto_Rear-AC-1_v2.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Invicto interior - invicto rear ac 1 v2",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:fa244c86-21a1-462f-abd6-638d30b3185a/as/Invicto_Paddle-Shifter-1.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki Invicto interior - invicto paddle shifter 1",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c8a5ba55-aad2-4f7b-b269-b0b29fbc50db/as/Invicto_EV-Mode-1.png?width=3000&height=1687",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Invicto image - invicto ev mode 1",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:65477be2-9a24-402f-b19a-cbb168d05658/as/Invicto_Energy-Flow-Monitor-1.png?width=3000&height=1687",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Invicto image - invicto energy flow monitor 1",
+          "sourcePage": "https://www.nexaexperience.com/invicto"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Magnificent Black",
+          "hex": "#000000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.19.29_Invicto_360_Black_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "NEXA Blue (Celestial)",
+          "hex": "#163472",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.28.14_Invicto_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Stellar Bronze",
+          "hex": "#BEB2A6",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.36.56_Invicto_360_Bronze_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Majestic Silver",
+          "hex": "#CDD3E0",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.45.42_Invicto_360_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Mystic White",
+          "hex": "#E5E4E2",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.13_06.54.28_Invicto_360_White_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Zeta Plus 7S",
+          "priceExShowroom": 2527400,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1987 cc",
+          "power": "112kW @ 6000 rpm",
+          "torque": "188 Nm @ 4400-5200 rpm",
+          "mileage": "22.16 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta Plus 8S",
+          "priceExShowroom": 2562300,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1987 cc",
+          "power": "112kW @ 6000 rpm",
+          "torque": "188 Nm @ 4400-5200 rpm",
+          "mileage": "22.16 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha Plus 7S",
+          "priceExShowroom": 2895500,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1987 cc",
+          "power": "112kW @ 6000 rpm",
+          "torque": "188 Nm @ 4400-5200",
+          "mileage": "22.16 Km/l*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1987 cc",
+          "Max Power": "112kW @ 6000 rpm",
+          "Max Torque": "188 Nm @ 4400-5200 rpm / 188 Nm @ 4400-5200",
+          "Transmission": "e-CVT",
+          "Fuel Type": "Petrol/Hybrid",
+          "Mileage": "22.16 Km/l*",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "4755 mm",
+          "Width": "1850 mm",
+          "Height": "1790 mm",
+          "Wheelbase": "2850 mm",
+          "Kerb Weight": "1685 kg",
+          "Seating Capacity": "7",
+          "Tyre Size": "215/60 R17 (43.18)Precision Cut Alloy Wheels"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "10.1 (25.65cm)",
+          "Speakers": "6",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-jimny",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/jimny",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha PRO AT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.24.38_Jimny_360_Red_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Jimny in Sizzling Red",
+          "sourcePage": "https://www.nexaexperience.com/jimny"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:cb107b18-0138-494d-9353-1f1156af1f55/as/JIMNY_Interior_Desktop_Image.png?width=1920&height=1080",
+          "type": "interior",
+          "alt": "Maruti Suzuki Jimny interior - jimny interior desktop image",
+          "sourcePage": "https://www.nexaexperience.com/jimny"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e1f71819-1ba7-4856-8fe1-be95e4674ec2/as/Jimny_All-Grip-Pro-13.png?width=3000&height=1687",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Jimny image - jimny all grip pro 13",
+          "sourcePage": "https://www.nexaexperience.com/jimny"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e78989ce-fe2e-4c96-8690-9f130a7a96e2/as/Jimny_image_Ladder-Frane-Chasis-13.png?width=3000&height=1687",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Jimny image - jimny image ladder frane chasis 13",
+          "sourcePage": "https://www.nexaexperience.com/jimny"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sizzling Red",
+          "hex": "#B21511",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.24.38_Jimny_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Granite Gray",
+          "hex": "#494A4E",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.14.38_Jimny_360_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "NEXA Blue",
+          "hex": "#163472",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.26_14.20.56_Jimny_360_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#040720",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.03.47_Jimny_360_BluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.42.38_Jimny_360_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Kinetic Yellow with Bluish Black Roof",
+          "hex": "#E1ED4D",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.51.41_Jimny_360_YellowBluishBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red with Bluish Black Roof",
+          "hex": "#B21511",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.03.18_18.33.43_Jimny_360_RedBluishBlack_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Zeta PRO",
+          "priceExShowroom": 1269000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "77.1kW@6000 rpm [104.8Ps@6000 rpm]",
+          "torque": "134.2@4000",
+          "mileage": "16.94 km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha PRO",
+          "priceExShowroom": 1355700,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "77.1kW@6000 rpm [104.8Ps@6000 rpm]",
+          "torque": "134.2@4000",
+          "mileage": "16.94 km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta PRO AT",
+          "priceExShowroom": 1375000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (4AT)",
+          "engine": "1462 cc",
+          "power": "77.1kW@6000 rpm [104.8Ps@6000 rpm]",
+          "torque": "134.2@4000",
+          "mileage": "16.39 km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha PRO AT",
+          "priceExShowroom": 1461700,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (4AT)",
+          "engine": "1462 cc",
+          "power": "77.1kW@6000 rpm [104.8Ps@6000 rpm]",
+          "torque": "134.2@4000",
+          "mileage": "16.39 km/l*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc",
+          "Max Power": "77.1kW@6000 rpm [104.8Ps@6000 rpm]",
+          "Max Torque": "134.2@4000",
+          "Transmission": "5MT / 4AT",
+          "Fuel Type": "Petrol",
+          "Mileage": "16.94 km/l* / 16.39 km/l*",
+          "Drivetrain": "ALLGRIP PRO (with Low Range Transfer Gear)"
+        },
+        "Dimensions": {
+          "Length": "3985 mm",
+          "Width": "1645 mm",
+          "Height": "1720 mm",
+          "Wheelbase": "2590 mm",
+          "Boot Space": "332 L",
+          "Kerb Weight": "1205 kg",
+          "Seating Capacity": "4",
+          "Tyre Size": "195/80 R15"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Auto",
+          "Ventilated Seats": "No",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "22.86 cm touchscreen",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Instrument Cluster": "MID (TFT Monotone Display)"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-s-presso",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/s-presso",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"S-Presso VXi+ (O) AGS\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/Blue_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki S-Presso in Pearl Starry Blue",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:47c4bf21-3577-4dbf-baa9-91880dcaa87c/as/Taillight_Desktop.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki S-Presso exterior - taillight desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:947336d8-6dc8-4572-a0b9-8c0d0ebf80e8/as/Headlight_Desktop.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki S-Presso exterior - headlight desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:c7788e5f-156b-4156-94c6-7417efd4e95f/as/Wheel_Desktop.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki S-Presso exterior - wheel desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:a7e8cd4f-a487-4c8a-9e7b-225e26b6e7d3/as/ORVM_Desktop.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki S-Presso exterior - orvm desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:efc56e63-29db-42d9-8423-514ed7fefb3b/as/Backseat_image_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki S-Presso interior - backseat image desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:8cb26c0e-4ba1-4d93-8156-388e761bdef9/as/Bootspace_image_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki S-Presso interior - bootspace image desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:9bd5b171-534e-4c71-a08e-c1d5b82b7d0f/as/cabin_image_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki S-Presso interior - cabin image desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:29638dd4-9e42-4838-bdf8-a4074f1decad/as/steering_desk_image.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki S-Presso interior - steering desk image",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:daf91fb5-29d8-4979-8482-a6c79033c70b/as/Centre_Desktop.png?width=1920&height=1080",
+          "type": "gallery",
+          "alt": "Maruti Suzuki S-Presso image - centre desktop",
+          "sourcePage": "https://www.marutisuzuki.com/arena/s-presso"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Starry Blue",
+          "hex": "#114887",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/Blue_00006?wid=1920"
+        },
+        {
+          "name": "Solid Sizzle Orange",
+          "hex": "#A83C0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/Orange_00006?wid=1920"
+        },
+        {
+          "name": "Solid White",
+          "hex": "#B7B7B7",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/White_00006?wid=1920"
+        },
+        {
+          "name": "Solid Fire Red",
+          "hex": "#8E0D0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.05.12_14.37.35_Spresso_360_Red_PathTracer_00006?wid=1920"
+        },
+        {
+          "name": "Metallic Granite Grey",
+          "hex": "#222526",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/Grey_00006?wid=1920"
+        },
+        {
+          "name": "Metallic Silky Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/Silver_00006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/BluishBlack_00006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "S-Presso Std (O) MT",
+          "priceExShowroom": 349900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "24.12 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso LXi (O) MT",
+          "priceExShowroom": 387400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "24.12 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso VXi (O) MT",
+          "priceExShowroom": 437400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "24.76 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso LXi (O) CNG",
+          "priceExShowroom": 469400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "CNG Mode: 41.7 kW (56.696 PS) @ 5300 rpm; Petrol Mode: 48 kW (65.261 PS) @ 5500 rpm",
+          "torque": "CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 89 Nm @ 3500 rpm",
+          "mileage": "32.73 (km/kg)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso VXi (O) AGS",
+          "priceExShowroom": 482400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "25.30 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso VXi+ (O) MT",
+          "priceExShowroom": 487400,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "24.76 (km/l)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso VXi (O) CNG",
+          "priceExShowroom": 519400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "CNG Mode: 41.7 kW (56.696 PS) @ 5300 rpm; Petrol Mode: 48 kW (65.261 PS) @ 5500 rpm",
+          "torque": "CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 89 Nm @ 3500 rpm",
+          "mileage": "32.73 (km/kg)*",
+          "range": null
+        },
+        {
+          "name": "S-Presso VXi+ (O) AGS",
+          "priceExShowroom": 532400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "49 kW (66.621 PS) @ 5500 rpm",
+          "torque": "89 Nm @ 3500 rpm",
+          "mileage": "25.30 (km/l)*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc",
+          "Max Power": "49 kW (66.621 PS) @ 5500 rpm / CNG Mode: 41.7 kW (56.696 PS) @ 5300 rpm; Petrol Mode: 48 kW (65.261 PS) @ 5500 rpm",
+          "Max Torque": "89 Nm @ 3500 rpm / CNG Mode: 82.1 Nm @ 3400 rpm; Petrol Mode: 89 Nm @ 3500 rpm",
+          "Transmission": "5MT / AGS",
+          "Fuel Type": "Petrol / Petrol-CNG",
+          "Mileage": "24.12 (km/l)* / 24.76 (km/l)* / 32.73 (km/kg)* / 25.30 (km/l)*",
+          "Drivetrain": "2WD, FF"
+        },
+        "Dimensions": {
+          "Length": "3565 mm",
+          "Width": "1520 mm",
+          "Height": "1567 mm",
+          "Wheelbase": "2380 mm",
+          "Fuel Tank Capacity": "27 L",
+          "Kerb Weight": "736-775 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "165/70 R14"
+        },
+        "Safety": {
+          "Airbags": "Front",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "No",
+          "ISOFIX": "No"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "No",
+          "Keyless Entry": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm Touch Screen",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "2"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-super-carry",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzukicommercial.com/super-carry",
+      "notes": "Commercial vehicle site (marutisuzukicommercial.com). Prices are ex-showroom Delhi (forCode 08) from the site pricing API; lowest of colour-type prices. Colour names resolved from Maruti colour codes on the same platform.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/header-new-super-carry?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Super Carry exterior",
+          "sourcePage": "https://www.marutisuzukicommercial.com/super-carry"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Solid White",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SC_Deck_without_decal_v4_00000?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Super Carry Petrol",
+          "priceExShowroom": 524900,
+          "fuelType": "Petrol",
+          "transmission": "5MT (5 Forward and 1 Reverse)",
+          "engine": "1197 cc",
+          "power": "59.4 kW (80.7PS) @6000 rpm",
+          "torque": "104.4 Nm @2900 rpm",
+          "range": null
+        },
+        {
+          "name": "Super Carry Petrol Chassis",
+          "priceExShowroom": 511100,
+          "fuelType": "Petrol",
+          "transmission": "5MT (5 Forward and 1 Reverse)",
+          "engine": "1197 cc",
+          "power": "59.4 kW (80.7PS) @6000 rpm",
+          "torque": "104.4 Nm @2900 rpm",
+          "range": null
+        },
+        {
+          "name": "Super Carry CNG",
+          "priceExShowroom": 621900,
+          "fuelType": "CNG + Petrol",
+          "transmission": "5MT (5 Forward and 1 Reverse)",
+          "engine": "1197 cc",
+          "power": "52.7 kW (71.6PS) @6000 rpm",
+          "torque": "95 Nm @2800 rpm",
+          "range": null
+        },
+        {
+          "name": "Super Carry CNG Chassis",
+          "priceExShowroom": 608100,
+          "fuelType": "CNG + Petrol",
+          "transmission": "5MT (5 Forward and 1 Reverse)",
+          "engine": "1197 cc",
+          "power": "52.7 kW (71.6PS) @6000 rpm",
+          "torque": "95 Nm @2800 rpm",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "59.4 kW (80.7PS) @6000 rpm / 52.7 kW (71.6PS) @6000 rpm",
+          "Max Torque": "104.4 Nm @2900 rpm / 95 Nm @2800 rpm",
+          "Transmission": "5MT (5 Forward and 1 Reverse)",
+          "Fuel Type": "Petrol / CNG + Petrol",
+          "Top Speed": "80 km/h"
+        },
+        "Dimensions": {
+          "Length": "3800 mm",
+          "Width": "1562 mm",
+          "Height": "1883 mm",
+          "Wheelbase": "2110 mm",
+          "Fuel Tank Capacity": "30 L",
+          "Kerb Weight": "870 kg",
+          "Seating Capacity": "Driver + 1",
+          "Tyre Size": "155R13 LT 8PR",
+          "Payload Capacity": "750 kg / 630 kg",
+          "Gross Vehicle Weight": "1620 kg"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-swift",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/swift",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Swift ZXi+ MT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_BLUE_V-1_revised_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Swift in Luster Blue",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f95a1588-a2ab-4948-802e-fd765b89fa96/as/Headlamps.jpg?width=3500&height=2450",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Swift exterior - headlamps",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:460fc012-9611-4c72-a39d-8262f8db3a44/as/Tail_lamp_3500_x_2450.png?width=3500&height=2450",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Swift exterior - tail lamp",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:9cff6a7f-85c0-45c4-a59f-c8bf251b0914/as/ORVM.jpg?width=2500&height=1667",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Swift exterior - orvm",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:39ba3dc0-d336-4121-839a-ca1a3a4e9907/as/AR-AM-Swift_RearAc-Vent-Shot-2024-v2-copy.jpg?width=2500&height=1750",
+          "type": "interior",
+          "alt": "Maruti Suzuki Swift interior - ar am swift rearac vent shot 2024 v2 copy",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d33e3b35-9181-482a-bf29-162e5ecbbf78/as/AR-AM-Swift-Automatic-climate-control-Shot-2024-v2.jpg?width=2500&height=1428",
+          "type": "interior",
+          "alt": "Maruti Suzuki Swift interior - ar am swift automatic climate control shot 2024 v2",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:32eca14a-3c99-4d68-9056-57c4bb6f8234/as/AR-AM-Swift-SMP-OP02-SHOT-2024-v4.jpg?width=2500&height=1667",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Swift image - ar am swift smp op02 shot 2024 v4",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d2fc71a7-5105-4af7-8753-351b81bb5562/as/60_40_image.png?width=1920&height=1080",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Swift image - 60 40 image",
+          "sourcePage": "https://www.marutisuzuki.com/arena/swift"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Luster Blue",
+          "hex": "#1F47C2",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_BLUE_V-1_revised_00006?wid=1920"
+        },
+        {
+          "name": "Magma Grey",
+          "hex": "#2B2C31",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_GREY_V-3_revised_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_WHITE_V-2_revised_00006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red",
+          "hex": "#A10000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_RED_V-1_revised_00006?wid=1920"
+        },
+        {
+          "name": "Novel Orange",
+          "hex": "#B33316",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_ORAGNE_V-1_revised_00006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_SILVER_V-4_2_revised_00006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red With Bluish Black",
+          "hex": "#A10000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_RED_BLUISH_BKACK_DUAL_TONE_V-1_revised_00006?wid=1920"
+        },
+        {
+          "name": "Luster Blue with Bluish Black",
+          "hex": "#1F47C2",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_BLUE_BLUISH_BLACK_DUAL_TONE_V-2_revised_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White with Bluish Black",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SUZUKI_SWIFT_EXT_360_WHITE_BLUISH_BLACK_DUAL_TONE_V-2_revised_00006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Swift LXi MT",
+          "priceExShowroom": 583900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60kW@5700 rpm or 81.58PS@5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "24.80 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi MT",
+          "priceExShowroom": 667900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "24.80 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi (O) MT",
+          "priceExShowroom": 693900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "24.80 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi AMT",
+          "priceExShowroom": 712900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "25.75 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi (O) AMT",
+          "priceExShowroom": 738900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "25.75 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi CNG",
+          "priceExShowroom": 757400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW @5700rpm or 69.75 PS @5700rpm",
+          "torque": "101.8 Nm @2900 rpm",
+          "mileage": "32.85 km/kg",
+          "range": null
+        },
+        {
+          "name": "Swift ZXi MT",
+          "priceExShowroom": 761900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "24.80 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi (O) CNG",
+          "priceExShowroom": 783400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW @5700rpm or 69.75 PS @5700rpm",
+          "torque": "101.8 Nm @2900 rpm",
+          "mileage": "32.85 km/kg",
+          "range": null
+        },
+        {
+          "name": "Swift VXi CNG AGS",
+          "priceExShowroom": 802400,
+          "fuelType": "CNG",
+          "transmission": "Automatic",
+          "range": null
+        },
+        {
+          "name": "Swift ZXi AMT",
+          "priceExShowroom": 806900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "25.75 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift VXi (O) CNG AGS",
+          "priceExShowroom": 828400,
+          "fuelType": "CNG",
+          "transmission": "Automatic",
+          "range": null
+        },
+        {
+          "name": "Swift ZXi+ MT",
+          "priceExShowroom": 828900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "60 kW @5700 rpm or 81.58 PS @5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "24.80 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift ZXi CNG 5MT",
+          "priceExShowroom": 851400,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "51.3 kW @5700rpm",
+          "torque": "101.8 Nm @2900 rpm",
+          "mileage": "32.85 km/kg",
+          "range": null
+        },
+        {
+          "name": "Swift ZXi+ AMT",
+          "priceExShowroom": 873900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (5AMT)",
+          "engine": "1197 cc",
+          "power": "60 kW @ 5700 rpm or 81.58 PS @ 5700 rpm",
+          "torque": "111.7Nm@4300rpm",
+          "mileage": "25.75 km/l",
+          "range": null
+        },
+        {
+          "name": "Swift ZXI CNG AGS",
+          "priceExShowroom": 896400,
+          "fuelType": "CNG",
+          "transmission": "Automatic",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1197 cc",
+          "Max Power": "60kW@5700 rpm or 81.58PS@5700 rpm / 51.3 kW @5700rpm or 69.75 PS @5700rpm / 51.3 kW @5700rpm",
+          "Max Torque": "111.7Nm@4300rpm / 101.8 Nm @2900 rpm",
+          "Transmission": "5MT / 5AMT",
+          "Fuel Type": "Petrol / Petrol-CNG / CNG",
+          "Mileage": "24.80 km/l / 25.75 km/l / 32.85 km/kg",
+          "Emission Standard": "BS VI"
+        },
+        "Dimensions": {
+          "Length": "3860 mm",
+          "Width": "1735 mm",
+          "Height": "1520 mm",
+          "Wheelbase": "2450 mm",
+          "Boot Space": "265 L",
+          "Fuel Tank Capacity": "37 L",
+          "Kerb Weight": "920 kg (max)",
+          "Seating Capacity": "5",
+          "Tyre Size": "185/65 R15"
+        },
+        "Safety": {
+          "Airbags": "Front, Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "SmartPlay Pro+ with 22.86 cm Touch Screen",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-victoris",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/victoris",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Victoris ZXI+ AT 4W (All Grip)\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_silver_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Victoris in Splendid Silver",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d86f22ee-c205-4548-b276-416217f3a27f/as/Desktop-Wrap-around-design.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Victoris exterior - desktop wrap around design",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:2bb0c9c5-82cd-48c6-87af-21fedf9c2ce8/as/Desktop-Bold-cut-LED-DRLs-and-Headlamps.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Victoris exterior - desktop bold cut led drls and headlamps",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:3669bada-c0d8-49ec-bd7f-b7829a2de19c/as/Desktop-Segmented-Rear-LED-Tail-Lamps.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Victoris exterior - desktop segmented rear led tail lamps",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:c7e44898-2687-4d72-a63b-4d23000abf83/as/Desktop-R17-Alloy-Wheels.jpg?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Victoris exterior - desktop r17 alloy wheels",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:3884ba73-886c-462c-a7c4-06b6f49c7c30/as/Desktop-Dual-Tone-Interior---Seat.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Victoris interior - desktop dual tone interior seat",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:9be6df5a-54b3-4f18-a321-131d2cbd138e/as/steering_mounted_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Victoris interior - steering mounted desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:e95c892c-ab85-4326-800e-44e8a38ae73c/as/Desktop-64-Color-Ambient-Lighting.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Victoris interior - desktop 64 color ambient lighting",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:80c0f5df-897b-45d1-87c4-e91eb53a8ace/as/Desktop-3-Layered-Dashboard.jpg?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Victoris interior - desktop 3 layered dashboard",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:d0e2f309-d9aa-4772-b62b-76a606334db1/as/Desktop-10-25-Digital-MID.jpg?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Victoris image - desktop 10 25 digital mid",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:4ca3294b-fd2f-4064-8125-12607456f591/as/Suzuki-Tect.png?width=2000&height=1348",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Victoris image - suzuki tect",
+          "sourcePage": "https://www.marutisuzuki.com/arena/victoris"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Splendid Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_silver_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Arctic White",
+          "hex": "#F3F3F3",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_white_00006?wid=1920"
+        },
+        {
+          "name": "Magma Grey",
+          "hex": "#2B2C31",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_grey_00006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red",
+          "hex": "#A10000",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_red_00006?wid=1920"
+        },
+        {
+          "name": "Eternal Blue",
+          "hex": "#24475B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_blue_00006?wid=1920"
+        },
+        {
+          "name": "Eternal Blue with Bluish Black Roof",
+          "hex": "#24475B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_blue_dt_00006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver With Bluish Black Roof",
+          "hex": "#050505",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_silver_dt_00006?wid=1920"
+        },
+        {
+          "name": "Sizzling Red With Bluish Black Roof",
+          "hex": "#050505",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_red_dt_00006?wid=1920"
+        },
+        {
+          "name": "Mystic Green",
+          "hex": "#233B47",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_green_00006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/saber_360_V4_black_00006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Victoris LXI MT 2W",
+          "priceExShowroom": 1059900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris LXI CNG MT",
+          "priceExShowroom": 1164900,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "74 kW (100.6 Ps) @ 6000 rpm (Petrol Mode), 64.6 kW (87.8 Ps) @ 5500 rpm (CNG Mode)",
+          "torque": "137.1 Nm @ 4300 rpm (Petrol Mode), 121.5 Nm @ 4200 rpm (CNG Mode)",
+          "mileage": "27.02 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "Victoris VXI MT 2W",
+          "priceExShowroom": 1179900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris VXI CNG MT 2W",
+          "priceExShowroom": 1284900,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "74 kW (100.6 Ps) @ 6000 rpm (Petrol Mode), 64.6 kW (87.8 Ps) @ 5500 rpm (CNG Mode)",
+          "torque": "137.1 Nm @ 4300 rpm (Petrol Mode), 121.5 Nm @ 4200 rpm (CNG Mode)",
+          "mileage": "27.02 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "Victoris VXI AT 2W",
+          "priceExShowroom": 1340900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.06 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI MT",
+          "priceExShowroom": 1361900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI (O) MT",
+          "priceExShowroom": 1369000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI CNG MT",
+          "priceExShowroom": 1466900,
+          "fuelType": "Petrol-CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "74 kW (100.6 Ps) @ 6000 rpm (Petrol Mode) 64.6 kW (87.8 Ps) @ 5500 rpm (CNG Mode)",
+          "torque": "137.1 Nm @ 4300 rpm (Petrol Mode), 121.5 Nm @ 4200 rpm (CNG Mode)",
+          "mileage": "27.02 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI AT",
+          "priceExShowroom": 1517900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.06 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI (O) AT",
+          "priceExShowroom": 1525000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.06 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ MT",
+          "priceExShowroom": 1538900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ (O) MT",
+          "priceExShowroom": 1548000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.18 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris VXI THS 2W",
+          "priceExShowroom": 1642900,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68kW (92.45 Ps) @ 5500 rpm",
+          "torque": "122 Nm @ 3800-4800 rpm",
+          "mileage": "28.65 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ AT 2W (ADAS)",
+          "priceExShowroom": 1733900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.06 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ (O) AT 2W (ADAS)",
+          "priceExShowroom": 1743000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "21.06 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI STRONG HYBRID",
+          "priceExShowroom": 1784900,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68kW (92.45 Ps) @ 5500 rpm",
+          "torque": "122 Nm @ 3800-4800 rpm",
+          "mileage": "28.65 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI (O) STRONG HYBRID",
+          "priceExShowroom": 1843900,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68kW (92.45 Ps) @ 5500 rpm",
+          "torque": "122 Nm @ 3800-4800 rpm",
+          "mileage": "28.65 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ AT 4W (All Grip)",
+          "priceExShowroom": 1868900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT(AllGrip))",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "19.07 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ (O) AT 4W (AllGrip)",
+          "priceExShowroom": 1926900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 kW (103.06 Ps) @ 6000 rpm",
+          "torque": "139 Nm @ 4300 rpm",
+          "mileage": "19.07 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ STRONG HYBRID",
+          "priceExShowroom": 1951900,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68kW (92.45 Ps) @ 5500 rpm",
+          "torque": "122 Nm @ 3800-4800 rpm",
+          "mileage": "28.65 (km/l)",
+          "range": null
+        },
+        {
+          "name": "Victoris ZXI+ (O) STRONG HYBRID",
+          "priceExShowroom": 1998900,
+          "fuelType": "Petrol/Hybrid",
+          "transmission": "Automatic (e-CVT)",
+          "engine": "1490 cc",
+          "power": "68kW (92.45 Ps) @ 5500 rpm",
+          "torque": "122 Nm @ 3800-4800 rpm",
+          "mileage": "28.65 (km/l)",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc / 1490 cc",
+          "Max Power": "75.8 kW (103.06 Ps) @ 6000 rpm / 74 kW (100.6 Ps) @ 6000 rpm (Petrol Mode), 64.6 kW (87.8 Ps) @ 5500 rpm (CNG Mode) / 74 kW (100.6 Ps) @ 6000 rpm (Petrol Mode) 64.6 kW (87.8 Ps) @ 5500 rpm (CNG Mode) / 68kW (92.45 Ps) @ 5500 rpm",
+          "Max Torque": "139 Nm @ 4300 rpm / 137.1 Nm @ 4300 rpm (Petrol Mode), 121.5 Nm @ 4200 rpm (CNG Mode) / 122 Nm @ 3800-4800 rpm",
+          "Transmission": "5MT / 6AT / e-CVT / 6AT(AllGrip)",
+          "Fuel Type": "Petrol / Petrol-CNG / Petrol/Hybrid",
+          "Mileage": "21.18 (km/l) / 27.02 (km/kg) / 21.06 (km/l) / 28.65 (km/l) / 19.07 (km/l)",
+          "Drivetrain": "2WD / AWD (ALLGRIP SELECT)"
+        },
+        "Dimensions": {
+          "Length": "4360 mm",
+          "Width": "1795 mm",
+          "Height": "1655 mm",
+          "Wheelbase": "2600 mm",
+          "Fuel Tank Capacity": "45 L",
+          "Kerb Weight": "1285-1305* kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17"
+        },
+        "Safety": {
+          "Airbags": "Front",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Yes",
+          "Rear Camera": "360 View Camera",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "No",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes",
+          "Power Seats": "Yes"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Fully digital 26.03 cm (10.25\") TFT"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-wagon-r",
+      "found": true,
+      "sourceUrl": "https://www.marutisuzuki.com/arena/wagon-r",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"WagonR ZXi+ AGS\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_White_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Wagon R in Solid White",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:b9998588-ba8e-4919-9872-925687d4aee6/as/roof_desk.png?width=1920&height=1080",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Wagon R exterior - roof desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:340a1a35-6001-40ac-a600-cc91c19adcf3/as/wheel_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Wagon R exterior - wheel desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f83e6ae5-eba8-4362-ab7b-6ec08d4b601e/as/ORVM_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Wagon R exterior - orvm desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:798a6204-63e7-40ba-aeb1-0744a920966d/as/headlight_desk.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki Wagon R exterior - headlight desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:a5d82525-409b-4b53-b379-9041221b3599/as/spacious_cabin.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Wagon R interior - spacious cabin",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:182d44b3-1531-48fc-8982-cbc11c2eda65/as/Steering_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Wagon R interior - steering desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:240f8942-5bbc-4710-bf97-1780c66add5e/as/Bootspace_desk.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki Wagon R interior - bootspace desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:f709943e-b864-4c0c-90d3-8500ea7324c5/as/centre_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Wagon R image - centre desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        },
+        {
+          "url": "https://www.marutisuzuki.com/adobe/assets/urn:aaid:aem:dcf526d1-a3d3-4663-9283-f32116106cfd/as/dual_tone_desk.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki Wagon R image - dual tone desk",
+          "sourcePage": "https://www.marutisuzuki.com/arena/wagon-r"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Solid White",
+          "hex": "#B7B7B7",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_White_00006?wid=1920"
+        },
+        {
+          "name": "Metallic Silky Silver",
+          "hex": "#737373",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_Silver_00006?wid=1920"
+        },
+        {
+          "name": "Metallic Magma Grey",
+          "hex": "#2B2C31",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_Grey_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Metallic Gallant Red",
+          "hex": "#D2232B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/2025.04.06_07.58.29_WagonR_360_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Pearl Metallic Nutmeg Brown",
+          "hex": "#54473C",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_Brown_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Metallic Poolside Blue",
+          "hex": "#1188C5",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_Blue_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Bluish Black",
+          "hex": "#141414",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_BluishBlack_00006?wid=1920"
+        },
+        {
+          "name": "Prime gallant red + Bluish black",
+          "hex": "#D2232B",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_RedBluishBlack_00006?wid=1920"
+        },
+        {
+          "name": "Pearl Bluish Black + Pearl Magma Grey",
+          "hex": "#07072C",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/WagonR_360_GreyBluishBlack_00006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "WagonR LXi MT",
+          "priceExShowroom": 498900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.35 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR VXi MT",
+          "priceExShowroom": 556900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "24.35 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR LXi CNG",
+          "priceExShowroom": 598900,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "41.7 kW (56.6 PS) @ 5300 rpm (CNG Mode) ; 49.8 kW (67.7 PS) @ 5600 rpm (Petrol Mode)",
+          "torque": "82.1 Nm @ 3400 rpm (CNG Mode); 91.1 Nm @ 3400 rpm (Petrol Mode)",
+          "mileage": "33.47 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "WagonR VXi AGS",
+          "priceExShowroom": 599400,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "998 cc",
+          "power": "50.4 kW (68.5 PS) @ 5600 rpm",
+          "torque": "91.1 Nm @ 3400 rpm",
+          "mileage": "25.19 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR ZXi MT",
+          "priceExShowroom": 599900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66.9 kW (90.9 PS) @ 6000 rpm",
+          "torque": "113.7 Nm @ 4200 rpm",
+          "mileage": "23.56",
+          "range": null
+        },
+        {
+          "name": "WagonR ZXi+",
+          "priceExShowroom": 643900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66.9 kW (90.9 PS) @ 6000 rpm",
+          "torque": "113.7 Nm @ 4200 rpm",
+          "mileage": "23.56 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR ZXi AGS",
+          "priceExShowroom": 645900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "1197 cc",
+          "power": "66.9 kW (90.9 PS) @ 6000 rpm",
+          "torque": "113.7 Nm @ 4200 rpm",
+          "mileage": "24.43 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR VXi CNG",
+          "priceExShowroom": 654400,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "998 cc",
+          "power": "41.7 kW (56.6 PS) @ 5300 rpm (CNG Mode) ; 49.8 kW (67.7 PS) @ 5600 rpm (Petrol Mode)",
+          "torque": "82.1 Nm @ 3400 rpm (CNG Mode); 91.1 Nm @ 3400 rpm (Petrol Mode)",
+          "mileage": "33.47 (km/kg)",
+          "range": null
+        },
+        {
+          "name": "WagonR ZXi+ AGS",
+          "priceExShowroom": 688900,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AGS)",
+          "engine": "1197 cc",
+          "power": "66.9 kW (90.9 PS) @ 6000 rpm",
+          "torque": "113.7 Nm @ 4200 rpm",
+          "mileage": "24.43 (km/l)",
+          "range": null
+        },
+        {
+          "name": "WagonR ZXi+ MT FFV",
+          "priceExShowroom": 723900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5MT)",
+          "engine": "1197 cc",
+          "power": "66.9 kW (90.9 PS) @ 6000 rpm",
+          "torque": "113.7 Nm @ 4200 rpm",
+          "mileage": "23.56",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "998 cc / 1197 cc",
+          "Max Power": "50.4 kW (68.5 PS) @ 5600 rpm / 41.7 kW (56.6 PS) @ 5300 rpm (CNG Mode) ; 49.8 kW (67.7 PS) @ 5600 rpm (Petrol Mode) / 66.9 kW (90.9 PS) @ 6000 rpm",
+          "Max Torque": "91.1 Nm @ 3400 rpm / 82.1 Nm @ 3400 rpm (CNG Mode); 91.1 Nm @ 3400 rpm (Petrol Mode) / 113.7 Nm @ 4200 rpm",
+          "Transmission": "5MT / AGS",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "24.35 (km/l) / 33.47 (km/kg) / 25.19 (km/l) / 23.56 / 23.56 (km/l) / 24.43 (km/l)"
+        },
+        "Dimensions": {
+          "Length": "3655 mm",
+          "Width": "1620 mm",
+          "Height": "1675 mm",
+          "Wheelbase": "2435 mm",
+          "Boot Space": "335 L",
+          "Fuel Tank Capacity": "32 L",
+          "Kerb Weight": "860 kg",
+          "Seating Capacity": "5",
+          "Tyre Size": "165/70 R14"
+        },
+        "Safety": {
+          "Airbags": "Side & Curtain",
+          "ABS": "Yes (with EBD)",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "No",
+          "ISOFIX": "No"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "No",
+          "Keyless Entry": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm Smartplay Studio with Smartphone Navigation",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-xl6",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/xl6",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha Plus MT\"; performance values list all distinct values across variants.",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Blue_PathTracer_0006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki XL6 in NEXA Blue (Celestial)",
+          "sourcePage": "https://www.nexaexperience.com/xl6"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a2a5220b-97e7-40b3-a6ce-303959a922bc/as/XL6_image_MID-1.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki XL6 interior - xl6 image mid 1",
+          "sourcePage": "https://www.nexaexperience.com/xl6"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3ca4f6b8-aea5-4913-aa4b-eb8874d730ed/as/XL6_image_paddle-shifter-1.png?width=3000&height=1687",
+          "type": "interior",
+          "alt": "Maruti Suzuki XL6 interior - xl6 image paddle shifter 1",
+          "sourcePage": "https://www.nexaexperience.com/xl6"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:c86d822b-41a5-434e-958f-4f14105fdc74/as/Thank-you-2.jpg?width=2290&height=967",
+          "type": "gallery",
+          "alt": "Maruti Suzuki XL6 image - thank you 2",
+          "sourcePage": "https://www.nexaexperience.com/xl6"
+        }
+      ],
+      "colours": [
+        {
+          "name": "NEXA Blue (Celestial)",
+          "hex": "#163472",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Blue_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Red_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Brave Khaki",
+          "hex": "#57490A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Khaki_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Grandeur Grey",
+          "hex": "#464848",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Grey_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Silver_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_White_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Opulent Red With Midnight Black Roof",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_RedBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Brave Khaki With Midnight Black Roof",
+          "hex": "#57490A",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_KhakiBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver With Midnight Black Roof",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_SilverBlack_PathTracer_0006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/XL6_Black_PathTracer_0006?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Zeta MT",
+          "priceExShowroom": 1167300,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5 MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.97 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha MT",
+          "priceExShowroom": 1263800,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5 MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.97 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Zeta CNG",
+          "priceExShowroom": 1265800,
+          "fuelType": "CNG",
+          "transmission": "Manual (5MT)",
+          "engine": "1462 cc",
+          "power": "Petrol mode : 74.0 @ 6000, CNG mode : 64.6 @ 5500",
+          "torque": "Petrol mode : 139 @ 4300, CNG mode : 121.5 @ 4200",
+          "mileage": "26.32 Km/ Kg*",
+          "range": null
+        },
+        {
+          "name": "Zeta AT",
+          "priceExShowroom": 1302300,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.27 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha Plus MT",
+          "priceExShowroom": 1322100,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5 MT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.97 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha AT",
+          "priceExShowroom": 1398800,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.27 Km/l*",
+          "range": null
+        },
+        {
+          "name": "Alpha Plus AT",
+          "priceExShowroom": 1457100,
+          "fuelType": "Petrol",
+          "transmission": "Automatic (6AT)",
+          "engine": "1462 cc",
+          "power": "75.8 @ 6000",
+          "torque": "139 @ 4300",
+          "mileage": "20.27 Km/l*",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1462 cc",
+          "Max Power": "75.8 @ 6000 / Petrol mode : 74.0 @ 6000, CNG mode : 64.6 @ 5500",
+          "Max Torque": "139 @ 4300 / Petrol mode : 139 @ 4300, CNG mode : 121.5 @ 4200",
+          "Transmission": "5 MT / 6AT",
+          "Fuel Type": "Petrol / CNG",
+          "Mileage": "20.97 Km/l* / 26.32 Km/ Kg* / 20.27 Km/l*",
+          "Drivetrain": "2WD, FF"
+        },
+        "Dimensions": {
+          "Length": "4485 mm",
+          "Width": "1775 mm",
+          "Height": "1745 mm",
+          "Wheelbase": "2740 mm",
+          "Kerb Weight": "1200 (MT)",
+          "Seating Capacity": "6",
+          "Tyre Size": "195/60 R16"
+        },
+        "Safety": {
+          "Airbags": "Front",
+          "Electronic Stability Control": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Yes",
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "Yes",
+          "Keyless Entry": "Yes",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.78 cm SmartPlay Studio Touchscreen Infotainment System",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "MID with Coloured TFT"
+        }
+      }
+    },
+    {
+      "slug": "maruti-suzuki-e-vitara",
+      "found": true,
+      "sourceUrl": "https://www.nexaexperience.com/e-vitara",
+      "notes": "Prices are ex-showroom Delhi (forCode 08) from the site's pricing API (lowest colour-type price per variant). Feature/dimension specs taken from top variant \"Alpha\"; performance values list all distinct values across variants. Battery capacity per variant from the site's pricing API variant descriptions (Delta 49 kWh; Zeta/Alpha 61 kWh). Claimed range from the e VITARA page FAQ (\"When fully charged, e VITARA can drive 543kms\").",
+      "images": [
+        {
+          "url": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_DT_GREEN_00006?wid=1920",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara in ⁠Land Breeze Green with Bluish Black Roof",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:4197df38-512a-4b57-b152-1cfcb36818ac/as/POLYHEDRAL-MUSCULAR-STANCE.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - polyhedral muscular stance",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0c15058b-88e9-4005-86c8-873ee506c742/as/FUTURISTIC-FRONT-FASCIA.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - futuristic front fascia",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:db8f2ec3-3e3a-4aa5-9a8c-7c49e58fdb46/as/R18-AERODYNAMIC-ALLOYS-.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - r18 aerodynamic alloys",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:d893818b-886a-4bb9-8f6f-63d5d36c3906/as/NEXTR%C3%88-3-POINT-MATRIX-LED-DRLs-.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - nextrè 3 point matrix led drls",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3da98644-7155-46b2-8af8-634c424adda9/as/NEXTR%C3%88-3-POINT-MATRIX-REAR-LAMPS-.png?width=2560&height=1440",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - nextrè 3 point matrix rear lamps",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5df7f7f5-e61a-481c-9b00-09f8e9e85413/as/C1_AR_BP_NEXA_E-VITARA_LONGER-WHEELBASE_03.png?width=2196&height=1687",
+          "type": "exterior",
+          "alt": "Maruti Suzuki e Vitara exterior - c1 ar bp nexa e vitara longer wheelbase 03",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:e4f48322-85e8-4837-ab05-f1548d25ff64/as/AR_BP_NEXA_E-VITARA_BROUCHER_SHOT_INTERIOR_02_V5_TIFF-copy-2.jpg?width=5000&height=3000",
+          "type": "interior",
+          "alt": "Maruti Suzuki e Vitara interior - ar bp nexa e vitara broucher shot interior 02 v5 tiff copy 2",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:a8bdc8ec-97df-4bfa-8bdc-c5df4ef6988f/as/AMBIENT-LIGHTING-WITH-MULTI-COLOUR-ILLUMINATION.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki e Vitara interior - ambient lighting with multi colour illumination",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:3bd0df62-c2c7-49bb-a26f-293a86a14c78/as/AR-AM-E-Vitara-2024-Floating-console-driver-side-SHOT--v3-copy-2.jpg?width=4000&height=2731",
+          "type": "interior",
+          "alt": "Maruti Suzuki e Vitara interior - ar am e vitara 2024 floating console driver side shot v3 copy 2",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:f102c98f-418a-4863-a75d-fbff29ed72b9/as/SUNROOF-WITH-FIXED-GLASS.png?width=2560&height=1440",
+          "type": "interior",
+          "alt": "Maruti Suzuki e Vitara interior - sunroof with fixed glass",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        },
+        {
+          "url": "https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:be2ac173-d921-4e85-8f96-b04d4a540be8/as/SCULPTED-3D-APPEARANCE.png?width=2560&height=1440",
+          "type": "gallery",
+          "alt": "Maruti Suzuki e Vitara image - sculpted 3d appearance",
+          "sourcePage": "https://www.nexaexperience.com/e-vitara"
+        }
+      ],
+      "colours": [
+        {
+          "name": "⁠Land Breeze Green with Bluish Black Roof",
+          "hex": "#4B4B3F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_DT_GREEN_00006?wid=1920"
+        },
+        {
+          "name": "Opulent Red with Bluish Black Roof",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_DT_RED_00006?wid=1920"
+        },
+        {
+          "name": "Arctic White with Bluish Black Roof",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_DT_WHITE_00006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver with Bluish Black Roof",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_DT_SILVER_00006?wid=1920"
+        },
+        {
+          "name": "Opulent Red",
+          "hex": "#AC0F0F",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_ST_RED_00006?wid=1920"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#1E2B71",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_ST_BLUE_00006?wid=1920"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "#F9F9F9",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_ST_WHITE_00006?wid=1920"
+        },
+        {
+          "name": "Splendid Silver",
+          "hex": "#B6BABD",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_ST_SILVER_00006?wid=1920"
+        },
+        {
+          "name": "Grandeur Grey",
+          "hex": "#464848",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_ST_GRAY_00006?wid=1920"
+        },
+        {
+          "name": "Bluish Black",
+          "hex": "#181C28",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/AR_BP_NEXA_E_VITARA_2024_ST_BLACK_00006?wid=1920"
+        },
+        {
+          "name": "CELESTIAL BLUE",
+          "hex": "#1E2B71",
+          "imageUrl": "https://marutisuzuki.scene7.com/is/image/maruti/SPINSET_VE_CELESTIAL_BLUE_V2_06?wid=1920"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Delta",
+          "priceExShowroom": 1619000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (Single Speed Electric 2WD)",
+          "engine": "49 kWh battery",
+          "range": null
+        },
+        {
+          "name": "Zeta",
+          "priceExShowroom": 1794000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (Single Speed Electric 2WD)",
+          "engine": "61 kWh battery",
+          "range": null
+        },
+        {
+          "name": "Alpha",
+          "priceExShowroom": 1999000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (Single Speed Electric 2WD)",
+          "engine": "61 kWh battery",
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "Single Speed Electric 2WD",
+          "Fuel Type": "Electric",
+          "Drivetrain": "2WD"
+        },
+        "Dimensions": {
+          "Length": "4275 mm",
+          "Width": "1800 mm",
+          "Height": "1640 mm",
+          "Wheelbase": "2700 mm",
+          "Kerb Weight": "1815 kg",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Electronic Stability Control": "Yes",
+          "ADAS": "Yes",
+          "Rear Camera": "Yes",
+          "ISOFIX": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Yes",
+          "Cruise Control": "Yes"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "4",
+          "Connected Car Tech": "Suzuki Connect",
+          "Instrument Cluster": "Integrated Display System (10.1\" Infotainment + 10.25\" MID)"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "49 kWh / 61 kWh",
+          "Claimed Range": "543 km*"
+        }
+      }
+    }
+  ]
+}

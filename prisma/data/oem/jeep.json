@@ -1,0 +1,726 @@
+{
+  "brand": "jeep",
+  "oemSite": "https://www.jeep-india.com",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "jeep-compass",
+      "found": true,
+      "sourceUrl": "https://www.jeep-india.com/new-compass.html",
+      "notes": "Variants and specs from the official specification sheet image on the model page (https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-compass/Specifications-Compass-6June24.jpg). Per-variant ex-showroom prices are not published as static data; the site shows \"Ex-Showroom Price Starting at ₹18.29 Lakh\" (meta description says from ₹17.99 Lakh*). A Compass Trail Edition is also promoted (schema.org offer ₹25.41 Lakh*), not added as a variant. Colours from the model page colouriser (Bright White shown for Sport).",
+      "images": [
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-White.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Compass in Pearl White",
+          "sourcePage": "https://www.jeep-india.com/new-compass.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/capability-gallery-image-updated.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Compass Exterior Looks",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/1st-february/capability-gallery/7-03.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Compass Right Side View",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/10.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Compass On-Road Rugged Looks",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/2.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Compass Exterior Winter Look",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/3.png.img.2880.png",
+          "type": "interior",
+          "alt": "Jeep Compass Stylish Dashboard",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/interiors/gallery/7-10.jpg.img.2880.jpg",
+          "type": "interior",
+          "alt": "Jeep Compass Dashboard",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/interiors/gallery/7-12.jpg.img.2880.jpg",
+          "type": "interior",
+          "alt": "Jeep Compass Classic Interior Dashboard",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/new-compass-price-reveal-23Jan/7.png.img.2880.png",
+          "type": "interior",
+          "alt": "Jeep Compass Seat Cover Material",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/allnewjeepcompass7thjan/1st-february/capability-gallery/7-15.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Compass Parking Assistant System",
+          "sourcePage": "https://www.jeep-india.com/new-compass/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Red.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Compass in Exotica Red",
+          "sourcePage": "https://www.jeep-india.com/new-compass.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Green.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Compass in Techno Metallic Green",
+          "sourcePage": "https://www.jeep-india.com/new-compass.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl White",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-White.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Bright White",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Sports-White.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Brilliant Black",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Black.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Exotica Red",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Red.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Magnesio Grey",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Grey.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Techno Metallic Green",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/compass/Limited-Green.jpg.img.2880.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Sport 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Longitude 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Longitude 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Longitude (O) 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Longitude (O) 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Limited (O) 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Limited (O) 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Blackshark (O) 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Blackshark (O) 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Model S (O) 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Model S (O) 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        },
+        {
+          "name": "Model S (O) 4x4 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet II Diesel, 1956 cc",
+          "power": "170 hp @ 3750±50 rpm",
+          "torque": "350 Nm @ 1750-2500 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1956 cc",
+          "Max Power": "170 hp @ 3750±50 rpm",
+          "Max Torque": "350 Nm @ 1750-2500 rpm",
+          "Transmission": "6-speed Manual / 9-speed Automatic",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "4x2; 4x4 (Model S (O) AT)",
+          "Emission Standard": "BSVI"
+        },
+        "Dimensions": {
+          "Length": "4405 mm",
+          "Width": "1818 mm",
+          "Height": "1640 mm",
+          "Wheelbase": "2636 mm",
+          "Fuel Tank Capacity": "60 L",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "Airbags": "Dual front airbags; 6 airbags on Limited (O), Blackshark (O), Model S (O)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "Rear Camera": "Reverse parking camera; 360° camera on Model S (O)",
+          "ISOFIX": "ISOFIX child seat anchors",
+          "Traction Control": "All-speed traction control"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual-pane panoramic sunroof (Longitude (O) onwards)",
+          "Climate Control": "Dual-zone automatic climate control (Longitude (O) onwards)",
+          "Ventilated Seats": "Ventilated front seats (Model S (O))",
+          "Cruise Control": "Cruise control (AT variants)",
+          "Keyless Entry": "Remote keyless entry with proximity (Longitude onwards)",
+          "Push Button Start": "Push-button start (Longitude onwards)",
+          "Power Seats": "8-way power driver seat (Limited (O), Blackshark (O)); driver & co-driver (Model S (O))"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "21.3 cm (8.4\") Uconnect (Sport) / 25.6 cm (10.1\") Uconnect (Longitude (O) onwards)",
+          "Apple CarPlay / Android Auto": "Wireless Android Auto & Apple CarPlay",
+          "Speakers": "4 / 6 / 9 Alpine (Model S (O))",
+          "Connected Car Tech": "Uconnect connected features (Longitude (O) onwards)",
+          "Instrument Cluster": "8.89 cm (3.5\") / 17.78 cm (7.0\") / 25.9 cm (10.2\") fully digital cluster",
+          "Navigation": "Integrated navigation & voice commands (Model S (O))"
+        }
+      }
+    },
+    {
+      "slug": "jeep-grand-cherokee",
+      "found": true,
+      "sourceUrl": "https://www.jeep-india.com/new-grand-cherokee.html",
+      "notes": "Single variant Limited (O); specs from the official spec sheet image (https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/grand-cherokee/GC-Specs-Sheet-12June25.jpg). Price not recorded: spec sheet says \"Price starts at ₹67,50,000* (ex-showroom)\" while the site navigation shows \"Ex-Showroom Price Starting at ₹63.00 Lakh\" — conflicting, so omitted. Tyre size not stated (20-inch alloys).",
+      "images": [
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/w-color-1440x600px.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee in Bright White",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/grand-cherokee/1920X600-Overview-Pg-Desktop-1.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/H-1920x600-2.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Grand Cherokee",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/H-1920x600-3.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Grand Cherokee",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/grand-cherokee/Cap-1A-Dsk.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee capability",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/grand-cherokee/Safety-1.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Grand Cherokee safety",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/blk-color-1440x600px.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee in Diamond Black Crystal",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/rm-color-1440x600px.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee in Rocky Mountain",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/r-color-1440x600px.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Grand Cherokee in Velvet Red",
+          "sourcePage": "https://www.jeep-india.com/new-grand-cherokee.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Bright White",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/w-color-1440x600px.png.img.2880.png"
+        },
+        {
+          "name": "Diamond Black Crystal",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/blk-color-1440x600px.png.img.2880.png"
+        },
+        {
+          "name": "Rocky Mountain",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/rm-color-1440x600px.png.img.2880.png"
+        },
+        {
+          "name": "Velvet Red",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/new-grand-cherokee/product-page-img/product-img-color/r-color-1440x600px.png.img.2880.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Limited (O) 4x4 AT",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (8-speed)",
+          "engine": "2.0L GME T4 Petrol, 1995 cc",
+          "power": "272 PS @ 5200±100 rpm",
+          "torque": "400 Nm @ 3000 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1995 cc",
+          "Max Power": "272 PS @ 5200±100 rpm",
+          "Max Torque": "400 Nm @ 3000 rpm",
+          "Transmission": "8-speed Automatic",
+          "Fuel Type": "Petrol",
+          "Drivetrain": "4x4"
+        },
+        "Dimensions": {
+          "Length": "4914 mm",
+          "Width": "1979 mm",
+          "Height": "1792 mm",
+          "Wheelbase": "2964 mm",
+          "Fuel Tank Capacity": "87 L",
+          "Kerb Weight": "2097 kg"
+        },
+        "Safety": {
+          "Airbags": "8 airbags",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "ADAS": "Adaptive cruise control with Stop & Go, Active Lane Management, Blind Spot Monitoring",
+          "Rear Camera": "Surround-view camera",
+          "Traction Control": "Four-wheel traction control"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual-pane panoramic sunroof",
+          "Climate Control": "Dual-zone automatic climate control",
+          "Ventilated Seats": "Ventilated & heated front seats",
+          "Cruise Control": "Adaptive cruise control with Stop & Go",
+          "Keyless Entry": "Passive entry",
+          "Power Seats": "8-way powered front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm (10.1\") Uconnect 5 NAV",
+          "Apple CarPlay / Android Auto": "Android Auto & Apple CarPlay",
+          "Speakers": "9-speaker Alpine",
+          "Connected Car Tech": "Connected features",
+          "Instrument Cluster": "26 cm (10.25\") TFT cluster",
+          "Navigation": "GPS navigation"
+        }
+      }
+    },
+    {
+      "slug": "jeep-meridian",
+      "found": true,
+      "sourceUrl": "https://www.jeep-india.com/new-jeep-meridian.html",
+      "notes": "Variants and features from the official spec sheet image (https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/product-page/meridian/Meridian-Specifications-28Oct24.jpg); it lists no dimensions or engine output (schema.org on the page gives 170 hp). Per-variant prices not published as static data; site shows \"Ex-Showroom Price Starting at ₹23.33 Lakh\". Colours from the model page colouriser; the brochure additionally lists Galaxy Blue and Silvery Moon. Page states 7-seater; brochure mentions an optional 5-seater configuration.",
+      "images": [
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Pearl-White.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Meridian in Pearl White",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Overland-Statics-Black.jpg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Meridian Overland in Brilliant Black",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-1.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 1",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-2.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 2",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-3.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 3",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-4.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 4",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-5.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 5",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-6.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 6",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-7.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 7",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-8.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 8",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-9.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 9",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/gallery-10.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Meridian gallery image 10",
+          "sourcePage": "https://www.jeep-india.com/new-jeep-meridian/gallery.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl White",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Pearl-White.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Brilliant Black",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Black.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Velvet Red",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Red.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Magnesio Grey",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Magnesio-Grey.jpg.img.2880.jpg"
+        },
+        {
+          "name": "Techno Metallic Green",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/meridian/colories/Limited-O-3001x1251_Green.jpg.img.2880.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Longitude 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Longitude 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Longitude Plus 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Longitude Plus 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Limited (O) 4x2 MT",
+          "fuelType": "Diesel",
+          "transmission": "Manual (6-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Limited (O) 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Overland 4x2 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet Diesel"
+        },
+        {
+          "name": "Overland 4x4 AT",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9-speed)",
+          "engine": "2.0L Multijet Diesel"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "170 hp",
+          "Transmission": "6-speed Manual / 9-speed Automatic",
+          "Fuel Type": "Diesel",
+          "Drivetrain": "4x2; 4x4 (Overland AT)"
+        },
+        "Dimensions": {
+          "Seating Capacity": "7 (optional 5-seater)"
+        },
+        "Safety": {
+          "Airbags": "6 airbags (driver, passenger, side, side-curtain)",
+          "ABS": "ABS with EBD",
+          "Electronic Stability Control": "Electronic Stability Control (ESC)",
+          "ADAS": "ADAS on Overland (adaptive cruise control, forward collision warning, lane keep assist)",
+          "Rear Camera": "Reverse parking camera; 360° camera on Limited (O) & Overland",
+          "ISOFIX": "ISOFIX",
+          "Traction Control": "Traction Control System"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Dual-pane panoramic sunroof (Longitude Plus onwards)",
+          "Climate Control": "Dual-zone automatic climate control",
+          "Ventilated Seats": "Ventilated front seats (Limited (O), Overland)",
+          "Cruise Control": "Cruise control (AT variants)",
+          "Keyless Entry": "Proximity keyless entry",
+          "Push Button Start": "Push-button start",
+          "Power Seats": "8-way powered front seats (Limited (O), Overland)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "25.6 cm (10.1\") Uconnect",
+          "Apple CarPlay / Android Auto": "Android Auto & Apple CarPlay",
+          "Speakers": "6 speakers / 9-speaker Alpine (Limited (O), Overland)",
+          "Connected Car Tech": "Uconnect remote connected services (Limited (O), Overland)",
+          "Instrument Cluster": "7.0\" cluster / 10.2\" digital cluster (Limited (O), Overland)",
+          "Navigation": "Integrated navigation & voice commands"
+        }
+      }
+    },
+    {
+      "slug": "jeep-wrangler",
+      "found": true,
+      "sourceUrl": "https://www.jeep-india.com/wrangler-jl.html",
+      "notes": "Variants/features from the official spec sheet image (https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Wrangler-Specifications.jpg); dimensions, mileage and weights from the official brochure spec table (Unlimited / Rubicon columns, Unlimited = 255/70R18, Rubicon = LT255/75R17 per the spec sheet). Per-variant prices not published as static data; site shows \"Ex-Showroom Price Starting at ₹67.70 Lakh\". A \"'41\" Willys-inspired edition colour is also shown on the page (not listed).",
+      "images": [
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/Unlimited-1000x416-White.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Wrangler Unlimited in Bright White",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/JEEP-RUBICON-Red.png.img.2880.png",
+          "type": "exterior",
+          "alt": "Jeep Wrangler Rubicon in Firecracker Red",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2000X1250-Heritage-Reimagined-Desktop.jpg.jpeg.img.2880.jpg",
+          "type": "exterior",
+          "alt": "Jeep Wrangler",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-1.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-3.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-4.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-5.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-6.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2880X2880-Desktop-Feature-Carousel-8.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler feature",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        },
+        {
+          "url": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/2000X1250-Safety-1.jpg.img.2880.jpg",
+          "type": "gallery",
+          "alt": "Jeep Wrangler safety",
+          "sourcePage": "https://www.jeep-india.com/wrangler-jl.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Bright White",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/JEEP-RUBICON-White.png.img.2880.png"
+        },
+        {
+          "name": "Black",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/JEEP-RUBICON-Black.png.img.2880.png"
+        },
+        {
+          "name": "Firecracker Red",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/JEEP-RUBICON-Red.png.img.2880.png"
+        },
+        {
+          "name": "Anvil Clear Coat",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/JEEP-RUBICON-Anvil.png.img.2880.png"
+        },
+        {
+          "name": "Mojito",
+          "imageUrl": "https://www.jeep-india.com/content/dam/cross-regional/apac/jeep/en_in/wrangler-price-reveal/mojito-Colorizer-27-9.jpg.img.2880.jpg"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Unlimited",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (8-speed)",
+          "engine": "2.0L GME T4 DI Turbo Petrol, 1995 cc",
+          "power": "270 hp (200 kW) @ 5250±100 rpm",
+          "torque": "400 Nm @ 3000 rpm",
+          "mileage": "11.4 km/l"
+        },
+        {
+          "name": "Rubicon",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (8-speed)",
+          "engine": "2.0L GME T4 DI Turbo Petrol, 1995 cc",
+          "power": "270 hp (200 kW) @ 5250±100 rpm",
+          "torque": "400 Nm @ 3000 rpm",
+          "mileage": "10.6 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1995 cc",
+          "Max Power": "270 hp (200 kW) @ 5250±100 rpm",
+          "Max Torque": "400 Nm @ 3000 rpm",
+          "Transmission": "8-speed Automatic",
+          "Fuel Type": "Petrol",
+          "Mileage": "11.4 km/l (Unlimited) / 10.6 km/l (Rubicon)",
+          "Drivetrain": "Full-time 4x4 (Selec-Trac on Unlimited, Rock-Trac on Rubicon)"
+        },
+        "Dimensions": {
+          "Length": "4867 mm",
+          "Width": "1894 mm (Unlimited) / 1931 mm (Rubicon)",
+          "Height": "1853 mm (Unlimited) / 1864 mm (Rubicon)",
+          "Wheelbase": "3007 mm",
+          "Ground Clearance": "223 mm (Unlimited) / 237 mm (Rubicon)",
+          "Kerb Weight": "2042 kg (Unlimited) / 2146 kg (Rubicon)",
+          "Seating Capacity": "5",
+          "Tyre Size": "255/70R18 (Unlimited) / LT255/75R17 mud-terrain (Rubicon)"
+        },
+        "Safety": {
+          "Airbags": "Front, side and side-curtain airbags",
+          "Electronic Stability Control": "ESC with trailer sway control",
+          "ADAS": "Full-speed Forward Collision Warning Plus, adaptive cruise control with Stop & Go",
+          "Rear Camera": "ParkView rear camera; off-road camera on Rubicon"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Dual-zone automatic temperature control",
+          "Cruise Control": "Adaptive cruise control with Stop & Go",
+          "Keyless Entry": "Keyless Enter 'N Go",
+          "Push Button Start": "Push-button start",
+          "Power Seats": "12-way power heated front seats"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "31.2 cm (12.3\") Uconnect 5",
+          "Apple CarPlay / Android Auto": "Apple CarPlay & Android Auto",
+          "Speakers": "8 speakers (Unlimited) / 9-speaker Alpine (Rubicon)",
+          "Instrument Cluster": "7-inch driver information display",
+          "Navigation": "Inbuilt navigation"
+        }
+      }
+    }
+  ]
+}

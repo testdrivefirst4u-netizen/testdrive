@@ -1,12 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import { assignDealer } from "@/lib/assign-dealer";
-import { rateLimit } from "@/lib/rate-limit";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
 import { pushLeadToCrm, buildCrmPayload } from "@/lib/crm-push";
 
 export async function POST(req: NextRequest) {
   try {
-    const ip = req.headers.get("x-forwarded-for") ?? req.headers.get("x-real-ip") ?? "unknown";
+    const ip = clientIp(req);
     if (!rateLimit(`form:${ip}`, 5, 10 * 60 * 1000)) {
       return NextResponse.json({ error: "Too many requests. Please try again later." }, { status: 429 });
     }
@@ -37,19 +37,20 @@ export async function POST(req: NextRequest) {
     });
 
     if (existing) {
-      const updated = await prisma.lead.update({
-        where: { id: existing.id },
+      // Unauthenticated form: don't let a repeat submission rename the customer or knock a
+      // lead the dealer is working back to "new". Record it as an activity instead.
+      await prisma.leadActivity.create({
         data: {
-          name:        name.trim(),
-          ...(cityClean              && { city: cityClean }),
-          ...(carName                && { vehicleName: carName }),
-          ...(vehicleType            && { vehicleType: String(vehicleType).toUpperCase() }),
-          ...(buyTime                && { buyTime }),
-          ...(sellCar !== undefined  && { sellCar }),
-          status: "new",
+          leadId: existing.id,
+          type: "repeat_request",
+          content: `Repeat enquiry${carName ? ` for ${carName}` : ""} (${source || "offer_popup"}). Verify any changed details with the customer.`,
+          metadata: {
+            name: String(name).trim(), city: cityClean, vehicleName: carName ?? null,
+            vehicleType: vehicleType ? String(vehicleType).toUpperCase() : null,
+            buyTime: buyTime ?? null, sellCar: sellCar ?? null, source: source ?? null,
+          },
         },
       });
-      pushLeadToCrm(existing.dealerId, buildCrmPayload(updated));
       return NextResponse.json({ success: true, updated: true });
     }
 

@@ -1,17 +1,26 @@
 import { NextRequest, NextResponse } from "next/server";
 import prisma from "@/lib/prisma";
 import bcrypt from "bcryptjs";
+import { rateLimit, clientIp } from "@/lib/rate-limit";
+
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function POST(req: NextRequest) {
+  if (!rateLimit(`register:${clientIp(req)}`, 5, 60 * 60 * 1000)) {
+    return NextResponse.json({ error: "Too many sign-ups from this network. Try again later." }, { status: 429 });
+  }
   try {
     const body = await req.json();
-    const { name, email, phone, city, password } = body;
+    const { name, phone, password } = body;
+    const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
 
     if (!name || !email || !phone || !password) {
       return NextResponse.json({ error: "All fields are required." }, { status: 400 });
     }
-
-    if (password.length < 8) {
+    if (!EMAIL.test(email)) {
+      return NextResponse.json({ error: "Enter a valid email address." }, { status: 400 });
+    }
+    if (typeof password !== "string" || password.length < 8) {
       return NextResponse.json({ error: "Password must be at least 8 characters." }, { status: 400 });
     }
 
@@ -24,10 +33,10 @@ export async function POST(req: NextRequest) {
 
     await prisma.user.create({
       data: {
-        name,
+        name: String(name).trim().slice(0, 100),
         email,
         password: hashed,
-        role: "USER",
+        role: "USER", // always — never taken from the request
       },
     });
 

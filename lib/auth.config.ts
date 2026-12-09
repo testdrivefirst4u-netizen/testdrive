@@ -1,4 +1,5 @@
 import type { NextAuthConfig } from "next-auth";
+import { ADMIN_PORTAL_ROLES } from "@/lib/roles";
 
 export const authConfig: NextAuthConfig = {
   secret:    process.env.NEXTAUTH_SECRET,
@@ -15,6 +16,10 @@ export const authConfig: NextAuthConfig = {
         token.id          = (user as any).id;
         token.role        = (user as any).role;
         token.permissions = (user as any).permissions ?? [];
+      }
+      // Invalidate admin sessions issued to non-staff roles before the login fix.
+      if (token.role && !(ADMIN_PORTAL_ROLES as readonly string[]).includes(token.role as string)) {
+        return null;
       }
       return token;
     },

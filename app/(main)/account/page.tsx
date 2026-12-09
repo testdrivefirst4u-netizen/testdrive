@@ -8,8 +8,8 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "My Account | Walley",
-  description: "Manage your Walley account — saved cars, test drive bookings, and profile settings.",
+  title: "My Account | TestDriveFirst",
+  description: "Manage your TestDriveFirst account — saved cars, test drive bookings, and profile settings.",
 };
 
 const QUICK_ACTIONS = [
@@ -67,12 +67,12 @@ export default async function AccountPage() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
           {QUICK_ACTIONS.map(({ Icon, label, sub, href, color }) => (
             <Link key={label} href={href}
-              className="bg-white rounded-2xl border border-gray-100 shadow-sm p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group">
+              className="bg-white rounded-2xl border border-slate-100 shadow-sm p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group">
               <div className={`w-10 h-10 rounded-xl ${color} flex items-center justify-center mb-3`}>
                 <Icon className="w-5 h-5" />
               </div>
-              <p className="font-bold text-gray-900 text-sm group-hover:text-blue-700 transition-colors">{label}</p>
-              <p className="text-xs text-gray-400 mt-0.5">{sub}</p>
+              <p className="font-bold text-slate-900 text-sm group-hover:text-blue-700 transition-colors">{label}</p>
+              <p className="text-xs text-slate-400 mt-0.5">{sub}</p>
             </Link>
           ))}
         </div>
@@ -80,13 +80,9 @@ export default async function AccountPage() {
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-6">
 
           {/* Profile details */}
-          <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-6">
             <div className="flex items-center justify-between mb-5">
-              <h2 className="font-bold text-gray-900">Profile Details</h2>
-              <Link href="/account/settings"
-                className="flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:text-blue-700 transition-colors">
-                <Settings className="w-3.5 h-3.5" /> Edit
-              </Link>
+              <h2 className="font-bold text-slate-900">Profile Details</h2>
             </div>
             <div className="space-y-4">
               <div className="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
@@ -94,8 +90,8 @@ export default async function AccountPage() {
                   <User className="w-4 h-4 text-blue-700" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Full Name</p>
-                  <p className="font-semibold text-gray-900 text-sm truncate">{name || "—"}</p>
+                  <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Full Name</p>
+                  <p className="font-semibold text-slate-900 text-sm truncate">{name || "—"}</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
@@ -103,8 +99,8 @@ export default async function AccountPage() {
                   <Mail className="w-4 h-4 text-purple-700" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Email</p>
-                  <p className="font-semibold text-gray-900 text-sm truncate">{email || "—"}</p>
+                  <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Email</p>
+                  <p className="font-semibold text-slate-900 text-sm truncate">{email || "—"}</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
@@ -112,8 +108,8 @@ export default async function AccountPage() {
                   <Phone className="w-4 h-4 text-green-700" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Phone</p>
-                  <p className="font-semibold text-gray-900 text-sm">Not added yet</p>
+                  <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Phone</p>
+                  <p className="font-semibold text-slate-900 text-sm">Not added yet</p>
                 </div>
               </div>
             </div>
@@ -121,20 +117,20 @@ export default async function AccountPage() {
 
           {/* Sidebar */}
           <div className="space-y-4">
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <h3 className="font-bold text-gray-900 text-sm mb-4">Account</h3>
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+              <h3 className="font-bold text-slate-900 text-sm mb-4">Account</h3>
               <div className="space-y-1">
                 {[
-                  { Icon: Settings, label: "Account Settings",  href: "/account/settings" },
-                  { Icon: Shield,   label: "Privacy & Security", href: "/account/security"  },
+                  { Icon: Settings, label: "My Bookings",        href: "/account/bookings"  },
+                  { Icon: Shield,   label: "Privacy Policy",     href: "/privacy"           },
                   { Icon: Heart,    label: "Wishlist",           href: "/account/saved"     },
                   { Icon: Bell,     label: "Notifications",      href: "/account/alerts"    },
                 ].map(({ Icon, label, href }) => (
                   <Link key={label} href={href}
                     className="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-slate-50 group transition-colors">
-                    <Icon className="w-4 h-4 text-gray-400 group-hover:text-blue-600 transition-colors" />
-                    <span className="text-sm font-medium text-gray-700 group-hover:text-blue-700 transition-colors flex-1">{label}</span>
-                    <ChevronRight className="w-3.5 h-3.5 text-gray-300" />
+                    <Icon className="w-4 h-4 text-slate-400 group-hover:text-blue-700 transition-colors" />
+                    <span className="text-sm font-medium text-slate-700 group-hover:text-blue-700 transition-colors flex-1">{label}</span>
+                    <ChevronRight className="w-3.5 h-3.5 text-slate-300" />
                   </Link>
                 ))}
               </div>

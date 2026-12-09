@@ -1,0 +1,928 @@
+{
+  "brand": "mercedes-benz",
+  "oemSite": "https://www.mercedes-benz.co.in/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "mercedes-benz-c-class",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html",
+      "notes": "Site shows \"Starting from ₹6,120,000\" (navigation model card). Not attributed to a variant since several are listed.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/206046/804_054/iris.png?q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZ6ZHZbMw3SGtGyWtsd2HdcUfp8qXGEubmJ0l3ItOB2NQnbApjtwI5uVQDQC3qvTkzNwTVm7jZ7ZhKVFKh%25vq9vlyLRDG6YaxWbSrH1KJtn8wv8noiZLqZM4FGIlTg90QO6PDBPlSeWAXutsd5c3cUfCX1XGEvaVJ0lL6tOB2az1bApenpI5us5xQC3UEpkzNGmnm7j0hShKVBHM%25vqA8qyLR5i2Yax4JOroYhfld3bbAp7oMIkb1ECQmIKM1kzNUlNm7jscWhKVzst%25vq7BTyLRKOfYax2jurH18B%25n8wiA2oiZ45gM4FgCQTg9Pv96PKNCZnX2f3SNsF6hdmDkSW9wUwopoL24PvEa2zq7dXrCgQ&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz C-Class front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/206046/804_054/iris.png?q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZ6ZHZbMw3SGtGyWtsd2HdcUfp8qXGEubmJ0l3ItOB2NQnbApjtwI5uVQDQC3qvTkzNwTVm7jZ7ZhKVFKh%25vq9vlyLRDG6YaxWbSrH1KJtn8wv8noiZLqZM4FGIlTg90QO6PDBPlSeWAXutsd5c3cUfCX1XGEvaVJ0lL6tOB2az1bApenpI5us5xQC3UEpkzNGmnm7j0hShKVBHM%25vqA8qyLR5i2Yax4JOroYhfld3bbAp7oMIkb1ECQmIKM1kzNUlNm7jscWhKVzst%25vq7BTyLRKOfYax2jurH18B%25n8wiA2oiZ45gM4FgCQTg9Pv96PKNCZnX2f3SNsF6hdmDkSW9wUwopoL24PvEa2zq7dXrCgQ&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz C-Class side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/c/e9/df4df1b9b4fb6113a068ffd6364b3a7b14038.jpg",
+          "type": "interior",
+          "alt": "C-Class INSTRUMENT CLUSTER DISPLAY M",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/5/e3/266e69c84d58a02ccf26bf14988ba3c40c9cf.jpg",
+          "type": "interior",
+          "alt": "C-Class WIRELESS TELEPHONE CHARGING FRONT",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/2/52/d6013b0fd344afc09d279c10ae0fa0d28cf52.jpg",
+          "type": "interior",
+          "alt": "C-Class CENTRAL DISPLAY WITH 11.9 (30.2 CM) SCREEN DIAGONAL",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/a/0a/554b77ba07b5d6a04d8af8284419f0c52434f.jpg",
+          "type": "interior",
+          "alt": "C-Class SMARTPHONE INTEGRATION",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/e/d0/54c1c8e8b348315b1937c6491e58c5172e4bb.jpg",
+          "type": "interior",
+          "alt": "C-Class USB-PACKAGE",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/e/fc/676a269d87358ceafc9b456c5813d950ecad5.jpg",
+          "type": "interior",
+          "alt": "C-Class EXTENDED MBUX FUNCTIONS",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/f/db/48652ecc906c82152e422f485a5488477c97a.jpg",
+          "type": "gallery",
+          "alt": "C-Class FINGER PRINT SCANNER",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/b/94/5d8b5aa22e4890dab840829f5d076627fb499.jpg",
+          "type": "gallery",
+          "alt": "C-Class ACTIVE BRAKE ASSIST",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/2/b9/7f68f97fa8e74e14668a4af529bd4ee0db06a.jpg",
+          "type": "gallery",
+          "alt": "C-Class PARKING PACKAGE HIGH",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26507/3/28/31b90037e31bf1f9e0c49d068480e48b87b08.jpg",
+          "type": "gallery",
+          "alt": "C-Class KEYLESS-START",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/c-class/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "C 200",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "1496 cm³",
+          "power": "150 kW + 15 kW (204 HP + 20 HP)",
+          "torque": "300 Nm"
+        },
+        {
+          "name": "C 220d",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "1993 cm³",
+          "power": "147 kW + 15 kW (200 HP + 20 HP)",
+          "torque": "440 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1496 cm³ (C 200) / 1993 cm³ (C 220d)",
+          "Max Power": "150 kW + 15 kW (204 HP + 20 HP) (C 200) / 147 kW + 15 kW (200 HP + 20 HP) (C 220d)",
+          "Max Torque": "300 Nm (C 200) / 440 Nm (C 220d)",
+          "Transmission": "AUTOMATIC TRANSMISSION 9-SPEED",
+          "Fuel Type": "Petrol (Premium) (C 200) / Diesel (C 220d)",
+          "Top Speed": "246 km/h (C 200) / 245 km/h (C 220d)",
+          "Drivetrain": "Rear-wheel drive",
+          "Emission Standard": "Euro 6d-ISC-FCM"
+        },
+        "Dimensions": {
+          "Length": "4751 mm",
+          "Width": "1820 mm",
+          "Height": "1438 mm",
+          "Kerb Weight": "1650 kg (C 200) / 1730 kg (C 220d)",
+          "Gross Vehicle Weight": "2265 kg (C 200) / 2355 kg (C 220d)",
+          "Fuel Tank Capacity": "50 L (C 200) / 40 L (C 220d)",
+          "Seating Capacity": "5"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-e-class-lwb",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/saloon/e-class/overview.html",
+      "notes": "Site shows \"Starting from ₹8,200,000\" (navigation model card). Model page has no technical data table; no specs extracted.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/214161/805/iris.png?q=COSY-EU-100-1713d0VXqah7qtyO67PobzIr3eWsrrCsdRRzwQZUnRZbMw3SGtlehtsd2vtcUfp8fXGEubmJ0l3ItOB2NS1bApj7pI5uVKDQC31CWkzNwP9m7jA7mhKV50L%25vqCuqyLRgc6YaxP5qrH1eMdn8wsocoiZBkIM4FAm2Tg95Yn6PDCruSeWHmjtsd8s3cUfiFNXGE49dJ0lgOhOB2PbnbApe7lI5uKMTQmIJwF1d66PDGmhSc63ZstXS0h3cUf8U1XGEHaVJ0lU0lOB2GB1bApFjhI5uC5JQC3zgFkzN7UNm7sDgubYwR9hDvQCvawj6hVNpLpIZIGwC7Ux0wPfeqYOgzT&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz E-Class LWB front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/e-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/214161/805/iris.png?q=COSY-EU-100-1713d0VXqah7qtyO67PobzIr3eWsrrCsdRRzwQZUnRZbMw3SGtlehtsd2vtcUfp8fXGEubmJ0l3ItOB2NS1bApj7pI5uVKDQC31CWkzNwP9m7jA7mhKV50L%25vqCuqyLRgc6YaxP5qrH1eMdn8wsocoiZBkIM4FAm2Tg95Yn6PDCruSeWHmjtsd8s3cUfiFNXGE49dJ0lgOhOB2PbnbApe7lI5uKMTQmIJwF1d66PDGmhSc63ZstXS0h3cUf8U1XGEHaVJ0lU0lOB2GB1bApFjhI5uC5JQC3zgFkzN7UNm7sDgubYwR9hDvQCvawj6hVNpLpIZIGwC7Ux0wPfeqYOgzT&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz E-Class LWB side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon/e-class/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    },
+    {
+      "slug": "mercedes-benz-eqa",
+      "found": false,
+      "notes": "not listed on OEM India site (/models/suv/eqa/overview.html redirects to SUV listing; not in model navigation)"
+    },
+    {
+      "slug": "mercedes-benz-eqb",
+      "found": false,
+      "notes": "not listed on OEM India site (/models/suv/eqb/overview.html redirects to SUV listing; not in model navigation)"
+    },
+    {
+      "slug": "mercedes-benz-eqs-suv",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html",
+      "notes": "Site shows \"Starting from ₹13,500,000\" (navigation model card).",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/296644/805/iris.png?q=COSY-EU-100-1713d0VXq0W7qtyO67PobzIr3eWsrrCsdRRzwQZQ9vZbMw3SGtxa2tsd1JpcUfwFuXGEZT3J0l30xOB2NB5bApjiVI5uVeIQC3qsFkzNRUKm7jxyohKV1YQ%25vqwr%25yLRZOmYaxFNhrH19jin8wDhyoiZW%25pM4FdslTg9fUn6PDEG6SeWl0Wtsd2B%25cUfN%25yXGEjGwJ0lVHhOB2q82bApRiwI5ux4zQC31SrkzNwt9m7jZ2DhKVFpE%25vq98cyLRzc6Yax7aYrH1KCtn8wvz4oiZL6ZM4FaSjTg9HY36PD8SmSeWAmutsd5hQcUfC8qXGEzbXJ0l7oNOB2KWFbApvIyI5uLQIQC3akWkzNH6nm7j8MjhKVksN%25vqmucyLRsGWYaxUkhrH1Gmln8w0hEoiZBMlM4FAOrTg9LQ36PDaPpSeWHa3tsd8JGcUfiOjXGE4nEJ0lgDVOB2PS%25bApetCI5usc2QC3UkQkzNGm6m7j0aZhKVBHM%25vqA8ayLR5i2YaxC4qrH1qJ%25n8wP8yoiZekXM4FsmMTg9Uhk6PDGmhSc6o3jux%25%25vq8cXyr%25WNaYnyiXSrH1CJRn8w5AEoiZHb1M4F84FTg9igV6PD47pSeWgKItsdPHQcUfeO1XGEsbYJ0lUoJOB2GorbAp0MqI5uBTLQC3ATxkzN5aDm7jd6ohKVfii%25vqLtTyLRaLDYaxHahrH18HOn8wiA2oiZ46IM4FgmwTg735wrcldu63eSTwW59Q6DF1s1n2nvligKfLlCVzWcY54I&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz EQS SUV front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/296644/805/iris.png?q=COSY-EU-100-1713d0VXq0W7qtyO67PobzIr3eWsrrCsdRRzwQZQ9vZbMw3SGtxa2tsd1JpcUfwFuXGEZT3J0l30xOB2NB5bApjiVI5uVeIQC3qsFkzNRUKm7jxyohKV1YQ%25vqwr%25yLRZOmYaxFNhrH19jin8wDhyoiZW%25pM4FdslTg9fUn6PDEG6SeWl0Wtsd2B%25cUfN%25yXGEjGwJ0lVHhOB2q82bApRiwI5ux4zQC31SrkzNwt9m7jZ2DhKVFpE%25vq98cyLRzc6Yax7aYrH1KCtn8wvz4oiZL6ZM4FaSjTg9HY36PD8SmSeWAmutsd5hQcUfC8qXGEzbXJ0l7oNOB2KWFbApvIyI5uLQIQC3akWkzNH6nm7j8MjhKVksN%25vqmucyLRsGWYaxUkhrH1Gmln8w0hEoiZBMlM4FAOrTg9LQ36PDaPpSeWHa3tsd8JGcUfiOjXGE4nEJ0lgDVOB2PS%25bApetCI5usc2QC3UkQkzNGm6m7j0aZhKVBHM%25vqA8ayLR5i2YaxC4qrH1qJ%25n8wP8yoiZekXM4FsmMTg9Uhk6PDGmhSc6o3jux%25%25vq8cXyr%25WNaYnyiXSrH1CJRn8w5AEoiZHb1M4F84FTg9igV6PD47pSeWgKItsdPHQcUfeO1XGEsbYJ0lUoJOB2GorbAp0MqI5uBTLQC3ATxkzN5aDm7jd6ohKVfii%25vqLtTyLRaLDYaxHahrH18HOn8wiA2oiZ46IM4FgmwTg735wrcldu63eSTwW59Q6DF1s1n2nvligKfLlCVzWcY54I&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz EQS SUV side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/6/26/120d1e4d7845c2c1e376228453177e5da168d.jpg",
+          "type": "interior",
+          "alt": "EQS Wireless charging system for mobile devices in the front",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/2/21/5efe1a0173cc99f087813ab3a0087d15a1dd6.jpg",
+          "type": "interior",
+          "alt": "EQS Sound personalisation",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/9/8b/248a2661184ad102632b7ede7d70e4a63f416.jpg",
+          "type": "gallery",
+          "alt": "EQS Active Lane Keeping Assist",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/d/ce/cc39cc76ae826a1e7012269625916c698b3a1.jpg",
+          "type": "gallery",
+          "alt": "EQS Adaptive Highbeam Assist Plus",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/1/e9/06c38763f999860762b0435f362891d67d3ac.jpg",
+          "type": "interior",
+          "alt": "EQS Charging cable for wallbox and public charging station, 5 m, straight",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/e/ac/27ab9ae5afe952d1e5f99a35a45f715c54ef6.jpg",
+          "type": "gallery",
+          "alt": "EQS DIGITAL LIGHT",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/1/ed/3364b4f99f15acf2bd6523c09677d119e77af.jpg",
+          "type": "gallery",
+          "alt": "EQS Aluminium-look, illuminated running boards with rubber studs",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/9/47/ef8e6d052e547eb7c0f6a101a9618d0821964.jpg",
+          "type": "gallery",
+          "alt": "EQS Acoustic Comfort Package",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/2/6f/7710484540ec1da272403a148a4c9f72a12a3.jpg",
+          "type": "interior",
+          "alt": "EQS Power front right seat with memory function",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26581/6/d4/ea0202e4d8cb72127fb09806d4627784940fc.jpg",
+          "type": "gallery",
+          "alt": "EQS VELOUR FLOOR MATS",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/eqs/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "EQS 450 4MATIC",
+          "fuelType": "Electric",
+          "power": "265 kW (360 HP)",
+          "torque": "800 Nm",
+          "priceExShowroom": 13500000
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "265 kW (360 HP)",
+          "Max Torque": "800 Nm",
+          "Fuel Type": "Electric",
+          "Top Speed": "210 km/h",
+          "Drivetrain": "All-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "5136 mm",
+          "Width": "1965 mm",
+          "Height": "1718 mm",
+          "Boot Space": "645 l",
+          "Kerb Weight": "2890 kg",
+          "Gross Vehicle Weight": "3410 kg",
+          "Seating Capacity": "5"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "118 kWh",
+          "DC Fast Charging Time": "31 min. (10-80%)",
+          "AC Charging Time": "12.25 hrs (0-100%, AC)"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-g-class",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/g-class/overview.html",
+      "notes": "Site shows \"Starting from ₹29,000,000\" (navigation model card).",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/465310/X24/iris.png?q=COSY-EU-100-1713d0VXq4E7qtyO67PobzIr3eWsrrCsdRRzwQZgk4ZbMw3SGtlaWtsd2H%25cUfgUfXGEzymJ0lcIhOB2PBqbApeIoI5usKDQC3UnpkzNL6Sm%25kbFDZEttsdB%25ycJtj9GXOcAyjJ0lCWVOB2vM%25bApLMXI5uazxQC3lQFkzN2Iwm7jyXZhKVUXd%25vq7BTyLRKnVYaxvk8rH1Lh%25n8wu84oiZ3HEM4FNxJTg9n626PDNcoSeWj%25jtsdXvdcUfrrkXGE9FwJ08xLdSQjuROxT4vPyPlYO2EW5WtVt4jU0i3gjaZHpQ6LGy&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz G-Class front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/g-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/465310/X24/iris.png?q=COSY-EU-100-1713d0VXq4E7qtyO67PobzIr3eWsrrCsdRRzwQZgk4ZbMw3SGtlaWtsd2H%25cUfgUfXGEzymJ0lcIhOB2PBqbApeIoI5usKDQC3UnpkzNL6Sm%25kbFDZEttsdB%25ycJtj9GXOcAyjJ0lCWVOB2vM%25bApLMXI5uazxQC3lQFkzN2Iwm7jyXZhKVUXd%25vq7BTyLRKnVYaxvk8rH1Lh%25n8wu84oiZ3HEM4FNxJTg9n626PDNcoSeWj%25jtsdXvdcUfrrkXGE9FwJ08xLdSQjuROxT4vPyPlYO2EW5WtVt4jU0i3gjaZHpQ6LGy&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz G-Class side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/g-class/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "G450d",
+          "fuelType": "Diesel",
+          "transmission": "Automatic",
+          "engine": "2989 cc",
+          "power": "270 kW + 15 kw (367 HP + 20 HP)",
+          "torque": "750 Nm",
+          "priceExShowroom": 29000000
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2989 cc",
+          "Max Power": "270 kW + 15 kw (367 HP + 20 HP)",
+          "Max Torque": "750 Nm",
+          "Fuel Type": "Diesel",
+          "Top Speed": "210 km/h",
+          "Drivetrain": "All-wheel drive",
+          "Emission Standard": "Euro 6e-bis"
+        },
+        "Dimensions": {
+          "Length": "4825 mm",
+          "Height": "1973 mm",
+          "Boot Space": "640 l",
+          "Kerb Weight": "2555 kg",
+          "Gross Vehicle Weight": "3200 kg",
+          "Fuel Tank Capacity": "100 L",
+          "Seating Capacity": "5"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-gla",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html",
+      "notes": "Site shows \"Starting from ₹5,180,000\" (navigation model card). Not attributed to a variant since several are listed.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/247715/804/iris.png?q=COSY-EU-100-1713d0VXqNEFqtyO67PobzIr3eWsrrCsdRRzwQZYVHZbMw3SGtlaWtsd2HVcUfpOkXGEunSJ0l3ofOB2NS1bApRARI5ux6YQC30CQkzNBtum7j86ZhKViSM%25vq4vZyLRgY6Yax%25XqrH1yCtn8w0A2oiZB7lM4FAyrTg95b96PDakDSeWHnRtsd8c%25cUfiANXGE45wJ0ldoVOB2znobQOcxwRDMM4FsQkTSMp1P6tTUkbSeWawMtsdLYqcUfxZ3XGE0aSJ0lBHAOB2A8EbAp5ToI5uCfJQCPFi2J%25xVZkF7DgOoA3MkNulKlO1OsxACeqUx4Wgj%25Xi5o&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLA front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/247715/804/iris.png?q=COSY-EU-100-1713d0VXqNEFqtyO67PobzIr3eWsrrCsdRRzwQZYVHZbMw3SGtlaWtsd2HVcUfpOkXGEunSJ0l3ofOB2NS1bApRARI5ux6YQC30CQkzNBtum7j86ZhKViSM%25vq4vZyLRgY6Yax%25XqrH1yCtn8w0A2oiZB7lM4FAyrTg95b96PDakDSeWHnRtsd8c%25cUfiANXGE45wJ0ldoVOB2znobQOcxwRDMM4FsQkTSMp1P6tTUkbSeWawMtsdLYqcUfxZ3XGE0aSJ0lBHAOB2A8EbAp5ToI5uCfJQCPFi2J%25xVZkF7DgOoA3MkNulKlO1OsxACeqUx4Wgj%25Xi5o&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLA side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/7/ec/da6274fdeb023e767d1b75d91e2a925ecd114.jpg",
+          "type": "interior",
+          "alt": "GLA Wireless charging system for mobile devices in the front",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/9/ac/3dde8d1204bd3c64a4265c388f7b0e07f4b77.jpg",
+          "type": "interior",
+          "alt": "GLA Extended MBUX functions",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/e/6f/e1636447d84a12a9dda9391c1e4264e19b508.jpg",
+          "type": "interior",
+          "alt": "GLA All-digital instrument display",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/2/ce/daff80f4b3f2ab2279f96cb09367ca122675c.jpg",
+          "type": "interior",
+          "alt": "GLA Central Media Display",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/3/2b/f2b59c45e25ae31fe143485c6480181207f7a.jpg",
+          "type": "gallery",
+          "alt": "GLA Blind Spot Assist",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/b/fe/0b0d670958c16707fcaadfa34fc1b41dc794a.jpg",
+          "type": "gallery",
+          "alt": "GLA Parking Package with 360-degree camera",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/c/cf/8a3443e81497242cf28d0bb7d77096270cd59.jpg",
+          "type": "gallery",
+          "alt": "GLA Active Brake Assist",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/d/43/e35997b835faae981c2035da18fad42571a38.jpg",
+          "type": "gallery",
+          "alt": "GLA HANDS-FREE ACCESS",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/4/a6/dde7cc00744c65fc4e99a0512a04cce4a48ae.jpg",
+          "type": "gallery",
+          "alt": "GLA 7G-DCT",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26776/f/e9/80a0063283a6fc1fb3ed7a9a1c14263aacf03.jpg",
+          "type": "gallery",
+          "alt": "GLA Comfort suspension",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gla/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "GLA 200",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (7G-DCT)",
+          "engine": "1332 cm³",
+          "power": "120 kW (163 HP)",
+          "torque": "270 Nm"
+        },
+        {
+          "name": "GLA 220d 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (8G-DCT)",
+          "engine": "1950 cm³",
+          "power": "140 kW (190 HP)",
+          "torque": "400 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1332 cm³ (GLA 200) / 1950 cm³ (GLA 220d 4MATIC)",
+          "Max Power": "120 kW (163 HP) (GLA 200) / 140 kW (190 HP) (GLA 220d 4MATIC)",
+          "Max Torque": "270 Nm (GLA 200) / 400 Nm (GLA 220d 4MATIC)",
+          "Transmission": "7G-DCT (GLA 200) / 8G-DCT (GLA 220d 4MATIC)",
+          "Fuel Type": "Petrol (Premium) (GLA 200) / Diesel (GLA 220d 4MATIC)",
+          "Top Speed": "210 km/h (GLA 200) / 219 km/h (GLA 220d 4MATIC)",
+          "Drivetrain": "Front-wheel drive (GLA 200) / All-wheel drive (GLA 220d 4MATIC)",
+          "Emission Standard": "Euro 6d-ISC-FCM"
+        },
+        "Dimensions": {
+          "Length": "4412 mm",
+          "Width": "1834 mm",
+          "Height": "1616 mm",
+          "Boot Space": "425 l (GLA 200) / 427 l (GLA 220d 4MATIC)",
+          "Kerb Weight": "1570 kg (GLA 200) / 1725 kg (GLA 220d 4MATIC)",
+          "Gross Vehicle Weight": "2070 kg (GLA 200) / 2225 kg (GLA 220d 4MATIC)",
+          "Fuel Tank Capacity": "43 L (GLA 200) / 51 L (GLA 220d 4MATIC)",
+          "Seating Capacity": "5"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-glc",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html",
+      "notes": "Site shows \"Starting from ₹7,700,000\" (navigation model card). Not attributed to a variant since several are listed.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/254605/804/iris.png?q=COSY-EU-100-1713d0VXqaW7qtyO67PobzIr3eWsrrCsdRRzwQZ63pZbMw3SGtlaWtsd2JQcUfpO6XGEuTRJ0l3CJOB2NznbApRnyI5ux5IQC31SrkzNwmbm7jA6ohKV5Kh%25vqCuqyLRgc6Yax%255SrH1yI6n8w0A2oiZB5lM4FAsuTg9LQ96PDaPpSeWHXUtsd8ZDcUfiXWXGE4JYJ0lgClOB2PzFbAp7oMIkbX1ZxWTTg9Ukm6tTuweSc6GmutsdHhdcUfa8MXGE0GSJ0lBHxOBi1aftkV3xb15pGfxG2rbpldCdcqcgVGB4NPVHF8ukSa0Y&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLC front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/254605/804/iris.png?q=COSY-EU-100-1713d0VXqaW7qtyO67PobzIr3eWsrrCsdRRzwQZ63pZbMw3SGtlaWtsd2JQcUfpO6XGEuTRJ0l3CJOB2NznbApRnyI5ux5IQC31SrkzNwmbm7jA6ohKV5Kh%25vqCuqyLRgc6Yax%255SrH1yI6n8w0A2oiZB5lM4FAsuTg9LQ96PDaPpSeWHXUtsd8ZDcUfiXWXGE4JYJ0lgClOB2PzFbAp7oMIkbX1ZxWTTg9Ukm6tTuweSc6GmutsdHhdcUfa8MXGE0GSJ0lBHxOBi1aftkV3xb15pGfxG2rbpldCdcqcgVGB4NPVHF8ukSa0Y&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLC side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/4/cb/c5d7924a8fb85702c87fcb19f94ea936c0190.jpg",
+          "type": "interior",
+          "alt": "GLC ALL-DIGITAL INSTRUMENT DISPLAY",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/2/6d/6a600b45fc2b69d92f777e28822a5b6e2988f.jpg",
+          "type": "interior",
+          "alt": "GLC WIRELESS TELEPHONE CHARGING FRONT",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/e/9b/1996e062953449aa5fe8b2b5a4519b9dbd089.jpg",
+          "type": "interior",
+          "alt": "GLC CENTRAL DISPLAY SIZE L",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/2/52/0da6ba53a9bc290084c754a820877256490bd.jpg",
+          "type": "interior",
+          "alt": "GLC SOUND CUSTOMIZATION",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/9/42/94f3af795b4efab40537100e643109ff539e3.jpg",
+          "type": "interior",
+          "alt": "GLC SMARTPHONE INTEGRATION PACKAGE",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/2/20/8ca85af63a9cfed3f10bdd84278a47761c62a.jpg",
+          "type": "interior",
+          "alt": "GLC USB-PACKAGE",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/f/da/d702bff675cca55705d0f8daf94f71a5c8065.jpg",
+          "type": "gallery",
+          "alt": "GLC BIOMETRIC USER ID (FINGERPRINT)",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/4/b8/6ab6fc43a2b0970153574c8b98c8eb487cc07.jpg",
+          "type": "gallery",
+          "alt": "GLC BLIND SPOT ASSIST",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/9/1a/74985f30bc659399d3e66e27f9a0da8ae181c.jpg",
+          "type": "gallery",
+          "alt": "GLC PARKING PACKAGE HIGH",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/19700/d/89/d624a6c553194f3bd37f8736f7b4498f3d7fb.jpg",
+          "type": "gallery",
+          "alt": "GLC ACTIVE LANE KEEPING ASSIST",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/glc/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "GLC 300 4MATIC",
+          "fuelType": "Petrol",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "1999 cm³",
+          "power": "190 kW + 17 kW (258 HP + 23 HP)",
+          "torque": "400 Nm"
+        },
+        {
+          "name": "GLC 220d 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "1993 cm³",
+          "power": "145 kW + 17 kW (197 HP + 23 HP)",
+          "torque": "440 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1999 cm³ (GLC 300 4MATIC) / 1993 cm³ (GLC 220d 4MATIC)",
+          "Max Power": "190 kW + 17 kW (258 HP + 23 HP) (GLC 300 4MATIC) / 145 kW + 17 kW (197 HP + 23 HP) (GLC 220d 4MATIC)",
+          "Max Torque": "400 Nm (GLC 300 4MATIC) / 440 Nm (GLC 220d 4MATIC)",
+          "Transmission": "AUTOMATIC TRANSMISSION 9-SPEED",
+          "Fuel Type": "Petrol (GLC 300 4MATIC) / Diesel (GLC 220d 4MATIC)",
+          "Top Speed": "240 km/h (GLC 300 4MATIC) / 219 km/h (GLC 220d 4MATIC)",
+          "Drivetrain": "All-wheel drive",
+          "Emission Standard": "Euro 6d-ISC-FCM"
+        },
+        "Dimensions": {
+          "Length": "4716 mm",
+          "Width": "1890 mm",
+          "Height": "1640 mm",
+          "Boot Space": "620 l",
+          "Kerb Weight": "1925 kg (GLC 300 4MATIC) / 2000 kg (GLC 220d 4MATIC)",
+          "Gross Vehicle Weight": "2510 kg (GLC 300 4MATIC) / 2550 kg (GLC 220d 4MATIC)",
+          "Fuel Tank Capacity": "62 L",
+          "Seating Capacity": "5"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-gle",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html",
+      "notes": "Site shows \"Starting from ₹10,000,000\" (navigation model card). Not attributed to a variant since several are listed.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/167133/804/iris.png?q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZU3IZbMw3SGtlaWtsd2HVcUfpOkXGEunSJ0l36xOB2NzFbApRAyI5uGoYQC30CQkzNBUdm7jA2mhKV5%25t%25vq4t9yLRgc6YaxPNprH1entn8wso3oiZUMdM4FnCwTg9otO6PDC76SeWzK3tsd7oTcUfi%25fXGE4GjJ0lgIAOB2PS5bApeIoI5usKxQC3UvWkzNpTnm7jaSthymI9WFlccUfAyYXOcVD0JbX5YVOB2g8cbAp4ixI5uBo2QC3ACWkzN5Pnm7jCGohKVzpV%25vqEaryLRac6YaxHXJrH18H%25n8wiAyoiZ451M4zuA1YtEWpTuzKCP6ZFIT9ZxexrlrKE847dvE5jCDtyAib&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLE front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/167133/804/iris.png?q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZU3IZbMw3SGtlaWtsd2HVcUfpOkXGEunSJ0l36xOB2NzFbApRAyI5uGoYQC30CQkzNBUdm7jA2mhKV5%25t%25vq4t9yLRgc6YaxPNprH1entn8wso3oiZUMdM4FnCwTg9otO6PDC76SeWzK3tsd7oTcUfi%25fXGE4GjJ0lgIAOB2PS5bApeIoI5usKxQC3UvWkzNpTnm7jaSthymI9WFlccUfAyYXOcVD0JbX5YVOB2g8cbAp4ixI5uBo2QC3ACWkzN5Pnm7jCGohKVzpV%25vqEaryLRac6YaxHXJrH18H%25n8wiAyoiZ451M4zuA1YtEWpTuzKCP6ZFIT9ZxexrlrKE847dvE5jCDtyAib&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLE side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/4/b8/b162a700941991a296bb3a3373392eca802ad.jpg",
+          "type": "interior",
+          "alt": "GLE Wireless charging system for mobile devices in the front",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/2/82/c5ba5ad595351ed4490c99886b1376b304e65.jpg",
+          "type": "interior",
+          "alt": "GLE Widescreen cockpit",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/9/47/e8ded9e3c97e3f90f7e8aab5d6eea50c918ab.jpg",
+          "type": "interior",
+          "alt": "GLE Sound personalisation",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/4/bb/4e7bab65e9ed9a3b9a176fff0ee8c394610e9.jpg",
+          "type": "interior",
+          "alt": "GLE Smartphone integration with Android Auto™ and Apple CarPlay™",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/e/4d/19aa65a7d6ec3ddfda52d1b8b7193eedb5355.jpg",
+          "type": "interior",
+          "alt": "GLE Additional USB ports",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/c/19/4a388d4fa6abdda11cd86d1d2e9f5a4290704.jpg",
+          "type": "gallery",
+          "alt": "GLE Blind Spot Assist",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/f/fd/d48c3ec61d816822463e9aa02d0b89b1c6b95.jpg",
+          "type": "gallery",
+          "alt": "GLE Parking Package with 360-degree camera",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/c/98/73d50c53639faec3e2d357fd2a9d6230908fc.jpg",
+          "type": "gallery",
+          "alt": "GLE Active Brake Assist",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/e/b4/2008741faece5fcb2f737f811a5caa4ef942f.jpg",
+          "type": "gallery",
+          "alt": "GLE 9G-TRONIC",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/26482/e/29/ecf50c25b3d3dd93eb464d24402a510167ee8.jpg",
+          "type": "gallery",
+          "alt": "GLE Braking system with larger brake disks on the front axle",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gle/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "GLE 300d 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9G-TRONIC)",
+          "engine": "1993 cm³",
+          "power": "198 kW + 15 kW (269 HP + 20 HP)",
+          "torque": "550 Nm"
+        },
+        {
+          "name": "GLE 450d 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (9G-TRONIC)",
+          "engine": "2989 cm³",
+          "power": "270 kW + 15 kW (367 HP + 20 HP)",
+          "torque": "750 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1993 cm³ (GLE 300d 4MATIC) / 2989 cm³ (GLE 450d 4MATIC)",
+          "Max Power": "198 kW + 15 kW (269 HP + 20 HP) (GLE 300d 4MATIC) / 270 kW + 15 kW (367 HP + 20 HP) (GLE 450d 4MATIC)",
+          "Max Torque": "550 Nm (GLE 300d 4MATIC) / 750 Nm (GLE 450d 4MATIC)",
+          "Transmission": "9G-TRONIC",
+          "Fuel Type": "Diesel",
+          "Top Speed": "230 km/h (GLE 300d 4MATIC) / 250 km/h (GLE 450d 4MATIC)",
+          "Drivetrain": "All-wheel drive",
+          "Emission Standard": "Euro 6e (GLE 300d 4MATIC) / Euro 6d-ISC-FCM (GLE 450d 4MATIC)"
+        },
+        "Dimensions": {
+          "Length": "4924 mm",
+          "Width": "2010 mm",
+          "Height": "1797 mm",
+          "Boot Space": "630 l",
+          "Kerb Weight": "2335 kg (GLE 300d 4MATIC) / 2405 kg (GLE 450d 4MATIC)",
+          "Gross Vehicle Weight": "2970 kg (GLE 300d 4MATIC) / 3110 kg (GLE 450d 4MATIC)",
+          "Fuel Tank Capacity": "85 L",
+          "Seating Capacity": "5"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-gls",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html",
+      "notes": "Site shows \"Starting from ₹13,750,000\" (navigation model card). Not attributed to a variant since several are listed.",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/167933/806/iris.png?q=COSY-EU-100-1713d0VXq4EFqtyO67PobzIr3eWsrrCsdRRzwQZg9pZbMw3SGtlKUtsd2HtcUfp8qXGEubmJ0l3otOB2NW5bApjtwI5uVKDQC31grkzNBTnm7jA7mhKV50E%25vqCrlyLRzOmYax7NYrH1KnOn8wsOfoiZUbXM4FG4fTg90tT6PDBSbSeWAtMtsd5cxcUfSLWXGEtbmJ0lLHJOB2a8RbApHPwI5u8cJQC3UM7kzNGzwm7j0yDhKVBYL%25vqAJqyLR5QmYaxCk8rH1znOn8w7PfoiZKeNM4FvswTg9wQO6PDGmhSc6o3jux%25%25vq8cXyr%25WNaYnyiXhrH1CCtn8w5QpoiZHb1M4F84jTg9iz26PD4LbSeWgyjtsdPZdcUfe5LXGE1zWJ0lBYhOB2ArnbAp5iXI5uC4zQC3zgpkzN7twm7jKhIhKUWP3IrZxD%25WU0siyjVS%25qjuauQFQ0ZzKG1BZeEsRrbP76&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLS front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/167933/806/iris.png?q=COSY-EU-100-1713d0VXq4EFqtyO67PobzIr3eWsrrCsdRRzwQZg9pZbMw3SGtlKUtsd2HtcUfp8qXGEubmJ0l3otOB2NW5bApjtwI5uVKDQC31grkzNBTnm7jA7mhKV50E%25vqCrlyLRzOmYax7NYrH1KnOn8wsOfoiZUbXM4FG4fTg90tT6PDBSbSeWAtMtsd5cxcUfSLWXGEtbmJ0lLHJOB2a8RbApHPwI5u8cJQC3UM7kzNGzwm7j0yDhKVBYL%25vqAJqyLR5QmYaxCk8rH1znOn8w7PfoiZKeNM4FvswTg9wQO6PDGmhSc6o3jux%25%25vq8cXyr%25WNaYnyiXhrH1CCtn8w5QpoiZHb1M4F84jTg9iz26PD4LbSeWgyjtsdPZdcUfe5LXGE1zWJ0lBYhOB2ArnbAp5iXI5uC4zQC3zgpkzN7twm7jKhIhKUWP3IrZxD%25WU0siyjVS%25qjuauQFQ0ZzKG1BZeEsRrbP76&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz GLS side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/e/b1/41ce4c61458317229e0490dc08241b27b15f3.jpg",
+          "type": "interior",
+          "alt": "GLS WIRELESS PHONE CHARGING IN THE REAR",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/0/fd/49bc868fc83d9ade7c4e2c27c40d4a6653609.jpg",
+          "type": "gallery",
+          "alt": "GLS HEADPHONES FOR REAR ENTERTAINMENT (AMOUNT 2)",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/a/42/3220489e1f1b83cdfc3aba3ec910ba4e81ba1.jpg",
+          "type": "interior",
+          "alt": "GLS TOUCHSCREEN REAR",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/b/fa/628282251b85a7582319da4d2eece793404e2.jpg",
+          "type": "interior",
+          "alt": "GLS CENTRAL DISPLAY SIZE L",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/a/59/c28586384793095d97ef2e44b4b3961ed8f9b.jpg",
+          "type": "interior",
+          "alt": "GLS SOUND CUSTOMIZATION",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/e/23/a0a3b74adc992c3481cca9d24228bd4e831fd.jpg",
+          "type": "interior",
+          "alt": "GLS SMARTPHONE INTEGRATIONS PACKET",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/f/79/5c0e0a21ca081e9224492197afe347c292f31.jpg",
+          "type": "interior",
+          "alt": "GLS USB-PACKAGE",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/f/f8/f9b3796173f568bc480559f02c25ca476fbad.jpg",
+          "type": "interior",
+          "alt": "GLS Extended MBUX functions",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/b/87/26890388a21b094c7814a75227aa9931b1883.jpg",
+          "type": "gallery",
+          "alt": "GLS Fingerprint scanner",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/27277/8/03/bda21be8f0ea572a4245c235923972fbe2347.jpg",
+          "type": "interior",
+          "alt": "GLS USB CHARGER SOCKET IN THE REAR",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/suv/gls/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "GLS 450 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "2989 cm³",
+          "power": "270 kW + 15 kW (367 HP + 20 HP)",
+          "torque": "750 Nm"
+        },
+        {
+          "name": "GLS 450d 4MATIC",
+          "fuelType": "Diesel",
+          "transmission": "Automatic (AUTOMATIC TRANSMISSION 9-SPEED)",
+          "engine": "2989 cm³",
+          "power": "270 kW + 15 kW (367 HP + 20 HP)",
+          "torque": "750 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2989 cm³",
+          "Max Power": "270 kW + 15 kW (367 HP + 20 HP)",
+          "Max Torque": "750 Nm",
+          "Transmission": "AUTOMATIC TRANSMISSION 9-SPEED",
+          "Fuel Type": "Diesel",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "All-wheel drive",
+          "Emission Standard": "Euro 6e-bis"
+        },
+        "Dimensions": {
+          "Length": "5209 mm",
+          "Width": "1956 mm",
+          "Height": "1823 mm",
+          "Boot Space": "355 l",
+          "Kerb Weight": "2630 kg",
+          "Gross Vehicle Weight": "3300 kg",
+          "Fuel Tank Capacity": "90 L",
+          "Seating Capacity": "7"
+        }
+      }
+    },
+    {
+      "slug": "mercedes-benz-s-class",
+      "found": true,
+      "sourceUrl": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html",
+      "notes": "Site shows \"Starting from ₹22,000,000\" (navigation model card).",
+      "images": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/223167/807/iris.png?q=COSY-EU-100-1713d0VXqbh7ng9jfZobxEnlqHI5QqqrQCPPnU2G2vmxm7skt0uBI5TB2rQm6ApnksS5uoSiaC3Mt9CzNTcfV7j6XLeKVSJAmvqtO5xLRcba7axXIFKH1JQ9H8wOkDMiZbyAa4FIY5Dg9Qr9SPDknjieWmoVesdhMqSUf%25TRoGEy6870lYSiXB2rtmJApnchQ5uoXC0C3Ml4HzNT2gA7j6pPqKVSuVKvqt3fgLRcNp7axXju0H1JV4Y8wOqCUiZbRza4FIx74g9Q1aMPDkweAeWmZsKsdhFzCUf%253BTGEyNAG0lYjiKB2rVmvApnqhG5uoRCaC3MxzBzNT17o7j6wxqKVSzdTvqt72kLRcKBIaxXvzKH1JE2%258wOlNriZb2va4FIq56g9QR9BPDkxDdeWm1VMsdhw1TUf%25ZH%25GEyFQ60lY9kbB2rDevApnWsn5uodUrC3MfzHzNTE7A7j6lK7KVS2vyvqtpLULRcuamaxX3FeH1JN9Z8wOjDXiZbXAa4FIJ54g9QOs8PDkbvneWmlW4sdh2aCUf%25pHUGEyuQO0lY3H8B50scJtQiiZbW5C4PirX9ge4dCBPDkRDteWmjxesdhVaMUf%25qHUGEyRQe0lYxkHB2r1eUApnFgb5uo2ikC3Mp4gzNTuDO7j63WiKVSNlSvqtj2hLRcV8LaxXqinH1JR5H8wOxCOiZb1tb4FIwz9g9QZ7KPDkF7heWm92SsdhcKCUf%25XbGGEylLO0lY2lSB2rp28ApnuZO5uo3FNC3MN9gzNTjfQ7j6VUMKVSqnIvqtRLzLRl%25d6ziQOha%251sh1ZxcUaXtTwT7k7pQVR2buQfrEJiCdqs&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE040&uni=cs&im=Crop,rect=(0,0,1450,750),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz S-Class front three-quarter view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/europe/IN/223167/807/iris.png?q=COSY-EU-100-1713d0VXqbh7ng9jfZobxEnlqHI5QqqrQCPPnU2G2vmxm7skt0uBI5TB2rQm6ApnksS5uoSiaC3Mt9CzNTcfV7j6XLeKVSJAmvqtO5xLRcba7axXIFKH1JQ9H8wOkDMiZbyAa4FIY5Dg9Qr9SPDknjieWmoVesdhMqSUf%25TRoGEy6870lYSiXB2rtmJApnchQ5uoXC0C3Ml4HzNT2gA7j6pPqKVSuVKvqt3fgLRcNp7axXju0H1JV4Y8wOqCUiZbRza4FIx74g9Q1aMPDkweAeWmZsKsdhFzCUf%253BTGEyNAG0lYjiKB2rVmvApnqhG5uoRCaC3MxzBzNT17o7j6wxqKVSzdTvqt72kLRcKBIaxXvzKH1JE2%258wOlNriZb2va4FIq56g9QR9BPDkxDdeWm1VMsdhw1TUf%25ZH%25GEyFQ60lY9kbB2rDevApnWsn5uodUrC3MfzHzNTE7A7j6lK7KVS2vyvqtpLULRcuamaxX3FeH1JN9Z8wOjDXiZbXAa4FIJ54g9QOs8PDkbvneWmlW4sdh2aCUf%25pHUGEyuQO0lY3H8B50scJtQiiZbW5C4PirX9ge4dCBPDkRDteWmjxesdhVaMUf%25qHUGEyRQe0lYxkHB2r1eUApnFgb5uo2ikC3Mp4gzNTuDO7j63WiKVSNlSvqtj2hLRcV8LaxXqinH1JR5H8wOxCOiZb1tb4FIwz9g9QZ7KPDkF7heWm92SsdhcKCUf%25XbGGEylLO0lY2lSB2rp28ApnuZO5uo3FNC3MN9gzNTjfQ7j6VUMKVSqnIvqtRLzLRl%25d6ziQOha%251sh1ZxcUaXtTwT7k7pQVR2buQfrEJiCdqs&cp=8mhxDZy3qhkDFW2gqQWvpQ&&imgt=P27&bkgnd=9&pov=BE090&uni=cs&im=Crop,rect=(0,0,1550,650),gravity=Center&cp=8mhxDZy3qhkDFW2gqQWvpQ",
+          "type": "exterior",
+          "alt": "Mercedes-Benz S-Class side view",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/b/48/27ba576fb0aea7e413ca1827ba2c7767b7c08.jpg",
+          "type": "interior",
+          "alt": "S-Class 3D driver&#39;s display",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/f/e6/f627a149961c946f00c12051a05b891db088c.jpg",
+          "type": "interior",
+          "alt": "S-Class MBUX Superscreen",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/5/31/40e3993f2a83b3384cff7957274fd7c5e7bc7.jpg",
+          "type": "interior",
+          "alt": "S-Class Burmester® high-end 4D surround sound system",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/f/73/3539f0df31fa999d58379b7400b8b5fb6bd91.jpg",
+          "type": "interior",
+          "alt": "S-Class MBUX augmented reality Head-up Display",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/a/ac/e20d414866286d999e77e4516b60b37b25a43.jpg",
+          "type": "interior",
+          "alt": "S-Class MBUX High-End Rear Seat Entertainment System",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/f/e7/7048676c324e86895bc937ed2a409e5b21493.jpg",
+          "type": "interior",
+          "alt": "S-Class Wireless charging system for mobile devices in the rear",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/4/91/02f0047452d70c273427d717a4d21dac5f5d5.jpg",
+          "type": "interior",
+          "alt": "S-Class MBUX remote control in the rear",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/1/95/934ab9caa33106b6d15fbe7c69988e71825ca.jpg",
+          "type": "gallery",
+          "alt": "S-Class 2 wireless head sets",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/e/e9/858ab0bb17f69de8755d03a5bf01076747913.jpg",
+          "type": "interior",
+          "alt": "S-Class Digital Extra: MBUX Entertainment 3 years",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        },
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/static/v1/28366/1/d9/cb3f7d2e90fcf390013fc1046d8a2ecc14c52.jpg",
+          "type": "interior",
+          "alt": "S-Class Privacy function for front passenger display",
+          "sourcePage": "https://www.mercedes-benz.co.in/passengercars/models/saloon-long/s-class/overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "S450e",
+          "fuelType": "Petrol Plug-in Hybrid",
+          "transmission": "Automatic (9G-TRONIC)",
+          "engine": "2999 cm³",
+          "power": "320 kW (435 hp)",
+          "torque": "680 Nm",
+          "priceExShowroom": 22000000
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2999 cm³",
+          "Max Power": "240 kW + 120 kW (326 HP + 163 HP) (system output 320 kW (435 hp))",
+          "Max Torque": "680 Nm",
+          "Transmission": "9G-TRONIC",
+          "Fuel Type": "Hybrid (Premium)",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "Rear-wheel drive",
+          "Emission Standard": "Euro 6e-bis"
+        },
+        "Dimensions": {
+          "Length": "5304 mm",
+          "Width": "1921 mm",
+          "Height": "1503 mm",
+          "Boot Space": "345 l",
+          "Kerb Weight": "2465 kg",
+          "Gross Vehicle Weight": "3070 kg",
+          "Fuel Tank Capacity": "67 L",
+          "Seating Capacity": "5"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "21.96 kWh",
+          "DC Fast Charging Time": "20 min. (10-80%)",
+          "AC Charging Time": "2.25 hrs (0-100%, AC)"
+        }
+      }
+    }
+  ]
+}

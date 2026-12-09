@@ -1,0 +1,1132 @@
+{
+  "brand": "bajaj",
+  "oemSite": "https://www.bajajauto.com/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "bajaj-avenger-cruise-220",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"Avenger 220 Cruise\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141752-avenger-220-cruise-black-01",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141765-avenger-220-cruise-black-03",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141772-avenger-220-cruise-black-05",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141778-avenger-220-cruise-black-07",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141794-avenger-220-cruise-black-09",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141804-avenger-220-cruise-black-11",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141814-avenger-220-cruise-black-13",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141820-avenger-220-cruise-black-15",
+          "type": "exterior",
+          "alt": "Bajaj Avenger 220 Cruise in Auburn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/avenger/avenger-cruise-220"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Auburn Black",
+          "hex": "#0F0F11",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141765-avenger-220-cruise-black-03"
+        },
+        {
+          "name": "Moon White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-141671-avenger-220-cruise-white-01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Avenger 220 Cruise",
+          "priceExShowroom": 135694,
+          "engine": "220 cc",
+          "power": "19.03 PS @ 8500 rpm",
+          "torque": "17.55 Nm @ 7000 rpm",
+          "transmission": "5 speed constant mesh"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "220 cc",
+          "Max Power": "19.03 PS @ 8500 rpm",
+          "Max Torque": "17.55 Nm @ 7000 rpm",
+          "Transmission": "5 speed constant mesh"
+        },
+        "Safety": {
+          "ABS": "Single Channel ABS"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "13 L (Reserve: 3.8 L)",
+          "Ground Clearance": "169 mm",
+          "Kerb Weight": "163 kg",
+          "Seat Height": "737 mm",
+          "Wheelbase": "1490 mm",
+          "Width": "806 mm",
+          "Length": "2210 mm",
+          "Height": "1321 mm",
+          "Tyre Size": "Front: 90/90-17 49P, with Tube, Rear: 130/90-15 66P, with Tube"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Classic analog-digital instrument cluster"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-chetak",
+      "found": true,
+      "sourceUrl": "https://www.chetak.com/series-35/chetak-c3501",
+      "notes": "Chetak is sold via chetak.com (Bajaj Auto's Chetak site). Variants are the five current models; prices are Delhi ex-showroom from the site's modelPriceByState API (before the listed central subsidy). Specs come from the site's model comparison table and are listed per model. No images recorded: chetak.com image CDN (cdn.bajajauto.com/-/media/chetakv2/...) serves its PNG/WebP files with Content-Type application/octet-stream, which fails the contract image content-type check.",
+      "images": [],
+      "colours": [
+        {
+          "name": "Ocean Teal Matte",
+          "hex": "#42BEB4"
+        },
+        {
+          "name": "Racing Red",
+          "hex": "#E2302A"
+        },
+        {
+          "name": "Misty Yellow",
+          "hex": "#D7DEA8"
+        },
+        {
+          "name": "Moon Light Silver",
+          "hex": "#8B8B8B"
+        },
+        {
+          "name": "Classic White",
+          "hex": "#FFFFFF"
+        },
+        {
+          "name": "Glossy Active Black",
+          "hex": "#231F20"
+        },
+        {
+          "name": "Brooklyn Black",
+          "hex": "#231F20"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "#00B7D2"
+        },
+        {
+          "name": "Cyber White",
+          "hex": "#D7D7D7"
+        },
+        {
+          "name": "Lime Yellow",
+          "hex": "#EBCA54"
+        },
+        {
+          "name": "Pista Green",
+          "hex": "#7B9D82"
+        },
+        {
+          "name": "Hazel Nut",
+          "hex": "#DDCCAF"
+        },
+        {
+          "name": "Scarlet Red",
+          "hex": "#E2302A"
+        },
+        {
+          "name": "Indigo Metallic",
+          "hex": "#255497"
+        },
+        {
+          "name": "Matte Coarse Grey",
+          "hex": "#79797C"
+        },
+        {
+          "name": "INDIGO BLUE",
+          "hex": "#255497"
+        },
+        {
+          "name": "MATT GREY",
+          "hex": "#79797C"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Chetak C2501",
+          "fuelType": "Electric",
+          "priceExShowroom": 104802,
+          "range": "113 km"
+        },
+        {
+          "name": "Chetak C3001",
+          "fuelType": "Electric",
+          "priceExShowroom": 121483,
+          "range": "131 km"
+        },
+        {
+          "name": "Chetak C3501",
+          "fuelType": "Electric",
+          "priceExShowroom": 158850,
+          "range": "153 km"
+        },
+        {
+          "name": "Chetak C3502",
+          "fuelType": "Electric",
+          "priceExShowroom": 147588,
+          "range": "153 km"
+        },
+        {
+          "name": "Chetak C3503",
+          "fuelType": "Electric",
+          "priceExShowroom": 131697,
+          "range": "151 km"
+        }
+      ],
+      "specs": {
+        "Battery & Range": {
+          "Battery Capacity": "2.5 kWh (C2501) / 3.0 kWh (C3001) / 3.5 kWh (C3501) / 3.5 kWh (C3502) / 3.5 kWh (C3503)",
+          "Claimed Range": "113 km (C2501) / 131 km (C3001) / 153 km (C3501) / 153 km (C3502) / 151 km (C3503)",
+          "AC Charging Time": "2 hr 25 mins (C2501) / 2 hr 55 m (C3001) / 3 hr (C3501) / 3 hr 25 m (C3502) / 3 hr 25 m (C3503) (0-80%)"
+        },
+        "Performance": {
+          "Top Speed": "60 km/h (C2501) / 70 km/h (C3001) / 80 km/h (C3501) / 80 km/h (C3502) / 70 km/h (C3503)",
+          "Fuel Type": "Electric"
+        },
+        "Dimensions": {
+          "Wheelbase": "1225 mm (C2501) / 1355 mm (C3001) / 1355 mm (C3501) / 1355 mm (C3502) / 1355 mm (C3503)",
+          "Seat Height": "763 mm (C2501) / 775 mm (C3001) / 775 mm (C3501) / 775 mm (C3502) / 775 mm (C3503)"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-dominar-400",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/dominar/dominar-400",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"Dominar 400\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147172-dominar-400-green-01",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147182-dominar-400-green-03",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147190-dominar-400-green-05",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147193-dominar-400-green-07",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147205-dominar-400-green-09",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147209-dominar-400-green-11",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147221-dominar-400-green-13",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147235-dominar-400-green-15",
+          "type": "exterior",
+          "alt": "Bajaj Dominar 400 in Aurora Green",
+          "sourcePage": "https://www.bajajauto.com/bikes/dominar/dominar-400"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Aurora Green",
+          "hex": "#3CD644",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147182-dominar-400-green-03"
+        },
+        {
+          "name": "Charcoal Black",
+          "hex": "#000000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-147118-dominar-400-black-03"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Dominar 400",
+          "priceExShowroom": 210819,
+          "engine": "350 cc",
+          "power": "40 PS @ 9000 rpm",
+          "torque": "33 Nm @ 7500 rpm",
+          "transmission": "6 speed"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "350 cc",
+          "Max Power": "40 PS @ 9000 rpm",
+          "Max Torque": "33 Nm @ 7500 rpm",
+          "Transmission": "6 speed"
+        },
+        "Safety": {
+          "ABS": "2CH ABS"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "5 inch TFT, Hazard Switch"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "13 L",
+          "Ground Clearance": "157 mm",
+          "Kerb Weight": "193 kg",
+          "Seat Height": "800 mm",
+          "Wheelbase": "1453 mm",
+          "Tyre Size": "Front: 110/70-R17, Rear: 150/60-R17"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-freedom-125",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"NG04 Disc LED\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154636-freedom-disc-led-blue-01",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154631-freedom-disc-led-blue-03",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154615-freedom-disc-led-blue-05",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154602-freedom-disc-led-blue-07",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154603-freedom-disc-led-blue-09",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154593-freedom-disc-led-blue-11",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154573-freedom-disc-led-blue-13",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154572-freedom-disc-led-blue-15",
+          "type": "exterior",
+          "alt": "Bajaj NG04 Disc LED in CARIBBEAN BLUE",
+          "sourcePage": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04"
+        }
+      ],
+      "colours": [
+        {
+          "name": "CARIBBEAN BLUE",
+          "hex": "#1AC1DD",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154631-freedom-disc-led-blue-03"
+        },
+        {
+          "name": "Cyber White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154394-freedom-disc-led-white-03"
+        },
+        {
+          "name": "Ebony Black",
+          "hex": "#000000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154706-freedom-disc-led-black-03"
+        },
+        {
+          "name": "Pewter Grey",
+          "hex": "#BFB0B2",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154558-freedom-disc-led-grey-01"
+        },
+        {
+          "name": "Racing Red",
+          "hex": "#FF0000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-154482-freedom-disc-led-red-01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "NG04 Disc LED",
+          "priceExShowroom": 119776,
+          "fuelType": "CNG / Petrol",
+          "engine": "124.6 cc",
+          "power": "9.5 PS",
+          "torque": "9.7 Nm @ 5000 rpm",
+          "transmission": "6 speed"
+        },
+        {
+          "name": "NG04 Drum",
+          "priceExShowroom": 110220,
+          "fuelType": "CNG / Petrol",
+          "engine": "124.6 cc",
+          "power": "9.5 PS",
+          "torque": "9.7 Nm @ 5000 rpm",
+          "transmission": "6 speed"
+        },
+        {
+          "name": "LED Disc Bluetooth",
+          "priceExShowroom": 104058,
+          "fuelType": "CNG / Petrol",
+          "engine": "124.6 cc",
+          "power": "9.5 PS",
+          "torque": "9.7 Nm @ 5000 rpm",
+          "transmission": "6 speed"
+        }
+      ],
+      "specs": {
+        "Dimensions": {
+          "Seat Height": "825 mm",
+          "Fuel Tank Capacity": "CNG: 12.5 L/ 2 kg, Petrol: 2 L",
+          "Tyre Size": "Front: 90/80 -17 (TL), Rear: 120/70-16 (TL)"
+        },
+        "Infotainment": {
+          "Connected Car Tech": "Inverted full LCD with Connectivity",
+          "Instrument Cluster": "Inverted Full LCD with connectivity"
+        },
+        "Performance": {
+          "Engine Displacement": "124.6 cc",
+          "Max Power": "9.5 PS",
+          "Transmission": "6 speed",
+          "Max Torque": "9.7 Nm @ 5000 rpm"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-platina-100",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/platina/platina-100",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"Platina 100\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-170058-platina-100-black-red-03",
+          "type": "exterior",
+          "alt": "Bajaj Platina 100 in Black & Red",
+          "sourcePage": "https://www.bajajauto.com/bikes/platina/platina-100"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-170136-platina-100-black-white-03",
+          "type": "exterior",
+          "alt": "Bajaj Platina 100 in Black & White",
+          "sourcePage": "https://www.bajajauto.com/bikes/platina/platina-100"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-169962-platina-100-blue-03",
+          "type": "exterior",
+          "alt": "Bajaj Platina 100 in Blue",
+          "sourcePage": "https://www.bajajauto.com/bikes/platina/platina-100"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-169888-platina-100-red-03",
+          "type": "exterior",
+          "alt": "Bajaj Platina 100 in Red",
+          "sourcePage": "https://www.bajajauto.com/bikes/platina/platina-100"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black & Red",
+          "hex": "#8B0000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-170058-platina-100-black-red-03"
+        },
+        {
+          "name": "Black & White",
+          "hex": "#000000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-170136-platina-100-black-white-03"
+        },
+        {
+          "name": "Blue",
+          "hex": "#233D88",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-169962-platina-100-blue-03"
+        },
+        {
+          "name": "Red",
+          "hex": "#FF0000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-169888-platina-100-red-03"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Platina 100",
+          "priceExShowroom": 71238,
+          "engine": "99.59 cc",
+          "power": "8.2 PS @ 7500 rpm",
+          "torque": "8.3 Nm @ 5500 rpm",
+          "transmission": "4-speed (All Down Shift)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "8.2 PS @ 7500 rpm",
+          "Max Torque": "8.3 Nm @ 5500 rpm",
+          "Engine Displacement": "99.59 cc",
+          "Transmission": "4-speed (All Down Shift)",
+          "Top Speed": "90 km/h (Internally Tested)"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "11 L",
+          "Ground Clearance": "200 mm",
+          "Kerb Weight": "117 kg",
+          "Seat Height": "807 mm",
+          "Wheelbase": "1255 mm",
+          "Width": "704 mm",
+          "Length": "2003 mm",
+          "Height": "1069 mm",
+          "Tyre Size": "Front: 2.75 x 17 41 P – Tube Type, Rear: 3.00 x 17 50 P – Tube Type"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Analog Console"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-pulsar-150",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/pulsar/pulsar-150",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"SD Single Seat\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-168974-updated-pulsar-150-sd-white03",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Pearl Metallic White",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-156093-pulsar-150-sd-red03",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Fury Red + Light Orange",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143425-pulsar-150-sd-blue-silver-03",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Saffire Blue + Blue Silver",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143499-pulsar-150-sd-black-blue-03",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Ebony Black + Ink Blue",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-168971-updated-pulsar-150-sd-white01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Pearl Metallic White + Metallic Red",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143174-home-pulsar-150-td-black-red01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Ebony Black + Magenta red",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-150"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Pearl Metallic White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-168974-updated-pulsar-150-sd-white03"
+        },
+        {
+          "name": "Fury Red + Light Orange",
+          "hex": "#FF0000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-156093-pulsar-150-sd-red03"
+        },
+        {
+          "name": "Saffire Blue + Blue Silver",
+          "hex": "#0465C0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143425-pulsar-150-sd-blue-silver-03"
+        },
+        {
+          "name": "Ebony Black + Ink Blue",
+          "hex": "#3A438F",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143499-pulsar-150-sd-black-blue-03"
+        },
+        {
+          "name": "Pearl Metallic White + Metallic Red",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-168971-updated-pulsar-150-sd-white01"
+        },
+        {
+          "name": "Black Gold",
+          "hex": "#FF0000"
+        },
+        {
+          "name": "Ebony Black + Magenta red",
+          "hex": "#E2302A",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-143174-home-pulsar-150-td-black-red01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SD Single Seat",
+          "priceExShowroom": 116295,
+          "engine": "149.50 cc",
+          "power": "14 PS @ 8500 rpm",
+          "torque": "13.25 Nm @ 6500 rpm",
+          "transmission": "5 speed"
+        },
+        {
+          "name": "TD Single Seat",
+          "priceExShowroom": 123328,
+          "engine": "149.50 cc",
+          "power": "14 PS @ 8500 rpm",
+          "torque": "13.25 Nm @ 6500 rpm",
+          "transmission": "5 speed"
+        },
+        {
+          "name": "TD Split Seat",
+          "priceExShowroom": 124449,
+          "engine": "149.50 cc",
+          "power": "14 PS @ 8500 rpm",
+          "torque": "13.25 Nm @ 6500 rpm",
+          "transmission": "5 speed"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "149.50 cc",
+          "Max Power": "14 PS @ 8500 rpm",
+          "Max Torque": "13.25 Nm @ 6500 rpm",
+          "Transmission": "5 speed"
+        },
+        "Safety": {
+          "ABS": "Single Channel ABS"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "15 L",
+          "Kerb Weight": "148 kg",
+          "Ground Clearance": "165 mm",
+          "Seat Height": "790 mm (Single Seat)",
+          "Wheelbase": "1320 mm",
+          "Tyre Size": "Front: 80/100-17-TL, Rear: 100/90-17-TL"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "5\" LCD Display"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-pulsar-n160",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"SD Single Seat\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134039-sd-usd-single-seat-black-01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134261-pulsar-n160-sd-usd-single-seat-white01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Pearl Metallic White",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134099-pulsar-n160-sd-usd-single-seat-grey01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Polar Sky Blue",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-133241-pulsar-n160-td-usd-single-seat-red01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in Racing Red",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-133323-pulsar-n160-td-usd-single-seat-white01",
+          "type": "exterior",
+          "alt": "Bajaj SD Single Seat in White",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Brooklyn Black",
+          "hex": "#231F20",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134039-sd-usd-single-seat-black-01"
+        },
+        {
+          "name": "Pearl Metallic White",
+          "hex": "#F8F6F0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134261-pulsar-n160-sd-usd-single-seat-white01"
+        },
+        {
+          "name": "Polar Sky Blue",
+          "hex": "#B3E0E7",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-134099-pulsar-n160-sd-usd-single-seat-grey01"
+        },
+        {
+          "name": "Racing Red",
+          "hex": "#E2302A",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-133241-pulsar-n160-td-usd-single-seat-red01"
+        },
+        {
+          "name": "White",
+          "hex": "#FAF9F6",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-133323-pulsar-n160-td-usd-single-seat-white01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "SD Single Seat",
+          "priceExShowroom": 122106,
+          "engine": "164.82 cc",
+          "power": "16 Ps @ 8750 rpm",
+          "torque": "14.65 Nm @ 6000 rpm",
+          "transmission": "5 Speed"
+        },
+        {
+          "name": "TD Single Seat",
+          "priceExShowroom": 125104,
+          "engine": "164.82 cc",
+          "power": "16 Ps @ 8750 rpm",
+          "torque": "14.65 Nm @ 6000 rpm",
+          "transmission": "5 Speed"
+        },
+        {
+          "name": "TD Split Seat",
+          "priceExShowroom": 131771,
+          "engine": "164.82 cc",
+          "power": "16 Ps @ 8750 rpm",
+          "torque": "14.65 Nm @ 6000 rpm",
+          "transmission": "5 Speed"
+        },
+        {
+          "name": "S Single Seat",
+          "priceExShowroom": 134609,
+          "engine": "164.9 cc",
+          "power": "18.5 Ps @ 9500rpm",
+          "torque": "14.4 Nm @ 8000rpm",
+          "transmission": "5 Speed"
+        },
+        {
+          "name": "SS Split Seat",
+          "priceExShowroom": 143765,
+          "engine": "164.9 cc",
+          "power": "18.5 Ps @ 9500rpm",
+          "torque": "14.4 Nm @ 8000rpm",
+          "transmission": "5 Speed"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "164.82 cc",
+          "Max Power": "16 Ps @ 8750 rpm",
+          "Max Torque": "14.65 Nm @ 6000 rpm",
+          "Transmission": "5 Speed"
+        },
+        "Safety": {
+          "ABS": "1CH ABS with Ride Modes"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "14 L",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "148 kg",
+          "Seat Height": "795 mm",
+          "Wheelbase": "1348 mm",
+          "Tyre Size": "Front: 100/80-17, MT 2.15x17, Rear: 130/70-17, MT 3.00x17"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Reverse Monochrome LCD with TBT Navigation"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-pulsar-n250",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"N250 SS\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188570-n250ss-brooklyn-black-01",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188578-n250ss-brooklyn-black-03",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188594-n250ss-brooklyn-black-05",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188524-n250ss-brooklyn-black-07",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188531-n250ss-brooklyn-black-09",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188540-n250ss-brooklyn-black-11",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188549-n250ss-brooklyn-black-13",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188555-n250ss-brooklyn-black-15",
+          "type": "exterior",
+          "alt": "Bajaj N250 SS in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Brooklyn Black",
+          "hex": "#231F20",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188570-n250ss-brooklyn-black-01"
+        },
+        {
+          "name": "Pearl Metallic White",
+          "hex": "#F8F6F0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188515-n250ss-pearl-metallic-white-01"
+        },
+        {
+          "name": "Fiery Red Orange",
+          "hex": "#B35213",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188696-n250ss-fiery-red-orange-01"
+        },
+        {
+          "name": "Atlantic Blue",
+          "hex": "#008997",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188617-n250ss-atlantic-blue-01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "N250 SS",
+          "priceExShowroom": 159406,
+          "engine": "249 cc",
+          "power": "25 PS @ 9400 rpm",
+          "torque": "22 Nm @ 7500 rpm",
+          "transmission": "6 speed manual"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "249 cc",
+          "Max Power": "25 PS @ 9400 rpm",
+          "Max Torque": "22 Nm @ 7500 rpm",
+          "Transmission": "6 speed manual"
+        },
+        "Safety": {
+          "ABS": "ABS + EMS (ETB)"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "14 L",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "165 kg",
+          "Seat Height": "795 mm",
+          "Wheelbase": "1351 mm",
+          "Tyre Size": "Front: 110/70-17 TL, Rear: 140/70-R17 TL"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "5 inch TFT (Sport Shift, Traction Control, Adjustable Lever, USB Type C, Hazard Switch)"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-pulsar-ns200",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"Pulsar NS200\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188056-ns200-premium-nardo-grey-01",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188073-ns200-premium-nardo-grey-03",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188054-ns200-premium-nardo-grey-05",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188060-ns200-premium-nardo-grey-07",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188063-ns200-premium-nardo-grey-09",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188076-ns200-premium-nardo-grey-11",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188080-ns200-premium-nardo-grey-13",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188085-ns200-premium-nardo-grey-15",
+          "type": "exterior",
+          "alt": "Bajaj Pulsar NS200 in Nardo Grey",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Nardo Grey",
+          "hex": "#C0C6C8",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188056-ns200-premium-nardo-grey-01"
+        },
+        {
+          "name": "Ebony Black Racing Red",
+          "hex": "#1B1B1B",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188175-ns200-premium-ebony-black-racing-red-01"
+        },
+        {
+          "name": "Pearl Metallic White",
+          "hex": "#F8F6F0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-188105-ns200-premium-pearl-metallic-white-01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Pulsar NS200",
+          "priceExShowroom": 160374,
+          "engine": "199.5 cc",
+          "power": "24.5 PS @ 9750 rpm",
+          "torque": "18.74 Nm @ 8000 rpm",
+          "transmission": "6-speed"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "199.5 cc",
+          "Max Power": "24.5 PS @ 9750 rpm",
+          "Max Torque": "18.74 Nm @ 8000 rpm",
+          "Transmission": "6-speed"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "12 L",
+          "Ground Clearance": "168 mm",
+          "Kerb Weight": "158 kg",
+          "Seat Height": "805 mm",
+          "Wheelbase": "1363 mm",
+          "Width": "804 mm",
+          "Length": "2017 mm",
+          "Tyre Size": "Front: 100/80-17 52 P, Rear: 130/70-R17 62 P"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Digital (LCD)"
+        }
+      }
+    },
+    {
+      "slug": "bajaj-pulsar-ns400z",
+      "found": true,
+      "sourceUrl": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z",
+      "notes": "Prices are Delhi ex-showroom (esrp) from the site's /api/product-prices. Vehicle-level specs are from the \"NS400z\" variant. Gallery images are frames of the OEM image carousel for one colour.",
+      "images": [
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140360-ns400z-black-01",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140356-ns400z-black-03",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140364-ns400z-black-05",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140365-ns400z-black-07",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140375-ns400z-black-09",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140376-ns400z-black-11",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140381-ns400z-black-13",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        },
+        {
+          "url": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140403-ns400z-black-15",
+          "type": "exterior",
+          "alt": "Bajaj NS400z in Brooklyn Black",
+          "sourcePage": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Brooklyn Black",
+          "hex": "#231F20",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140360-ns400z-black-01"
+        },
+        {
+          "name": "Glossy Racing Red",
+          "hex": "#ED0000",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140493-ns400z-red-01"
+        },
+        {
+          "name": "Pewter Grey",
+          "hex": "#C0C0C0",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140419-ns400z-grey-01"
+        },
+        {
+          "name": "Pearl Metallic White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-140590-ns400z-white-01"
+        }
+      ],
+      "variants": [
+        {
+          "name": "NS400z",
+          "priceExShowroom": 192254,
+          "engine": "350 cc",
+          "power": "40.6 PS @ 9000 rpm",
+          "torque": "33 Nm @ 7500 rpm",
+          "transmission": "6 speed + Quick Shifter (Sport shift), Assist & Slipper Clutch"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "350 cc",
+          "Max Power": "40.6 PS @ 9000 rpm",
+          "Max Torque": "33 Nm @ 7500 rpm",
+          "Transmission": "6 speed + Quick Shifter (Sport shift), Assist & Slipper Clutch"
+        },
+        "Safety": {
+          "ABS": "Dual Channel ABS (with Off-road ABS mode)",
+          "Traction Control": "Electronic Traction Control (Switchable in Sport & Offroad)"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "12 L",
+          "Ground Clearance": "165 mm",
+          "Kerb Weight": "174 kg",
+          "Seat Height": "805 mm",
+          "Wheelbase": "1344 mm",
+          "Tyre Size": "Front: 110/70 ZR17 M/C 54W, TL, Rear: 150/60 ZR17 M/C 66W, TL"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "Bonded Glass Digital Display (LCD)"
+        }
+      }
+    }
+  ]
+}

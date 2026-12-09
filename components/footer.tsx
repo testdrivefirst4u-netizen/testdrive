@@ -123,7 +123,7 @@ function NewsletterForm() {
             Get the best auto deals, news & launches
           </h3>
           <p className='text-blue-200 text-sm'>
-            Join 5 lakh+ subscribers. No spam — just the good stuff.
+            Subscribe to our newsletter. No spam — just the good stuff.
           </p>
         </div>
 
@@ -132,9 +132,9 @@ function NewsletterForm() {
           {sent ? (
             <div className='flex flex-col items-center gap-2 bg-white/10 rounded-2xl p-5 text-center'>
               <CheckCircle2 className='w-7 h-7 text-emerald-400' />
-              <p className='text-white font-semibold'>You're subscribed!</p>
+              <p className='text-white font-semibold'>Check your inbox</p>
               <p className='text-blue-200 text-xs'>
-                Thanks, we'll keep you in the loop.
+                We've sent a link to confirm your subscription.
               </p>
             </div>
           ) : (
@@ -225,13 +225,6 @@ export function Footer() {
 
             {/* Contact pills */}
             <div className='flex flex-wrap gap-2'>
-              <a
-                href='tel:+911800123456'
-                className='flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl px-3.5 py-2 text-sm transition-all'
-              >
-                <Phone className='w-3.5 h-3.5 text-blue-400' />
-                <span className='text-slate-200 text-xs'>1800-123-4567</span>
-              </a>
               <a
                 href='mailto:support@testdrivefirst.com'
                 className='flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl px-3.5 py-2 text-sm transition-all'
@@ -345,10 +338,10 @@ export function Footer() {
               <HeartHandshake className='w-5 h-5 text-blue-400 flex-shrink-0' />
               <div>
                 <p className='text-xs font-semibold text-white'>
-                  Trusted by 1M+ users
+                  Research before you buy
                 </p>
                 <p className='text-[10px] text-slate-400 mt-0.5'>
-                  Verified dealers · Certified vehicles
+                  Compare prices, specs and book a test drive
                 </p>
               </div>
             </div>

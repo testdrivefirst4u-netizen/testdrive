@@ -1,6 +1,5 @@
 "use client"
 
-import Link from "next/link"
 import { visualStories } from "@/data/visualStories"
 
 export default function VisualStoriesPage(){
@@ -15,17 +14,14 @@ Car Visual Stories
 
 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
 
+{/* No /visual-stories/[id] route exists, so stories are not linked. */}
 {visualStories.map((story)=>(
-  
-<Link
-href={`/visual-stories/${story.id}`}
-key={story.id}
->
 
-<div className="relative rounded-xl overflow-hidden">
+<div key={story.id} className="relative rounded-xl overflow-hidden">
 
 <img
 src={story.thumbnail}
+alt={story.title}
 className="h-[250px] w-full object-cover"
 />
 
@@ -34,8 +30,6 @@ className="h-[250px] w-full object-cover"
 </div>
 
 </div>
-
-</Link>
 
 ))}
 

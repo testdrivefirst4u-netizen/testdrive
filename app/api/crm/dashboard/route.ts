@@ -1,10 +1,11 @@
 import { NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
+import { hasRole, CRM_ROLES } from "@/lib/roles";
 import { prisma } from "@/lib/prisma";
 
 export async function GET() {
   const session = await auth();
-  if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  if (!session || !hasRole(session, CRM_ROLES)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const role   = (session.user as any).role as string;
   const userId = (session.user as any).id as string;
 

@@ -66,12 +66,12 @@ export default function EvPage() {
           {EV_HIGHLIGHTS.map((h) => {
             const Icon = h.icon;
             return (
-              <div key={h.label} className="bg-white border border-gray-100 rounded-xl p-4">
+              <div key={h.label} className="bg-white border border-slate-100 rounded-xl p-4">
                 <div className={`w-9 h-9 rounded-lg flex items-center justify-center mb-3 ${h.color}`}>
                   <Icon className="w-5 h-5" />
                 </div>
                 <p className="font-semibold text-sm text-slate-900">{h.label}</p>
-                <p className="text-xs text-gray-500 mt-0.5">{h.desc}</p>
+                <p className="text-xs text-slate-500 mt-0.5">{h.desc}</p>
               </div>
             );
           })}

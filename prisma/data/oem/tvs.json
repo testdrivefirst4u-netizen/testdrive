@@ -1,0 +1,700 @@
+{
+  "brand": "tvs",
+  "oemSite": "https://www.tvsmotor.com/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "tvs-apache-rr-310",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/rr-310",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from the model page spec section. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/black-bike.png",
+          "type": "gallery",
+          "alt": "TVS Apache RR310 image",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/assets/img/brands/apche-rr310/TVS-Apache-RR310-Wallpaper-2.jpg",
+          "type": "gallery",
+          "alt": "TVS Apache RR310 image",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/rr-310"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Titanium Black"
+        },
+        {
+          "name": "Racing Red"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Apache RR 310 Racing Red Base without QuickShifter",
+          "priceExShowroom": 267190
+        },
+        {
+          "name": "Apache RR 310 Racing Red Base",
+          "priceExShowroom": 284190
+        },
+        {
+          "name": "Apache RR 310 Bomber Grey Base",
+          "priceExShowroom": 287790
+        },
+        {
+          "name": "RR 310 Black Diamond Edition Base",
+          "priceExShowroom": 288790
+        },
+        {
+          "name": "Apache RR 310 Glossy Black RR 310 Anniversary Edition",
+          "priceExShowroom": 334040
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "312.2cc",
+          "Max Power": "Sport and Track mode - 28 kW@9800 engine rpm (38 PS@9800 engine rpm)",
+          "Max Torque": "Sport and Track mode - 29 Nm@7900 engine rpm",
+          "Transmission": "6 speed",
+          "Top Speed": "164 km/h - Sport and Track mode"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "5\" TFT screen connected cluster"
+        },
+        "Dimensions": {
+          "Height": "1135 mm",
+          "Length": "2001 mm",
+          "Width": "786 mm",
+          "Wheelbase": "1365 mm",
+          "Ground Clearance": "180 mm",
+          "Seat Height": "810 mm",
+          "Kerb Weight": "174 kg",
+          "Fuel Tank Capacity": "11 l",
+          "Tyre Size": "Front: 110/70-ZR17 M/C 54W Tubeless, Rear: 150/60-ZR17 M/C 66W Tubeless"
+        }
+      }
+    },
+    {
+      "slug": "tvs-apache-rtr-160-4v",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from the model page spec section. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/Brand-Pages/Apache/Price/160-4V-Red-Bike.png",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 160 4V image",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Arctic Teal"
+        },
+        {
+          "name": "Racing Red"
+        },
+        {
+          "name": "Marine Blue"
+        },
+        {
+          "name": "Matte Black"
+        },
+        {
+          "name": "Granite Grey"
+        },
+        {
+          "name": "Pearl White"
+        },
+        {
+          "name": "Black/Red"
+        },
+        {
+          "name": "Black/Neon"
+        },
+        {
+          "name": "Black/White"
+        },
+        {
+          "name": "White/Blue"
+        },
+        {
+          "name": "White/Red"
+        }
+      ],
+      "variants": [
+        {
+          "name": "RM Disc (Black Edition)",
+          "priceExShowroom": 120190
+        },
+        {
+          "name": "Single Channel ABS",
+          "priceExShowroom": 127690
+        },
+        {
+          "name": "Dual Channel ABS with USD",
+          "priceExShowroom": 133540
+        },
+        {
+          "name": "RTR 160 4V Anniversary Edition",
+          "priceExShowroom": 139340
+        },
+        {
+          "name": "USD with TFT",
+          "priceExShowroom": 139440
+        },
+        {
+          "name": "TFT with Map Mirroring",
+          "priceExShowroom": 142240
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "159.7 cm3",
+          "Max Power": "Sport: 12.91 kW (17.55 PS) @ 9250 rpm Urban / Rain: 11.50 kW (15.64 PS) @ 8650 rpm",
+          "Max Torque": "Sport: 14.73 Nm @ 7500 rpm Urban / Rain: 14.14 Nm @ 7250 rpm",
+          "Transmission": "5 speed gear box",
+          "Top Speed": "Sport : 114 km/h. Urban/ Rain : 103 km/h"
+        },
+        "Safety": {
+          "ABS": "Dual Channel ABS with RLP (DC ABS with USD variant, TFT variant and TFT Map variant)"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "12 L",
+          "Ground Clearance": "180 mm",
+          "Height": "1050 mm (without Visor); 1111 mm (with Visor)",
+          "Length": "2035 mm",
+          "Width": "819 mm",
+          "Kerb Weight": "143 kg (Single Channel ABS variant), 146 kg (Dual Channel ABS with USD variant, TFT variant and TFT Map variant)",
+          "Seat Height": "800 mm",
+          "Wheelbase": "1357 mm",
+          "Tyre Size": "Front: 90/90-17 49P Tubeless, Rear: 130/70 R17 M/C 62P Tubeless (Radial tyre)"
+        }
+      }
+    },
+    {
+      "slug": "tvs-apache-rtr-310",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from the model page spec section. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/tvs-apache/-/media/u400-launch/plus-black.png",
+          "type": "exterior",
+          "alt": "TVS apache rtr 310 in Black",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/u400-launch/FinalImages/Style/Desktop/1037x573-Design-Philosphy.jpg",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 310 image",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        },
+        {
+          "url": "https://www.tvsmotor.com/-/media/u400-launch/FinalImages/BTOMain/BTODesktop.jpg",
+          "type": "gallery",
+          "alt": "TVS Apache RTR 310 image",
+          "sourcePage": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Black",
+          "imageUrl": "https://www.tvsmotor.com/tvs-apache/-/media/u400-launch/plus-black.png"
+        },
+        {
+          "name": "Yellow"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Apache RTR 310 Arsenal Black Base without QuickShifter",
+          "priceExShowroom": 229990
+        },
+        {
+          "name": "Apache RTR 310 Fury Yellow Base",
+          "priceExShowroom": 246990
+        },
+        {
+          "name": "Apache RTR 310 Arsenal Black Base",
+          "priceExShowroom": 247990
+        },
+        {
+          "name": "RTR 310 Black Diamond Edition Base",
+          "priceExShowroom": 249990
+        },
+        {
+          "name": "Apache RTR 310 Fiery Red Base",
+          "priceExShowroom": 252990
+        },
+        {
+          "name": "Apache RTR 310 Sepang Blue Base",
+          "priceExShowroom": 253990
+        },
+        {
+          "name": "Apache RTR 310 Anniversary Edition",
+          "priceExShowroom": 298290
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "312.12 cc",
+          "Max Power": "Sport, Track and SuperMoto mode- 35.6 PS @ 9700 rpm",
+          "Max Torque": "Sport, Track and SuperMoto mode- 28.7 Nm @6650 rpm",
+          "Transmission": "6 speed",
+          "Top Speed": "150 km/h"
+        },
+        "Infotainment": {
+          "Instrument Cluster": "5 inch TFT"
+        },
+        "Safety": {
+          "ABS": "Dual Channel",
+          "Traction Control": "Yes"
+        },
+        "Dimensions": {
+          "Height": "1154 ± 10 mm",
+          "Length": "1991 ± 20 mm",
+          "Width": "831 ± 5 mm",
+          "Wheelbase": "1358 ± 12 mm",
+          "Ground Clearance": "180 ± 5 mm (Unladen)",
+          "Seat Height": "800 ± 10 mm",
+          "Kerb Weight": "169 kg",
+          "Fuel Tank Capacity": "11 ± 0.5 L",
+          "Tyre Size": "Front: 110/70-R17 Tubeless, Rear: 150/60-R17"
+        }
+      }
+    },
+    {
+      "slug": "tvs-jupiter",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from the model page spec section. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [],
+      "colours": [
+        {
+          "name": "Dawn Blue Matte"
+        },
+        {
+          "name": "Galactic Copper Matte"
+        },
+        {
+          "name": "Starlight Blue Gloss"
+        },
+        {
+          "name": "Stardust Black Matte"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DRUM",
+          "priceExShowroom": 74700
+        },
+        {
+          "name": "DRUM ALLOY",
+          "priceExShowroom": 79725
+        },
+        {
+          "name": "DRUM SXC",
+          "priceExShowroom": 84925
+        },
+        {
+          "name": "DISC SXC",
+          "priceExShowroom": 87525
+        },
+        {
+          "name": "Dual Tone",
+          "priceExShowroom": 90525
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "113.3 cc",
+          "Max Power": "5.9kW @ 6500 rpm",
+          "Max Torque": "9.8Nm @ 5000rpm (with Assist)",
+          "Transmission": "CVT Automatic"
+        },
+        "Dimensions": {
+          "Length": "1848 mm",
+          "Width": "665 mm",
+          "Height": "1158 mm",
+          "Wheelbase": "1275 mm",
+          "Ground Clearance": "163 mm",
+          "Kerb Weight": "105 Kg",
+          "Fuel Tank Capacity": "5.1 Ltrs"
+        }
+      }
+    },
+    {
+      "slug": "tvs-ntorq-125",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from https://www.tvsmotor.com/tvs-ntorq/technical-specification. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [
+        {
+          "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/TVSv2/Booking-Cancellation/Ntorq_Ntorq-XT_Neon.png",
+          "type": "exterior",
+          "alt": "TVS ntorq 125 in Neon",
+          "sourcePage": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Midnight Black"
+        },
+        {
+          "name": "Spiti White"
+        },
+        {
+          "name": "Nardo Grey"
+        },
+        {
+          "name": "Blaze Blue"
+        },
+        {
+          "name": "Race red"
+        },
+        {
+          "name": "Dark Black"
+        },
+        {
+          "name": "Inferno Red"
+        },
+        {
+          "name": "Drift Blue"
+        },
+        {
+          "name": "Rush Green"
+        },
+        {
+          "name": "Stealth Black"
+        },
+        {
+          "name": "Lightning Gray"
+        },
+        {
+          "name": "Iron Man"
+        },
+        {
+          "name": "Neon",
+          "imageUrl": "https://www.tvsmotor.com/commuter/tvs-ntorq/-/media/TVSv2/Booking-Cancellation/Ntorq_Ntorq-XT_Neon.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Disc",
+          "priceExShowroom": 84850
+        },
+        {
+          "name": "Race Edition",
+          "priceExShowroom": 90300
+        },
+        {
+          "name": "Super Squad Edition",
+          "priceExShowroom": 94400
+        },
+        {
+          "name": "Race XP",
+          "priceExShowroom": 96023
+        },
+        {
+          "name": "XT",
+          "priceExShowroom": 103000
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "124.8 cc (3V)",
+          "Max Power": "7 KW @7000 RPM",
+          "Max Torque": "10.6 Nm @ 5500 RPM"
+        },
+        "Dimensions": {
+          "Length": "1861 mm",
+          "Width": "710 mm",
+          "Height": "1164 mm",
+          "Wheelbase": "1285mm",
+          "Ground Clearance": "155mm",
+          "Kerb Weight": "111 Kg",
+          "Fuel Tank Capacity": "5.8 litre",
+          "Tyre Size": "Front: Tubeless 100/80-12, Rear: Tubeless 110/80-12"
+        }
+      }
+    },
+    {
+      "slug": "tvs-raider-125",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-raider",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from https://www.tvsmotor.com/tvs-raider/specifications. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases.",
+      "images": [],
+      "colours": [
+        {
+          "name": "Nitro Green"
+        },
+        {
+          "name": "Striking Red"
+        },
+        {
+          "name": "Metallic Blue"
+        },
+        {
+          "name": "Doomsday"
+        },
+        {
+          "name": "Deadpool"
+        },
+        {
+          "name": "Wolverine"
+        },
+        {
+          "name": "Black Panther"
+        },
+        {
+          "name": "Iron Man"
+        },
+        {
+          "name": "Nardo Grey"
+        },
+        {
+          "name": "Wicked Black"
+        },
+        {
+          "name": "Blazing Blue"
+        },
+        {
+          "name": "Mercury Grey"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Drum",
+          "priceExShowroom": 84990
+        },
+        {
+          "name": "SINGLE SEAT",
+          "priceExShowroom": 90800
+        },
+        {
+          "name": "iGO",
+          "priceExShowroom": 95350
+        },
+        {
+          "name": "SPLIT SEAT",
+          "priceExShowroom": 95350
+        },
+        {
+          "name": "SSE",
+          "priceExShowroom": 97250
+        },
+        {
+          "name": "SXC DD",
+          "priceExShowroom": 101050
+        },
+        {
+          "name": "TFT DD",
+          "priceExShowroom": 103900
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "124.8 cc",
+          "Max Power": "8.37kW @ 7500 rpm",
+          "Max Torque": "11.2Nm @ 6000 rpm",
+          "Transmission": "5 speed"
+        },
+        "Dimensions": {
+          "Length": "2070 mm",
+          "Height": "1028 mm",
+          "Width": "785 mm",
+          "Wheelbase": "1326 mm",
+          "Ground Clearance": "180 mm (unladen)",
+          "Kerb Weight": "123 KG (SSE , iGO, Split Seat)",
+          "Fuel Tank Capacity": "10 litre",
+          "Tyre Size": "Front: •90/90-17 Tubeless,49 P (TFT DD and SXC DD), Rear: •120/70-17 Tubeless, 57 P (TFT DD and SXC DD) • 100/90-17 Tubeless, 55 P"
+        }
+      }
+    },
+    {
+      "slug": "tvs-ronin",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-ronin",
+      "notes": "Variant prices are Delhi ex-showroom from the site's /api/GetVehicleDetails (stateCode 420000006 = Delhi); entries without a variant name were skipped. Specs from https://www.tvsmotor.com/tvs-ronin/compare. No colour picker with names found on the page.",
+      "images": [],
+      "colours": [],
+      "variants": [
+        {
+          "name": "TVS RONIN – BASE LIGHTNING BLACK",
+          "priceExShowroom": 131540
+        },
+        {
+          "name": "TVS RONIN – BASE MAGMA RED",
+          "priceExShowroom": 133240
+        },
+        {
+          "name": "TVS RONIN - AGONDA EDITION",
+          "priceExShowroom": 135040
+        },
+        {
+          "name": "TVS RONIN – BASE+ DESERT MIRAGE",
+          "priceExShowroom": 143740
+        },
+        {
+          "name": "TVS RONIN – BASE+ SUNLIT YELLOW",
+          "priceExShowroom": 143740
+        },
+        {
+          "name": "TVS RONIN – MID GLACIER SILVER",
+          "priceExShowroom": 152790
+        },
+        {
+          "name": "TVS RONIN – MID CHARCOAL EMBER",
+          "priceExShowroom": 154090
+        },
+        {
+          "name": "TVS RONIN – TOP NIMBUS GREY",
+          "priceExShowroom": 164890
+        },
+        {
+          "name": "TVS RONIN – TOP MIDNIGHT BLUE",
+          "priceExShowroom": 164890
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "225.9 cc",
+          "Max Power": "15.01 kW (20.4 PS) @ 7750 rpm",
+          "Max Torque": "19.93Nm @ 3750 rpm",
+          "Transmission": "5 gears"
+        },
+        "Safety": {
+          "ABS": "Single Channel ABS"
+        },
+        "Dimensions": {
+          "Length": "2040 mm",
+          "Width": "805 mm",
+          "Height": "1170 mm",
+          "Wheelbase": "1357 mm",
+          "Ground Clearance": "181 mm",
+          "Seat Height": "795 mm",
+          "Kerb Weight": "159 kg",
+          "Fuel Tank Capacity": "14 litres",
+          "Tyre Size": "Front: 110/70 -17 Tubeless, Rear: 130/70 - 17 Tubeless"
+        }
+      }
+    },
+    {
+      "slug": "tvs-star-city-plus",
+      "found": false,
+      "sourceUrl": "https://www.tvsmotor.com/tvs-star-city-plus",
+      "notes": "not listed on OEM India site (/tvs-star-city-plus now redirects to the TVS Radeon page; Star City+ is absent from the product menu)",
+      "images": [],
+      "colours": [],
+      "variants": [],
+      "specs": {}
+    },
+    {
+      "slug": "tvs-iqube",
+      "found": true,
+      "sourceUrl": "https://www.tvsmotor.com/electric-scooters/tvs-iqube",
+      "notes": "No ex-showroom price shown (site lists only EMI/\"starting from\" figures without stating ex-showroom). Specs from https://www.tvsmotor.com/electric-scooters/tvs-iqube/tvs-iqube-3-5-kwh-variant-details. Most TVS Sitecore (/-/media/) images are served as application/octet-stream, so they fail the image content-type check and were left out; colours without imageUrl are those cases. Single-valued specs (range, power, dimensions etc.) are from the iQube 3.5 kWh variant details page.",
+      "images": [],
+      "colours": [
+        {
+          "name": "Pearl White"
+        },
+        {
+          "name": "Walnut Brown"
+        },
+        {
+          "name": "Titanium Grey"
+        },
+        {
+          "name": "Copper Brown Beige"
+        },
+        {
+          "name": "Starlight Blue Beige"
+        },
+        {
+          "name": "Aurora Green"
+        },
+        {
+          "name": "Magnifecence Purple Biege"
+        },
+        {
+          "name": "Harlequin Blue Beige"
+        },
+        {
+          "name": "Mercury Grey"
+        },
+        {
+          "name": "Titanium Grey Matte"
+        },
+        {
+          "name": "Starlight Blue Glossy"
+        }
+      ],
+      "variants": [
+        {
+          "name": "TVS iQube 2.3 kWh",
+          "fuelType": "Electric",
+          "range": "114 km (IDC)"
+        },
+        {
+          "name": "TVS iQube 3.1 kWh",
+          "fuelType": "Electric",
+          "range": "123 km (IDC)"
+        },
+        {
+          "name": "TVS iQube 3.5 kWh",
+          "fuelType": "Electric",
+          "range": "145 km (IDC)"
+        },
+        {
+          "name": "TVS iQube MillionR Edition",
+          "fuelType": "Electric",
+          "range": "145 km (IDC)"
+        },
+        {
+          "name": "TVS iQube S 4.7 kWh",
+          "fuelType": "Electric",
+          "range": "175 km (IDC)"
+        },
+        {
+          "name": "TVS iQube ST 5.3 kWh",
+          "fuelType": "Electric",
+          "range": "212 km (IDC)"
+        },
+        {
+          "name": "TVS iQube ST (Android Auto)",
+          "fuelType": "Electric",
+          "range": "212 km (IDC)"
+        }
+      ],
+      "specs": {
+        "Battery & Range": {
+          "Battery Capacity": "2.3 kWh (iQube 2.3 kWh) / 3.1 kWh (iQube 3.1 kWh) / 3.5 kWh (iQube 3.5 kWh) / 3.5 kWh (iQube MillionR Edition) / 4.7 kWh (iQube S 4.7 kWh) / 5.3 kWh (iQube ST 5.3 kWh) / 5.3 kWh (iQube ST (Android Auto))",
+          "Claimed Range": "145 km",
+          "Motor Power": "3 kW"
+        },
+        "Infotainment": {
+          "Navigation": "Turn-by-turn (powered by Google)"
+        },
+        "Performance": {
+          "Top Speed": "82 km/h",
+          "Max Power": "4.4 kW",
+          "Max Torque": "140 Nm",
+          "Fuel Type": "Electric"
+        },
+        "Dimensions": {
+          "Kerb Weight": "119.1 kg",
+          "Length": "1805 mm",
+          "Width": "645 mm",
+          "Height": "1140 mm",
+          "Ground Clearance": "157 mm",
+          "Seat Height": "770 mm",
+          "Wheelbase": "1301 mm"
+        }
+      }
+    }
+  ]
+}

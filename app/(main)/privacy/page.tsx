@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, Shield } from "lucide-react";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Walley by Broaddcast",
-  description: "Read Walley's privacy policy — how we collect, use, and protect your data.",
-};
+export const metadata: Metadata = buildMetadata({
+  title: "Privacy Policy | TestDriveFirst",
+  description: "Read TestDriveFirst's privacy policy — how we collect, use, and protect your data.",
+  canonicalPath: "/privacy",
+});
 
 const SECTIONS = [
   {
@@ -42,7 +44,7 @@ const SECTIONS = [
   },
   {
     title: "9. Contact Us",
-    body: `For privacy-related questions or to exercise your rights, contact us at:\nBroaddcast Technologies Pvt. Ltd.\nEmail: privacy@broaddcast.com\nPhone: 1800-123-4567\nHyderabad, Telangana, India`,
+    body: `For privacy-related questions or to exercise your rights, contact us at:\nBroaddcast Technologies Pvt. Ltd.\nEmail: privacy@broaddcast.com\nHyderabad, Telangana, India`,
   },
 ];
 
@@ -65,23 +67,23 @@ export default function PrivacyPage() {
       </div>
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12">
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-7 sm:p-10 space-y-8">
-          <p className="text-sm text-gray-500 leading-relaxed border-b border-gray-100 pb-6">
-            This Privacy Policy describes how Broaddcast Technologies Pvt. Ltd. (&quot;Walley&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) collects, uses, and shares information when you use our website at testdrivefirst.com and related services.
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-7 sm:p-10 space-y-8">
+          <p className="text-sm text-slate-500 leading-relaxed border-b border-slate-100 pb-6">
+            This Privacy Policy describes how Broaddcast Technologies Pvt. Ltd. (&quot;TestDriveFirst&quot;, &quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) collects, uses, and shares information when you use our website at testdrivefirst.com and related services.
           </p>
           {SECTIONS.map((s) => (
             <div key={s.title}>
-              <h2 className="font-bold text-gray-900 text-base mb-2">{s.title}</h2>
-              <p className="text-sm text-gray-500 leading-relaxed whitespace-pre-line">{s.body}</p>
+              <h2 className="font-bold text-slate-900 text-base mb-2">{s.title}</h2>
+              <p className="text-sm text-slate-500 leading-relaxed whitespace-pre-line">{s.body}</p>
             </div>
           ))}
         </div>
 
         <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
-          <Link href="/terms" className="text-sm font-semibold text-blue-600 hover:text-blue-700 text-center">
+          <Link href="/terms" className="text-sm font-semibold text-blue-700 hover:text-blue-800 text-center">
             Read Terms of Service →
           </Link>
-          <Link href="/contact" className="text-sm font-semibold text-gray-500 hover:text-gray-700 text-center">
+          <Link href="/contact" className="text-sm font-semibold text-slate-500 hover:text-slate-700 text-center">
             Contact Us
           </Link>
         </div>

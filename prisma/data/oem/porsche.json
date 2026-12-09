@@ -1,0 +1,740 @@
+{
+  "brand": "porsche",
+  "oemSite": "https://www.porsche.com/india/",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "porsche-911",
+      "found": true,
+      "sourceUrl": "https://www.porsche.com/middle-east/_india_/models/911/",
+      "notes": "Variant prices are the \"From ₹… incl. VAT\" figures shown on the official Porsche India model-range page (porsche.com/india redirects to porsche.com/middle-east/_india_/). Specs are from the official Technical Data section of the base-variant page (911 Carrera).",
+      "images": [
+        {
+          "url": "https://a.storyblok.com/f/322327/2616x712/5d81165a01/cz25w01ix0010911-carrera-side.png/m/2616x712/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera in Lugano Blue in profile/side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1720x1210/c6b3d109aa/cz25w01ix0011911-carrera-front.png/m/1720x1210/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera in Lugano Blue. Front view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3840x1236/e341855725/cz25w01ox0002-911-carrera-rear.jpg/m/2560x822/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo driving on a road. Front view from the front.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1500x792/4641af114e/cz20v00gr0044-911-carrera-engine.png/m/750x396/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1700x1300/e9ef1383b4/cz25w12ox0002-911-carrera-gts-side.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo in front of a Dark Grey wall. Side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1700x1300/4696d6ccc2/cz25w12ox0004-911-carrera-gts-rear.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo driving on a road. Rear and side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3165x1779/f14357c75c/cz25w12id0003-911-carrera-gts-assistance-systems.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo. View of the front with the sensors for the assistance systems.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3165x1779/852fd9990e/cz25w12id0004-911-carrera-gts-liftsystem.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo. Side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3600x2024/d912fbe8f6/cz27w12id0007-eu-911-carrera-gts-curved-display.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Interior of the Porsche 911 Carrera GTS. View of the instrument cluster or curved display.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3165x1779/4695f64065/cz25w16id0013-911-carrera-gts-fond.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Interior of the Porsche 911 Carrera GTS. View of the cover of the removed rear seat assembly.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/664x484/38612892eb/cz25w12od0006-911-carrera-gts-front.jpg/m/645x484/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo driving on a road. Front and side views from the front.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/664x484/c9a522133d/cz25w12od0007-911-carrera-gts-driving.jpg/m/645x484/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche 911 Carrera GTS in Slate Grey Neo driving on a road. View of rear end from behind.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/911/carrera-models/911-carrera/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Porsche 911 Carrera",
+          "priceExShowroom": 21129000,
+          "fuelType": "Petrol",
+          "transmission": "PDK (Automatic)",
+          "engine": null,
+          "power": "290 kW / 394 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche 911 Carrera 4 GTS",
+          "priceExShowroom": 28214000,
+          "fuelType": "Petrol",
+          "transmission": "PDK (Automatic)",
+          "engine": null,
+          "power": "398 kW / 541 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche 911 GT3",
+          "priceExShowroom": 33260000,
+          "fuelType": "Petrol",
+          "transmission": "PDK (Automatic)",
+          "engine": null,
+          "power": "375 kW / 510 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche 911 Turbo S",
+          "priceExShowroom": 38249000,
+          "fuelType": "Petrol",
+          "transmission": "PDK (Automatic)",
+          "engine": null,
+          "power": "523 kW / 711 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2981 cc",
+          "Max Power": "290 kW / 394 PS",
+          "Max Torque": "450 Nm",
+          "Transmission": "8-speed PDK",
+          "Fuel Type": "Petrol",
+          "Top Speed": "294 km/h",
+          "Drivetrain": "Rear-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4,542 mm",
+          "Width": "1,852 mm",
+          "Height": "1,302 mm",
+          "Wheelbase": "2,450 mm",
+          "Ground Clearance": "122 mm",
+          "Boot Space": "135 l (front)",
+          "Kerb Weight": "1,520 kg (DIN)",
+          "Tyre Size": "Front 235/40 ZR 19, rear 295/35 ZR 20"
+        }
+      }
+    },
+    {
+      "slug": "porsche-cayenne",
+      "found": true,
+      "sourceUrl": "https://www.porsche.com/middle-east/_india_/models/cayenne/",
+      "notes": "Variant prices are the \"From ₹… incl. VAT\" figures shown on the official Porsche India model-range page (porsche.com/india redirects to porsche.com/middle-east/_india_/). Specs are from the official Technical Data section of the base-variant page (Cayenne). The Cayenne range page also lists Cayenne Electric variants, included here as variants.",
+      "images": [
+        {
+          "url": "https://a.storyblok.com/f/322327/7680x4320/b2db29b8be/cayenne-range-parking-desktop.jpg/m/2560x1440/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "A Cayenne Electric and a Cayenne S Coupé Electric are parked side by side.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/6560x3360/8a02561c28/cayenne-electric-parked-rear-desktop.jpg/m/1536x768/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Rear and side view of a Porsche Cayenne Electric.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/6560x3360/d87f17f19d/cayenne-s-parked-desktop.jpg/m/1536x768/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Cayenne S in Dolomite Silver, view of the front and side.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/6560x3360/1ce706ed9f/cayenne-gts-coupe-driving-desktop.jpg/m/1536x768/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Rear and side view of a Porsche Cayenne GTS Coupé in motion.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/9448a182e1/cayenne-electric-parked-front-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Front and side views of the Porsche Cayenne electric in Vanadium Grey Metallic.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/a8130c6528/cayenne-turbo-electric-parked-trunk-open-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Cayenne electric in Mystic Green Metallic. View of the rear with the boot open.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/b1d83ddf5a/cayenne-s-coupe-electric-parked-rear-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Cayenne S Coupé Electric in Carrara White Metallic. Side and rear views.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/c26bcca253/cayenne-turbo-coupe-electric-parked-trunk-open-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "A Porsche Cayenne Turbo Coupé in Monteverde Metallic is parked next to a building. View of the rear and side.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/6e7efc6ac9/4232x2376_vm25_09450.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Detailed view of the interior of a Porsche Cayenne Electric with a two-tone Black and Lavender interior.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/1c69017b9d/cayenne-electric-coupe-interior-seats-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "A glimpse inside a Porsche Cayenne Turbo Coupé fitted with the Interior Style Package.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/290982c4b8/4232x2376_vm23_2669.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Cayenne interior: a view of the cockpit with Porsche Driver Experience.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4232x2376/25e4b7f25d/cayenne-coupe-interior-seats-desktop.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Cayenne Coupé interior: Front view of the seats.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/cayenne/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Porsche Cayenne Electric",
+          "priceExShowroom": 17727000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "325 kW / 442 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne Turbo Electric",
+          "priceExShowroom": 22751000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "850 kW / 1,156 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne",
+          "priceExShowroom": 15118000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "260 kW / 353 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne Black Edition",
+          "priceExShowroom": 18303000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "260 kW / 353 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne GTS",
+          "priceExShowroom": 21126000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "368 kW / 500 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne Coupé",
+          "priceExShowroom": 15737000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "260 kW / 353 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne Coupé Black Edition",
+          "priceExShowroom": 18995000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "260 kW / 353 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Cayenne GTS Coupé",
+          "priceExShowroom": 21261000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "368 kW / 500 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2995 cc",
+          "Max Power": "260 kW / 353 PS",
+          "Max Torque": "500 Nm",
+          "Transmission": "8-speed automatic",
+          "Fuel Type": "Petrol",
+          "Top Speed": "248 km/h",
+          "Drivetrain": "All-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4,930 mm",
+          "Width": "1,983 mm",
+          "Height": "1,679 mm (air suspension, standard level)",
+          "Wheelbase": "2,895 mm",
+          "Ground Clearance": "212 mm (steel suspension)",
+          "Boot Space": "698 l",
+          "Kerb Weight": "2,055 kg (DIN)",
+          "Gross Vehicle Weight": "2,835 kg"
+        },
+        "Safety": {
+          "ISOFIX": "ISOFIX mounting points on outer rear seats"
+        }
+      }
+    },
+    {
+      "slug": "porsche-macan",
+      "found": true,
+      "sourceUrl": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/",
+      "notes": "Variant prices are the \"From ₹… incl. VAT\" figures shown on the official Porsche India model-range page (porsche.com/india redirects to porsche.com/middle-east/_india_/). Specs are from the official Technical Data section of the base-variant page (Macan, petrol). Variants limited to the petrol Macan; the electric Macan variants are in porsche-macan-electric.",
+      "images": [
+        {
+          "url": "https://a.storyblok.com/f/322327/9600x3040/61a44cac1e/macan-side.png/m/8000x2533/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic in profile/side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://images.porsche.com/f/285489813253582/5000x1759/12429472bf/model-95bau1-2026-side-shot_89b9eaf02a9540d494e3398b12d105e2.png/m/5000x1759/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Side shot of a Porsche Macan.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1720x1210/e778468dc9/ma22t3bix0005-macan-front.jpg/m/1720x1210/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic. Front view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2616x1472/198505d153/ma22t3box0005-macan-driving.jpg/m/2616x1471/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic driving through the city. Front and side views.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1496x1986/25c3a395d2/ma22t3box0001-kv-macan-rear-and-man.jpg/m/1489x1986/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic in the city. Rear and side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2580x1848/57259defbf/ma22t3box0002-kv-macan-side.jpg/m/2464x1848/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic on a street. Side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3840x1266/5af4bba5c8/ma22t3box0003-macan-side-desktop.jpg/m/2560x822/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic on a street in front of a gallery. Side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2250x1980/eb0e85c5d4/ma22t3bix0002-macan-front.jpg/m/760x668/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic in front of a dark background. Front and side views.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1940x1320/14d007c472/ma22t3cid0006-macan-s-cockpit.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Interior of the Porsche Macan S. View from the passenger seat into the cockpit.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1940x1320/684f6b8594/ma22t3cid0005-macan-cockpit.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Macan T interior: View into the cockpit focusing on the infotainment system.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1054x1320/bc835ae9a0/ma22t3box0005-kv-macan-driving.jpg/m/530x636/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic driving through the city. Front and side views.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3840x1266/8042ac57d4/ma22t3box0004-macan-driving.jpg/m/2560x822/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Gentian Blue Metallic driving through a city. View of side and rear end.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-models/macan/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Porsche Macan",
+          "priceExShowroom": 9109000,
+          "fuelType": "Petrol",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "195 kW / 265 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1984 cc",
+          "Max Power": "195 kW / 265 PS",
+          "Max Torque": "400 Nm",
+          "Fuel Type": "Petrol",
+          "Top Speed": "232 km/h",
+          "Drivetrain": "All-wheel drive"
+        },
+        "Dimensions": {
+          "Length": "4,726 mm",
+          "Height": "1,606 mm (air suspension, standard level)",
+          "Wheelbase": "2,807 mm",
+          "Ground Clearance": "187 mm",
+          "Boot Space": "458 l",
+          "Kerb Weight": "1,845 kg (DIN)",
+          "Gross Vehicle Weight": "2,510 kg"
+        }
+      }
+    },
+    {
+      "slug": "porsche-macan-electric",
+      "found": true,
+      "sourceUrl": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/",
+      "notes": "Variant prices are the \"From ₹… incl. VAT\" figures shown on the official Porsche India model-range page (porsche.com/india redirects to porsche.com/middle-east/_india_/). Specs are from the official Technical Data section of the base-variant page (Macan Electric). No WLTP range figure is published on the India page (shown as \"TBA\"), so range is omitted.",
+      "images": [
+        {
+          "url": "https://a.storyblok.com/f/322327/4800x1520/26287d3c57/macan-side.png/m/4800x1520/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Frozen Blue Metallic in profile/side view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://images.porsche.com/f/285489813253582/5000x1705/e48f53a7ea/model-xabaa1-2025-side-shot_bd70641c3466491e8377a67f36bb6abe.png/m/5000x1705/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Side shot of a Porsche Macan Electric.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://images.porsche.com/f/285489813253582/5000x1705/4133d54547/model-xabdc1-side-shot_a1f58711408346f4b85f9e4bcbe7dee4.png/m/5000x1705/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Side shot of a Porsche Macan 4S Electric.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://images.porsche.com/f/285489813253582/5000x1705/b8b7429f86/model-xabfd1-side-shot_e6fff63c24484089b98adbd071bb3cce.png/m/5000x1705/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Side shot of a Porsche Macan Turbo Electric.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1720x1210/390752b83a/macan-front.png/m/1720x1210/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Macan in Frozen Blue Metallic. Front view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2616x1472/aa343586de/ma24t4box0002-macan-side.jpg/m/2616x1471/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "A Porsche Macan in Frozenbluemetallic seen from the side.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1720x1232/38cfd50d31/ma24t4box0003-macan-in-city-side.jpg/m/1642x1232/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "A Porsche Macan in Frozenbluemetallic seen from the side.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1700x1300/0223b66371/ma24t4box0005-macan-driving-front.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Macan 4 in Provence driving through the suburbs. Side and front visible.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1300x1300/64283a96b5/ma24t4cod0004-macan-steering-wheel.jpg/m/760x668/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Macan 4 interior. View into the cockpit.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2512x1416/3bc688ced9/ma24t4cid0009-macan-4-cockpit.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Macan 4 interior. View into the cockpit.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2512x1416/68866639ce/ma24t4cid0008-macan-4-seats.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Macan 4 interior. View of the 14-way comfort seats.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3165x1779/1dcc3bba2b/ma24t4cid0014-macan-4-interior.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Macan 4 interior. Detailed view of the centre console.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/macan/macan-electric-models/macan-electric/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Porsche Macan Electric",
+          "priceExShowroom": 12162000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "265 kW / 360 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Macan 4S Electric",
+          "priceExShowroom": 16304000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "380 kW / 516 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Macan Turbo Electric",
+          "priceExShowroom": 17774000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "470 kW / 639 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "220 km/h",
+          "Fuel Type": "Electric",
+          "Drivetrain": "Rear-wheel drive (Macan Electric); all-wheel drive (4S, Turbo)"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "100.0 kWh (gross)",
+          "DC Fast Charging Time": "21 min (10–80%, max charging power); 33 min (10–80%, 150 kW)",
+          "AC Charging Time": "10.00 h (0–100%, 11 kW); 11.50 h (0–100%, 9.6 kW)",
+          "Motor Power": "265 kW (overboost with Launch Control)",
+          "Motor Torque": "563 Nm (with Launch Control)"
+        },
+        "Dimensions": {
+          "Length": "4,784 mm",
+          "Width": "1,938 mm",
+          "Height": "1,623 mm",
+          "Wheelbase": "2,893 mm",
+          "Ground Clearance": "185 mm",
+          "Kerb Weight": "2,220 kg (DIN)",
+          "Gross Vehicle Weight": "2,810 kg"
+        }
+      }
+    },
+    {
+      "slug": "porsche-taycan",
+      "found": true,
+      "sourceUrl": "https://www.porsche.com/middle-east/_india_/models/taycan/",
+      "notes": "Variant prices are the \"From ₹… incl. VAT\" figures shown on the official Porsche India model-range page (porsche.com/india redirects to porsche.com/middle-east/_india_/). Specs are from the official Technical Data section of the base-variant page (Taycan 4S; values for Performance Battery Plus where two batteries are listed). No WLTP range figure is shown on the India page, so range is omitted.",
+      "images": [
+        {
+          "url": "https://a.storyblok.com/f/322327/5760x1761/2ffc601f0f/eshift-feeling-desktop.jpg/m/2560x782/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Taycan",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2616x712/f688adbee3/ta24q3cix0010-taycan-4s-side.png/m/2616x712/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Porsche Taycan 4S im Profil / Seitenansicht.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1720x1210/babe2850d4/ta24q3cix0011-taycan-4s-front.png/m/1720x1210/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Front view of the Porsche Taycan 4S.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/3840x2160/ddbfabfa70/taycan-driving-front.jpg/m/3952x2223/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Front view of a moving Porsche Taycan GTS in Carmine Red.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1120x1490/f871e3fa89/taycan-driving-side.jpg/m/2250x3000/smart/filters:format(avif)",
+          "type": "exterior",
+          "alt": "Side view of a moving Porsche Taycan GTS in Carmine Red.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1700x1300/a94bdd6a4c/ta24q3eix0002-taycan-turbo-s-front.jpg/m/990x673/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Taycan Turbo S in Ice Grey Metallic in front of a dark background. Front view.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/1300x1300/79a121425c/ta24q3eix0004-taycan-turbo-s-rear.jpg/m/760x668/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Taycan Turbo S in Ice Grey Metallic in front of a dark background. Rear and side view from behind.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/2400x1280/84aeaf5b15/ta24q3eix0002-taycan-turbo-s-sportdesign.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "exterior",
+          "alt": "Porsche Taycan Turbo S in Ice Grey Metallic. View of the front with the lower front section from the SportDesign package.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4220x2372/2f01e6dc4a/ta27q3eid0005-eu-taycan-turbo-s-cockpit.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Taycan Turbo S interior. View into cockpit with Accent package.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4220x2372/2a1e326e61/ta27q3eid0003-eu-taycan-turbo-s-curved-display.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Taycan Turbo S interior. Detailed view of the Curved Display instrument cluster.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4220x2372/45c2451f84/ta27q3eid0008-eu-taycan-turbo-s-infotainment.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Taycan Turbo S interior. Detailed view of the Passenger Display.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        },
+        {
+          "url": "https://a.storyblok.com/f/322327/4220x2372/3dd7f3d5e7/ta27q3eid0006-eu-taycan-turbo-s-sport-chrono.jpg/m/900x506/smart/filters:format(webp)",
+          "type": "interior",
+          "alt": "Porsche Taycan Turbo S interior. View into cockpit with the Sport Chrono package.",
+          "sourcePage": "https://www.porsche.com/middle-east/_india_/models/taycan/taycan-models/taycan-4s/"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "Porsche Taycan 4S",
+          "priceExShowroom": 20070000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "440 kW / 598 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Taycan 4S Black Edition",
+          "priceExShowroom": 20945000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "440 kW / 598 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        },
+        {
+          "name": "Porsche Taycan Turbo",
+          "priceExShowroom": 27427000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "engine": null,
+          "power": "650 kW / 884 PS",
+          "torque": null,
+          "mileage": null,
+          "range": null
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Top Speed": "250 km/h",
+          "Fuel Type": "Electric",
+          "Drivetrain": "All-wheel drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "105.0 kWh gross (Performance Battery Plus); 89.0 kWh gross (standard battery)",
+          "DC Fast Charging Time": "18 min (10–80%, max charging power); 33 min (10–80%, 400 V infrastructure)",
+          "AC Charging Time": "11.00 h (0–100%, 11 kW, Performance Battery Plus); 9.00 h (11 kW, standard battery)",
+          "Motor Power": "440 kW (overboost with Launch Control, Performance Battery Plus)",
+          "Motor Torque": "710 Nm (with Launch Control, Performance Battery Plus)"
+        },
+        "Dimensions": {
+          "Length": "4,963 mm",
+          "Width": "1,966 mm",
+          "Height": "1,379 mm (air suspension, standard level)",
+          "Wheelbase": "2,900 mm",
+          "Kerb Weight": "2,250 kg (DIN, Performance Battery Plus)",
+          "Gross Vehicle Weight": "2,880 kg"
+        }
+      }
+    }
+  ]
+}

@@ -61,7 +61,7 @@ const CATEGORY_TABS: {
   accentText: string;
   activeBg: string;
 }[] = [
-  { key: "cars",       label: "Cars",             Icon: Car,   apiParam: "type=CAR",                accentBg: "bg-blue-50",   accentText: "text-blue-700",   activeBg: "bg-blue-600"   },
+  { key: "cars",       label: "Cars",             Icon: Car,   apiParam: "type=CAR",                accentBg: "bg-blue-50",   accentText: "text-blue-700",   activeBg: "bg-blue-700"   },
   { key: "bikes",      label: "Bikes & Scooters", Icon: Bike,  apiParam: "types=BIKE,SCOOTER",      accentBg: "bg-orange-50", accentText: "text-orange-700", activeBg: "bg-orange-500" },
   { key: "commercial", label: "Commercial",        Icon: Truck, apiParam: "type=COMMERCIAL",         accentBg: "bg-purple-50", accentText: "text-purple-700", activeBg: "bg-purple-600" },
   { key: "electric",   label: "Electric",          Icon: Zap,   apiParam: "electric=true",           accentBg: "bg-teal-50",   accentText: "text-teal-700",   activeBg: "bg-teal-600"   },
@@ -145,20 +145,20 @@ function BrowseCard({
       isSelected
         ? "border-blue-500 shadow-md shadow-blue-500/10 ring-1 ring-blue-400"
         : isDisabled
-        ? "border-gray-100 opacity-50 cursor-not-allowed"
-        : "border-gray-100 hover:border-blue-200 hover:shadow-md cursor-pointer"
+        ? "border-slate-100 opacity-50 cursor-not-allowed"
+        : "border-slate-100 hover:border-blue-200 hover:shadow-md cursor-pointer"
     }`}>
       {/* Image */}
       <div className="relative h-32 bg-slate-50 overflow-hidden flex-shrink-0">
         <Image src={img} alt={vehicle.name} fill className="object-contain p-2 group-hover:scale-105 transition-transform duration-500" sizes="200px" />
         {/* Selected badge */}
         {isSelected && (
-          <div className="absolute top-2 right-2 w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center shadow-sm">
+          <div className="absolute top-2 right-2 w-6 h-6 bg-blue-700 rounded-full flex items-center justify-center shadow-sm">
             <Check className="w-3.5 h-3.5 text-white" />
           </div>
         )}
         {fuel && (
-          <span className="absolute bottom-2 left-2 flex items-center gap-0.5 text-[9px] bg-white/90 backdrop-blur-sm border border-gray-100 px-1.5 py-0.5 rounded-full text-gray-500 font-medium">
+          <span className="absolute bottom-2 left-2 flex items-center gap-0.5 text-[9px] bg-white/90 backdrop-blur-sm border border-slate-100 px-1.5 py-0.5 rounded-full text-slate-500 font-medium">
             <FuelIcon fuel={fuel} cn="w-2.5 h-2.5" /> {fuel}
           </span>
         )}
@@ -166,7 +166,7 @@ function BrowseCard({
 
       {/* Info */}
       <div className="p-3 flex flex-col flex-1">
-        <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-0.5">{vehicle.brand.name}</p>
+        <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-0.5">{vehicle.brand.name}</p>
         <p className="font-bold text-slate-900 text-xs leading-snug mb-1 line-clamp-2">{vehicle.name}</p>
         <p className="font-extrabold text-blue-700 text-sm mt-auto">{fmtPrice(vehicle)}</p>
 
@@ -178,8 +178,8 @@ function BrowseCard({
             isSelected
               ? "bg-blue-50 text-blue-700 hover:bg-red-50 hover:text-red-600 border border-blue-200 hover:border-red-200"
               : isDisabled
-              ? "bg-gray-50 text-gray-300 border border-gray-100 cursor-not-allowed"
-              : "bg-blue-600 text-white hover:bg-blue-700"
+              ? "bg-slate-50 text-slate-300 border border-slate-100 cursor-not-allowed"
+              : "bg-blue-700 text-white hover:bg-blue-800"
           }`}
         >
           {isSelected ? (
@@ -239,16 +239,16 @@ function BrowseGrid({
     <div>
       {/* Search within category */}
       <div className="relative mb-4">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
         <input
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={`Search in ${CATEGORY_TABS.find(t => t.key === category)?.label}…`}
-          className="w-full pl-9 pr-4 py-2.5 text-sm rounded-xl border border-gray-200 bg-white focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100"
+          className="w-full pl-9 pr-4 py-2.5 text-sm rounded-xl border border-slate-200 bg-white focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-100"
         />
         {search && (
           <button onClick={() => setSearch("")} className="absolute right-3 top-1/2 -translate-y-1/2">
-            <X className="w-4 h-4 text-gray-400 hover:text-gray-700" />
+            <X className="w-4 h-4 text-slate-400 hover:text-slate-700" />
           </button>
         )}
       </div>
@@ -257,19 +257,19 @@ function BrowseGrid({
       {loading ? (
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3">
           {skeletons.map((_, i) => (
-            <div key={i} className="bg-white border border-gray-100 rounded-2xl overflow-hidden animate-pulse">
-              <div className="h-32 bg-gray-100" />
+            <div key={i} className="bg-white border border-slate-100 rounded-2xl overflow-hidden animate-pulse">
+              <div className="h-32 bg-slate-100" />
               <div className="p-3 space-y-2">
-                <div className="h-2 w-12 bg-gray-100 rounded" />
-                <div className="h-3 w-3/4 bg-gray-100 rounded" />
-                <div className="h-4 w-1/2 bg-gray-100 rounded" />
-                <div className="h-8 bg-gray-100 rounded-xl mt-2" />
+                <div className="h-2 w-12 bg-slate-100 rounded" />
+                <div className="h-3 w-3/4 bg-slate-100 rounded" />
+                <div className="h-4 w-1/2 bg-slate-100 rounded" />
+                <div className="h-8 bg-slate-100 rounded-xl mt-2" />
               </div>
             </div>
           ))}
         </div>
       ) : vehicles.length === 0 ? (
-        <div className="text-center py-16 text-gray-400">
+        <div className="text-center py-16 text-slate-400">
           <Car className="w-10 h-10 mx-auto mb-2 opacity-30" />
           <p className="text-sm font-medium">No vehicles found</p>
           {(search || budget.max < 9999) && (
@@ -306,23 +306,23 @@ function CompareSlotsBar({
 }) {
   const slots = Array.from({ length: MAX });
   return (
-    <div className="bg-white border border-gray-100 rounded-2xl shadow-sm overflow-hidden">
-      <div className="px-4 sm:px-5 py-3 border-b border-gray-100 flex items-center justify-between">
+    <div className="bg-white border border-slate-100 rounded-2xl shadow-sm overflow-hidden">
+      <div className="px-4 sm:px-5 py-3 border-b border-slate-100 flex items-center justify-between">
         <div>
           <h2 className="font-bold text-slate-900 text-sm">Selected Vehicles</h2>
-          <p className="text-[10px] text-gray-400 mt-0.5">{selected.length}/{MAX} vehicles selected • Click a vehicle below to add</p>
+          <p className="text-[10px] text-slate-400 mt-0.5">{selected.length}/{MAX} vehicles selected • Click a vehicle below to add</p>
         </div>
         {selected.length >= 2 && (
           <button
             onClick={onCompare}
-            className="flex items-center gap-2 h-9 px-5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl transition-colors"
+            className="flex items-center gap-2 h-9 px-5 bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold rounded-xl transition-colors"
           >
             <ArrowLeftRight className="w-3.5 h-3.5" /> Compare Now
           </button>
         )}
       </div>
 
-      <div className="grid divide-x divide-gray-100" style={{ gridTemplateColumns: `repeat(${MAX}, 1fr)` }}>
+      <div className="grid divide-x divide-slate-100" style={{ gridTemplateColumns: `repeat(${MAX}, 1fr)` }}>
         {slots.map((_, i) => {
           const v = selected[i];
           if (!v) {
@@ -331,7 +331,7 @@ function CompareSlotsBar({
                 <div className="w-9 h-9 bg-blue-100 rounded-xl flex items-center justify-center">
                   <Plus className="w-4 h-4 text-blue-400" />
                 </div>
-                <p className="text-xs text-gray-400 font-medium text-center">Pick a vehicle from below</p>
+                <p className="text-xs text-slate-400 font-medium text-center">Pick a vehicle from below</p>
               </div>
             );
           }
@@ -341,9 +341,9 @@ function CompareSlotsBar({
               {/* Remove button */}
               <button
                 onClick={() => onRemove(v.id)}
-                className="absolute top-2 right-2 w-5 h-5 bg-white border border-gray-200 rounded-full shadow flex items-center justify-center hover:bg-red-50 hover:border-red-200 transition-colors z-10"
+                className="absolute top-2 right-2 w-5 h-5 bg-white border border-slate-200 rounded-full shadow flex items-center justify-center hover:bg-red-50 hover:border-red-200 transition-colors z-10"
               >
-                <X className="w-2.5 h-2.5 text-gray-500" />
+                <X className="w-2.5 h-2.5 text-slate-500" />
               </button>
 
               {/* VS badge between slots */}
@@ -356,7 +356,7 @@ function CompareSlotsBar({
               <div className="relative h-20 w-full mb-2">
                 <Image src={img} alt={v.name} fill className="object-contain" sizes="160px" />
               </div>
-              <p className="text-[10px] text-gray-400 truncate w-full">{v.brand.name}</p>
+              <p className="text-[10px] text-slate-400 truncate w-full">{v.brand.name}</p>
               <p className="font-bold text-slate-900 text-xs truncate w-full">{v.name}</p>
               <p className="font-extrabold text-blue-700 text-sm">{fmtPrice(v)}</p>
             </div>
@@ -365,7 +365,7 @@ function CompareSlotsBar({
       </div>
 
       {loading && (
-        <div className="px-5 py-2 border-t border-gray-100 flex items-center gap-2 text-xs text-gray-400">
+        <div className="px-5 py-2 border-t border-slate-100 flex items-center gap-2 text-xs text-slate-400">
           <div className="w-3.5 h-3.5 border-2 border-blue-400 border-t-transparent rounded-full animate-spin" />
           Loading vehicle details…
         </div>
@@ -389,8 +389,8 @@ function AISummary({ vehicles }: { vehicles: FullVehicle[] }) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        vehicle1: `${vehicles[0].brand.name} ${vehicles[0].name}`,
-        vehicle2: `${vehicles[1].brand.name} ${vehicles[1].name}`,
+        id1: vehicles[0].id,
+        id2: vehicles[1].id,
       }),
     })
       .then((r) => r.json())
@@ -404,7 +404,7 @@ function AISummary({ vehicles }: { vehicles: FullVehicle[] }) {
   return (
     <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-2xl p-4 sm:p-5">
       <div className="flex items-center gap-2 mb-2.5">
-        <div className="w-7 h-7 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+        <div className="w-7 h-7 bg-blue-700 rounded-lg flex items-center justify-center flex-shrink-0">
           <Sparkles className="w-4 h-4 text-white" />
         </div>
         <div>
@@ -443,7 +443,7 @@ function ShareBar({ vehicles }: { vehicles: FullVehicle[] }) {
       </button>
       <button
         onClick={() => { navigator.clipboard.writeText(url).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }); }}
-        className="flex items-center gap-1.5 text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-gray-200 rounded-full px-3 py-1.5 font-semibold transition-colors"
+        className="flex items-center gap-1.5 text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200 rounded-full px-3 py-1.5 font-semibold transition-colors"
       >
         <Copy className="w-3 h-3" /> {copied ? "Copied!" : "Copy Link"}
       </button>
@@ -496,10 +496,10 @@ function SpecTable({ selected, activeGroup, highlightDiffs, hideCommon }: {
                 const allSame = vals.every((v) => v === vals[0]);
                 const winnerIdx = getWinnerIdx(vals, item.name);
                 return (
-                  <tr key={item.name} className={`border-b border-gray-100 transition-colors ${rowIdx % 2 === 0 ? "bg-white" : "bg-slate-50/50"} hover:bg-blue-50/30`}>
-                    <td className="py-3 px-5 text-xs text-gray-500 font-medium align-middle" style={{ width: COL, minWidth: COL }}>{item.name}</td>
+                  <tr key={item.name} className={`border-b border-slate-100 transition-colors ${rowIdx % 2 === 0 ? "bg-white" : "bg-slate-50/50"} hover:bg-blue-50/30`}>
+                    <td className="py-3 px-5 text-xs text-slate-500 font-medium align-middle" style={{ width: COL, minWidth: COL }}>{item.name}</td>
                     {vals.map((val, i) => (
-                      <td key={i} className={`py-3 px-4 text-center text-xs font-semibold align-middle ${val === "—" ? "text-gray-300" : highlightDiffs && !allSame ? "text-amber-700 bg-amber-50" : "text-slate-800"}`}>
+                      <td key={i} className={`py-3 px-4 text-center text-xs font-semibold align-middle ${val === "—" ? "text-slate-300" : highlightDiffs && !allSame ? "text-amber-700 bg-amber-50" : "text-slate-800"}`}>
                         <div className="flex flex-col items-center gap-1">
                           <span>{val}</span>
                           {winnerIdx === i && val !== "—" && (
@@ -529,24 +529,24 @@ function ProsConsSection({ selected }: { selected: FullVehicle[] }) {
   const hasCons = selected.some((v) => safeArr(v.cons).length > 0);
   if (!hasPros && !hasCons) return null;
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="px-5 py-3.5 border-b border-gray-100 flex items-center gap-3">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+      <div className="px-5 py-3.5 border-b border-slate-100 flex items-center gap-3">
         <h3 className="font-bold text-slate-800 text-sm flex-1">Pros &amp; Cons</h3>
-        <div className="flex rounded-lg overflow-hidden border border-gray-200 text-xs">
-          <button onClick={() => setTab("pros")} className={`px-3 py-1.5 font-semibold transition-colors ${tab === "pros" ? "bg-green-600 text-white" : "text-gray-500 hover:bg-gray-50"}`}>Pros</button>
-          <button onClick={() => setTab("cons")} className={`px-3 py-1.5 font-semibold transition-colors ${tab === "cons" ? "bg-red-500 text-white" : "text-gray-500 hover:bg-gray-50"}`}>Cons</button>
+        <div className="flex rounded-lg overflow-hidden border border-slate-200 text-xs">
+          <button onClick={() => setTab("pros")} className={`px-3 py-1.5 font-semibold transition-colors ${tab === "pros" ? "bg-green-600 text-white" : "text-slate-500 hover:bg-slate-50"}`}>Pros</button>
+          <button onClick={() => setTab("cons")} className={`px-3 py-1.5 font-semibold transition-colors ${tab === "cons" ? "bg-red-500 text-white" : "text-slate-500 hover:bg-slate-50"}`}>Cons</button>
         </div>
       </div>
-      <div className="grid divide-x divide-gray-100" style={{ gridTemplateColumns: `repeat(${selected.length}, 1fr)` }}>
+      <div className="grid divide-x divide-slate-100" style={{ gridTemplateColumns: `repeat(${selected.length}, 1fr)` }}>
         {selected.map((v) => {
           const items = safeArr(tab === "pros" ? v.pros : v.cons);
           return (
             <div key={v.id} className="p-4">
               <p className="font-bold text-xs text-slate-700 mb-3 truncate">{v.name}</p>
               {items.length === 0
-                ? <p className="text-xs text-gray-400 italic">No data</p>
+                ? <p className="text-xs text-slate-400 italic">No data</p>
                 : <ul className="space-y-2">{items.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-xs text-gray-600">
+                  <li key={i} className="flex items-start gap-2 text-xs text-slate-600">
                     <span className={`w-4 h-4 rounded-full flex-shrink-0 mt-0.5 flex items-center justify-center ${tab === "pros" ? "bg-green-100 text-green-600" : "bg-red-100 text-red-500"}`}>
                       {tab === "pros" ? <Check className="w-2.5 h-2.5" /> : <Minus className="w-2.5 h-2.5" />}
                     </span>
@@ -572,15 +572,15 @@ function FeaturesSection({ selected }: { selected: FullVehicle[] }) {
     }
   if (!catMap.size) return null;
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="px-5 py-3.5 border-b border-gray-100">
+    <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+      <div className="px-5 py-3.5 border-b border-slate-100">
         <h3 className="font-bold text-slate-800 text-sm">Features Comparison</h3>
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
           <thead>
-            <tr className="border-b border-gray-100 bg-slate-50">
-              <th className="text-left py-2.5 px-5 text-xs font-medium text-gray-400 w-44">Feature</th>
+            <tr className="border-b border-slate-100 bg-slate-50">
+              <th className="text-left py-2.5 px-5 text-xs font-medium text-slate-400 w-44">Feature</th>
               {selected.map((v) => <th key={v.id} className="py-2.5 px-4 text-center text-xs font-bold text-slate-800">{v.name}</th>)}
             </tr>
           </thead>
@@ -590,17 +590,17 @@ function FeaturesSection({ selected }: { selected: FullVehicle[] }) {
                 <td colSpan={1 + selected.length} className="py-2 px-5 text-[11px] font-bold text-white uppercase tracking-widest">{cat}</td>
               </tr>
               {Array.from(names).map((name, ri) => (
-                <tr key={name} className={`border-b border-gray-50 hover:bg-blue-50/20 transition-colors ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
-                  <td className="py-2.5 px-5 text-xs text-gray-500 font-medium w-44">{name}</td>
+                <tr key={name} className={`border-b border-slate-50 hover:bg-blue-50/20 transition-colors ${ri % 2 === 0 ? "bg-white" : "bg-slate-50/40"}`}>
+                  <td className="py-2.5 px-5 text-xs text-slate-500 font-medium w-44">{name}</td>
                   {selected.map((v) => {
                     const f = v.features.find((f) => f.category === cat && f.name === name);
                     return (
                       <td key={v.id} className="py-2.5 px-4 text-center">
                         {f === undefined
-                          ? <span className="text-gray-300 text-xs">—</span>
+                          ? <span className="text-slate-300 text-xs">—</span>
                           : f.available
                           ? <span className="inline-flex items-center justify-center w-5 h-5 bg-green-100 rounded-full"><Check className="w-3 h-3 text-green-600" /></span>
-                          : <span className="inline-flex items-center justify-center w-5 h-5 bg-gray-100 rounded-full"><X className="w-3 h-3 text-gray-400" /></span>}
+                          : <span className="inline-flex items-center justify-center w-5 h-5 bg-slate-100 rounded-full"><X className="w-3 h-3 text-slate-400" /></span>}
                       </td>
                     );
                   })}
@@ -620,10 +620,10 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: () =
   return (
     <label className="flex items-center gap-2 cursor-pointer select-none">
       <button role="checkbox" aria-checked={checked} onClick={onChange}
-        className={`w-4 h-4 rounded border-2 flex items-center justify-center flex-shrink-0 transition-colors ${checked ? "bg-blue-600 border-blue-600" : "border-gray-300 bg-white"}`}>
+        className={`w-4 h-4 rounded border-2 flex items-center justify-center flex-shrink-0 transition-colors ${checked ? "bg-blue-700 border-blue-700" : "border-slate-300 bg-white"}`}>
         {checked && <Check className="w-2.5 h-2.5 text-white" />}
       </button>
-      <span className="text-xs text-gray-700 font-medium">{label}</span>
+      <span className="text-xs text-slate-700 font-medium">{label}</span>
     </label>
   );
 }
@@ -644,13 +644,13 @@ function RecentlyCompared() {
   return (
     <div>
       <div className="flex items-center gap-2 mb-3">
-        <Clock className="w-4 h-4 text-gray-400" />
+        <Clock className="w-4 h-4 text-slate-400" />
         <p className="font-bold text-slate-800 text-sm">Recently Compared</p>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
         {recents.map((r, i) => (
           <Link key={i} href={`/compare?vs=${r.slugs.join(",")}`}
-            className="flex items-center gap-2 bg-white border border-gray-100 rounded-xl px-3 py-2.5 hover:border-blue-200 hover:bg-blue-50/30 transition-all group">
+            className="flex items-center gap-2 bg-white border border-slate-100 rounded-xl px-3 py-2.5 hover:border-blue-200 hover:bg-blue-50/30 transition-all group">
             <ArrowLeftRight className="w-3.5 h-3.5 text-blue-400 flex-shrink-0" />
             <p className="text-[11px] font-semibold text-slate-700 truncate group-hover:text-blue-700">{r.names.join(" vs ")}</p>
           </Link>
@@ -790,7 +790,7 @@ function ComparePageInner() {
             </BreadcrumbList>
           </Breadcrumb>
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 bg-blue-700 rounded-xl flex items-center justify-center flex-shrink-0">
               <ArrowLeftRight className="w-5 h-5 text-white" />
             </div>
             <div>
@@ -814,10 +814,10 @@ function ComparePageInner() {
         />
 
         {/* ── Vehicle browser ────────────────────────────────────────────── */}
-        <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+        <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
 
           {/* Category tabs */}
-          <div className="border-b border-gray-100">
+          <div className="border-b border-slate-100">
             <div className="flex overflow-x-auto no-scrollbar">
               {CATEGORY_TABS.map((tab) => {
                 const isActive = tab.key === activeCategory;
@@ -834,13 +834,13 @@ function ComparePageInner() {
                     {tab.label}
                     {count > 0 && (
                       <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full ${
-                        isActive ? "bg-blue-600 text-white" : "bg-slate-100 text-slate-500"
+                        isActive ? "bg-blue-700 text-white" : "bg-slate-100 text-slate-500"
                       }`}>
                         {count}
                       </span>
                     )}
                     {isActive && (
-                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-600 rounded-t" />
+                      <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-blue-700 rounded-t" />
                     )}
                   </button>
                 );
@@ -850,7 +850,7 @@ function ComparePageInner() {
               {selected.length > 0 && (
                 <button
                   onClick={clearAll}
-                  className="ml-auto mr-4 my-auto text-[10px] text-gray-400 hover:text-red-500 border border-gray-200 hover:border-red-200 rounded-full px-2.5 py-1 font-semibold transition-colors shrink-0"
+                  className="ml-auto mr-4 my-auto text-[10px] text-slate-400 hover:text-red-500 border border-slate-200 hover:border-red-200 rounded-full px-2.5 py-1 font-semibold transition-colors shrink-0"
                 >
                   Clear All
                 </button>
@@ -859,8 +859,8 @@ function ComparePageInner() {
           </div>
 
           {/* Budget pills */}
-          <div className="px-4 sm:px-5 py-3 border-b border-gray-100 flex gap-2 overflow-x-auto no-scrollbar">
-            <IndianRupee className="w-4 h-4 text-gray-400 shrink-0 mt-0.5" />
+          <div className="px-4 sm:px-5 py-3 border-b border-slate-100 flex gap-2 overflow-x-auto no-scrollbar">
+            <IndianRupee className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" />
             {BUDGET_PILLS.map((pill) => {
               const isActive = activeBudget.min === pill.min && activeBudget.max === pill.max;
               return (
@@ -869,8 +869,8 @@ function ComparePageInner() {
                   onClick={() => setActiveBudget(pill)}
                   className={`h-7 px-3 rounded-full text-xs font-semibold border shrink-0 transition-all ${
                     isActive
-                      ? "bg-blue-600 text-white border-blue-600"
-                      : "bg-white text-slate-600 border-gray-200 hover:border-blue-300 hover:text-blue-700"
+                      ? "bg-blue-700 text-white border-blue-700"
+                      : "bg-white text-slate-600 border-slate-200 hover:border-blue-300 hover:text-blue-800"
                   }`}
                 >
                   {pill.label}
@@ -901,7 +901,7 @@ function ComparePageInner() {
             {/* Comparison header */}
             <div className="flex items-center justify-between gap-3 pt-2">
               <div>
-                <p className="text-[11px] font-bold text-gray-400 uppercase tracking-widest mb-1">Side-by-Side Comparison</p>
+                <p className="text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-1">Side-by-Side Comparison</p>
                 <h2 className="text-lg font-extrabold text-slate-900">{selected.map((v) => v.name).join(" vs ")}</h2>
               </div>
               <ShareBar vehicles={selected} />
@@ -911,16 +911,16 @@ function ComparePageInner() {
             <AISummary vehicles={selected} />
 
             {/* Controls bar */}
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm">
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm">
               {allGroups.length > 0 && (
-                <div className="flex overflow-x-auto border-b border-gray-100 no-scrollbar">
+                <div className="flex overflow-x-auto border-b border-slate-100 no-scrollbar">
                   <button onClick={() => setActiveGroup(null)}
-                    className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 transition-colors ${activeGroup === null ? "border-blue-600 text-blue-600 bg-blue-50/40" : "border-transparent text-gray-500 hover:text-slate-700"}`}>
+                    className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 transition-colors ${activeGroup === null ? "border-blue-700 text-blue-700 bg-blue-50/40" : "border-transparent text-slate-500 hover:text-slate-700"}`}>
                     All Specs
                   </button>
                   {allGroups.map((g) => (
                     <button key={g.name} onClick={() => setActiveGroup(g.name)}
-                      className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${activeGroup === g.name ? "border-blue-600 text-blue-600 bg-blue-50/40" : "border-transparent text-gray-500 hover:text-slate-700"}`}>
+                      className={`flex-shrink-0 px-4 py-3 text-xs font-bold border-b-2 whitespace-nowrap transition-colors ${activeGroup === g.name ? "border-blue-700 text-blue-700 bg-blue-50/40" : "border-transparent text-slate-500 hover:text-slate-700"}`}>
                       {g.name}
                     </button>
                   ))}
@@ -929,20 +929,20 @@ function ComparePageInner() {
               <div className="px-5 py-3 flex items-center gap-5 flex-wrap">
                 <Toggle checked={hideCommon} onChange={() => setHideCommon((p) => !p)} label="Hide Common Specs" />
                 <Toggle checked={highlightDiffs} onChange={() => setHighlightDiffs((p) => !p)} label="Highlight Differences" />
-                <span className="ml-auto flex items-center gap-1 text-[10px] text-gray-400">
+                <span className="ml-auto flex items-center gap-1 text-[10px] text-slate-400">
                   <Trophy className="w-3 h-3 text-green-600" /> <span className="text-green-700 font-semibold">Best</span> = winner in that spec
                 </span>
               </div>
             </div>
 
             {/* Sticky column header + spec table */}
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
               <div className="sticky top-16 z-20 bg-white border-b-2 border-blue-700 shadow-sm">
                 <div className="grid" style={{ gridTemplateColumns: `168px repeat(${selected.length}, 1fr)` }}>
-                  <div className="py-3 px-5 text-[10px] font-bold text-gray-400 uppercase tracking-wider">Specification</div>
+                  <div className="py-3 px-5 text-[10px] font-bold text-slate-400 uppercase tracking-wider">Specification</div>
                   {selected.map((v) => (
-                    <div key={v.id} className="py-3 px-3 text-center border-l border-gray-100">
-                      <p className="text-[10px] text-gray-400 truncate">{v.brand.name}</p>
+                    <div key={v.id} className="py-3 px-3 text-center border-l border-slate-100">
+                      <p className="text-[10px] text-slate-400 truncate">{v.brand.name}</p>
                       <p className="font-bold text-xs sm:text-sm text-slate-900 truncate">{v.name}</p>
                       <p className="text-xs text-blue-700 font-bold">{fmtPrice(v)}</p>
                     </div>
@@ -962,7 +962,7 @@ function ComparePageInner() {
             <div className="flex flex-wrap gap-2 pt-1">
               {selected.map((v) => (
                 <Link key={v.id} href={`/${typeToPath(v.type)}/${v.brand.slug}/${v.slug}`}
-                  className="text-xs bg-white border border-gray-200 text-slate-600 rounded-full px-3 py-1.5 hover:bg-slate-50 transition-colors">
+                  className="text-xs bg-white border border-slate-200 text-slate-600 rounded-full px-3 py-1.5 hover:bg-slate-50 transition-colors">
                   View {v.name} <ChevronRight className="w-3 h-3 inline" />
                 </Link>
               ))}
@@ -974,12 +974,12 @@ function ComparePageInner() {
         {selected.length < 2 && !loadingFetch && (
           <div className="text-center py-6 bg-white rounded-2xl border border-dashed border-blue-100">
             <div className="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-3">
-              <ArrowLeftRight className="w-6 h-6 text-blue-600" />
+              <ArrowLeftRight className="w-6 h-6 text-blue-700" />
             </div>
             <p className="font-semibold text-slate-700 text-sm mb-1">
               {selected.length === 0 ? "Add at least 2 vehicles to compare" : "Add 1 more vehicle to compare"}
             </p>
-            <p className="text-xs text-gray-400">Click "+ Add to Compare" on any vehicle card above</p>
+            <p className="text-xs text-slate-400">Click "+ Add to Compare" on any vehicle card above</p>
           </div>
         )}
 
@@ -996,8 +996,8 @@ export default function ComparePage() {
       <div className="min-h-screen bg-slate-50">
         <div className="bg-gradient-to-br from-slate-900 via-blue-950 to-blue-900 h-28" />
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-6 space-y-4">
-          <div className="h-36 bg-white rounded-2xl border border-gray-100 animate-pulse" />
-          <div className="h-64 bg-white rounded-2xl border border-gray-100 animate-pulse" />
+          <div className="h-36 bg-white rounded-2xl border border-slate-100 animate-pulse" />
+          <div className="h-64 bg-white rounded-2xl border border-slate-100 animate-pulse" />
         </div>
       </div>
     }>

@@ -47,15 +47,15 @@ function FuelIcon({ fuelType }: { fuelType: string }) {
 
 function VehicleCardSkeleton() {
   return (
-    <div className="rounded-2xl border border-gray-100 bg-white overflow-hidden animate-pulse">
-      <div className="h-48 bg-gray-100" />
+    <div className="rounded-2xl border border-slate-100 bg-white overflow-hidden animate-pulse">
+      <div className="h-48 bg-slate-100" />
       <div className="p-4 space-y-2">
-        <div className="h-3 w-16 bg-gray-100 rounded" />
-        <div className="h-5 w-3/4 bg-gray-100 rounded" />
-        <div className="h-6 w-1/2 bg-gray-100 rounded" />
+        <div className="h-3 w-16 bg-slate-100 rounded" />
+        <div className="h-5 w-3/4 bg-slate-100 rounded" />
+        <div className="h-6 w-1/2 bg-slate-100 rounded" />
         <div className="flex gap-2 mt-3">
-          <div className="h-8 flex-1 bg-gray-100 rounded" />
-          <div className="h-8 flex-1 bg-gray-100 rounded" />
+          <div className="h-8 flex-1 bg-slate-100 rounded" />
+          <div className="h-8 flex-1 bg-slate-100 rounded" />
         </div>
       </div>
     </div>
@@ -116,8 +116,8 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
     <div>
       {/* Toolbar */}
       <div className="flex items-center justify-between mb-5 gap-3">
-        <p className="text-sm text-gray-500">
-          {loading ? "Loading…" : <><span className="font-semibold text-gray-900">{total}</span> vehicles found</>}
+        <p className="text-sm text-slate-500">
+          {loading ? "Loading…" : <><span className="font-semibold text-slate-900">{total}</span> vehicles found</>}
         </p>
         <Select value={sortBy} onValueChange={(v) => { setSortBy(v); setPage(1); }}>
           <SelectTrigger className="w-44 h-9 text-sm">
@@ -140,8 +140,8 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
         </div>
       ) : error ? (
         <div className="flex flex-col items-center justify-center py-20 text-center">
-          <p className="text-lg font-semibold text-gray-700 mb-2">Something went wrong</p>
-          <p className="text-sm text-gray-400 mb-4">Could not load vehicles</p>
+          <p className="text-lg font-semibold text-slate-700 mb-2">Something went wrong</p>
+          <p className="text-sm text-slate-400 mb-4">Could not load vehicles</p>
           <Button variant="outline" onClick={fetchVehicles}>Try again</Button>
         </div>
       ) : vehicles.length === 0 ? (
@@ -151,8 +151,8 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </div>
-          <p className="text-lg font-semibold text-gray-700 mb-1">No vehicles found</p>
-          <p className="text-sm text-gray-400">Try adjusting your filters or search query</p>
+          <p className="text-lg font-semibold text-slate-700 mb-1">No vehicles found</p>
+          <p className="text-sm text-slate-400">Try adjusting your filters or search query</p>
         </div>
       ) : (
         <>
@@ -166,10 +166,10 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
               return (
                 <div
                   key={v.id}
-                  className="group rounded-2xl border border-gray-100 bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col"
+                  className="group rounded-2xl border border-slate-100 bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col"
                 >
                   {/* Image */}
-                  <div className="relative h-48 bg-gray-50 overflow-hidden">
+                  <div className="relative h-48 bg-slate-50 overflow-hidden">
                     <Image
                       src={img} alt={v.name} fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -183,7 +183,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                         </Badge>
                       )}
                       {v.isPopular && !v.featured && (
-                        <Badge className="bg-blue-600 text-white border-0 text-xs">Popular</Badge>
+                        <Badge className="bg-blue-700 text-white border-0 text-xs">Popular</Badge>
                       )}
                       {(v as any).isNew && (
                         <Badge className="bg-emerald-500 text-white border-0 text-xs">New</Badge>
@@ -199,12 +199,17 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                         Coming Soon
                       </div>
                     )}
+                    {v.availabilityStatus === "discontinued" && (
+                      <div className="absolute bottom-0 left-0 right-0 bg-slate-700/90 text-white text-center text-xs py-1 font-medium">
+                        Discontinued
+                      </div>
+                    )}
                   </div>
 
                   {/* Content */}
                   <div className="p-4 flex flex-col flex-1">
-                    <p className="text-xs text-gray-400 mb-0.5 font-medium">{v.brand.name}</p>
-                    <h3 className="font-bold text-gray-900 text-base leading-tight mb-1 group-hover:text-blue-700 transition-colors">
+                    <p className="text-xs text-slate-400 mb-0.5 font-medium">{v.brand.name}</p>
+                    <h3 className="font-bold text-slate-900 text-base leading-tight mb-1 group-hover:text-blue-700 transition-colors">
                       {v.name}
                     </h3>
                     <p className="text-lg font-bold text-blue-700 mb-3">
@@ -212,7 +217,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                     </p>
 
                     {/* Spec grid */}
-                    <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-gray-500 mb-4">
+                    <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-500 mb-4">
                       {variant?.fuelType && (
                         <div className="flex items-center gap-1.5">
                           <FuelIcon fuelType={variant.fuelType} />
@@ -221,7 +226,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                       )}
                       {variant?.transmission && (
                         <div className="flex items-center gap-1.5">
-                          <Settings2 className="w-3 h-3 text-gray-400" />
+                          <Settings2 className="w-3 h-3 text-slate-400" />
                           <span>{variant.transmission}</span>
                         </div>
                       )}
@@ -229,7 +234,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                         <div className="flex items-center gap-1.5 col-span-2">
                           {isEV
                             ? <BatteryCharging className="w-3 h-3 text-teal-500" />
-                            : <Gauge className="w-3 h-3 text-gray-400" />}
+                            : <Gauge className="w-3 h-3 text-slate-400" />}
                           <span>
                             {isEV
                               ? `Range: ${variant.range || "—"}`
@@ -238,7 +243,7 @@ export function CarGrid({ filters, defaultType, defaultTypes, electricOnly }: Ca
                         </div>
                       )}
                       {(v.bodyType || v.category?.name) && (
-                        <span className="col-span-2 bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-lg text-center text-gray-400">
+                        <span className="col-span-2 bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-lg text-center text-slate-400">
                           {v.bodyType || v.category.name}
                         </span>
                       )}

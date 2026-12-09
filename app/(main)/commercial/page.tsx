@@ -68,7 +68,7 @@ export default function CommercialPage() {
               <Link
                 key={c.label}
                 href={c.href}
-                className="bg-white border border-gray-100 rounded-xl p-4 hover:border-purple-200 hover:shadow-md transition-all group"
+                className="bg-white border border-slate-100 rounded-xl p-4 hover:border-purple-200 hover:shadow-md transition-all group"
               >
                 <div className="w-9 h-9 rounded-lg bg-purple-50 flex items-center justify-center mb-3 group-hover:bg-purple-100 transition-colors">
                   <Icon className="w-5 h-5 text-purple-700" />
@@ -76,7 +76,7 @@ export default function CommercialPage() {
                 <p className="font-semibold text-sm text-slate-900 group-hover:text-purple-700 transition-colors">
                   {c.label}
                 </p>
-                <p className="text-xs text-gray-500 mt-0.5">{c.desc}</p>
+                <p className="text-xs text-slate-500 mt-0.5">{c.desc}</p>
               </Link>
             );
           })}

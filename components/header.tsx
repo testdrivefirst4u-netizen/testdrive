@@ -121,7 +121,7 @@ const MOBILE_NAV = [
     icon: Car,
     label: 'New Cars',
     href: '/cars',
-    accent: 'text-blue-600',
+    accent: 'text-blue-700',
     bg: 'bg-blue-50',
   },
   {
@@ -156,7 +156,7 @@ const MOBILE_NAV = [
     icon: Calculator,
     label: 'EMI Calculator',
     href: '/emi-calculator',
-    accent: 'text-blue-600',
+    accent: 'text-blue-700',
     bg: 'bg-blue-50',
   },
   {
@@ -193,11 +193,11 @@ const MOBILE_NAV = [
 
 function CarsMegaMenu({ onClose }: { onClose: () => void }) {
   return (
-    <div className='absolute top-full left-0 mt-1 w-[680px] max-w-[calc(100vw-2rem)] bg-white rounded-2xl shadow-2xl border border-gray-100 z-50 overflow-hidden'>
-      <div className='grid grid-cols-3 divide-x divide-gray-100'>
+    <div className='absolute top-full left-0 mt-1 w-[680px] max-w-[calc(100vw-2rem)] bg-white rounded-2xl shadow-2xl border border-slate-100 z-50 overflow-hidden'>
+      <div className='grid grid-cols-3 divide-x divide-slate-100'>
         {/* Col 1 */}
         <div className='p-4'>
-          <p className='text-[10px] font-black uppercase tracking-widest text-gray-400 px-2 mb-2'>
+          <p className='text-[10px] font-black uppercase tracking-widest text-slate-400 px-2 mb-2'>
             Explore
           </p>
           <Link
@@ -212,7 +212,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
               <p className='text-sm font-bold text-slate-800 group-hover:text-blue-700 transition-colors'>
                 Browse All Cars
               </p>
-              <p className='text-[10px] text-gray-400'>All new car models</p>
+              <p className='text-[10px] text-slate-400'>All new car models</p>
             </div>
           </Link>
           {CARS_MEGA.featured.map((item) => {
@@ -225,7 +225,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
                 className='flex items-center gap-2.5 px-2 py-2 rounded-xl hover:bg-blue-50 group mb-0.5 transition-colors'
               >
                 <div className='w-7 h-7 rounded-lg bg-slate-50 flex items-center justify-center shrink-0'>
-                  <Icon className='w-3.5 h-3.5 text-blue-600' />
+                  <Icon className='w-3.5 h-3.5 text-blue-700' />
                 </div>
                 <div className='min-w-0'>
                   <p className='text-xs font-semibold text-slate-800 group-hover:text-blue-700 transition-colors flex items-center gap-1.5'>
@@ -236,7 +236,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
                       </span>
                     )}
                   </p>
-                  <p className='text-[10px] text-gray-400 truncate'>
+                  <p className='text-[10px] text-slate-400 truncate'>
                     {item.sub}
                   </p>
                 </div>
@@ -247,7 +247,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
 
         {/* Col 2 */}
         <div className='p-4'>
-          <p className='text-[10px] font-black uppercase tracking-widest text-gray-400 px-2 mb-2'>
+          <p className='text-[10px] font-black uppercase tracking-widest text-slate-400 px-2 mb-2'>
             By Body Type
           </p>
           <div className='space-y-0.5'>
@@ -256,10 +256,10 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
                 key={t.href}
                 href={t.href}
                 onClick={onClose}
-                className='flex items-center justify-between px-2 py-2 rounded-xl hover:bg-blue-50 text-sm font-medium text-slate-700 hover:text-blue-700 group transition-colors'
+                className='flex items-center justify-between px-2 py-2 rounded-xl hover:bg-blue-50 text-sm font-medium text-slate-700 hover:text-blue-800 group transition-colors'
               >
                 {t.label}
-                <ChevronRight className='w-3.5 h-3.5 text-gray-300 group-hover:text-blue-500 transition-colors' />
+                <ChevronRight className='w-3.5 h-3.5 text-slate-300 group-hover:text-blue-500 transition-colors' />
               </Link>
             ))}
           </div>
@@ -267,7 +267,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
 
         {/* Col 3 */}
         <div className='p-4 bg-slate-50/60'>
-          <p className='text-[10px] font-black uppercase tracking-widest text-gray-400 px-2 mb-2'>
+          <p className='text-[10px] font-black uppercase tracking-widest text-slate-400 px-2 mb-2'>
             By Budget
           </p>
           <div className='space-y-0.5'>
@@ -276,10 +276,10 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
                 key={b.href}
                 href={b.href}
                 onClick={onClose}
-                className='flex items-center justify-between px-2 py-2 rounded-xl hover:bg-blue-50 text-sm font-medium text-slate-700 hover:text-blue-700 group transition-colors'
+                className='flex items-center justify-between px-2 py-2 rounded-xl hover:bg-blue-50 text-sm font-medium text-slate-700 hover:text-blue-800 group transition-colors'
               >
                 {b.label}
-                <ChevronRight className='w-3.5 h-3.5 text-gray-300 group-hover:text-blue-500 transition-colors' />
+                <ChevronRight className='w-3.5 h-3.5 text-slate-300 group-hover:text-blue-500 transition-colors' />
               </Link>
             ))}
           </div>
@@ -308,7 +308,7 @@ function CarsMegaMenu({ onClose }: { onClose: () => void }) {
 
 function MoreDropdown({ onClose }: { onClose: () => void }) {
   return (
-    <div className='absolute top-full right-0 mt-1 w-64 bg-white rounded-2xl shadow-2xl border border-gray-100 z-50 p-2'>
+    <div className='absolute top-full right-0 mt-1 w-64 bg-white rounded-2xl shadow-2xl border border-slate-100 z-50 p-2'>
       {MORE_ITEMS.map((item) => {
         const Icon = item.icon;
         return (
@@ -319,13 +319,13 @@ function MoreDropdown({ onClose }: { onClose: () => void }) {
             className='flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-blue-50 group transition-colors'
           >
             <div className='w-8 h-8 rounded-lg bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-blue-100 transition-colors'>
-              <Icon className='w-4 h-4 text-blue-600' />
+              <Icon className='w-4 h-4 text-blue-700' />
             </div>
             <div className='min-w-0'>
               <p className='text-sm font-semibold text-slate-800 group-hover:text-blue-700 transition-colors truncate'>
                 {item.label}
               </p>
-              <p className='text-[10px] text-gray-400 mt-0.5 truncate'>
+              <p className='text-[10px] text-slate-400 mt-0.5 truncate'>
                 {item.sub}
               </p>
             </div>
@@ -368,7 +368,7 @@ export function Header() {
   return (
     <>
       {/* ─── Sticky header ──────────────────────────────── */}
-      <header className='bg-white/95 backdrop-blur-md border-b border-gray-100 sticky top-0 z-50 shadow-sm'>
+      <header className='bg-white/95 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50 shadow-sm'>
         <div className='max-w-[1400px] mx-auto px-3 sm:px-4 lg:px-6'>
           <div className='flex items-center h-14 sm:h-16 gap-2' ref={navRef}>
             {/* Logo */}
@@ -392,7 +392,7 @@ export function Header() {
                   className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                     openMenu === 'cars' || isActive('/cars')
                       ? 'bg-blue-50 text-blue-700'
-                      : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                      : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                   }`}
                 >
                   <Car className='w-3.5 h-3.5' /> Cars
@@ -409,7 +409,7 @@ export function Header() {
                 className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/bikes')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <Bike className='w-3.5 h-3.5' /> Bikes
@@ -421,7 +421,7 @@ export function Header() {
                 className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/ev')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <PlugZap className='w-3.5 h-3.5' /> Electric
@@ -433,7 +433,7 @@ export function Header() {
                 className={`hidden xl:flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/commercial')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <Truck className='w-3.5 h-3.5' /> Commercial
@@ -445,7 +445,7 @@ export function Header() {
                 className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/compare')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <ArrowLeftRight className='w-3.5 h-3.5' /> Compare
@@ -457,7 +457,7 @@ export function Header() {
                 className={`hidden xl:flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/reviews')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <Star className='w-3.5 h-3.5' /> Reviews
@@ -469,7 +469,7 @@ export function Header() {
                 className={`hidden xl:flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                   isActive('/news')
                     ? 'bg-blue-50 text-blue-700'
-                    : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                    : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                 }`}
               >
                 <Newspaper className='w-3.5 h-3.5' /> News
@@ -482,7 +482,7 @@ export function Header() {
                   className={`flex items-center gap-1 px-3 py-2 rounded-xl text-sm font-semibold transition-all ${
                     openMenu === 'more'
                       ? 'bg-blue-50 text-blue-700'
-                      : 'text-slate-600 hover:text-blue-700 hover:bg-slate-50'
+                      : 'text-slate-600 hover:text-blue-800 hover:bg-slate-50'
                   }`}
                 >
                   More
@@ -502,19 +502,19 @@ export function Header() {
               </div>
 
               {/* Notification — lg+ */}
-              <button className='hidden lg:flex w-9 h-9 items-center justify-center rounded-xl text-slate-500 hover:text-blue-700 hover:bg-blue-50 transition-all'>
+              <button className='hidden lg:flex w-9 h-9 items-center justify-center rounded-xl text-slate-500 hover:text-blue-800 hover:bg-blue-50 transition-all'>
                 <Bell className='w-4 h-4' />
               </button>
 
               {/* Wishlist — lg+ */}
-              <button className='hidden lg:flex w-9 h-9 items-center justify-center rounded-xl text-slate-500 hover:text-blue-700 hover:bg-blue-50 transition-all'>
+              <button className='hidden lg:flex w-9 h-9 items-center justify-center rounded-xl text-slate-500 hover:text-blue-800 hover:bg-blue-50 transition-all'>
                 <Bookmark className='w-4 h-4' />
               </button>
 
               {/* Book Test Drive — lg+ */}
               <Link
                 href='/test-drive'
-                className='hidden lg:flex items-center gap-1.5 h-9 px-3.5 xl:px-4 rounded-xl bg-blue-700 hover:bg-blue-600 text-white text-xs font-bold transition-all hover:shadow-lg hover:shadow-blue-500/30 whitespace-nowrap'
+                className='hidden lg:flex items-center gap-1.5 h-9 px-3.5 xl:px-4 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold transition-all hover:shadow-lg hover:shadow-blue-500/30 whitespace-nowrap'
               >
                 Book Test Drive
               </Link>
@@ -548,7 +548,7 @@ export function Header() {
           {/* Drawer */}
           <div className='absolute left-0 top-0 bottom-0 w-[min(320px,90vw)] bg-white shadow-2xl flex flex-col animate-slide-right'>
             {/* Drawer header */}
-            <div className='flex items-center justify-between px-4 py-3 border-b border-gray-100 shrink-0'>
+            <div className='flex items-center justify-between px-4 py-3 border-b border-slate-100 shrink-0'>
               <Link href='/' onClick={() => setMobileOpen(false)}>
                 <Image
                   src='/images/logo.png'
@@ -560,20 +560,20 @@ export function Header() {
               </Link>
               <button
                 onClick={() => setMobileOpen(false)}
-                className='w-8 h-8 flex items-center justify-center rounded-xl text-slate-500 hover:bg-gray-100 transition-colors'
+                className='w-8 h-8 flex items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 transition-colors'
               >
                 <X className='w-4 h-4' />
               </button>
             </div>
 
             {/* Search */}
-            <div className='px-4 py-3 border-b border-gray-100 shrink-0'>
+            <div className='px-4 py-3 border-b border-slate-100 shrink-0'>
               <SearchDropdown />
             </div>
 
             {/* Nav links */}
             <nav className='flex-1 overflow-y-auto py-3 px-3 no-scrollbar'>
-              <p className='text-[10px] font-black uppercase tracking-widest text-gray-400 px-3 mb-2'>
+              <p className='text-[10px] font-black uppercase tracking-widest text-slate-400 px-3 mb-2'>
                 Browse
               </p>
               {MOBILE_NAV.map((link) => {
@@ -598,27 +598,21 @@ export function Header() {
                     >
                       {link.label}
                     </span>
-                    <ChevronRight className='w-3.5 h-3.5 text-gray-300' />
+                    <ChevronRight className='w-3.5 h-3.5 text-slate-300' />
                   </Link>
                 );
               })}
             </nav>
 
             {/* Footer CTAs */}
-            <div className='px-4 pt-3 pb-6 border-t border-gray-100 space-y-2 shrink-0'>
+            <div className='px-4 pt-3 pb-6 border-t border-slate-100 space-y-2 shrink-0'>
               <Link
                 href='/test-drive'
                 onClick={() => setMobileOpen(false)}
-                className='flex items-center justify-center gap-2 h-11 w-full bg-blue-700 hover:bg-blue-600 text-white font-bold text-sm rounded-xl transition-all'
+                className='flex items-center justify-center gap-2 h-11 w-full bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm rounded-xl transition-all'
               >
                 Book Test Drive
               </Link>
-              <a
-                href='tel:+911800123456'
-                className='flex items-center justify-center gap-2 text-xs text-slate-500 hover:text-blue-700 transition-colors pt-1'
-              >
-                <Phone className='w-3.5 h-3.5' /> 1800-123-4567 · Free helpline
-              </a>
             </div>
           </div>
         </div>

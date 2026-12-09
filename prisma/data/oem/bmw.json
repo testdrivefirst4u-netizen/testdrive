@@ -1,0 +1,858 @@
+{
+  "brand": "bmw",
+  "oemSite": "https://www.bmw.in/en/index.html",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "bmw-2-series-gran-coupe",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_stage_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe exterior",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/2gc_banner-1:16to9?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_intro_positioning:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe highlights",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/DI25_000264984:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe rear design",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_exterior_m-kidney-iconic-glow_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe kidney grille Iconic Glow",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_exterior_led-headlights_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 2 Series Gran Coupe LED headlights",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_interior_illuminated-metal-trims-1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 2 Series Gran Coupe illuminated aluminium trims",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_interior_sport-seats-1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 2 Series Gran Coupe sport seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/f74_ice_digital-technologies_os9-1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 2 Series Gran Coupe BMW Operating System 9",
+          "sourcePage": "https://www.bmw.in/en/all-models/2-series/2-series-gran-coupe/bmw-2-series-gran-coupe.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Alpine White"
+        },
+        {
+          "name": "Black Sapphire Metallic"
+        },
+        {
+          "name": "Portimao Blue Metallic"
+        },
+        {
+          "name": "M Brooklyn Grey Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "218 M Sport",
+          "priceExShowroom": 4580000,
+          "fuelType": "Petrol",
+          "transmission": "7-Speed Dual Clutch Automatic",
+          "engine": "1499 cc",
+          "power": "115 kW (156 hp)",
+          "torque": "230 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1499 cc",
+          "Max Power": "115 kW (156 hp)",
+          "Max Torque": "230 Nm",
+          "Transmission": "7-Speed Dual Clutch Automatic",
+          "Fuel Type": "Petrol",
+          "Top Speed": "230 km/h"
+        },
+        "Dimensions": {
+          "Length": "4546 mm",
+          "Width": "1800 mm",
+          "Height": "1445 mm",
+          "Wheelbase": "2670 mm"
+        },
+        "Infotainment": {
+          "Speakers": "12 (Harman Kardon)"
+        }
+      }
+    },
+    {
+      "slug": "bmw-3-series-lwb",
+      "found": false,
+      "notes": "not listed on OEM India site: bmw.in all-models lists only the BMW M340i for the 3 Series (no 3 Series Gran Limousine/LWB)"
+    },
+    {
+      "slug": "bmw-5-series-lwb",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Price starting at ₹77,00,000; not attributed to a trim because the brochure lists two 530Li M Sport design trims. Specs/colours from official brochure PDF.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/240708+BMW+THE+5+LAUNCH_India_444?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 5 Series Long Wheelbase",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/exterior_july_22?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 5 Series LWB exterior",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/grill_kidny_g68_5_series_nw_lnch_new_7:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 5 Series LWB illuminated kidney grille",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/new_exterior_G68_Launch_sport_vehicke_3:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 5 Series LWB M Sport exterior",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/ld_hdlts_g68_n_lnch_ld_head_lts_6:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW 5 Series LWB adaptive LED headlights",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/interior_july_22?qlt=80&wid=1920&fmt=webp",
+          "type": "interior",
+          "alt": "BMW 5 Series LWB interior",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/CRAFTED_CLARITY_5_series_nw_lnch_3-1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 5 Series LWB CraftedClarity glass application",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/AMBIENT_LIGHTING_5_series_nw_lnch_3:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 5 Series LWB ambient lighting",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/bmw_5series_l01_05:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 5 Series LWB rear legroom",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/Interior_Sunroof_V9-1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 5 Series LWB panoramic glass sunroof",
+          "sourcePage": "https://www.bmw.in/en/all-models/5-series/sedan/bmw-5-series-sedan-g68.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sparkling Copper Grey"
+        },
+        {
+          "name": "Mineral White"
+        },
+        {
+          "name": "Phytonic Blue"
+        },
+        {
+          "name": "Carbon Black"
+        }
+      ],
+      "variants": [
+        {
+          "name": "530Li M Sport",
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Steptronic (Automatic)",
+          "engine": "1998 cc",
+          "power": "190 kW (258 hp)",
+          "torque": "400 Nm",
+          "mileage": "15.7 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1998 cc",
+          "Max Power": "190 kW (258 hp) @ 4500-6500 rpm",
+          "Max Torque": "400 Nm @ 1600-4600 rpm",
+          "Transmission": "8 Speed Steptronic transmission with gearshift paddles",
+          "Fuel Type": "Petrol",
+          "Mileage": "15.7 km/l",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "Rear-Wheel Drive",
+          "Emission Standard": "BS6"
+        },
+        "Dimensions": {
+          "Fuel Tank Capacity": "60 l",
+          "Tyre Size": "225/55 R18 (245/45 R19 optional)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Sky Lounge Panoramic Glass Sunroof",
+          "Climate Control": "Automatic air conditioning with 4-zone control",
+          "Ventilated Seats": "Front seat ventilation"
+        },
+        "Infotainment": {
+          "Speakers": "Bowers & Wilkins"
+        }
+      }
+    },
+    {
+      "slug": "bmw-7-series",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html",
+      "notes": "No price shown on the model page. Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_stage_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 7 Series Sedan",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_exterior_front_view_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 7 Series front",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_exterior_rear_view_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW 7 Series rear",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_interior_cockpit_overlay_welcome_automated_doors:1to1?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 7 Series cockpit",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_color-switch-interior?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "interior",
+          "alt": "BMW 7 Series seat upholstery",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_ice_interior_2nd_seatrow_overlay_ambient_light:4to3?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW 7 Series rear seats ambient light",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-7-series-sedan.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Carbon Black"
+        },
+        {
+          "name": "Oxide Grey"
+        },
+        {
+          "name": "Tanzanite Blue"
+        },
+        {
+          "name": "Vancouver Green"
+        },
+        {
+          "name": "Mineral White"
+        }
+      ],
+      "variants": [
+        {
+          "name": "740 M Sport",
+          "fuelType": "Petrol",
+          "transmission": "8 Speed Steptronic (Automatic)",
+          "engine": "2998 cc",
+          "power": "294 kW (400 hp)",
+          "torque": "540 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "2998 cc",
+          "Max Power": "294 kW (400 hp)",
+          "Max Torque": "540 Nm",
+          "Transmission": "8 Speed Steptronic transmission with gearshift paddles",
+          "Fuel Type": "Petrol",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "Rear-Wheel Drive"
+        }
+      }
+    },
+    {
+      "slug": "bmw-i7",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html",
+      "notes": "No price shown on the model page. Specs from official 7 Series brochure PDF (i7 section); colours are the paint combinations named on the i7 page.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_stage_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW i7 Sedan",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_front_view_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW i7 front",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_rear_view_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW i7 rear",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_bmw_individual_frozen_spacesilver_vancouver_green:4to5?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW i7 two-tone Vancouver Green / Space Silver",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_interior_cockpit_overlay_welcome_automated_doors:1to1?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW i7 cockpit",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_color-switch-interior?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "interior",
+          "alt": "BMW i7 seat upholstery",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_interior_2nd_seatrow_overlay_ambient_light:4to3?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW i7 rear seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/7-series/sedan/bmw-i7-sedan.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Vancouver Green metallic with Space Silver metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_bmw_individual_frozen_spacesilver_vancouver_green:4to5?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        },
+        {
+          "name": "Frozen Space Silver metallic with Frozen Tanzanite Blue III metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_overlay_bmw_individual_frozen_tanzaniteblue_spacesilver:4to3?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        },
+        {
+          "name": "BMW Individual Two-Tone Frozen Black with Frozen Space Silver metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_overlay_bmw_individual_frozen_black_spacesilver:4to5?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        },
+        {
+          "name": "Dual-finish Frozen Black with Black Sapphire metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_overlay_bmw_individual_dual_finish_frozen_black:4to3?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        },
+        {
+          "name": "BMW Individual Two-Tone Black Sapphire metallic with Aventurine Red III metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_overlay_bmw_individual_saphireblack_aventurinrot:4to5?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        },
+        {
+          "name": "Two-Tone Dravit Grey with Oxide Grey II metallic",
+          "imageUrl": "https://bmw.scene7.com/is/image/BMW/g70_lci_bev_exterior_overlay_bmw_individual_dravit_grey_oxid_grey_metallic:4to3?fmt=webp-alpha&wid=2560&fit=constrain%2C1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "i7 50 xDrive",
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "335 kW (455 hp)",
+          "torque": "660 Nm",
+          "range": "728 km (WLTP)"
+        },
+        {
+          "name": "i7 M70 xDrive",
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "500 kW (680 hp)",
+          "torque": "1100 Nm",
+          "range": "686 km (WLTP)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric",
+          "Top Speed": "210 km/h (i7 50 xDrive) / 250 km/h (i7 M70 xDrive)",
+          "Drivetrain": "All-Wheel Drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "112.5 kWh (net)",
+          "Claimed Range": "728 km (WLTP, i7 50 xDrive) / 686 km (WLTP, i7 M70 xDrive)",
+          "Motor Power": "335 kW (455 hp) / 500 kW (680 hp)",
+          "Motor Torque": "660 Nm / 1100 Nm"
+        }
+      }
+    },
+    {
+      "slug": "bmw-x1",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Page lists one model (sDrive18d).",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1-banner-v1:16to9?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X1",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_high?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW X1 front design",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_high_2?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW X1 side view",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_high_3?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "exterior",
+          "alt": "BMW X1 rear design",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_int_1?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "interior",
+          "alt": "BMW X1 cockpit with Curved Display",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_int_2?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "interior",
+          "alt": "BMW X1 central console",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/x1_int_3?fmt=webp-alpha&wid=2560&fit=wrap%2C+0",
+          "type": "interior",
+          "alt": "BMW X1 rear seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/X1/bmw-x1-overview.html"
+        }
+      ],
+      "colours": [],
+      "variants": [
+        {
+          "name": "sDrive18d",
+          "priceExShowroom": 5290000,
+          "fuelType": "Diesel",
+          "transmission": "7-speed Steptronic (double clutch)",
+          "power": "110 kW (148 hp)",
+          "mileage": "20.37 km/l"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "110 kW (148 hp)",
+          "Transmission": "7-speed Steptronic transmission with double clutch",
+          "Fuel Type": "Diesel",
+          "Mileage": "20.37 km/l"
+        },
+        "Dimensions": {
+          "Boot Space": "476 l"
+        },
+        "Infotainment": {
+          "Apple CarPlay / Android Auto": "Wireless Apple CarPlay and Android Auto",
+          "Connected Car Tech": "My BMW App, Remote Software Upgrade, Digital Key Plus"
+        }
+      }
+    },
+    {
+      "slug": "bmw-x3",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Price ₹69,90,000 not attributed to a trim (two trims listed). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g45_ice_stage_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW X3",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g45_ice_intro-1:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X3 form language",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g45_ice_ext-design_kidney-iconic-glow_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW X3 kidney grille Iconic Glow",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g45_ice_ext-design_m-light-alloy-wheels_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW X3 M light alloy wheels",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g45_ice_interior_dsk_fb?qlt=80&wid=1920&fmt=webp",
+          "type": "interior",
+          "alt": "BMW X3 interior",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/front-seats-x3?qlt=80&wid=1920&fmt=webp",
+          "type": "interior",
+          "alt": "BMW X3 front seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/rear-seats-x3?qlt=80&wid=1920&fmt=webp",
+          "type": "interior",
+          "alt": "BMW X3 rear seats",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x3/2025/bmw-x3.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Dune Grey Metallic"
+        },
+        {
+          "name": "Brooklyn Grey Metallic"
+        },
+        {
+          "name": "Alpine White"
+        },
+        {
+          "name": "Individual Tanzanite Blue Metallic"
+        },
+        {
+          "name": "Black Sapphire Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "X3 xDrive20",
+          "fuelType": "Petrol",
+          "transmission": "8-Speed Automatic",
+          "power": "140 kW (188 hp)",
+          "torque": "310 Nm"
+        },
+        {
+          "name": "X3 xDrive20d",
+          "fuelType": "Diesel",
+          "transmission": "8-Speed Automatic",
+          "power": "145 kW (197 hp)",
+          "torque": "400 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Transmission": "8-Speed Automatic",
+          "Fuel Type": "Petrol / Diesel",
+          "Top Speed": "215 km/h",
+          "Drivetrain": "xDrive All-Wheel Drive"
+        },
+        "Dimensions": {
+          "Length": "4755 mm",
+          "Wheelbase": "2865 mm"
+        }
+      }
+    },
+    {
+      "slug": "bmw-x5",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Price starting at ₹96,90,000 not attributed to a trim (two trims listed).",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_stage:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X5 SUV",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_standalone_position_component:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X5",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_Layout_Carousel_exterior_highlights_headlights:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X5 adaptive LED headlights",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_exterior_highlights_back_rearlights:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X5 LED rear lights",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_interior_highlights_curveddisplay:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW X5 Curved Display and ambient lighting",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g05_interior_highlights_decor:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW X5 interior trim",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x5/x5-2025-g05.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Skyscraper Grey metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "X5 xDrive40i",
+          "fuelType": "Petrol",
+          "mileage": "12.04 km/l"
+        },
+        {
+          "name": "X5 xDrive30d",
+          "fuelType": "Diesel",
+          "mileage": "11.98 km/l"
+        }
+      ],
+      "specs": {
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic air conditioning with 4-zone control",
+          "Sunroof": "Glass sunroof"
+        },
+        "Infotainment": {
+          "Speakers": "16 (Harman Kardon, 464 W)"
+        }
+      }
+    },
+    {
+      "slug": "bmw-x7",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Price starting at ₹1,34,90,000 (shown as ₹ 13,490,000*); not attributed to a trim since petrol and diesel X7 are both listed.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_stage:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X7",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_exterior_font:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X7 front view",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_exterior_side:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X7 side view",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_exterior_back:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW X7 rear view",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_interieur_cockpit:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW X7 centre console and curved display",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_interieur_roomy:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW X7 seat configuration",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g07_ice_digital-highlights_6seatdesign:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW X7 6-seat design",
+          "sourcePage": "https://www.bmw.in/en/all-models/x-series/x7/bmw-x7-overview.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Sparkling Copper Grey metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "X7 xDrive40i",
+          "fuelType": "Petrol",
+          "power": "280 kW (381 hp)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "280 kW (381 hp) (xDrive40i)",
+          "Top Speed": "250 km/h",
+          "Drivetrain": "xDrive All-Wheel Drive"
+        },
+        "Dimensions": {
+          "Seating Capacity": "6"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Automatic air conditioning with 5-zone control"
+        },
+        "Infotainment": {
+          "Speakers": "16 (Harman Kardon, 464 W)"
+        }
+      }
+    },
+    {
+      "slug": "bmw-z4",
+      "found": false,
+      "notes": "not listed on OEM India site (bmw.in all-models page, checked 2026-12-08)"
+    },
+    {
+      "slug": "bmw-i4",
+      "found": false,
+      "notes": "not listed on OEM India site (bmw.in all-models page, checked 2026-12-08)"
+    },
+    {
+      "slug": "bmw-ix",
+      "found": false,
+      "notes": "not listed on OEM India site (bmw.in all-models page, checked 2026-12-08)"
+    },
+    {
+      "slug": "bmw-ix1-lwb",
+      "found": true,
+      "sourceUrl": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html",
+      "notes": "BMW model pages show only a \"Price starting at\" figure (prices exclusive of applicable taxes/levies per site T&C). Specs/colours from official brochure PDF linked on the model page.",
+      "images": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/bmw-exterior-ix1-launch?qlt=80&wid=1920&fmt=webp",
+          "type": "exterior",
+          "alt": "BMW iX1 LWB exterior",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/front-kidney-grille-ix1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW iX1 LWB kidney grille",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/3000x3000_highRes_bmw-ix1_highRes_bmw-ix1_highRes_bmw-ix12:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW iX1 LWB",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/wheels-ix1-18-inch-alloys:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "exterior",
+          "alt": "BMW iX1 LWB 18-inch alloys",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/interior-desktop-jan16-ix1?qlt=80&wid=1920&fmt=webp",
+          "type": "interior",
+          "alt": "BMW iX1 LWB interior",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/floating-console_1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW iX1 LWB floating console",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/rear-leg-room-ix1-launch:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW iX1 LWB rear legroom",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        },
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/boot-space-ix1:3to2?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "type": "interior",
+          "alt": "BMW iX1 LWB boot space",
+          "sourcePage": "https://www.bmw.in/en/all-models/bmw-i/iX1/2025/bmw-ix1-highlights.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Mineral White Metallic"
+        },
+        {
+          "name": "Night Dusk Blue Metallic"
+        },
+        {
+          "name": "M Carbon Black Metallic"
+        },
+        {
+          "name": "Skyscraper Grey Metallic"
+        }
+      ],
+      "variants": [
+        {
+          "name": "iX1 eDrive20L",
+          "priceExShowroom": 5470000,
+          "fuelType": "Electric",
+          "transmission": "Automatic",
+          "power": "150 kW (204 hp)",
+          "torque": "250 Nm",
+          "range": "546 km (MIDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Fuel Type": "Electric",
+          "Top Speed": "175 km/h",
+          "Drivetrain": "Front-wheel drive"
+        },
+        "Battery & Range": {
+          "Claimed Range": "546 km (MIDC)",
+          "AC Charging Time": "up to 11 kW with BMW Wallbox",
+          "Motor Power": "150 kW (204 hp)",
+          "Motor Torque": "250 Nm"
+        },
+        "Dimensions": {
+          "Length": "4616 mm",
+          "Wheelbase": "2800 mm",
+          "Tyre Size": "225/55 R18"
+        }
+      }
+    }
+  ]
+}

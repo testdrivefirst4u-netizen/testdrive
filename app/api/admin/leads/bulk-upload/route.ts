@@ -66,6 +66,9 @@ export async function POST(req: NextRequest) {
   const brandId  = formData.get("brandId")  as string | null;
 
   if (!file) return NextResponse.json({ error: "No file uploaded" }, { status: 400 });
+  // Spreadsheets are zip archives: cap size before parsing so a crafted file can't exhaust memory.
+  if (file.size > 5 * 1024 * 1024) return NextResponse.json({ error: "File too large (max 5 MB)" }, { status: 413 });
+  if (!/\.(xlsx|xls|csv)$/i.test(file.name)) return NextResponse.json({ error: "Upload an .xlsx, .xls or .csv file" }, { status: 415 });
 
   const buffer = Buffer.from(await file.arrayBuffer());
   const workbook = XLSX.read(buffer, { type: "buffer" });

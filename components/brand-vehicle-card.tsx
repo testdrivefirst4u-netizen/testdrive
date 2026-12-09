@@ -37,8 +37,8 @@ export function BrandVehicleCard({ vehicle, href }: { vehicle: BrandCardVehicle;
   const isEV = v.isElectric;
 
   return (
-    <div className="group rounded-2xl border border-gray-100 bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col">
-      <div className="relative h-48 bg-gray-50 overflow-hidden">
+    <div className="group rounded-2xl border border-slate-100 bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col">
+      <div className="relative h-48 bg-slate-50 overflow-hidden">
         <Image
           src={img} alt={v.name} fill
           className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -52,7 +52,7 @@ export function BrandVehicleCard({ vehicle, href }: { vehicle: BrandCardVehicle;
             </Badge>
           )}
           {v.isPopular && !v.featured && (
-            <Badge className="bg-blue-600 text-white border-0 text-xs">Popular</Badge>
+            <Badge className="bg-blue-700 text-white border-0 text-xs">Popular</Badge>
           )}
           {isEV && (
             <Badge className="bg-teal-500 text-white border-0 text-xs">
@@ -65,17 +65,22 @@ export function BrandVehicleCard({ vehicle, href }: { vehicle: BrandCardVehicle;
             Coming Soon
           </div>
         )}
+        {v.availabilityStatus === "discontinued" && (
+          <div className="absolute bottom-0 left-0 right-0 bg-slate-700/90 text-white text-center text-xs py-1 font-medium">
+            Discontinued
+          </div>
+        )}
       </div>
 
       <div className="p-4 flex flex-col flex-1">
-        <h3 className="font-bold text-gray-900 text-base leading-tight mb-1 group-hover:text-blue-700 transition-colors">
+        <h3 className="font-bold text-slate-900 text-base leading-tight mb-1 group-hover:text-blue-700 transition-colors">
           {v.name}
         </h3>
         <p className="text-lg font-bold text-blue-700 mb-3">
           {v.priceDisplay || (v.priceMin ? `₹${v.priceMin} Lakh` : "Price on request")}
         </p>
 
-        <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-gray-500 mb-4">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-500 mb-4">
           {variant?.fuelType && (
             <div className="flex items-center gap-1.5">
               <FuelIcon fuelType={variant.fuelType} />
@@ -84,18 +89,18 @@ export function BrandVehicleCard({ vehicle, href }: { vehicle: BrandCardVehicle;
           )}
           {variant?.transmission && (
             <div className="flex items-center gap-1.5">
-              <Settings2 className="w-3 h-3 text-gray-400" />
+              <Settings2 className="w-3 h-3 text-slate-400" />
               <span>{variant.transmission}</span>
             </div>
           )}
           {(variant?.mileage || variant?.range) && (
             <div className="flex items-center gap-1.5 col-span-2">
-              {isEV ? <BatteryCharging className="w-3 h-3 text-teal-500" /> : <Gauge className="w-3 h-3 text-gray-400" />}
+              {isEV ? <BatteryCharging className="w-3 h-3 text-teal-500" /> : <Gauge className="w-3 h-3 text-slate-400" />}
               <span>{isEV ? `Range: ${variant.range || "—"}` : `Mileage: ${variant.mileage || "—"}`}</span>
             </div>
           )}
           {(v.bodyType || v.category?.name) && (
-            <span className="col-span-2 bg-slate-50 border border-gray-100 px-2 py-0.5 rounded-lg text-center text-gray-400">
+            <span className="col-span-2 bg-slate-50 border border-slate-100 px-2 py-0.5 rounded-lg text-center text-slate-400">
               {v.bodyType || v.category?.name}
             </span>
           )}

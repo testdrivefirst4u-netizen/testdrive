@@ -37,7 +37,7 @@ export function WhatsAppWidget() {
     <div className="fixed bottom-[88px] right-4 md:bottom-6 md:right-6 z-50 flex flex-col items-end gap-2.5">
       {/* Panel */}
       {open && (
-        <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 overflow-hidden w-72 animate-in slide-in-from-bottom-4 duration-200">
+        <div className="bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden w-72 animate-in slide-in-from-bottom-4 duration-200">
           {/* Header */}
           <div className="bg-gradient-to-r from-green-500 to-emerald-600 px-4 py-3 flex items-center justify-between">
             <div className="flex items-center gap-2.5">
@@ -65,7 +65,7 @@ export function WhatsAppWidget() {
                   <CheckCircle2 className="w-6 h-6 text-green-500" />
                 </div>
                 <p className="font-bold text-slate-900 text-sm">We'll call you shortly!</p>
-                <p className="text-xs text-gray-400 mt-1">Expect a call within 30 minutes</p>
+                <p className="text-xs text-slate-400 mt-1">Expect a call within 30 minutes</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-2.5">
@@ -73,15 +73,15 @@ export function WhatsAppWidget() {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Your name"
-                  className="w-full h-9 px-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-green-300 transition-all"
+                  className="w-full h-9 px-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-green-300 transition-all"
                 />
                 <div className="relative">
-                  <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm text-gray-400 select-none">+91</span>
+                  <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm text-slate-400 select-none">+91</span>
                   <input
                     value={mobile}
                     onChange={(e) => setMobile(e.target.value.replace(/\D/g, "").slice(0, 10))}
                     placeholder="Mobile number"
-                    className="w-full h-9 pl-10 pr-3 rounded-xl border border-gray-200 text-sm focus:outline-none focus:ring-2 focus:ring-green-300 transition-all"
+                    className="w-full h-9 pl-10 pr-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-green-300 transition-all"
                   />
                 </div>
                 {error && <p className="text-xs text-red-500">{error}</p>}
@@ -94,7 +94,7 @@ export function WhatsAppWidget() {
                     ? <><Loader2 className="w-4 h-4 animate-spin" /> Submitting…</>
                     : <><Phone className="w-4 h-4" /> Call Me Back</>}
                 </button>
-                <p className="text-[10px] text-gray-400 text-center">
+                <p className="text-[10px] text-slate-400 text-center">
                   Free consultation · No spam calls
                 </p>
               </form>
@@ -109,7 +109,7 @@ export function WhatsAppWidget() {
         title="Get a free callback"
         className={`w-14 h-14 rounded-full shadow-xl flex items-center justify-center transition-all duration-200 hover:scale-110 active:scale-95 ${
           open
-            ? "bg-gray-800 hover:bg-gray-900"
+            ? "bg-slate-800 hover:bg-slate-900"
             : "bg-green-500 hover:bg-green-600"
         }`}
       >

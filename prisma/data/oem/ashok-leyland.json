@@ -1,0 +1,304 @@
+{
+  "brand": "ashok-leyland",
+  "oemSite": "https://www.ashokleyland.com/in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "ashok-leyland-bada-dost",
+      "found": true,
+      "sourceUrl": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3",
+      "notes": "Bada Dost family spans separate OEM pages (i3+, i3+XL, i4, i5, i5 XL, i6); variants aggregated from all. Model-level specs are for Bada Dost i3+ LS. OEM shows \"onwards\" prices without stating ex-showroom, so priceExShowroom omitted: BADA DOST i3+ LS ₹ 9.81 L onwards; BADA DOST i3+ LX ₹ 10.06 L onwards; Bada Dost i3+XL LS ₹ 10.11 L onwards; Bada Dost i3+XL LX ₹ 10.36 L onwards; BADA DOST i4 LX ₹ 10.06 L onwards; BADA DOST i4 LS ₹ 9.81 L onwards; BADA DOST i5 LX ₹ 10.07 L onwards; BADA DOST i5 LS ₹ 9.82 L onwards; Bada Dost i5 XL LS ₹ 10.48 L onwards; Bada Dost i5 XL LX ₹ 10.35 L onwards; BADA DOST i6 LX ₹ 10.99 L onwards.",
+      "images": [
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/03/01_Gallery-1440x620px.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i3+ image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/03/02_Gallery-1440x620px.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i3+ image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/03/03_Gallery-1440x620px.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i3+ image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/09/BD-i3XL-3.jpg",
+          "type": "exterior",
+          "alt": "Bada Dost i3+XL image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3xl"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/09/BD-i3XL-desktop-2.jpg",
+          "type": "exterior",
+          "alt": "Bada Dost i3+XL image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3xl"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/09/BD-i3XL-desktop-1.jpg",
+          "type": "exterior",
+          "alt": "Bada Dost i3+XL image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i3xl"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/02/badaDost1440620.png",
+          "type": "exterior",
+          "alt": "BADA DOST i4 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i41"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/02/01_Bada-Dost-i4-Ultra-Blue.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i4 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i41"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/02/02_Bada-Dost-i4-Ultra-Blue.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i4 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i41"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/08/Job-No_108_BADA-DOST-i5-5.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i5 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i5"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/08/Job-No_108_BADA-DOST-i5-2.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i5 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i5"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/08/Job-No_108_BADA-DOST-i5-1.jpg",
+          "type": "exterior",
+          "alt": "BADA DOST i5 image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/bada-dost-i5"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ultra Blue",
+          "hex": "#0533D5",
+          "imageUrl": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/09/BD-i3XL.png"
+        },
+        {
+          "name": "Stable Grey",
+          "hex": "#000000",
+          "imageUrl": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/09/Job-No_108_BADA-DOSTi5-XL.png"
+        },
+        {
+          "name": "Casablanca White",
+          "hex": "#808080",
+          "imageUrl": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/08/Job-No_108_BADA-DOST-i5.png"
+        },
+        {
+          "name": "Irish Cream",
+          "hex": "#FFFDD0"
+        },
+        {
+          "name": "Golden Brown",
+          "hex": "#966919"
+        }
+      ],
+      "variants": [
+        {
+          "name": "BADA DOST i3+ LS",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "80 Hp"
+        },
+        {
+          "name": "BADA DOST i3+ LX",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "80 Hp"
+        },
+        {
+          "name": "Bada Dost i3+XL LS",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "Bada Dost i3+XL LX",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "BADA DOST i4 LX",
+          "fuelType": "Diesel",
+          "power": "80 hp",
+          "torque": "190 Nm @ 1600 -2400 RPM"
+        },
+        {
+          "name": "BADA DOST i4 LS",
+          "fuelType": "Diesel",
+          "power": "59 kw",
+          "torque": "18600"
+        },
+        {
+          "name": "BADA DOST i5 LX",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "BADA DOST i5 LS",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "Bada Dost i5 XL LS",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "Bada Dost i5 XL LX",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "BADA DOST i6 LX",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "59kW(80 hp) @ 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1,478 cc",
+          "Max Power": "80 Hp",
+          "Fuel Type": "Diesel"
+        },
+        "Dimensions": {
+          "Length": "5025 mm",
+          "Width": "1842 mm",
+          "Height": "2061 mm",
+          "Wheelbase": "2590 mm",
+          "Gross Vehicle Weight": "2990 kg",
+          "Payload Capacity": "1325 kg"
+        }
+      }
+    },
+    {
+      "slug": "ashok-leyland-dost-plus",
+      "found": true,
+      "sourceUrl": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-2",
+      "notes": "OEM lists the Dost+ range as \"DOST + XL\" (diesel), \"DOST + XL CNG\" and \"Dost + XL Twin Fuel\" on separate pages; model-level specs are for DOST + XL (diesel; payload 1600 kg from page key-spec tile). No prices shown on OEM pages.",
+      "images": [
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/02/backend_wp-content_uploads_2025_01_Dost-XL-2.jpg",
+          "type": "exterior",
+          "alt": "DOST + XL image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-2"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/02/backend_wp-content_uploads_2025_01_Dost-XL-desktop-1-4-3.jpg",
+          "type": "exterior",
+          "alt": "DOST + XL image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-2"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/03/DostXL-CNG-3.jpg",
+          "type": "exterior",
+          "alt": "DOST + XL CNG image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-cng"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/03/DostXL-CNG-4.jpg",
+          "type": "exterior",
+          "alt": "DOST + XL CNG image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-cng"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2026/04/Dost-XL-Twin-Fuel-KV_With-Load-2-3.jpg",
+          "type": "exterior",
+          "alt": "Dost + XL Twin Fuel image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-twin-fuel"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2026/04/Dost-XL-Twin-Fuel-KV_Without-Load-2-Desktop.jpg",
+          "type": "exterior",
+          "alt": "Dost + XL Twin Fuel image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-twin-fuel"
+        },
+        {
+          "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2026/04/Dost-XL-Twin-Fuel-KV_With-Load-Desktop-2.jpg",
+          "type": "exterior",
+          "alt": "Dost + XL Twin Fuel image",
+          "sourcePage": "https://www.ashokleyland.com/in/lightvehicles/smallcommercialvechicles/dost-xl-twin-fuel"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Irish Cream",
+          "hex": "#DEC8AC"
+        },
+        {
+          "name": "Stable Grey",
+          "hex": "#708090"
+        },
+        {
+          "name": "Casablanca White",
+          "hex": "#F2F0EF",
+          "imageUrl": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/03/backend_wp-content_uploads_2025_03_DostXL-CNG.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "DOST + XL",
+          "fuelType": "Diesel",
+          "engine": "1,478 cc",
+          "power": "52 kW(70 hp) at 3,300 RPM",
+          "torque": "190 Nm @ 1600-2400 RPM"
+        },
+        {
+          "name": "DOST + XL CNG",
+          "fuelType": "CNG",
+          "engine": "1,478 cc",
+          "power": "43.2 kW(58 hp) @ 3,300 RPM",
+          "torque": "160 Nm @ 1600-2400 rpm"
+        },
+        {
+          "name": "Dost + XL Twin Fuel",
+          "fuelType": "CNG + Petrol (Twin Fuel)",
+          "engine": "1,478 cc",
+          "power": "CNG: 58 hp @ 3300 RPM , Petrol: 45 hp @ 3300 RPM",
+          "torque": "CNG: 160 Nm @ 1600 - 2400 RPM Petrol: 120 Nm @ 1600 - 2400 RPM"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1,478 cc",
+          "Max Power": "52 kW(70 hp) at 3,300 RPM",
+          "Max Torque": "190 Nm @ 1600-2400 RPM",
+          "Fuel Type": "Diesel"
+        },
+        "Dimensions": {
+          "Length": "4785 mm",
+          "Height": "1930 mm",
+          "Wheelbase": "2510 mm",
+          "Payload Capacity": "1600 kg"
+        }
+      }
+    }
+  ]
+}

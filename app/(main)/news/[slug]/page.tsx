@@ -1,4 +1,6 @@
 import { notFound } from "next/navigation";
+import { ViewPing } from "@/components/view-ping";
+import { sanitizeArticleHtml } from "@/lib/sanitize";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Calendar, User, Eye, ArrowLeft, Tag, Clock, ArrowRight, Newspaper } from "lucide-react";
@@ -45,7 +47,6 @@ export default async function NewsDetailPage({ params }: Props) {
   const article = await getArticle(slug);
   if (!article) notFound();
 
-  await prisma.news.update({ where: { id: article.id }, data: { viewCount: { increment: 1 } } }).catch(() => {});
 
   const related = await prisma.news.findMany({
     where: { status: "PUBLISHED", id: { not: article.id } },
@@ -77,7 +78,8 @@ export default async function NewsDetailPage({ params }: Props) {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <ViewPing kind="news" ids={[article.id]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="min-h-screen bg-slate-50">
 
       {/* Hero */}
@@ -96,7 +98,7 @@ export default async function NewsDetailPage({ params }: Props) {
           </nav>
 
           <div className="flex items-center gap-2 mb-4">
-            <span className="text-[10px] font-bold uppercase tracking-wider bg-blue-600/60 border border-blue-400/30 text-blue-100 px-2.5 py-1 rounded-full">
+            <span className="text-[10px] font-bold uppercase tracking-wider bg-blue-700/60 border border-blue-400/30 text-blue-100 px-2.5 py-1 rounded-full">
               {article.type === "review" ? "Review" : article.type === "video" ? "Video" : "News"}
             </span>
           </div>
@@ -148,15 +150,15 @@ export default async function NewsDetailPage({ params }: Props) {
           <div>
             <div
               className="prose prose-slate prose-sm sm:prose-base max-w-none
-                prose-headings:font-bold prose-headings:text-gray-900
-                prose-p:text-gray-700 prose-p:leading-relaxed
-                prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline
+                prose-headings:font-bold prose-headings:text-slate-900
+                prose-p:text-slate-700 prose-p:leading-relaxed
+                prose-a:text-blue-700 prose-a:no-underline hover:prose-a:underline
                 prose-img:rounded-2xl prose-img:shadow-md
                 prose-blockquote:border-blue-500 prose-blockquote:bg-blue-50 prose-blockquote:rounded-r-xl prose-blockquote:py-1
-                prose-strong:text-gray-900
-                prose-ul:text-gray-700 prose-ol:text-gray-700
-                bg-white rounded-2xl border border-gray-100 shadow-sm p-6 sm:p-8"
-              dangerouslySetInnerHTML={{ __html: article.content }}
+                prose-strong:text-slate-900
+                prose-ul:text-slate-700 prose-ol:text-slate-700
+                bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8"
+              dangerouslySetInnerHTML={{ __html: sanitizeArticleHtml(article.content) }}
             />
 
             {/* Tags */}
@@ -164,7 +166,7 @@ export default async function NewsDetailPage({ params }: Props) {
               <div className="mt-6 flex flex-wrap gap-2">
                 {tags.map((tag) => (
                   <span key={tag}
-                    className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-gray-200 rounded-full text-xs font-semibold text-gray-600 hover:border-blue-300 hover:text-blue-700 transition-colors cursor-pointer">
+                    className="flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-200 rounded-full text-xs font-semibold text-slate-600 hover:border-blue-300 hover:text-blue-800 transition-colors cursor-pointer">
                     <Tag className="w-3 h-3" /> {tag}
                   </span>
                 ))}
@@ -174,7 +176,7 @@ export default async function NewsDetailPage({ params }: Props) {
             {/* Back link */}
             <div className="mt-8">
               <Link href="/news"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 transition-colors">
+                className="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 hover:text-blue-800 transition-colors">
                 <ArrowLeft className="w-4 h-4" /> Back to All News
               </Link>
             </div>
@@ -183,8 +185,8 @@ export default async function NewsDetailPage({ params }: Props) {
           {/* Sidebar */}
           <div className="space-y-5">
             {/* Article info */}
-            <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
-              <h3 className="font-bold text-gray-900 text-sm mb-4">Article Info</h3>
+            <div className="bg-white rounded-2xl border border-slate-100 shadow-sm p-5">
+              <h3 className="font-bold text-slate-900 text-sm mb-4">Article Info</h3>
               <div className="space-y-3 text-sm">
                 {article.author && (
                   <div className="flex items-center gap-3">
@@ -192,8 +194,8 @@ export default async function NewsDetailPage({ params }: Props) {
                       <User className="w-4 h-4 text-blue-700" />
                     </div>
                     <div>
-                      <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Author</p>
-                      <p className="font-semibold text-gray-800 text-xs">{article.author}</p>
+                      <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Author</p>
+                      <p className="font-semibold text-slate-800 text-xs">{article.author}</p>
                     </div>
                   </div>
                 )}
@@ -202,8 +204,8 @@ export default async function NewsDetailPage({ params }: Props) {
                     <Calendar className="w-4 h-4 text-purple-700" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Published</p>
-                    <p className="font-semibold text-gray-800 text-xs">{formatDate(article.publishedAt, article.createdAt)}</p>
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Published</p>
+                    <p className="font-semibold text-slate-800 text-xs">{formatDate(article.publishedAt, article.createdAt)}</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -211,8 +213,8 @@ export default async function NewsDetailPage({ params }: Props) {
                     <Clock className="w-4 h-4 text-amber-700" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-gray-400 uppercase tracking-wide font-semibold">Read Time</p>
-                    <p className="font-semibold text-gray-800 text-xs">{mins} min</p>
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wide font-semibold">Read Time</p>
+                    <p className="font-semibold text-slate-800 text-xs">{mins} min</p>
                   </div>
                 </div>
               </div>
@@ -233,20 +235,20 @@ export default async function NewsDetailPage({ params }: Props) {
         {/* Related articles */}
         {related.length > 0 && (
           <div className="mt-12">
-            <h2 className="font-bold text-gray-900 text-lg mb-5">More from Walley</h2>
+            <h2 className="font-bold text-slate-900 text-lg mb-5">More from TestDriveFirst</h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {related.map((a) => (
                 <Link key={a.id} href={`/news/${a.slug}`}
-                  className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow group">
+                  className="bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden hover:shadow-md transition-shadow group">
                   <div className="h-36 bg-gradient-to-br from-slate-100 to-blue-50 overflow-hidden">
                     {a.coverImage
                       ? <img src={a.coverImage} alt={a.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                      : <div className="w-full h-full flex items-center justify-center"><Newspaper className="w-8 h-8 text-gray-200" /></div>
+                      : <div className="w-full h-full flex items-center justify-center"><Newspaper className="w-8 h-8 text-slate-200" /></div>
                     }
                   </div>
                   <div className="p-4">
-                    <p className="font-bold text-gray-900 text-xs leading-snug line-clamp-2 group-hover:text-blue-700 transition-colors">{a.title}</p>
-                    <p className="text-[10px] text-gray-400 mt-2">{formatDate(a.publishedAt, a.createdAt)}</p>
+                    <p className="font-bold text-slate-900 text-xs leading-snug line-clamp-2 group-hover:text-blue-700 transition-colors">{a.title}</p>
+                    <p className="text-[10px] text-slate-400 mt-2">{formatDate(a.publishedAt, a.createdAt)}</p>
                   </div>
                 </Link>
               ))}

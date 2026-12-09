@@ -96,8 +96,8 @@ export default function SellCarPage() {
 
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-800 mb-4">Sell Your Car</h1>
-          <p className="text-gray-600">Get the best price for your car with our trusted platform</p>
+          <h1 className="text-3xl font-bold text-slate-800 mb-4">Sell Your Car</h1>
+          <p className="text-slate-600">Get the best price for your car with our trusted platform</p>
         </div>
 
         {/* Progress Steps */}
@@ -106,12 +106,12 @@ export default function SellCarPage() {
             <div key={stepNumber} className="flex items-center">
               <div
                 className={`w-8 h-8 rounded-full flex items-center justify-center ${
-                  step >= stepNumber ? "bg-blue-600 text-white" : "bg-gray-200 text-gray-600"
+                  step >= stepNumber ? "bg-blue-700 text-white" : "bg-slate-200 text-slate-600"
                 }`}
               >
                 {stepNumber}
               </div>
-              {stepNumber < 4 && <div className={`w-16 h-1 ${step > stepNumber ? "bg-blue-600" : "bg-gray-200"}`} />}
+              {stepNumber < 4 && <div className={`w-16 h-1 ${step > stepNumber ? "bg-blue-700" : "bg-slate-200"}`} />}
             </div>
           ))}
         </div>
@@ -370,10 +370,10 @@ export default function SellCarPage() {
               <div className="space-y-6">
                 <div>
                   <Label>Upload Car Photos</Label>
-                  <div className="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center">
-                    <Camera className="w-12 h-12 mx-auto text-gray-400 mb-4" />
-                    <p className="text-gray-600 mb-2">Upload high-quality photos of your car</p>
-                    <p className="text-sm text-gray-500 mb-4">Front, Back, Interior, Engine Bay (Max 10 photos)</p>
+                  <div className="border-2 border-dashed border-slate-300 rounded-lg p-8 text-center">
+                    <Camera className="w-12 h-12 mx-auto text-slate-400 mb-4" />
+                    <p className="text-slate-600 mb-2">Upload high-quality photos of your car</p>
+                    <p className="text-sm text-slate-500 mb-4">Front, Back, Interior, Engine Bay (Max 10 photos)</p>
                     <Button variant="outline">
                       <Upload className="w-4 h-4 mr-2" />
                       Choose Photos

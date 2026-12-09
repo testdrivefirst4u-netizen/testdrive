@@ -1,0 +1,676 @@
+{
+  "brand": "renault",
+  "oemSite": "https://www.renault.co.in",
+  "scrapedAt": "2026-12-08",
+  "vehicles": [
+    {
+      "slug": "renault-kiger",
+      "found": true,
+      "sourceUrl": "https://www.renault.co.in/cars/renault-kiger.html",
+      "notes": "Variants and ex-showroom prices from the model's grade/version data on renault.co.in (prices stated as ex-showroom on the price page); specs and standard equipment per version from the site's version-comparator data (specifications page); colours from the configurator. Brochure: https://cdn.group.renault.com/ren/in/kiger-my26/kiger-my26-product-brochure.pdf.asset.pdf/1782290205071.pdf",
+      "images": [
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-001-desktop.jpg.ximg.large.jpg/2e6fcb6dc9.jpg",
+          "type": "exterior",
+          "alt": "Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-003-desktop.jpg.ximg.large.jpg/722c310033.jpg",
+          "type": "exterior",
+          "alt": "bold SUV stance with renewed identity - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-004-desktop.jpg.ximg.large.jpg/c5f53776a4.jpg",
+          "type": "exterior",
+          "alt": "100 ps turbo engine with 3 drive modes - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-005-desktop.jpg.ximg.large.jpg/760a262acf.jpg",
+          "type": "exterior",
+          "alt": "new oasis yellow and shadow grey colors - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-006-desktop.jpg.ximg.large.jpg/5b71ea0314.jpg",
+          "type": "exterior",
+          "alt": "reinforced wheel arches and side protection - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-008-desktop.jpg.ximg.large.jpg/b2074a2df1.jpg",
+          "type": "exterior",
+          "alt": "look for a unique style - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-010.jpg.ximg.large.jpg/215b4c60c8.jpg",
+          "type": "exterior",
+          "alt": "style unique - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-010-1.jpg.ximg.large.jpg/07dd29eed1.jpg",
+          "type": "exterior",
+          "alt": "vision LED light - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-007-desktop.jpg.ximg.large.jpg/d6f0537065.jpg",
+          "type": "interior",
+          "alt": "new ventilated leatherette seats - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-012-desktop.jpg.ximg.large.jpg/ce6ae2c973.jpg",
+          "type": "interior",
+          "alt": "20.32 cm display floating touchscreen - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-013-desktop.jpg.ximg.large.jpg/97e45cf88c.jpg",
+          "type": "interior",
+          "alt": "17.78 cm multi-skin drive mode cluster - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kiger/ph2/overview/renault-kiger-ph2-overview-014-desktop.jpg.ximg.large.jpg/e697f92515.jpg",
+          "type": "interior",
+          "alt": "wireless charger - Renault Kiger",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kiger.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Caspian Blue"
+        },
+        {
+          "name": "Shadow Grey"
+        },
+        {
+          "name": "Moonlight Silver"
+        },
+        {
+          "name": "Oasis Yellow"
+        },
+        {
+          "name": "Stealth Black"
+        },
+        {
+          "name": "Ice Cool White"
+        },
+        {
+          "name": "Oasis Yellow With Mystery Black Roof"
+        },
+        {
+          "name": "Shadow Grey Mystery Black Roof"
+        },
+        {
+          "name": "Radiant Red With Mystery Black Roof"
+        },
+        {
+          "name": "Ice Cool White With Mystery Black Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Emotion Turbo CVT",
+          "priceExShowroom": 1040000,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "1L turbo CVT",
+          "power": "100 PS",
+          "torque": "160 Manual / 152 CVT"
+        },
+        {
+          "name": "Emotion Turbo",
+          "priceExShowroom": 940000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "160 Manual / 152 CVT"
+        },
+        {
+          "name": "Emotion",
+          "priceExShowroom": 850000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Techno Turbo CVT",
+          "priceExShowroom": 940000,
+          "fuelType": "Petrol",
+          "transmission": "CVT",
+          "engine": "1L turbo CVT",
+          "power": "100 PS",
+          "torque": "160 Manual / 152 CVT"
+        },
+        {
+          "name": "Techno Turbo",
+          "priceExShowroom": 850000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "160 Manual / 152 CVT"
+        },
+        {
+          "name": "Techno AMT",
+          "priceExShowroom": 810000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Techno",
+          "priceExShowroom": 760000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Evolution+ AMT",
+          "priceExShowroom": 749000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Evolution+",
+          "priceExShowroom": 703000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Evolution+ Turbo",
+          "priceExShowroom": 793000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "160 Nm"
+        },
+        {
+          "name": "Evolution",
+          "priceExShowroom": 659000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Evolution AMT",
+          "priceExShowroom": 703000,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "72 PS",
+          "torque": "96"
+        },
+        {
+          "name": "Authentic",
+          "priceExShowroom": 581000,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1L",
+          "Max Power": "100 / 72 PS",
+          "Max Torque": "160 Manual / 152 CVT / 96",
+          "Transmission": "CVT / Manual / AMT",
+          "Fuel Type": "Petrol"
+        },
+        "Dimensions": {
+          "Length": "3990 mm",
+          "Width": "1750 till wheel arches",
+          "Height": "1605 with Shark Fin",
+          "Wheelbase": "2500 mm",
+          "Ground Clearance": "205 mm",
+          "Fuel Tank Capacity": "40 L",
+          "Seating Capacity": "5"
+        },
+        "Safety": {
+          "ABS": "ABS",
+          "Electronic Stability Control": "Electronic Stability Program",
+          "Rear Camera": "Rear View Camera and Sensors (emotion, techno, evolution+, evolution)",
+          "ISOFIX": "ISOFIX",
+          "Traction Control": "Traction Control System",
+          "Airbags": "Front Airbags; Curtain Airbags; Side airbag Driver & Passenger"
+        },
+        "Comfort & Convenience": {
+          "Ventilated Seats": "Ventilated Front Seats (emotion)",
+          "Cruise Control": "Cruise Control (emotion)",
+          "Keyless Entry": "Remote Keyless Entry (evolution, authentic)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm DisplayLink Floating Touchscreen (emotion, techno, evolution+, evolution)",
+          "Speakers": "3D sound by Arkamys (4 Speakers + 2 Tweeters) (emotion)",
+          "Instrument Cluster": "17.78 cm Multi-Skin Drive Mode Cluster (emotion)"
+        }
+      }
+    },
+    {
+      "slug": "renault-kwid",
+      "found": true,
+      "sourceUrl": "https://www.renault.co.in/cars/renault-kwid.html",
+      "notes": "Variants and ex-showroom prices from the model's grade/version data on renault.co.in (prices stated as ex-showroom on the price page); specs and standard equipment per version from the site's version-comparator data (specifications page); colours from the configurator. Brochure: https://cdn.group.renault.com/ren/in/kwid-my26/docs/Kwid_Brochure_Revised_03072026.pdf.asset.pdf/1783076039383.pdf",
+      "images": [
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x1440_kv_2.jpg.ximg.large.jpg/a3218070ed.jpg",
+          "type": "exterior",
+          "alt": "Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x1440_kv_2%20(1).jpg.ximg.large.jpg/0e2363a2af.jpg",
+          "type": "exterior",
+          "alt": "Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x4551_db.jpg.ximg.large.jpg/b167f9bc42.jpg",
+          "type": "exterior",
+          "alt": "Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/kwid/bbb-kwid/bbb-kwid-ph2/india/renault-kwid-overview-005.jpg.ximg.large.jpg/c9dcd5737b.jpg",
+          "type": "exterior",
+          "alt": "Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x4551-abs-15%20(1).jpg.ximg.large.jpg/e86e44bc30.jpg",
+          "type": "exterior",
+          "alt": "Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x2560.jpg.ximg.large.jpg/698e8f037e.jpg",
+          "type": "exterior",
+          "alt": "Design to stand out - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x3413-1.jpg.ximg.large.jpg/eff09b3059.jpg",
+          "type": "exterior",
+          "alt": "frond skid plates - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x3413-2.jpg.ximg.large.jpg/cce79cb66b.jpg",
+          "type": "exterior",
+          "alt": "14-inch wheels - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x2560-back.jpg.ximg.large.jpg/c2625c1948.jpg",
+          "type": "exterior",
+          "alt": "Design - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x3413-3.jpg.ximg.large.jpg/c6f700c0f4.jpg",
+          "type": "exterior",
+          "alt": "high ground clearance - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x3414.jpg.ximg.large.jpg/910de7f9a5.jpg",
+          "type": "exterior",
+          "alt": "two-tone body color - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/kwid-my26/2560x1440_db.jpg.ximg.large.jpg/21959730a7.jpg",
+          "type": "exterior",
+          "alt": "on-board technology - Renault Kwid",
+          "sourcePage": "https://www.renault.co.in/cars/renault-kwid.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Zanskar Blue"
+        },
+        {
+          "name": "Moonlight Silver"
+        },
+        {
+          "name": "Outback Bronze"
+        },
+        {
+          "name": "Fiery Red"
+        },
+        {
+          "name": "Ice Cool White"
+        },
+        {
+          "name": "Zanskar Blue With Mystery Black Roof"
+        },
+        {
+          "name": "Ice Cool White With Mystery Black Roof"
+        },
+        {
+          "name": "Fiery Red With Mystery Black Roof"
+        },
+        {
+          "name": "Moonlight Silver With Mystery Black Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Evolution AMT",
+          "priceExShowroom": 489900,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "69PS @ 5500 rpm",
+          "torque": "92.5 Nm @ 4250 rpm"
+        },
+        {
+          "name": "Evolution",
+          "priceExShowroom": 452900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "69PS @ 5500 rpm",
+          "torque": "92.5 Nm @ 4250 rpm"
+        },
+        {
+          "name": "Climber AMT",
+          "priceExShowroom": 560900,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "69PS @ 5500 rpm",
+          "torque": "92.5 Nm @ 4250 rpm"
+        },
+        {
+          "name": "Climber",
+          "priceExShowroom": 514900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "69PS @ 5500 rpm",
+          "torque": "92.5 Nm @ 4250 rpm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "999 cc",
+          "Max Power": "69PS @ 5500 rpm",
+          "Max Torque": "92.5 Nm @ 4250 rpm",
+          "Transmission": "AMT / Manual",
+          "Fuel Type": "Petrol (E20 Compatible)"
+        },
+        "Dimensions": {
+          "Length": "3731 mm",
+          "Width": "1579 mm",
+          "Height": "1474 mm",
+          "Wheelbase": "2422 mm",
+          "Ground Clearance": "184 mm",
+          "Fuel Tank Capacity": "28 L",
+          "Seating Capacity": "5",
+          "Gross Vehicle Weight": "1192 / 1188 kg"
+        },
+        "Safety": {
+          "ABS": "ABS",
+          "Electronic Stability Control": "ESP with HSA",
+          "Rear Camera": "Reverse Parking Camera with guidelines (climber)",
+          "Airbags": "Driver Airbag; Passenger Airbag; Curtain Airbags (climber); Side Airbags (climber)"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Air Conditioner",
+          "Keyless Entry": "Remote keyless entry with central locking"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32 cm Touchscreen MediaNAV Evolution",
+          "Apple CarPlay / Android Auto": "Apple CarPlay",
+          "Speakers": "Front speakers (×2)"
+        }
+      }
+    },
+    {
+      "slug": "renault-triber",
+      "found": true,
+      "sourceUrl": "https://www.renault.co.in/cars/renault-triber.html",
+      "notes": "Variants and ex-showroom prices from the model's grade/version data on renault.co.in (prices stated as ex-showroom on the price page); specs and standard equipment per version from the site's version-comparator data (specifications page); colours from the configurator. Brochure: https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/triber-turbo-product-brochure.pdf.asset.pdf/1790590061553.pdf",
+      "images": [
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/Triber%20Turbo%20KV%20desktop.jpg.ximg.large.jpg/d9145d91fa.jpg",
+          "type": "exterior",
+          "alt": "Renault - Triber",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/reveal/editorial/triber-overview-destop-001.jpg.ximg.large.jpg/67b414d451.jpg",
+          "type": "exterior",
+          "alt": "Renault - triber",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/reveal/editorial/triber-overview-desktop-004.jpg.ximg.large.jpg/33cd7f1efd.jpg",
+          "type": "exterior",
+          "alt": "Renault Triber - flexwheel",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/reveal/editorial/triber-overview-desktop-005.jpg.ximg.large.jpg/73cd440637.jpg",
+          "type": "exterior",
+          "alt": "Renault Triber - new LED signature",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/roofrail.jpg.ximg.large.jpg/87aa39d455.jpg",
+          "type": "exterior",
+          "alt": "Renault Triber - roof rails",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/reveal/editorial/triber-overview-destop-010.jpg.ximg.large.jpg/67b414d451.jpg",
+          "type": "exterior",
+          "alt": "Renault - Triber",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/seat.jpg.ximg.large.jpg/974b0a4dcf.jpg",
+          "type": "exterior",
+          "alt": "renault Triber - premium material",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/interior.jpg.ximg.large.jpg/593a805cff.jpg",
+          "type": "exterior",
+          "alt": "Renault Triber - Connectivity",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/my26/overview/renault-triber-my26-clim-desktop-001.jpg.ximg.large.jpg/5a83fbf1df.jpg",
+          "type": "interior",
+          "alt": "Renault Triber - auto AC",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber2026/triber-turbo/onetouchfold.jpg.ximg.large.jpg/e79a599b42.jpg",
+          "type": "interior",
+          "alt": "Renault Triber - one touch fold & tumble",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/in/triber-ph2/glovebox-2560x1707.jpg.ximg.large.jpg/09fee60cd9.jpg",
+          "type": "interior",
+          "alt": "Renault Triber - cooled glovebox¹",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        },
+        {
+          "url": "https://cdn.group.renault.com/ren/master/renault-new-cars/product-plans/triber/reveal/editorial/triber-overview-desktop-013.jpg.ximg.large.jpg/730de74101.jpg",
+          "type": "interior",
+          "alt": "Renault Triber - armrest",
+          "sourcePage": "https://www.renault.co.in/cars/renault-triber.html"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Moonlight Silver"
+        },
+        {
+          "name": "Stealth Black"
+        },
+        {
+          "name": "Ice Cool White"
+        },
+        {
+          "name": "Zanskar Blue"
+        },
+        {
+          "name": "Shadow Grey"
+        },
+        {
+          "name": "Amber Terracotta"
+        },
+        {
+          "name": "Amber Terracotta With Mystery Black Roof"
+        },
+        {
+          "name": "Shadow Grey With Mystery Black Roof"
+        },
+        {
+          "name": "Ice Cool White With Mystery Black Roof"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Authentic",
+          "priceExShowroom": 580875,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96Nm"
+        },
+        {
+          "name": "Evolution",
+          "priceExShowroom": 673605,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96Nm"
+        },
+        {
+          "name": "Evolution Turbo",
+          "priceExShowroom": 784900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "180 Nm"
+        },
+        {
+          "name": "Techno",
+          "priceExShowroom": 744120,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96 Nm"
+        },
+        {
+          "name": "Techno Turbo",
+          "priceExShowroom": 853900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "180 Nm"
+        },
+        {
+          "name": "Emotion AMT",
+          "priceExShowroom": 852950,
+          "fuelType": "Petrol",
+          "transmission": "AMT (5-speed)",
+          "engine": "1L AMT",
+          "power": "72 PS",
+          "torque": "96 Nm"
+        },
+        {
+          "name": "Emotion Turbo",
+          "priceExShowroom": 899900,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L turbo manual",
+          "power": "100 PS",
+          "torque": "180 Nm"
+        },
+        {
+          "name": "Emotion",
+          "priceExShowroom": 805350,
+          "fuelType": "Petrol",
+          "transmission": "Manual (5-speed)",
+          "engine": "1L manual",
+          "power": "72 PS",
+          "torque": "96 Nm"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "999 cc",
+          "Max Power": "72 PS / 100 PS",
+          "Max Torque": "96Nm / 180 Nm / 96 Nm",
+          "Transmission": "manual / AMT",
+          "Fuel Type": "petrol/ E20"
+        },
+        "Dimensions": {
+          "Length": "3985 mm",
+          "Width": "1734 mm",
+          "Height": "1643 mm",
+          "Wheelbase": "2636 mm",
+          "Ground Clearance": "182 mm",
+          "Fuel Tank Capacity": "40 L",
+          "Seating Capacity": "7 (removable 3rd row seats; model page describes Triber as a 7 seater)",
+          "Gross Vehicle Weight": "1538 / 1609 / 1538/ 1540 kg"
+        },
+        "Safety": {
+          "ABS": "anti lock braking system",
+          "Electronic Stability Control": "electronic stability program",
+          "Rear Camera": "rear camera (evolution, techno, emotion)",
+          "ISOFIX": "ISOFIX with child seat anchorages",
+          "Traction Control": "traction control system",
+          "Airbags": "2 side airbags; front airbags - driver & passenger; curtain airbags"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "front air conditioning",
+          "Cruise Control": "cruise control (emotion)",
+          "Push Button Start": "push button start stop (emotion)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "20.32cm display link floating touch screen (evolution, techno, emotion)",
+          "Apple CarPlay / Android Auto": "android auto and apple car play - wired (evolution, techno)",
+          "Speakers": "front & rear speakers (evolution, techno, emotion)",
+          "Instrument Cluster": "LED digital instrument cluster (authentic, evolution, techno)"
+        }
+      }
+    }
+  ]
+}

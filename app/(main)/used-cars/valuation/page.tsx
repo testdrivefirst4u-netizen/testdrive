@@ -60,8 +60,8 @@ export default function CarValuationPage() {
     },
     {
       icon: Users,
-      title: "Trusted by Millions",
-      description: "Over 10 million car valuations completed successfully",
+      title: "Free to Use",
+      description: "Get an estimate of your car's value without any obligation",
     },
   ]
 
@@ -85,8 +85,8 @@ export default function CarValuationPage() {
 
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-gray-800 mb-4">Check Your Car's Value</h1>
-          <p className="text-gray-600">
+          <h1 className="text-3xl font-bold text-slate-800 mb-4">Check Your Car's Value</h1>
+          <p className="text-slate-600">
             Get instant and accurate valuation of your car based on current market conditions
           </p>
         </div>
@@ -237,7 +237,7 @@ export default function CarValuationPage() {
                 <CardContent>
                   <div className="text-center">
                     <div className="text-4xl font-bold text-green-600 mb-2">₹{(valuation / 100000).toFixed(2)} L</div>
-                    <p className="text-gray-600 mb-4">Current Market Value</p>
+                    <p className="text-slate-600 mb-4">Current Market Value</p>
                     <div className="grid grid-cols-2 gap-4 text-sm">
                       <div>
                         <p className="font-medium">Minimum Value</p>
@@ -262,10 +262,10 @@ export default function CarValuationPage() {
                 <div className="space-y-4">
                   {features.map((feature, index) => (
                     <div key={index} className="flex items-start space-x-3">
-                      <feature.icon className="w-5 h-5 text-blue-600 mt-1" />
+                      <feature.icon className="w-5 h-5 text-blue-700 mt-1" />
                       <div>
                         <h3 className="font-medium">{feature.title}</h3>
-                        <p className="text-sm text-gray-600">{feature.description}</p>
+                        <p className="text-sm text-slate-600">{feature.description}</p>
                       </div>
                     </div>
                   ))}
