@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SmartSearch, type SearchCategory } from "@/components/smart-search";
+import { YEAR } from "@/lib/year";
 import {
   Car, Bike, PlugZap, Truck, ArrowRight, Sparkles,
   Shield, Users, Award, Zap, ChevronRight, Star, TrendingUp,
@@ -285,7 +286,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-9 flex items-center justify-center gap-3">
           <Sparkles className="w-3.5 h-3.5 text-blue-200 shrink-0" />
           <p className="text-xs text-blue-100 font-medium truncate">
-            <span className="font-bold text-white">New 2026 Models</span>{" "}
+            <span className="font-bold text-white">New {YEAR} Models</span>{" "}
             are live &mdash; Compare prices &amp; book test drives
           </p>
           <Link

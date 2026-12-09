@@ -5,6 +5,7 @@ import { ArrowLeftRight, TrendingUp } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
 import { BrandVehicleSelector } from "@/components/compare/BrandVehicleSelector";
+import { YEAR } from "@/lib/year";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
@@ -13,7 +14,7 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: "Compare Bikes & Scooters Side by Side - Specs, Price & Features",
   description: "Compare motorcycles and scooters side by side. Check engine, mileage, features, and price to find your perfect two-wheeler.",
-  keywords: "compare bikes india, bike vs bike comparison, scooter comparison, best bike 2025",
+  keywords: `compare bikes india, bike vs bike comparison, scooter comparison, best bike ${YEAR}`,
   canonicalPath: "/bikes/compare",
 });
 

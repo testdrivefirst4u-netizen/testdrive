@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Shield, CheckCircle2, ChevronRight, Phone, Star, Zap, ArrowRight } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { YEAR } from "@/lib/year";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Car Insurance India 2026 — Compare & Buy | TestDriveFirst",
+  title: `Car Insurance India ${YEAR} — Compare & Buy | TestDriveFirst`,
   description: "Compare car insurance plans for comprehensive cover, zero depreciation, third-party cover and roadside assistance.",
   canonicalPath: "/insurance",
 });

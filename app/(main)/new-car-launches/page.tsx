@@ -11,11 +11,12 @@ import {
 } from "@/components/ui/breadcrumb";
 import { FindCarsFilter } from "@/components/find-cars-filter";
 import { buildMetadata } from "@/lib/seo";
+import { YEAR_RANGE } from "@/lib/year";
 
 export const metadata: Metadata = buildMetadata({
-  title: "New Car Launches 2025-26 in India | Prices & Reviews | TestDriveFirst",
+  title: `New Car Launches ${YEAR_RANGE} in India | Prices & Reviews | TestDriveFirst`,
   description:
-    "Explore new car launches in India 2025–26. Get prices and specs and compare the latest models from Tata, Maruti, Hyundai, Mahindra & more.",
+    `Explore new car launches in India ${YEAR_RANGE}. Get prices and specs and compare the latest models from Tata, Maruti, Hyundai, Mahindra & more.`,
   canonicalPath: "/new-car-launches",
 });
 
@@ -262,7 +263,7 @@ export default function NewCarLaunchesPage() {
         {/* Section header with status tabs */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
-            <p className="section-eyebrow mb-1">2025 – 26</p>
+            <p className="section-eyebrow mb-1">{YEAR_RANGE.replace("-", " – ")}</p>
             <h2 className="section-title">Latest Car Launches in India</h2>
           </div>
 

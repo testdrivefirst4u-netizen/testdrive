@@ -3,9 +3,10 @@ import { EMICalculator } from "@/components/emi-calculator";
 import Link from "next/link";
 import { Calculator, ChevronRight, Shield, TrendingDown, CreditCard, Info } from "lucide-react";
 import { buildMetadata } from "@/lib/seo";
+import { YEAR } from "@/lib/year";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Car EMI Calculator India 2026 | TestDriveFirst",
+  title: `Car EMI Calculator India ${YEAR} | TestDriveFirst`,
   description: "Calculate your car loan EMI instantly. Enter car price, down payment, interest rate and tenure to estimate your monthly instalment and total interest.",
   canonicalPath: "/emi-calculator",
 });

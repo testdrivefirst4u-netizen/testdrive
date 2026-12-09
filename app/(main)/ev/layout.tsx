@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
+import { YEAR_RANGE } from "@/lib/year";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Electric Vehicles in India 2025-26 - EV Prices, Range & Reviews",
+  title: `Electric Vehicles in India ${YEAR_RANGE} - EV Prices, Range & Reviews`,
   description:
     "Discover the best electric cars, scooters, and bikes in India. Compare EV prices, range, charging time, and government subsidies. Go green with zero-emission vehicles.",
   keywords:

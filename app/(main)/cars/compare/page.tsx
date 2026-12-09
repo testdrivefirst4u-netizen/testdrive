@@ -5,6 +5,7 @@ import { ArrowLeftRight, TrendingUp } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata } from "@/lib/seo";
 import { BrandVehicleSelector } from "@/components/compare/BrandVehicleSelector";
+import { YEAR } from "@/lib/year";
 import {
   Breadcrumb, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator,
@@ -14,7 +15,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Compare Cars Side by Side - Specs, Price & Features",
   description:
     "Compare any two or more cars side by side. Check engine specs, mileage, safety, features, and price to make the best buying decision.",
-  keywords: "compare cars india, car comparison tool, car vs car india, best car comparison 2025",
+  keywords: `compare cars india, car comparison tool, car vs car india, best car comparison ${YEAR}`,
   canonicalPath: "/cars/compare",
 });
 
