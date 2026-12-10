@@ -8,7 +8,7 @@ import { SmartSearch, type SearchCategory } from "@/components/smart-search";
 import { YEAR } from "@/lib/year";
 import {
   Car, Bike, PlugZap, Truck, ArrowRight, Sparkles,
-  Shield, Users, Award, Zap, ChevronRight,
+  ChevronRight,
 } from "lucide-react";
 
 /* -- Banner slide config ----------------------------------- */
@@ -175,12 +175,6 @@ const TABS = [
   { key: "COMMERCIAL" as const, label: "Commercial", Icon: Truck,   activeRing: "ring-purple-500/40" },
 ];
 
-const STATS = [
-  { Icon: Car,    value: "Compare", label: "prices & specs"     },
-  { Icon: Award,  value: "Explore", label: "top brands"         },
-  { Icon: Users,  value: "Book",    label: "a test drive"       },
-  { Icon: Shield, value: "Find",    label: "authorised dealers" },
-];
 
 const HEADLINE_MAIN: Record<SearchCategory, string> = {
   CAR:        "Find Your Perfect",
@@ -322,14 +316,6 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
       <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24 min-h-[520px] lg:min-h-[600px] flex items-center">
         <div className="w-full max-w-[620px] space-y-5 sm:space-y-6">
 
-          {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/15 text-white/85 rounded-full pl-1.5 pr-3.5 py-1 text-[11px] sm:text-xs font-semibold">
-            <span className="flex items-center justify-center w-5 h-5 rounded-full bg-blue-600">
-              <Zap className="w-3 h-3 fill-white text-white" />
-            </span>
-            Compare &middot; Research &middot; Test Drive
-          </div>
-
           {/* Headline */}
           <div>
             <h1 className="text-[2.1rem] sm:text-5xl xl:text-[3.5rem] font-extrabold text-white leading-[1.05] tracking-tight [text-shadow:0_2px_24px_rgba(0,0,0,0.35)]">
@@ -437,20 +423,6 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
             </div>
           </div>
 
-          {/* Trust row */}
-          <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-x-6 gap-y-3">
-            {STATS.map((s) => (
-              <div key={s.label} className="flex items-center gap-2">
-                <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-white/10 border border-white/15 backdrop-blur-md shrink-0">
-                  <s.Icon className="w-4 h-4 text-blue-300" />
-                </span>
-                <span className="leading-tight">
-                  <span className="block text-white font-bold text-sm">{s.value}</span>
-                  <span className="block text-white/60 text-[11px]">{s.label}</span>
-                </span>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
 
