@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
+import { EngagementBar } from '@/components/engagement-bar';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -1434,6 +1435,16 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   <MapPin className='w-3.5 h-3.5' /> On-road price in Hyderabad
                 </Link>
               )}
+
+              <div className='mt-4 pt-4 border-t border-slate-100'>
+                <EngagementBar
+                  kind='vehicle'
+                  id={vehicle.id}
+                  path={`${categoryPath}/${vehicle.brand.slug}/${vehicle.slug}`}
+                  title={`${vehicle.brand.name} ${vehicle.name} – price, specs & offers`}
+                  initialViews={(vehicle as { viewCount?: number }).viewCount ?? 0}
+                />
+              </div>
 
               <div className='space-y-2 mt-5'>
                 <Button

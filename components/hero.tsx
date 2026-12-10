@@ -272,7 +272,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
             >
               {bgImg ? (
                 <>
-                  <div className={`absolute inset-0 transition-transform duration-[6000ms] ease-out ${i === activeIdx ? "scale-105" : "scale-100"}`}>
+                  <div className={`absolute inset-0 transition-transform [transition-duration:6000ms] ease-out ${i === activeIdx ? "scale-105" : "scale-100"}`}>
                     <HeroBg desktop={bgImg.desktop} mobile={bgImg.mobile} priority={i === 0} />
                   </div>
                   {/* Readable text on the left, photo left clear on the right */}

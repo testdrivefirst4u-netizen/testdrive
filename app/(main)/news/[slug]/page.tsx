@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation";
-import { ViewPing } from "@/components/view-ping";
+import { EngagementBar } from "@/components/engagement-bar";
 import { sanitizeArticleHtml } from "@/lib/sanitize";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Calendar, User, Eye, ArrowLeft, Tag, Clock, ArrowRight, Newspaper } from "lucide-react";
+import { Calendar, User, ArrowLeft, Tag, Clock, ArrowRight, Newspaper } from "lucide-react";
 import prisma from "@/lib/prisma";
 import { buildMetadata, newsArticleJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 import { livePostWhere } from "@/lib/content";
@@ -92,7 +92,6 @@ export default async function NewsDetailPage({ params }: Props) {
 
   return (
     <>
-      <ViewPing kind="news" ids={[article.id]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="min-h-screen bg-slate-50">
 
@@ -138,11 +137,9 @@ export default async function NewsDetailPage({ params }: Props) {
             <span className="flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5" /> {mins} min read
             </span>
-            {article.viewCount > 0 && (
-              <span className="flex items-center gap-1.5">
-                <Eye className="w-3.5 h-3.5" /> {article.viewCount.toLocaleString("en-IN")} views
-              </span>
-            )}
+          </div>
+          <div className="mt-5 pt-5 border-t border-white/10">
+            <EngagementBar kind="news" id={article.id} path={`/news/${slug}`} title={article.title} initialViews={article.viewCount} tone="dark" />
           </div>
         </div>
       </div>

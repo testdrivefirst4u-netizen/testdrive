@@ -1,5 +1,4 @@
 import { notFound } from "next/navigation";
-import { ViewPing } from "@/components/view-ping";
 import type { Metadata } from "next";
 import prisma from "@/lib/prisma";
 import { VehicleDetailPage } from "@/components/vehicle-detail-page";
@@ -87,7 +86,6 @@ export default async function CommercialDetailPage({ params }: Props) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <ViewPing kind="vehicle" ids={[vehicle.id]} />
       <VehicleDetailPage vehicle={vehicle as any} similar={similar as any} vehicleType="commercial" />
     </>
   );
