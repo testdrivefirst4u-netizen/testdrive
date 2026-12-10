@@ -5,9 +5,8 @@ import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SmartSearch, type SearchCategory } from "@/components/smart-search";
-import { YEAR } from "@/lib/year";
 import {
-  Car, Bike, PlugZap, Truck, ArrowRight, Sparkles,
+  Car, Bike, PlugZap, Truck, ArrowRight,
   ChevronRight,
 } from "lucide-react";
 
@@ -293,23 +292,6 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
             </div>
           );
         })}
-      </div>
-
-      {/* Announcement bar */}
-      <div className="relative z-10 bg-blue-700/80 backdrop-blur-sm border-b border-white/10">
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-9 flex items-center justify-center gap-3">
-          <Sparkles className="w-3.5 h-3.5 text-blue-200 shrink-0" />
-          <p className="text-xs text-blue-100 font-medium truncate">
-            <span className="font-bold text-white">New {YEAR} Models</span>{" "}
-            are live &mdash; Compare prices &amp; book test drives
-          </p>
-          <Link
-            href="/new-car-launches"
-            className="hidden sm:flex items-center gap-1 text-xs text-white/90 hover:text-white font-bold whitespace-nowrap transition-colors shrink-0"
-          >
-            Explore <ArrowRight className="w-3 h-3" />
-          </Link>
-        </div>
       </div>
 
       {/* Main content */}

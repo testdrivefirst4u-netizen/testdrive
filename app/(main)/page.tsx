@@ -13,7 +13,6 @@ import { buildMetadata } from "@/lib/seo";
 import HeroBannerSlider from "@/components/home/HeroBanners";
 import PromoStrip from "@/components/home/PromoStrip";
 import { RecentlyViewedRail } from "@/components/home/recently-viewed-rail";
-import { CityBanner } from "@/components/home/city-banner";
 import prisma from "@/lib/prisma";
 
 export const revalidate = 60;
@@ -159,7 +158,6 @@ export default async function HomePage() {
     <div className="bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationJsonLd, webSiteJsonLd]).replace(/</g, "\\u003c") }} />
       {/* City personalization strip */}
-      <CityBanner />
 
       {/* Hero */}
       <Hero slideBgs={slideBgs} />
