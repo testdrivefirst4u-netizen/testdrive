@@ -215,5 +215,11 @@
     "sourcePage": "https://www.jawayezdimotorcycles.com/pages/yezdi",
     "onWhite": true,
     "note": "Metallic grey \"yezdi\" wordmark, 490x185, from the Yezdi brand page. The header logo there (Artboard_7_copy.png) is white only. yezdi.com redirects to the combined jawayezdimotorcycles.com."
+  },
+  "jsw": {
+    "url": "C:/Users/saboo/AppData/Local/Temp/claude/5e13f5704f62c862/e0aa635d-30ae-4faa-9755-e4d2e5d95310/scratchpad/logos/jsw.png",
+    "format": "png",
+    "sourcePage": "https://www.jswmotors.com/",
+    "notes": "Header logo from jswmotors.com (white on transparent, 590x75 PNG); recoloured to #111111 keeping the alpha channel so it shows on white tiles."
   }
 }

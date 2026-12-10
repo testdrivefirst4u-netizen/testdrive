@@ -1,0 +1,356 @@
+{
+  "brand": "dec-2026-launches",
+  "oemSite": "multiple",
+  "scrapedAt": "2026-12-10",
+  "jswLogo": {
+    "url": "https://www.jswmotors.com/media_14cc6c33bc3d58e3545e2d779188173aa1a19130e.png",
+    "sourcePage": "https://www.jswmotors.com/",
+    "notes": "Header logo from the site nav fragment (jswmotors.com/nav.plain.html). PNG 590x75, RGBA with transparent background, white artwork (needs a dark background). No SVG logo found on the site."
+  },
+  "vehicles": [
+    {
+      "slug": "honda-alpha",
+      "found": true,
+      "sourceUrl": "https://www.hondacarindia.com/honda-alpha",
+      "notes": "All data from hondacarindia.com (official). Ex-showroom prices (New Delhi) from the site's own check-price data (server action getCarPricesAction behind hondacarindia.com/check-price/honda-alpha, city Delhi, fuel/transmission \"Electric\"): Honda ALPHA Core 1899000, Pro 1999000, Ultra 2099000. These match the Autocar India launch report (Rs 18.99/19.99/20.99 lakh; Autocar calls them introductory - the Honda site itself does not label them introductory). /check-price and /honda-alpha/tech-specs both show \"Starts at Rs 18 99 000\". The model page also advertises a BaaS/Dual Loan option from Rs 10.89 lakh + battery EMI Rs 3.89/km (not used as a price). Possible pearl/dual-tone paint surcharge (site has a pearl-colour extra-price mechanism) was not queried; prices are the base-colour figures. Specs and features from the official Tech Specs data (hondacarindia.com/honda-alpha/tech-specs, server action getTechSpecsData for \"Honda ALPHA\"); model page headline figures (51.3 kWh LFP, 502 km, 32 min 15-80%, 196 Nm, 548 L boot, 12.9-inch display, 6 airbags standard, Honda SENSING) agree with the spec data and with Autocar (165 hp = 121 kW / 165 PS; 90 kW DC). Range is listed by Honda as \"Certified Full Charge Range 502 km\" (model page: \"502km Long Range*\"); Honda does not say \"ARAI\" on the page. Ground clearance and top speed not published on the site. Colour hex = start colour of the site's swatch gradient (dual-tone swatch has no single hex); colour images are frame 00 (front three-quarter) of the site's 360-degree exterior viewer. Official brochure PDF: hondacarindia.com/web-data/brochures/pdfs/All New Electric SUV Honda ALPHA_2Dec26_new.pdf (not parsed).",
+      "images": [
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_00.png",
+          "type": "exterior",
+          "alt": "Honda ALPHA front three-quarter view (Nordic Forest Pearl)",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/exterior-1.png",
+          "type": "exterior",
+          "alt": "Honda ALPHA front view with Alpha signature LED lighting",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_09.png",
+          "type": "exterior",
+          "alt": "Honda ALPHA rear three-quarter view (Nordic Forest Pearl)",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/rear.png",
+          "type": "exterior",
+          "alt": "Honda ALPHA rear with U-shaped LED taillamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/headlamps.png",
+          "type": "exterior",
+          "alt": "Honda ALPHA LED projector headlamps",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/interior-1.png",
+          "type": "interior",
+          "alt": "Honda ALPHA dashboard and cabin",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/seats-1.png",
+          "type": "interior",
+          "alt": "Honda ALPHA seats",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        },
+        {
+          "url": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/display.png",
+          "type": "interior",
+          "alt": "Honda ALPHA 32.7 cm (12.9-inch) touchscreen display",
+          "sourcePage": "https://www.hondacarindia.com/honda-alpha"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Nordic Forest Pearl",
+          "hex": "#3A645F",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_00.png"
+        },
+        {
+          "name": "Crystal Black Pearl",
+          "hex": "#000000",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Crystal_Black_Pearl_desk_new1/Crystal_Black_Pearl_desk_00.png"
+        },
+        {
+          "name": "Obsidian Blue Pearl",
+          "hex": "#424F83",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Obsidian_Blue_Pearl_desk_new1/Obsidian_Blue_Pearl_desk_00.png"
+        },
+        {
+          "name": "Radiant Red Metallic",
+          "hex": "#ED121B",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Radiant_Red_Metallic_desk_new1/Radiant_Red_Metallic_desk_00.png"
+        },
+        {
+          "name": "Meteoroid Gray Metallic",
+          "hex": "#535C61",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Meteoroid_Gray_Metallic_desk_new1/Meteoroid_Gray_Metallic_desk_00.png"
+        },
+        {
+          "name": "Lunar Silver Metallic",
+          "hex": "#AFAFAE",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Lunar_Silver_Metallic_desk_new1/Lunar_Silver_Metallic_desk_00.png"
+        },
+        {
+          "name": "Moonlit White Pearl",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Moonlit_White_Pearl_desk_new1/Moonlit_White_Pearl_desk_00.png"
+        },
+        {
+          "name": "Moonlit White Pearl with Crystal Black Pearl Roof",
+          "imageUrl": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Moonlit_White_Pearl_BlackRoof_desk_new1/Moonlit_White_Pearl_BlackRoof_desk_00.png"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Core",
+          "priceExShowroom": 1899000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (shift-by-wire)",
+          "engine": null,
+          "power": "121 kW (165 PS)",
+          "torque": "196 Nm",
+          "mileage": null,
+          "range": "502 km"
+        },
+        {
+          "name": "Pro",
+          "priceExShowroom": 1999000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (shift-by-wire)",
+          "engine": null,
+          "power": "121 kW (165 PS)",
+          "torque": "196 Nm",
+          "mileage": null,
+          "range": "502 km"
+        },
+        {
+          "name": "Ultra",
+          "priceExShowroom": 2099000,
+          "fuelType": "Electric",
+          "transmission": "Automatic (shift-by-wire)",
+          "engine": null,
+          "power": "121 kW (165 PS)",
+          "torque": "196 Nm",
+          "mileage": null,
+          "range": "502 km"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "121 kW (165 PS)",
+          "Max Torque": "196 Nm",
+          "Transmission": "Automatic (shift-by-wire, steering-column shifter)",
+          "Fuel Type": "Electric",
+          "Drivetrain": "Front-wheel drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "51.3 kWh (prismatic LFP, liquid-cooled, IP67/IPX9K)",
+          "Claimed Range": "502 km (certified full-charge range)",
+          "DC Fast Charging Time": "90 kW: 15-80% in approx. 32 min",
+          "AC Charging Time": "Optional 7.4 kW wall charger: 15-100% approx. 7 h; optional 11 kW (3-phase): approx. 5 h; supplied 3.3 kW portable charger: approx. 16 h",
+          "Motor Power": "121 kW (165 PS), AC synchronous permanent-magnet motor",
+          "Motor Torque": "196 Nm"
+        },
+        "Dimensions": {
+          "Length": "4359 mm",
+          "Width": "1810 mm",
+          "Height": "1585 mm",
+          "Wheelbase": "2660 mm",
+          "Boot Space": "548 L (up to 1220 L with rear seats folded)",
+          "Kerb Weight": "1625 kg (Core), 1628 kg (Pro), 1656 kg (Ultra)",
+          "Seating Capacity": "5",
+          "Tyre Size": "215/60 R17 (Core, Pro); 215/55 R18 (Ultra)"
+        },
+        "Safety": {
+          "Airbags": "6 (standard on all variants)",
+          "ABS": "ABS with EBD and Brake Assist; 4-wheel disc brakes",
+          "Electronic Stability Control": "Vehicle Stability Assist (VSA) with ESC and traction control",
+          "ADAS": "Honda SENSING on all variants (CMBS, ACC with Low Speed Follow, LKAS, Traffic Jam Assist, Road Departure Mitigation, Lead Car Departure Notification, Auto High-Beam); Blind Spot Information and Rear Cross Traffic Monitor on Pro and Ultra",
+          "Rear Camera": "Multi-angle rear camera (all); 360-degree Surround Vision Camera (Pro, Ultra)",
+          "ISOFIX": "Yes (rear outboard seats)",
+          "Traction Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Climate Control": "Fully automatic climate control with AmbientSync illumination; rear AC vents",
+          "Ventilated Seats": "Front ventilated seats (Ultra)",
+          "Cruise Control": "Adaptive Cruise Control with Low Speed Follow (all variants)",
+          "Keyless Entry": "Honda Smart Key with touch-sensor keyless access",
+          "Push Button Start": "Yes"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "32.7 cm (12.9-inch) full HD",
+          "Apple CarPlay / Android Auto": "Wireless and wired",
+          "Speakers": "4 (Core), 6 (Pro), 8 (Ultra)",
+          "Connected Car Tech": "Honda Connect with 5G TCU",
+          "Instrument Cluster": "26 cm (10.25-inch) digital TFT",
+          "Navigation": "Google Maps EV Routing via Android Auto; Smart EV Route Planning"
+        }
+      }
+    },
+    {
+      "slug": "jsw-combat",
+      "found": true,
+      "sourceUrl": "https://www.jswmotors.com/combat",
+      "notes": "Official JSW Motors site jswmotors.com (model page /combat, variant & spec table /modals/combat-specs, configurator /combat/prereserve). PRICES ARE NOT FROM THE OFFICIAL SITE: as of 2026-12-10 jswmotors.com shows no ex-showroom prices (only a Rs 21,000 pre-reservation amount and \"Pre-Reserve Now\"); checked /combat, /combat/prereserve, /modals/combat-specs, /newsroom/news, /know-more, /nev and the site query-index. Variant prices JX5 4099000 and JX7 4299000 are the Autocar India launch-report figures (Rs 40.99 / 42.99 lakh ex-showroom) and must be replaced when JSW publishes official prices. Specs from the official spec table: 1499 cc 1.5L Turbo GDI petrol + PMSM motor, combined 359 PS (264 kW) / 590 Nm, EV mode 224 PS (165 kW) / 390 Nm, 18.4 kWh battery, 3DHT automatic, FWD, 70 L tank, 4785/2006/1875 mm, 2800 mm wheelbase, 205 mm ground clearance, 580 L boot (up to 1,494 L per model page), 255/55 R20 tyres. 89 km pure EV range and 1,100+ km combined range from the model page/FAQ (site does not say ARAI). Autocar figures agree except: site does not state the battery chemistry (Autocar: LFP) - chemistry omitted. CONFLICT: the page meta description/og tags still say \"up to 600 km electric range, 1,100 km total range, 375 hp combined power and 610 Nm torque\" (apparently stale pre-launch copy); the visible page, FAQ and spec table say 359 PS / 590 Nm / 89 km EV range, which are used. Charging per FAQ: DC up to 40 kW 30-80% approx. 20 min (spec table says DC fast charging available through accessories); 7.2 kW wall charger is an accessory. Colours and hex from the model page colour picker; availability from the pre-reserve configurator: Nilgiri Green and Kinnaur Silver JX7 only; Arakan Black, Nubra Grey, Tawang White on JX7 and JX5. Interior themes: Black-Red and Blue-White. Images are the site's AEM media originals served via its own width=2000/pjpg rendition parameter (same form the site uses for og:image). Official brochure PDF /assets/pdf/combat-brochure.pdf is image-only (no extractable text). Mileage, kerb weight, top speed and NCAP rating not published.",
+      "images": [
+        {
+          "url": "https://www.jswmotors.com/media_152d0859bbbb4b4de56f17f1f7f6a12b116570a3d.png?width=2000&format=pjpg&optimize=medium",
+          "type": "exterior",
+          "alt": "JSW Combat front three-quarter view (Nilgiri Green)",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1d5e40a67e6e23a14df831f0ed7901849a45dbfde.png?width=2000&format=pjpg&optimize=medium",
+          "type": "exterior",
+          "alt": "JSW Combat front three-quarter view (Kinnaur Silver)",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1b18c4ce68d657b518759940515feb0978220deae.png?width=2000&format=pjpg&optimize=medium",
+          "type": "exterior",
+          "alt": "JSW Combat front three-quarter view (Tawang White)",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1701a9107fbe0f56b6290e4a23416b282e137624d.png?width=2000&format=pjpg&optimize=medium",
+          "type": "exterior",
+          "alt": "JSW Combat water wading",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1b897370917d1403d1b9d015e23b387e70cbf6dec.png?width=2000&format=pjpg&optimize=medium",
+          "type": "exterior",
+          "alt": "JSW Combat rear view while charging",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1f91e7f452a8985cb1f8aed4bfd16f4f2a50affaf.png?width=2000&format=pjpg&optimize=medium",
+          "type": "interior",
+          "alt": "JSW Combat cabin with panoramic sunroof (Black-Red interior)",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_15bc3b8db632bc1280c860776516b3fcedf37d881.png?width=2000&format=pjpg&optimize=medium",
+          "type": "interior",
+          "alt": "JSW Combat cabin with panoramic sunroof (Blue-White interior)",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        },
+        {
+          "url": "https://www.jswmotors.com/media_1b87c5ad6fba74430644fec6ab3ae1ce301917c99.png?width=2000&format=pjpg&optimize=medium",
+          "type": "interior",
+          "alt": "JSW Combat ventilated front seats",
+          "sourcePage": "https://www.jswmotors.com/combat"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Nilgiri Green",
+          "hex": "#5F695E",
+          "imageUrl": "https://www.jswmotors.com/media_152d0859bbbb4b4de56f17f1f7f6a12b116570a3d.png?width=2000&format=pjpg&optimize=medium"
+        },
+        {
+          "name": "Kinnaur Silver",
+          "hex": "#696967",
+          "imageUrl": "https://www.jswmotors.com/media_1d5e40a67e6e23a14df831f0ed7901849a45dbfde.png?width=2000&format=pjpg&optimize=medium"
+        },
+        {
+          "name": "Tawang White",
+          "hex": "#FFFFFF",
+          "imageUrl": "https://www.jswmotors.com/media_1b18c4ce68d657b518759940515feb0978220deae.png?width=2000&format=pjpg&optimize=medium"
+        },
+        {
+          "name": "Arakan Black",
+          "hex": "#000000",
+          "imageUrl": "https://www.jswmotors.com/media_197849da9968f4d84daba2c089d6bb829a5123ca8.png?width=2000&format=pjpg&optimize=medium"
+        },
+        {
+          "name": "Nubra Grey",
+          "hex": "#4A4B50",
+          "imageUrl": "https://www.jswmotors.com/media_14ed99bffc727487bd7ec80e7f36cf9ed1f6a4a6a.png?width=2000&format=pjpg&optimize=medium"
+        }
+      ],
+      "variants": [
+        {
+          "name": "JX5",
+          "priceExShowroom": 4099000,
+          "fuelType": "Petrol plug-in hybrid (PHEV)",
+          "transmission": "Automatic (3DHT dedicated hybrid transmission)",
+          "engine": "1499 cc",
+          "power": "359 PS (264 kW) combined",
+          "torque": "590 Nm combined",
+          "mileage": null,
+          "range": "89 km (pure EV)"
+        },
+        {
+          "name": "JX7",
+          "priceExShowroom": 4299000,
+          "fuelType": "Petrol plug-in hybrid (PHEV)",
+          "transmission": "Automatic (3DHT dedicated hybrid transmission)",
+          "engine": "1499 cc",
+          "power": "359 PS (264 kW) combined",
+          "torque": "590 Nm combined",
+          "mileage": null,
+          "range": "89 km (pure EV)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Engine Displacement": "1499 cc (1.5L Turbo GDI petrol)",
+          "Max Power": "359 PS (264 kW) combined; EV mode 224 PS (165 kW)",
+          "Max Torque": "590 Nm combined; EV mode 390 Nm",
+          "Transmission": "Automatic, 3DHT (Dedicated Hybrid Transmission)",
+          "Fuel Type": "Petrol plug-in hybrid (PHEV)",
+          "Drivetrain": "Front-wheel drive"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "18.4 kWh",
+          "Claimed Range": "89 km pure EV range; 1,100+ km combined range",
+          "DC Fast Charging Time": "Approx. 20 min 30-80% (up to 40 kW; DC fast charging via accessories)",
+          "AC Charging Time": "7.2 kW wall charger (accessory): approx. 3 h 0-100%; 3.3 kW portable charger: approx. 7.5 h 0-100%",
+          "Motor Power": "165 kW (224 PS), permanent magnet synchronous motor",
+          "Motor Torque": "390 Nm"
+        },
+        "Dimensions": {
+          "Length": "4785 mm",
+          "Width": "2006 mm",
+          "Height": "1875 mm",
+          "Wheelbase": "2800 mm",
+          "Ground Clearance": "205 mm (unladen)",
+          "Boot Space": "580 L (up to 1,494 L)",
+          "Fuel Tank Capacity": "70 L",
+          "Seating Capacity": "5",
+          "Tyre Size": "255/55 R20 (spare T145/80 R18)"
+        },
+        "Safety": {
+          "Airbags": "6",
+          "ABS": "ABS with EBD; front ventilated discs, rear discs",
+          "Electronic Stability Control": "Full-suite ESP with TCS, hill hold, hill descent control, EPB auto hold",
+          "ADAS": "L2 ADAS with 19 functions (JX5); L2+ ADAS with 24 functions (JX7)",
+          "Rear Camera": "540-degree surround view camera with transparent underbody view",
+          "ISOFIX": "Yes",
+          "Traction Control": "Yes"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic voice-assisted sunroof (JX7)",
+          "Climate Control": "Dual-zone FATC with rear AC vents",
+          "Ventilated Seats": "Driver (both variants); co-driver (JX7)",
+          "Cruise Control": "Yes; Adaptive Cruise Control",
+          "Keyless Entry": "PEPS with remote keyfob",
+          "Push Button Start": "Yes (PEPS)",
+          "Power Seats": "10-way power driver seat with memory; 4-way co-driver (memory on JX7)"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "39.62 cm",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "8 speakers (JX5); 12 Sony speakers (JX7)",
+          "Connected Car Tech": "JSW Drive app with 15+ functions",
+          "Instrument Cluster": "26.03 cm digital cluster"
+        }
+      }
+    }
+  ]
+}

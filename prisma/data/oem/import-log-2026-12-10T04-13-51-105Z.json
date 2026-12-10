@@ -1,0 +1,351 @@
+{
+ "startedAt": "2026-12-10T04:13:51.105Z",
+ "created": {
+  "images": [
+   "6b1a2701768836059fe1778d",
+   "6b1a2703768836059fe1778e",
+   "6b1a2704768836059fe1778f",
+   "6b1a2706768836059fe17790",
+   "6b1a2707768836059fe17791",
+   "6b1a2709768836059fe17792",
+   "6b1a270b768836059fe17793",
+   "6b1a270d768836059fe17794",
+   "6b1a271e768836059fe177cb",
+   "6b1a2720768836059fe177cc",
+   "6b1a2721768836059fe177cd",
+   "6b1a2723768836059fe177ce",
+   "6b1a2724768836059fe177cf",
+   "6b1a2725768836059fe177d0",
+   "6b1a2727768836059fe177d1",
+   "6b1a2728768836059fe177d2"
+  ],
+  "colours": [
+   "6b1a270e768836059fe17795",
+   "6b1a2710768836059fe17796",
+   "6b1a2711768836059fe17797",
+   "6b1a2713768836059fe17798",
+   "6b1a2714768836059fe17799",
+   "6b1a2715768836059fe1779a",
+   "6b1a2717768836059fe1779b",
+   "6b1a2718768836059fe1779c",
+   "6b1a272a768836059fe177d3",
+   "6b1a272b768836059fe177d4",
+   "6b1a272c768836059fe177d5",
+   "6b1a272e768836059fe177d6",
+   "6b1a272f768836059fe177d7"
+  ],
+  "variants": [
+   "6b1a2718768836059fe1779d",
+   "6b1a2718768836059fe1779e",
+   "6b1a2719768836059fe1779f",
+   "6b1a272f768836059fe177d8",
+   "6b1a272f768836059fe177d9"
+  ],
+  "specGroups": [
+   "6b1a2719768836059fe177a0",
+   "6b1a2719768836059fe177a6",
+   "6b1a271a768836059fe177ad",
+   "6b1a271b768836059fe177b6",
+   "6b1a271c768836059fe177be",
+   "6b1a271c768836059fe177c4",
+   "6b1a2730768836059fe177da",
+   "6b1a2730768836059fe177e1",
+   "6b1a2731768836059fe177e8",
+   "6b1a2732768836059fe177f2",
+   "6b1a2732768836059fe177fa",
+   "6b1a2733768836059fe17802"
+  ],
+  "specValues": [
+   "6b1a2719768836059fe177a1",
+   "6b1a2719768836059fe177a2",
+   "6b1a2719768836059fe177a3",
+   "6b1a2719768836059fe177a4",
+   "6b1a2719768836059fe177a5",
+   "6b1a271a768836059fe177a7",
+   "6b1a271a768836059fe177a8",
+   "6b1a271a768836059fe177a9",
+   "6b1a271a768836059fe177aa",
+   "6b1a271a768836059fe177ab",
+   "6b1a271a768836059fe177ac",
+   "6b1a271a768836059fe177ae",
+   "6b1a271a768836059fe177af",
+   "6b1a271a768836059fe177b0",
+   "6b1a271a768836059fe177b1",
+   "6b1a271b768836059fe177b2",
+   "6b1a271b768836059fe177b3",
+   "6b1a271b768836059fe177b4",
+   "6b1a271b768836059fe177b5",
+   "6b1a271b768836059fe177b7",
+   "6b1a271b768836059fe177b8",
+   "6b1a271b768836059fe177b9",
+   "6b1a271b768836059fe177ba",
+   "6b1a271b768836059fe177bb",
+   "6b1a271b768836059fe177bc",
+   "6b1a271b768836059fe177bd",
+   "6b1a271c768836059fe177bf",
+   "6b1a271c768836059fe177c0",
+   "6b1a271c768836059fe177c1",
+   "6b1a271c768836059fe177c2",
+   "6b1a271c768836059fe177c3",
+   "6b1a271c768836059fe177c5",
+   "6b1a271c768836059fe177c6",
+   "6b1a271c768836059fe177c7",
+   "6b1a271c768836059fe177c8",
+   "6b1a271d768836059fe177c9",
+   "6b1a271d768836059fe177ca",
+   "6b1a2730768836059fe177db",
+   "6b1a2730768836059fe177dc",
+   "6b1a2730768836059fe177dd",
+   "6b1a2730768836059fe177de",
+   "6b1a2730768836059fe177df",
+   "6b1a2730768836059fe177e0",
+   "6b1a2730768836059fe177e2",
+   "6b1a2730768836059fe177e3",
+   "6b1a2731768836059fe177e4",
+   "6b1a2731768836059fe177e5",
+   "6b1a2731768836059fe177e6",
+   "6b1a2731768836059fe177e7",
+   "6b1a2731768836059fe177e9",
+   "6b1a2731768836059fe177ea",
+   "6b1a2731768836059fe177eb",
+   "6b1a2731768836059fe177ec",
+   "6b1a2731768836059fe177ed",
+   "6b1a2731768836059fe177ee",
+   "6b1a2731768836059fe177ef",
+   "6b1a2732768836059fe177f0",
+   "6b1a2732768836059fe177f1",
+   "6b1a2732768836059fe177f3",
+   "6b1a2732768836059fe177f4",
+   "6b1a2732768836059fe177f5",
+   "6b1a2732768836059fe177f6",
+   "6b1a2732768836059fe177f7",
+   "6b1a2732768836059fe177f8",
+   "6b1a2732768836059fe177f9",
+   "6b1a2733768836059fe177fb",
+   "6b1a2733768836059fe177fc",
+   "6b1a2733768836059fe177fd",
+   "6b1a2733768836059fe177fe",
+   "6b1a2733768836059fe177ff",
+   "6b1a2733768836059fe17800",
+   "6b1a2733768836059fe17801",
+   "6b1a2733768836059fe17803",
+   "6b1a2734768836059fe17804",
+   "6b1a2734768836059fe17805",
+   "6b1a2734768836059fe17806",
+   "6b1a2734768836059fe17807"
+  ],
+  "specItems": []
+ },
+ "updated": [
+  {
+   "model": "vehicle",
+   "id": "6b1a25304f3e581b3be5fa1e",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a25304f3e581b3be5fa1e",
+   "before": {
+    "priceMin": null,
+    "priceMax": null,
+    "priceDisplay": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a25304f3e581b3be5fa1f",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a25304f3e581b3be5fa1f",
+   "before": {
+    "priceMin": null,
+    "priceMax": null,
+    "priceDisplay": null
+   }
+  }
+ ],
+ "imagekitFileIds": [
+  "6b1a26ffead997d09ae116c1",
+  "6b1a2701ead997d09ae11f4f",
+  "6b1a2702ead997d09ae123ec",
+  "6b1a2704ead997d09ae12cc8",
+  "6b1a2705ead997d09ae13214",
+  "6b1a2707ead997d09ae14057",
+  "6b1a2709ead997d09ae14612",
+  "6b1a270bead997d09ae14f70",
+  "6b1a270cead997d09ae15370",
+  "6b1a270eead997d09ae1592b",
+  "6b1a270fead997d09ae15dcc",
+  "6b1a2711ead997d09ae1648a",
+  "6b1a2712ead997d09ae16c2c",
+  "6b1a2713ead997d09ae17229",
+  "6b1a2715ead997d09ae17962",
+  "6b1a2716ead997d09ae1831c",
+  "6b1a271cead997d09ae1989e",
+  "6b1a271eead997d09ae19cae",
+  "6b1a271fead997d09ae1a331",
+  "6b1a2720ead997d09ae1a6fa",
+  "6b1a2722ead997d09ae1ac2e",
+  "6b1a2723ead997d09ae1b1ba",
+  "6b1a2725ead997d09ae1b5de",
+  "6b1a2726ead997d09ae1befe",
+  "6b1a2727ead997d09ae1c611",
+  "6b1a2729ead997d09ae1d150",
+  "6b1a272aead997d09ae1d7ed",
+  "6b1a272cead997d09ae1e091",
+  "6b1a272dead997d09ae1e547"
+ ],
+ "provenance": [
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-exterior-1_jBMXaCAa4.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-exterior-2_1RSddwXXN.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/exterior-1.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-exterior-3_CVmCToXXX3.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_09.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-exterior-4_tnc73poJG.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/rear.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-exterior-5_9Az4ksaZ2.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Exterior/Desktop/headlamps.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-interior-6_OFNnboTAV.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/interior-1.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-interior-7_As9XcRU0UO.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/seats-1.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-interior-8_kdwGob3h3.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/Card%20Component/Interior/Desktop/display.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-nordic-forest-pearl_i-5zylNgC.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Nordic_Forest_Pearl_desk_new1/Nordic_Forest_Pearl_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-crystal-black-pearl_rc0M1ExB3E.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Crystal_Black_Pearl_desk_new1/Crystal_Black_Pearl_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-obsidian-blue-pearl_9QDclZDkf.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Obsidian_Blue_Pearl_desk_new1/Obsidian_Blue_Pearl_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-radiant-red-metallic_gWSikAfbx.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Radiant_Red_Metallic_desk_new1/Radiant_Red_Metallic_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-meteoroid-gray-metallic_J5AvzWOm2.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Meteoroid_Gray_Metallic_desk_new1/Meteoroid_Gray_Metallic_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-lunar-silver-metallic_1IbvREMYU.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Lunar_Silver_Metallic_desk_new1/Lunar_Silver_Metallic_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-moonlit-white-pearl_TZvp-9wmEl.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Moonlit_White_Pearl_desk_new1/Moonlit_White_Pearl_desk_00.png"
+  },
+  {
+   "vehicle": "honda-alpha",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/honda-alpha/honda-alpha-moonlit-white-pearl-with-crystal-black-pearl-roo_WldMCGuL1.png",
+   "source": "https://www.hondacarindia.com/web-data/models/2026/hondaAlpha/exterior/Moonlit_White_Pearl_BlackRoof_desk_new1/Moonlit_White_Pearl_BlackRoof_desk_00.png"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-exterior-1_HTfzPHg7F.jpg",
+   "source": "https://www.jswmotors.com/media_152d0859bbbb4b4de56f17f1f7f6a12b116570a3d.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-exterior-2_1M0GNkzc3.jpg",
+   "source": "https://www.jswmotors.com/media_1d5e40a67e6e23a14df831f0ed7901849a45dbfde.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-exterior-3_fSL__jy7k.jpg",
+   "source": "https://www.jswmotors.com/media_1b18c4ce68d657b518759940515feb0978220deae.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-exterior-4_UtSM7vnb6.jpg",
+   "source": "https://www.jswmotors.com/media_1701a9107fbe0f56b6290e4a23416b282e137624d.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-exterior-5_AxtNZWNMp.jpg",
+   "source": "https://www.jswmotors.com/media_1b897370917d1403d1b9d015e23b387e70cbf6dec.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-interior-6_U1_-Kr5V0.jpg",
+   "source": "https://www.jswmotors.com/media_1f91e7f452a8985cb1f8aed4bfd16f4f2a50affaf.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-interior-7_woE-8jeWD.jpg",
+   "source": "https://www.jswmotors.com/media_15bc3b8db632bc1280c860776516b3fcedf37d881.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-interior-8_bGtfaqU8e.jpg",
+   "source": "https://www.jswmotors.com/media_1b87c5ad6fba74430644fec6ab3ae1ce301917c99.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-nilgiri-green_D9ARMMZe_3.jpg",
+   "source": "https://www.jswmotors.com/media_152d0859bbbb4b4de56f17f1f7f6a12b116570a3d.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-kinnaur-silver_6bnetnRoO.jpg",
+   "source": "https://www.jswmotors.com/media_1d5e40a67e6e23a14df831f0ed7901849a45dbfde.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-tawang-white_kXj_6MqZh.jpg",
+   "source": "https://www.jswmotors.com/media_1b18c4ce68d657b518759940515feb0978220deae.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-arakan-black_Qzy28QmKp.jpg",
+   "source": "https://www.jswmotors.com/media_197849da9968f4d84daba2c089d6bb829a5123ca8.png?width=2000&format=pjpg&optimize=medium"
+  },
+  {
+   "vehicle": "jsw-combat",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/jsw-combat/jsw-combat-nubra-grey_5oH08AjlE.jpg",
+   "source": "https://www.jswmotors.com/media_14ed99bffc727487bd7ec80e7f36cf9ed1f6a4a6a.png?width=2000&format=pjpg&optimize=medium"
+  }
+ ]
+}
