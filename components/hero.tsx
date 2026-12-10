@@ -8,7 +8,7 @@ import { SmartSearch, type SearchCategory } from "@/components/smart-search";
 import { YEAR } from "@/lib/year";
 import {
   Car, Bike, PlugZap, Truck, ArrowRight, Sparkles,
-  Shield, Users, Award, Zap, ChevronRight, Star, TrendingUp,
+  Shield, Users, Award, Zap, ChevronRight,
 } from "lucide-react";
 
 /* -- Banner slide config ----------------------------------- */
@@ -256,49 +256,53 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
     goTo(idx);
   }
 
+  const slide = SLIDES[activeIdx];
+  const hasPhoto = Boolean(slideBgs[slide.cat]);
+
   return (
     <section
-      className="relative overflow-hidden"
+      className="relative overflow-hidden bg-slate-950"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
       {/* Background slides */}
       <div className="absolute inset-0" aria-hidden>
-        {SLIDES.map((slide, i) => {
-          const BgIcon = slide.Icon;
-          const bgImg = slideBgs[slide.cat];
+        {SLIDES.map((s, i) => {
+          const BgIcon = s.Icon;
+          const bgImg = slideBgs[s.cat];
           return (
             <div
-              key={slide.cat}
-              className={`absolute inset-0 ${bgImg ? "" : `bg-gradient-to-br ${slide.bg}`} transition-opacity duration-1000 ease-in-out ${
+              key={s.cat}
+              className={`absolute inset-0 ${bgImg ? "" : `bg-gradient-to-br ${s.bg}`} transition-opacity duration-1000 ease-in-out ${
                 i === activeIdx ? "opacity-100" : "opacity-0"
               }`}
             >
-              {bgImg && (
+              {bgImg ? (
                 <>
-                  <HeroBg desktop={bgImg.desktop} mobile={bgImg.mobile} priority={i === 0} />
-                  <div className="absolute inset-0 bg-black/65" />
+                  <div className={`absolute inset-0 transition-transform duration-[6000ms] ease-out ${i === activeIdx ? "scale-105" : "scale-100"}`}>
+                    <HeroBg desktop={bgImg.desktop} mobile={bgImg.mobile} priority={i === 0} />
+                  </div>
+                  {/* Readable text on the left, photo left clear on the right */}
+                  <div className="absolute inset-0 bg-slate-950/60 md:bg-transparent md:bg-gradient-to-r md:from-slate-950/90 md:via-slate-950/60 md:to-slate-950/5" />
+                  <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-slate-950/80 to-transparent" />
+                </>
+              ) : (
+                <>
+                  <div className="absolute inset-0 bg-grid" />
+                  <div className={`absolute -top-40 left-[15%] w-[700px] h-[700px] bg-gradient-to-b ${s.glow} rounded-full blur-3xl`} />
+                  <div className={`absolute bottom-0 right-0 w-[500px] h-[400px] bg-gradient-to-tl ${s.glow} rounded-full blur-3xl translate-y-1/3`} />
+                  <div className={`absolute right-[4%] top-1/2 -translate-y-1/2 w-[480px] h-[480px] border ${s.ring} rounded-full hidden xl:block`} />
+                  <div className={`absolute right-[4%] top-1/2 -translate-y-1/2 w-[340px] h-[340px] border ${s.ring} rounded-full hidden xl:block`} />
+                  <BgIcon className={`absolute right-[3%] top-1/2 -translate-y-1/2 w-72 h-72 xl:w-96 xl:h-96 ${s.accent} hidden lg:block`} />
                 </>
               )}
-              <div className="absolute inset-0 bg-grid" />
-              <div className={`absolute -top-40 left-[15%] w-[700px] h-[700px] bg-gradient-to-b ${slide.glow} rounded-full blur-3xl`} />
-              <div className={`absolute bottom-0 right-0 w-[500px] h-[400px] bg-gradient-to-tl ${slide.glow} rounded-full blur-3xl translate-y-1/3`} />
-              <div className={`absolute right-[4%] top-1/2 -translate-y-1/2 w-[480px] h-[480px] border ${slide.ring} rounded-full hidden xl:block`} />
-              <div className={`absolute right-[4%] top-1/2 -translate-y-1/2 w-[340px] h-[340px] border ${slide.ring} rounded-full hidden xl:block`} />
-              <div className={`absolute right-[4%] top-1/2 -translate-y-1/2 w-[210px] h-[210px] border ${slide.ring} rounded-full hidden xl:block`} />
-              <BgIcon className={`absolute right-[3%] top-1/2 -translate-y-1/2 w-72 h-72 xl:w-96 xl:h-96 ${slide.accent} hidden lg:block`} />
-              <div className="absolute top-10 right-[18%] hidden lg:grid grid-cols-5 gap-3 opacity-10">
-                {Array.from({ length: 20 }).map((_, di) => (
-                  <div key={di} className="w-1 h-1 rounded-full bg-white" />
-                ))}
-              </div>
             </div>
           );
         })}
       </div>
 
       {/* Announcement bar */}
-      <div className="relative z-10 bg-blue-700/70 backdrop-blur-sm border-b border-blue-500/20">
+      <div className="relative z-10 bg-blue-700/80 backdrop-blur-sm border-b border-white/10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-9 flex items-center justify-center gap-3">
           <Sparkles className="w-3.5 h-3.5 text-blue-200 shrink-0" />
           <p className="text-xs text-blue-100 font-medium truncate">
@@ -307,7 +311,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
           </p>
           <Link
             href="/new-car-launches"
-            className="hidden sm:flex items-center gap-1 text-xs text-blue-200 hover:text-white font-bold whitespace-nowrap transition-colors shrink-0"
+            className="hidden sm:flex items-center gap-1 text-xs text-white/90 hover:text-white font-bold whitespace-nowrap transition-colors shrink-0"
           >
             Explore <ArrowRight className="w-3 h-3" />
           </Link>
@@ -315,55 +319,57 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
       </div>
 
       {/* Main content */}
-      <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24">
-        <div className="grid lg:grid-cols-[1fr_390px] xl:grid-cols-[1fr_420px] gap-8 xl:gap-14 items-center">
+      <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24 min-h-[520px] lg:min-h-[600px] flex items-center">
+        <div className="w-full max-w-[620px] space-y-5 sm:space-y-6">
 
-          {/* Left column */}
-          <div className="space-y-4 sm:space-y-5">
+          {/* Eyebrow */}
+          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/15 text-white/85 rounded-full pl-1.5 pr-3.5 py-1 text-[11px] sm:text-xs font-semibold">
+            <span className="flex items-center justify-center w-5 h-5 rounded-full bg-blue-600">
+              <Zap className="w-3 h-3 fill-white text-white" />
+            </span>
+            Compare &middot; Research &middot; Test Drive
+          </div>
 
-            {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2 bg-white/[0.07] border border-white/10 text-white/65 rounded-full px-3.5 py-1.5 text-[11px] font-semibold">
-              <Zap className="w-3 h-3 fill-blue-400 text-blue-400 shrink-0" />
-              Compare &middot; Research &middot; Test Drive
-            </div>
+          {/* Headline */}
+          <div>
+            <h1 className="text-[2.1rem] sm:text-5xl xl:text-[3.5rem] font-extrabold text-white leading-[1.05] tracking-tight [text-shadow:0_2px_24px_rgba(0,0,0,0.35)]">
+              {HEADLINE_MAIN[activeCategory]}{" "}
+              <span className="text-gradient-blue">{HEADLINE_ACCENT[activeCategory]}</span>
+            </h1>
+            <p className="mt-3 text-sm sm:text-base text-white/75 max-w-md leading-relaxed">
+              {data.sub}
+            </p>
+          </div>
 
-            {/* Headline */}
-            <div>
-              <h1 className="text-[2rem] sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold text-white leading-[1.08] tracking-tight">
-                {HEADLINE_MAIN[activeCategory]}{" "}
-                <span className="text-gradient-blue">{HEADLINE_ACCENT[activeCategory]}</span>
-              </h1>
-              <p className="mt-2 text-sm sm:text-[15px] text-slate-400 max-w-md leading-relaxed">
-                {data.sub}
-              </p>
-            </div>
+          {/* Search card with category tabs */}
+          <div className="bg-white rounded-3xl shadow-2xl shadow-black/40 ring-1 ring-black/5">
 
-            {/* Category tabs */}
-            <div className="flex gap-1.5 flex-wrap">
+            {/* Segmented category tabs */}
+            <div role="tablist" aria-label="Vehicle category" className="flex p-1.5 gap-1 bg-slate-100/80 rounded-t-3xl border-b border-slate-200/70">
               {TABS.map((tab) => {
                 const active = activeCategory === tab.key;
                 return (
                   <button
                     key={tab.key}
+                    role="tab"
+                    aria-selected={active}
                     onClick={() => selectCategory(tab.key)}
-                    className={`flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl text-xs sm:text-[13px] font-bold transition-all duration-200 ${
+                    className={`flex-1 flex items-center justify-center gap-1.5 h-10 rounded-2xl text-xs sm:text-sm font-bold transition-all duration-200 ${
                       active
-                        ? `bg-white text-slate-900 shadow-lg ring-2 ${tab.activeRing}`
-                        : "bg-white/[0.07] text-white/65 hover:bg-white/[0.13] border border-white/10"
+                        ? "bg-white text-slate-900 shadow-sm ring-1 ring-slate-200"
+                        : "text-slate-500 hover:text-slate-800 hover:bg-white/60"
                     }`}
                   >
-                    <tab.Icon className={`w-3.5 h-3.5 ${active ? "text-blue-700" : "text-white/50"}`} />
-                    {tab.label}
+                    <tab.Icon className={`w-4 h-4 shrink-0 ${active ? "text-blue-700" : "text-slate-400"}`} />
+                    <span className={tab.key === "COMMERCIAL" ? "hidden xs:inline" : ""}>{tab.label}</span>
                   </button>
                 );
               })}
             </div>
 
-            {/* Compact search card */}
-            <div className="bg-white/[0.97] backdrop-blur-xl rounded-2xl overflow-hidden shadow-2xl shadow-black/50 border border-white/30">
-
+            <div className="p-3 sm:p-4 space-y-3">
               {/* Search input + button */}
-              <div className="flex gap-2 p-3 sm:p-3.5">
+              <div className="flex gap-2">
                 <div className="flex-1 min-w-0">
                   <SmartSearch
                     category={activeCategory}
@@ -375,159 +381,88 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
                 </div>
                 <button
                   onClick={() => router.push(data.path)}
-                  className="h-10 px-3 sm:px-5 bg-blue-700 hover:bg-blue-800 active:bg-blue-800 text-white font-bold text-sm rounded-xl shrink-0 flex items-center gap-1.5 transition-all hover:shadow-lg hover:shadow-blue-500/40 active:scale-95"
+                  aria-label="Search"
+                  className="h-[46px] px-4 sm:px-6 bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm rounded-xl shrink-0 flex items-center gap-1.5 transition-all hover:shadow-lg hover:shadow-blue-600/30 active:scale-95"
                 >
-                  <span className="hidden xs:inline">Search</span>
+                  <span className="hidden sm:inline">Search</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
 
-              {/* Budget pills */}
-              <div className="px-3 sm:px-3.5 pb-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest shrink-0">Budget</span>
-                <span className="w-px h-3 bg-slate-200 shrink-0" />
-                {data.budgets.map((b) => (
-                  <button
-                    key={b.href}
-                    onClick={() => router.push(b.href)}
-                    className="text-[10px] sm:text-[11px] text-blue-700 font-bold bg-blue-50 hover:bg-blue-800 hover:text-white border border-blue-100 hover:border-blue-700 px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
-                  >
-                    {b.label}
-                  </button>
-                ))}
+              {/* Budget */}
+              <div className="flex items-center gap-2">
+                <span className="w-14 text-[10px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Budget</span>
+                <div className="flex gap-1.5 overflow-x-auto no-scrollbar">
+                  {data.budgets.map((b) => (
+                    <Link
+                      key={b.href}
+                      href={b.href}
+                      className="text-xs text-slate-700 font-semibold bg-white hover:bg-blue-700 hover:text-white border border-slate-200 hover:border-blue-700 px-3 py-1.5 rounded-full transition-colors shrink-0 whitespace-nowrap"
+                    >
+                      {b.label.replace(/Rs/g, "₹")}
+                    </Link>
+                  ))}
+                </div>
               </div>
 
-              {/* Brands + quick links */}
-              <div className="border-t border-slate-100 px-3 sm:px-3.5 py-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest shrink-0">Brand</span>
-                <span className="w-px h-3 bg-slate-200 shrink-0" />
-                {data.brands.map((b) => (
-                  <Link
-                    key={b.slug}
-                    href={`${data.path}?brand=${b.slug}`}
-                    className="text-[10px] sm:text-[11px] text-slate-600 hover:text-blue-800 font-semibold bg-slate-50 hover:bg-blue-50 border border-slate-100 hover:border-blue-200 px-2 sm:px-2.5 py-1 rounded-lg transition-all shrink-0 whitespace-nowrap"
-                  >
-                    {b.label}
-                  </Link>
-                ))}
-                <span className="w-px h-3 bg-slate-200 shrink-0 ml-1" />
-                {data.quickLinks.slice(0, 2).map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className="text-[10px] sm:text-[11px] text-blue-700 hover:text-blue-800 font-semibold flex items-center gap-0.5 whitespace-nowrap shrink-0 transition-colors"
-                  >
-                    {l.label}
-                    <ChevronRight className="w-2.5 h-2.5" />
-                  </Link>
-                ))}
+              {/* Brands */}
+              <div className="flex items-center gap-2">
+                <span className="w-14 text-[10px] font-bold text-slate-400 uppercase tracking-wider shrink-0">Brand</span>
+                <div className="flex gap-1.5 overflow-x-auto no-scrollbar">
+                  {data.brands.map((b) => (
+                    <Link
+                      key={b.slug}
+                      href={`${data.path}?brand=${b.slug}`}
+                      className="text-xs text-slate-700 font-semibold bg-slate-50 hover:bg-blue-50 hover:text-blue-800 border border-slate-200 hover:border-blue-200 px-3 py-1.5 rounded-full transition-colors shrink-0 whitespace-nowrap"
+                    >
+                      {b.label}
+                    </Link>
+                  ))}
+                </div>
               </div>
             </div>
 
-            {/* Stats row */}
-            <div className="flex items-center gap-4 sm:gap-6 flex-wrap pt-0.5">
-              {STATS.map((s) => (
-                <div key={s.label} className="flex items-center gap-1.5">
-                  <s.Icon className="w-3.5 h-3.5 text-blue-400 shrink-0" />
-                  <span className="text-white font-bold text-sm">{s.value}</span>
-                  <span className="text-slate-500 text-xs">{s.label}</span>
-                </div>
+            {/* Quick links footer */}
+            <div className="flex items-center gap-x-4 gap-y-1 flex-wrap px-4 py-2.5 border-t border-slate-100 bg-slate-50/70 rounded-b-3xl">
+              {data.quickLinks.map((l) => (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  className="text-xs text-blue-700 hover:text-blue-900 font-semibold flex items-center gap-0.5 whitespace-nowrap transition-colors"
+                >
+                  {l.label}
+                  <ChevronRight className="w-3 h-3" />
+                </Link>
               ))}
             </div>
           </div>
 
-          {/* Right column - showcase */}
-          {/* <div className="hidden lg:block relative">
-            {SLIDES.map((slide, i) => {
-              const ShowcaseIcon = slide.Icon;
-              const isActive = i === activeIdx;
-              return (
-                <div
-                  key={slide.cat}
-                  className={`transition-all duration-700 ${
-                    isActive
-                      ? "opacity-100 translate-y-0"
-                      : "opacity-0 translate-y-3 absolute inset-0 pointer-events-none"
-                  }`}
-                >
-                  <div className="glass-dark rounded-3xl p-5 shadow-2xl">
-                
-                    <div className="relative h-44 flex items-center justify-center mb-4 rounded-2xl overflow-hidden bg-white/[0.02]">
-                      <div className={`absolute inset-0 bg-gradient-to-b ${slide.glow} opacity-60`} />
-                      <div className="absolute w-40 h-40 border border-white/[0.07] rounded-full animate-spin-slow" />
-                      <div
-                        className="absolute w-28 h-28 border border-white/[0.05] rounded-full animate-spin-slow"
-                        style={{ animationDirection: "reverse" }}
-                      />
-                      <div className="relative w-20 h-20 bg-white/[0.05] border border-white/10 rounded-2xl flex items-center justify-center backdrop-blur-sm">
-                        <ShowcaseIcon className="w-10 h-10 text-white/60" />
-                      </div>
-                      <div className="absolute top-3 right-3 bg-black/50 backdrop-blur-sm border border-white/10 rounded-lg px-2.5 py-1.5">
-                        <p className="text-white text-[11px] font-bold">{slide.stat}</p>
-                      </div>
-                    </div>
-
-                   
-                    <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-2">
-                      Trending this week
-                    </p>
-                    <div className="space-y-1.5 mb-4">
-                      {CATEGORY_DATA[slide.cat].trending.slice(0, 4).map((name, ti) => (
-                        <div
-                          key={name}
-                          className="flex items-center gap-2.5 bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.05] rounded-xl px-3 py-2 cursor-pointer transition-all group"
-                        >
-                          <span className="text-slate-600 text-[10px] font-black w-4 shrink-0">
-                            #{ti + 1}
-                          </span>
-                          <span className="text-white text-xs font-semibold flex-1 truncate group-hover:text-blue-300 transition-colors">
-                            {name}
-                          </span>
-                          <TrendingUp className="w-3 h-3 text-slate-600 group-hover:text-blue-400 transition-colors shrink-0" />
-                        </div>
-                      ))}
-                    </div>
-
-                  
-                    <Link
-                      href={CATEGORY_DATA[slide.cat].path}
-                      className="flex items-center justify-center gap-2 w-full bg-blue-700 hover:bg-blue-500 text-white font-bold text-sm rounded-xl py-2.5 transition-all hover:shadow-lg hover:shadow-blue-500/30 active:scale-[0.98]"
-                    >
-                      Browse {CATEGORY_DATA[slide.cat].label}
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-                  </div>
-
-              
-                  <div className="absolute -top-3 -left-4 bg-white rounded-2xl px-3 py-2 shadow-xl shadow-black/20 flex items-center gap-2 border border-slate-100">
-                    <div className="flex">
-                      {[1, 2, 3, 4, 5].map((n) => (
-                        <Star key={n} className="w-3 h-3 text-amber-400 fill-amber-400" />
-                      ))}
-                    </div>
-                    <div className="leading-none">
-                      <p className="text-[10px] font-black text-slate-900">4.8 / 5</p>
-                      <p className="text-[9px] text-slate-400 mt-0.5">12K+ Reviews</p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div> */}
+          {/* Trust row */}
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-x-6 gap-y-3">
+            {STATS.map((s) => (
+              <div key={s.label} className="flex items-center gap-2">
+                <span className="flex items-center justify-center w-8 h-8 rounded-xl bg-white/10 border border-white/15 backdrop-blur-md shrink-0">
+                  <s.Icon className="w-4 h-4 text-blue-300" />
+                </span>
+                <span className="leading-tight">
+                  <span className="block text-white font-bold text-sm">{s.value}</span>
+                  <span className="block text-white/60 text-[11px]">{s.label}</span>
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 
       {/* Slide indicator dots */}
-      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
+      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 rounded-full bg-black/25 backdrop-blur-md px-3 py-2">
         {SLIDES.map((s, i) => (
           <button
             key={i}
             onClick={() => goTo(i)}
-            aria-label={`Slide ${i + 1}`}
+            aria-label={`Show ${CATEGORY_DATA[s.cat].label}`}
             className={`rounded-full transition-all duration-300 ${
-              i === activeIdx
-                ? `w-7 h-2 ${s.dot}`
-                : "w-2 h-2 bg-white/25 hover:bg-white/50"
+              i === activeIdx ? `w-6 h-1.5 ${s.dot}` : "w-1.5 h-1.5 bg-white/40 hover:bg-white/70"
             }`}
           />
         ))}
@@ -535,10 +470,10 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: s
 
       {/* Auto-progress bar */}
       {!isPaused && (
-        <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-white/[0.07] z-20 overflow-hidden">
+        <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-white/10 z-20 overflow-hidden">
           <div
             key={`pb-${activeIdx}`}
-            className="h-full bg-blue-400/50"
+            className={`h-full ${slide.dot} opacity-70`}
             style={{ animation: "hero-progress 5s linear forwards" }}
           />
         </div>
