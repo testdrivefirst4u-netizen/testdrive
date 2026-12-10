@@ -25,7 +25,7 @@ export async function POST(req: NextRequest) {
     if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
     const body = await req.json();
-    const { title, subtitle, imageUrl, fileId, linkUrl, linkLabel, position, isActive, sortOrder, startsAt, endsAt } = body;
+    const { title, subtitle, imageUrl, fileId, mobileImageUrl, mobileFileId, linkUrl, linkLabel, position, isActive, sortOrder, startsAt, endsAt } = body;
 
     if (!title || !imageUrl) {
       return NextResponse.json({ error: "Title and image are required" }, { status: 400 });
@@ -37,6 +37,8 @@ export async function POST(req: NextRequest) {
         subtitle:  subtitle  || null,
         imageUrl,
         fileId:    fileId    || null,
+        mobileImageUrl: mobileImageUrl || null,
+        mobileFileId:   mobileFileId   || null,
         linkUrl:   linkUrl   || null,
         linkLabel: linkLabel || null,
         position:  position  || "hero",

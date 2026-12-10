@@ -27,6 +27,8 @@ interface Banner {
   subtitle?: string | null;
   imageUrl: string;
   fileId?: string | null;
+  mobileImageUrl?: string | null;
+  mobileFileId?: string | null;
   linkUrl?: string | null;
   linkLabel?: string | null;
   position: string;
@@ -38,7 +40,7 @@ interface Banner {
 
 type GroupId = "hero" | "promo" | "listing" | "other";
 
-interface PositionDef { value: string; label: string; hint: string; dims: string }
+interface PositionDef { value: string; label: string; hint: string; dims: string; mobileDims?: string }
 interface GroupDef    { id: GroupId; label: string; Icon: React.ElementType; positions: PositionDef[] }
 
 /* ─────────────────────── Config ─────────────────────── */
@@ -49,11 +51,11 @@ const GROUPS: GroupDef[] = [
     label: "Hero Section",
     Icon: Monitor,
     positions: [
-      { value: "hero",               label: "Hero Slider",            hint: "Main rotating banners at the top of the homepage",      dims: "1920 × 600 px" },
-      { value: "hero_bg_car",        label: "Cars Slide Background",  hint: "Full-bleed image behind the Cars hero slide",            dims: "1920 × 1080 px" },
-      { value: "hero_bg_bike",       label: "Bikes Slide Bg",         hint: "Full-bleed image behind the Bikes hero slide",           dims: "1920 × 1080 px" },
-      { value: "hero_bg_ev",         label: "Electric Slide Bg",      hint: "Full-bleed image behind the Electric hero slide",        dims: "1920 × 1080 px" },
-      { value: "hero_bg_commercial", label: "Commercial Slide Bg",    hint: "Full-bleed image behind the Commercial hero slide",      dims: "1920 × 1080 px" },
+      { value: "hero",               label: "Hero Slider",            hint: "Rotating banners just below the search hero. Title & button sit bottom-left; phones show only the centre ~35% of the width", dims: "2400 × 525 px (min 1920 × 420)" },
+      { value: "hero_bg_car",        label: "Cars Slide Background",  hint: "Background behind the Cars search hero. Darkened 65% so text stays readable; headline & search box sit on the left, so place the vehicle on the right half",        dims: "2880 × 900 px (min 1920 × 600)", mobileDims: "1080 × 1500 px" },
+      { value: "hero_bg_bike",       label: "Bikes Slide Bg",         hint: "Background behind the Bikes search hero. Darkened 65% so text stays readable; headline & search box sit on the left, so place the vehicle on the right half",       dims: "2880 × 900 px (min 1920 × 600)", mobileDims: "1080 × 1500 px" },
+      { value: "hero_bg_ev",         label: "Electric Slide Bg",      hint: "Background behind the Electric search hero. Darkened 65% so text stays readable; headline & search box sit on the left, so place the vehicle on the right half",    dims: "2880 × 900 px (min 1920 × 600)", mobileDims: "1080 × 1500 px" },
+      { value: "hero_bg_commercial", label: "Commercial Slide Bg",    hint: "Background behind the Commercial search hero. Darkened 65% so text stays readable; headline & search box sit on the left, so place the vehicle on the right half",  dims: "2880 × 900 px (min 1920 × 600)", mobileDims: "1080 × 1500 px" },
     ],
   },
   {
@@ -88,7 +90,7 @@ const ALL_POSITIONS = GROUPS.flatMap((g) => g.positions);
 const POS_MAP       = Object.fromEntries(ALL_POSITIONS.map((p) => [p.value, p]));
 
 const EMPTY: Omit<Banner, "id"> = {
-  title: "", subtitle: "", imageUrl: "", fileId: "",
+  title: "", subtitle: "", imageUrl: "", fileId: "", mobileImageUrl: "", mobileFileId: "",
   linkUrl: "", linkLabel: "Learn More", position: "hero",
   isActive: true, sortOrder: 0, startsAt: null, endsAt: null,
 };
@@ -163,7 +165,8 @@ export default function BannersPage() {
     setEditing(b);
     setForm({
       title: b.title, subtitle: b.subtitle || "", imageUrl: b.imageUrl,
-      fileId: b.fileId || "", linkUrl: b.linkUrl || "", linkLabel: b.linkLabel || "",
+      fileId: b.fileId || "", mobileImageUrl: b.mobileImageUrl || "", mobileFileId: b.mobileFileId || "",
+      linkUrl: b.linkUrl || "", linkLabel: b.linkLabel || "",
       position: b.position, isActive: b.isActive, sortOrder: b.sortOrder,
       startsAt: toLocalDT(b.startsAt), endsAt: toLocalDT(b.endsAt),
     });
@@ -185,7 +188,7 @@ export default function BannersPage() {
   };
 
   /* ── Upload ── */
-  async function handleUpload(e: React.ChangeEvent<HTMLInputElement>) {
+  async function handleUpload(e: React.ChangeEvent<HTMLInputElement>, target: "desktop" | "mobile" = "desktop") {
     const file = e.target.files?.[0];
     if (!file) return;
     setUploading(true);
@@ -199,9 +202,9 @@ export default function BannersPage() {
         });
         const d = await res.json();
         if (d.url) {
-          set("imageUrl", d.url);
-          set("fileId", d.fileId || "");
-          toast.success("Image uploaded");
+          set(target === "mobile" ? "mobileImageUrl" : "imageUrl", d.url);
+          set(target === "mobile" ? "mobileFileId" : "fileId", d.fileId || "");
+          toast.success(target === "mobile" ? "Mobile image uploaded" : "Image uploaded");
         }
         setUploading(false);
       };
@@ -276,6 +279,7 @@ export default function BannersPage() {
         body: JSON.stringify({
           title: `Copy of ${b.title}`, subtitle: b.subtitle,
           imageUrl: b.imageUrl, fileId: b.fileId,
+          mobileImageUrl: b.mobileImageUrl, mobileFileId: b.mobileFileId,
           linkUrl: b.linkUrl, linkLabel: b.linkLabel,
           position: b.position, isActive: false,
           sortOrder: b.sortOrder + 1,
@@ -778,6 +782,38 @@ export default function BannersPage() {
                 className="font-mono text-sm text-gray-600 h-9"
               />
             </div>
+
+            {/* Mobile image (search-hero backgrounds only) */}
+            {POS_MAP[form.position]?.mobileDims && (
+              <div className="space-y-2">
+                <Label className="text-[11px] font-black text-gray-400 uppercase tracking-widest">
+                  Mobile image <span className="normal-case font-normal text-gray-400">— {POS_MAP[form.position]?.mobileDims} · optional, shown on phones</span>
+                </Label>
+                <div className="flex items-start gap-3">
+                  <div className="relative w-24 aspect-[18/25] rounded-xl overflow-hidden bg-gray-100 border border-gray-200 shrink-0">
+                    {form.mobileImageUrl
+                      ? <Image src={form.mobileImageUrl} alt="Mobile preview" fill className="object-cover" />
+                      : <div className="absolute inset-0 flex items-center justify-center text-[10px] text-gray-400 text-center px-2">Uses desktop image</div>}
+                  </div>
+                  <div className="flex-1 space-y-2">
+                    <div className="flex gap-2">
+                      <label className="cursor-pointer inline-flex items-center gap-2 text-xs font-semibold border border-gray-200 hover:border-blue-300 rounded-lg px-3 py-2">
+                        <Upload className="w-3.5 h-3.5" /> {form.mobileImageUrl ? "Replace" : "Upload"} mobile image
+                        <input type="file" accept="image/*" className="hidden" onChange={(e) => handleUpload(e, "mobile")} disabled={uploading} />
+                      </label>
+                      {form.mobileImageUrl && (
+                        <button type="button" className="text-xs font-semibold text-red-500 px-2" onClick={() => { set("mobileImageUrl", ""); set("mobileFileId", ""); }}>
+                          Remove
+                        </button>
+                      )}
+                    </div>
+                    <p className="text-[11px] text-gray-400 leading-snug">
+                      Portrait image for screens under 768px. The headline and search box cover most of it on phones, so keep it simple; it is darkened 65%. Without one, phones show a centre crop of the desktop image.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
 
             {/* Title & Subtitle */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

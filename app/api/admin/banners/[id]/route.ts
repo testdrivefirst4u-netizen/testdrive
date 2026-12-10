@@ -9,12 +9,14 @@ export async function PUT(req: NextRequest, { params }: { params: Promise<{ id: 
 
     const { id } = await params;
     const body = await req.json();
-    const { title, subtitle, imageUrl, fileId, linkUrl, linkLabel, position, isActive, sortOrder, startsAt, endsAt } = body;
+    const { title, subtitle, imageUrl, fileId, mobileImageUrl, mobileFileId, linkUrl, linkLabel, position, isActive, sortOrder, startsAt, endsAt } = body;
 
     const banner = await (prisma.banner.update as any)({
       where: { id },
       data: {
         title, subtitle, imageUrl, fileId, linkUrl, linkLabel, position, isActive, sortOrder,
+        // only touch the mobile image when the client sends the field (partial updates leave it alone)
+        ...(mobileImageUrl !== undefined ? { mobileImageUrl: mobileImageUrl || null, mobileFileId: mobileFileId || null } : {}),
         startsAt: startsAt ? new Date(startsAt) : null,
         endsAt:   endsAt   ? new Date(endsAt)   : null,
       },

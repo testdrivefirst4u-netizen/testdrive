@@ -508,6 +508,9 @@ model Banner {
   subtitle  String?
   imageUrl  String
   fileId    String?
+  // Optional art-directed image for phones (< 768px); falls back to imageUrl
+  mobileImageUrl String?
+  mobileFileId   String?
   linkUrl   String?
   linkLabel String?
   position  String    @default("hero")

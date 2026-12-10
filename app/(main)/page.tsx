@@ -122,7 +122,7 @@ const webSiteJsonLd = {
 /* ── Page ───────────────────────────────────────────── */
 export default async function HomePage() {
   let heroBanners: any[] = [], promoBanners: any[] = [];
-  let slideBgs: Record<string, string> = {};
+  let slideBgs: Record<string, { desktop: string; mobile?: string }> = {};
   try {
     const [h, p, bgs] = await Promise.all([
       prisma.banner.findMany({
@@ -141,7 +141,7 @@ export default async function HomePage() {
           isActive: true,
         },
         orderBy: { sortOrder: "asc" },
-        select: { position: true, imageUrl: true },
+        select: { position: true, imageUrl: true, mobileImageUrl: true },
       }),
     ]);
     heroBanners = h;
@@ -149,7 +149,7 @@ export default async function HomePage() {
     // Map position → imageUrl; keep first active banner per position
     for (const b of bgs) {
       const cat = b.position.replace("hero_bg_", "").toUpperCase();
-      if (!slideBgs[cat]) slideBgs[cat] = b.imageUrl;
+      if (!slideBgs[cat]) slideBgs[cat] = { desktop: b.imageUrl, mobile: b.mobileImageUrl ?? undefined };
     }
   } catch {
     // DB unavailable at build time; banners shown after first ISR revalidation

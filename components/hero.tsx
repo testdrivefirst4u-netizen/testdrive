@@ -1,7 +1,7 @@
 ﻿"use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SmartSearch, type SearchCategory } from "@/components/smart-search";
@@ -198,7 +198,23 @@ const HEADLINE_ACCENT: Record<SearchCategory, string> = {
 
 /* -- Main Component ---------------------------------------- */
 
-export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
+/** Hero background: art-directed <picture> when a mobile image exists, so each device downloads only its own image. */
+function HeroBg({ desktop, mobile, priority }: { desktop: string; mobile?: string; priority: boolean }) {
+  if (!mobile) return <Image src={desktop} alt="" fill className="object-cover" sizes="100vw" priority={priority} />;
+  const common = { alt: "", fill: true, sizes: "100vw", priority } as const;
+  const { props: { srcSet: desktopSet } } = getImageProps({ ...common, src: desktop });
+  const { props: { srcSet: mobileSet, ...img } } = getImageProps({ ...common, src: mobile });
+  return (
+    <picture>
+      <source media="(min-width: 768px)" srcSet={desktopSet} />
+      <source media="(max-width: 767px)" srcSet={mobileSet} />
+      {/* eslint-disable-next-line @next/next/no-img-element, jsx-a11y/alt-text */}
+      <img {...img} className="object-cover" />
+    </picture>
+  );
+}
+
+export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, { desktop: string; mobile?: string }> }) {
   const [activeIdx, setActiveIdx]       = useState(0);
   const [activeCategory, setActiveCat] = useState<SearchCategory>("CAR");
   const [isPaused, setIsPaused]        = useState(false);
@@ -260,7 +276,7 @@ export function Hero({ slideBgs = {} }: { slideBgs?: Record<string, string> }) {
             >
               {bgImg && (
                 <>
-                  <Image src={bgImg} alt="" fill className="object-cover" sizes="100vw" priority={i === 0} />
+                  <HeroBg desktop={bgImg.desktop} mobile={bgImg.mobile} priority={i === 0} />
                   <div className="absolute inset-0 bg-black/65" />
                 </>
               )}
