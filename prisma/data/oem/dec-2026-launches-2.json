@@ -1,0 +1,391 @@
+{
+  "brand": "dec-2026-launches-2",
+  "oemSite": "multiple",
+  "scrapedAt": "2026-12-10",
+  "denzaLogo": {
+    "url": "https://www.denza.com/material/denza-site/au/header/DENZA-3D-logo-20260319.png",
+    "sourcePage": "https://www.denza.com/in",
+    "notes": "Header logo used by Denza's official India site (denza.com/in; page header config logoPath, alt \"DENZA logo\"). The asset lives in the site's shared '/au/' header folder but is the logo served on every /in page. PNG 2000x431, RGBA with a transparent background (corner pixels alpha 0). The artwork is colour, not white: a 3D chrome/silver circular emblem with a blue inset plus a dark-blue 'DENZA' wordmark (approx. #033592), so it works on light backgrounds. No SVG logo found on the site."
+  },
+  "vehicles": [
+    {
+      "slug": "mercedes-benz-glc-electric",
+      "found": false,
+      "sourceUrl": "https://www.mercedes-benz.co.in/",
+      "notes": "blocked: mercedes-benz.co.in returned HTTP 403 (bot protection) on 10 Dec 2026 for every page tried with curl and the WebFetch tool (glc-electric model URLs, press-release index, sitemap.xml). No official images, colours, specs or variant prices could be read, so nothing is recorded here. Launch-report facts for reference only (not from the official site): launched 4 Nov 2026, single variant GLC 400 4MATIC at Rs 78.50 lakh ex-showroom all-India (introductory; Autocar India, autocarindia.com/car-news-amp/mercedes-benz-glc-electric-launched-at-rs-785-lakh-441238), locally assembled at Chakan (Pune), 94 kWh battery, 711 km WLTP claimed range (some outlets quote 713/715 km), two motors AWD, ~490 hp (360 kW) / 800 Nm, 0-100 km/h 4.3 s, 22 kW AC charging standard, 330 kW DC. Re-run once the site is reachable from a normal browser session."
+    },
+    {
+      "slug": "mini-cooper-electric",
+      "found": true,
+      "sourceUrl": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/",
+      "notes": "mini.in did not answer on 10 Dec 2026 (TCP connection opened but no bytes for 20-90 s, with curl and with WebFetch), so all data come from the official BMW Group India newsroom press release 'The new all-electric MINI Cooper launched in India.' dated 27 November 2026 (linked from press.bmwgroup.com/india). The press release states: CBU, bookable at all MINI dealers from launch day, deliveries begin immediately; offered exclusively in the Favoured trim at INR 53,90,000 ex-showroom (incl. GST, excl. road tax/TCS/RTO/insurance; price at time of invoicing applies). Autocar India also reports a Paul Smith Edition at Rs 56.4 lakh. The India press release does not mention that edition and no India newsroom item for it was found, so it is not listed as a variant. The press release gives no dimensions, boot space, AC charging time or screen size, so those are omitted. Autocar gives a 9.4-inch OLED display and 11 kW AC (0-100% ~5.25 h), but those figures are not official. Colours and upholstery are from the press release: Ocean Wave Green with Glazed White roof (Vescin Beige upholstery); British Racing Green and Chilli Red with Jet Black roof and mirror caps (Vescin Nightshade Blue upholstery). No hex values or per-colour images are published. Images are the six press photos attached to the release ('MINI Cooper SE, J01 BEV', 1920 px renditions on the newsroom's CDN content.presspage.com). They are European press shots with German plates, all exterior, of a green car with a black roof (likely British Racing Green, but the release does not caption the colour). The CDN serves them as application/octet-stream, but the bytes are valid JPEGs (the importer sniffs magic bytes). The newsroom's full-resolution originals are also available, at 3.9-6.1 MB and 5616x3744.",
+      "images": [
+        {
+          "url": "https://content.presspage.com/uploads/3228/b94acea3-7ca8-475d-8fa8-a2b983733a3f/1920_DI26_000472480.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE front three-quarter view on a mountain road",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        },
+        {
+          "url": "https://content.presspage.com/uploads/3228/91a19aeb-b436-4164-94eb-ef924987fb0e/1920_DI26_000472483.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE front three-quarter driving shot",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        },
+        {
+          "url": "https://content.presspage.com/uploads/3228/1df035d4-bb4e-4dea-83a6-11a42594e939/1920_DI26_000472498.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE front view with round headlamps and octagonal grille",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        },
+        {
+          "url": "https://content.presspage.com/uploads/3228/c9fcad0d-efed-47a6-af99-bac8faa38de2/1920_DI26_000472493.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE side profile on a hairpin bend",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        },
+        {
+          "url": "https://content.presspage.com/uploads/3228/deeb162e-43e7-4d61-800c-045b3adef098/1920_DI26_000472489.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE rear three-quarter view",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        },
+        {
+          "url": "https://content.presspage.com/uploads/3228/253eeccd-c762-435b-a506-adb5e00006a2/1920_DI26_000472484.jpg",
+          "type": "exterior",
+          "alt": "All-electric MINI Cooper SE rear driving shot with flush tail-lights",
+          "sourcePage": "https://newsroom.bmwgroup.com/apac/en-in/the-new-all-electric-mini-cooper-launched-in-india/"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Ocean Wave Green with Glazed White roof"
+        },
+        {
+          "name": "British Racing Green with Jet Black roof and mirror caps"
+        },
+        {
+          "name": "Chilli Red with Jet Black roof and mirror caps"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Cooper SE Favoured",
+          "priceExShowroom": 5390000,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": null,
+          "power": "160 kW (218 hp)",
+          "torque": "330 Nm",
+          "mileage": null,
+          "range": "402 km (WLTP)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "160 kW (218 hp)",
+          "Max Torque": "330 Nm",
+          "Fuel Type": "Electric"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "54.2 kWh",
+          "Claimed Range": "402 km (WLTP)",
+          "DC Fast Charging Time": "Up to 95 kW DC: 10-80% in 30 min",
+          "Motor Power": "160 kW (218 hp)",
+          "Motor Torque": "330 Nm"
+        },
+        "Dimensions": {
+          "Tyre Size": "17-inch U-Spoke alloy wheels (standard)"
+        },
+        "Safety": {
+          "Airbags": "Front and front-passenger airbags plus side curtain airbags",
+          "ABS": "Anti-lock Braking System with Brake Assist and Cornering Brake Control",
+          "Electronic Stability Control": "Dynamic Stability Control (DSC)",
+          "ADAS": "ADAS Level 2: Front Collision Warning, Lane Departure Warning, Reversing Assistant, Rear Crossing Traffic Warning with brake intervention, Exit Warning; Parking Assistant; Active Guard (bonnet deployment); Acoustic Protection for Pedestrians",
+          "Rear Camera": "Rear View Camera"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Single-pane panoramic glass roof",
+          "Cruise Control": "Cruise Control",
+          "Keyless Entry": "Comfort Access; MINI Digital Key Plus",
+          "Power Seats": "Electric seat adjustment with Active Seat for driver available as an option"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "Circular central OLED display (size not stated in the press release)",
+          "Apple CarPlay / Android Auto": "Yes",
+          "Speakers": "Harman Kardon Surround Sound System",
+          "Connected Car Tech": "MINI Operating System 9, 'Hey MINI' Intelligent Personal Assistant, Remote Services, Remote Software Upgrades, Teleservices, Intelligent Emergency Call",
+          "Instrument Cluster": "Head-up Display (no separate driver display; information on round OLED and HUD)",
+          "Navigation": "Yes"
+        }
+      }
+    },
+    {
+      "slug": "denza-d9",
+      "found": true,
+      "sourceUrl": "https://www.denza.com/in/car/d9",
+      "notes": "Official Denza India site is www.denza.com/in (operated by BYD India Pvt. Ltd.; footer '(c)2026 BYD India Pvt. Ltd.', links to bydautoindia.com). The other domains tried were denza.in, denzaindia.com and byd.com/in/denza. They either returned an empty or tiny page or a 404. Price is from the official price list page (denza.com/in/pricelist, embedded page data): 'DENZA D9', ex-showroom Rs 9,000,000, with Max Power 340 kW, Max Torque 365 N.m, NEDC range 730 km and 115.07 kWh. Only one trim is listed. The official brochure (denza.com/material/__APAC/denza-site/in/brochure/DENZA_D9_Brochure_Edit.pdf) labels its spec column 'Advanced'. Specs and features come from that brochure's spec page. The PDF has overlapping text layers, so items were read from the raw-text layer. Items marked '-' (not fitted on the India car) are excluded: Nappa leather, Air SPA zero-gravity 2nd-row seats with 14-way/16-point massage, third-row seat ventilation, 12-inch W-HUD and 12.8-inch headrest screens. Conflict: the model page copy mentions a W-HUD, but the brochure marks the 12-inch W-HUD '-'. The brochure also gives a 608 km WLTC range alongside 730 km NEDC. Exterior colours are from the brochure: Whale Sea Blue, Arctic White, Cosmos Black, Starry Night Grey. Interior colours are Black, Black + Brown and Black + Beige. No hex values are published. The blue and black colour images are photos from the model page whose paint matches the colour name. Grey and white are left without images because no unambiguous shot was found. Images are from denza.com/in pages and the pricelist page, all verified HTTP 200 image/jpeg, 35 KB to 645 KB. Lifestyle shots with people were skipped. Autocar India (13 Nov 2026) reports the same Rs 90 lakh price, a fully imported single fully-loaded trim, bookings at Rs 10 lakh, warranty of 6 yr/1.5 lakh km (vehicle) and 8 yr/1.6 lakh km (battery), and dealers in Gurugram, Mumbai, Ahmedabad, Bengaluru, Chennai and Hyderabad.",
+      "images": [
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/pricelist/D9_Price.jpeg",
+          "type": "exterior",
+          "alt": "Denza D9 front three-quarter studio view",
+          "sourcePage": "https://www.denza.com/in/pricelist"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_studio_textleft_1920x1080.jpg.jpeg",
+          "type": "exterior",
+          "alt": "Denza D9 in black, front three-quarter view",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_blue_side_1920x1080.jpg",
+          "type": "exterior",
+          "alt": "Denza D9 in blue, side view",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_rear_road_1000x1000.jpg",
+          "type": "exterior",
+          "alt": "Denza D9 rear three-quarter view on the road",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/arrow_tail_light.jpeg",
+          "type": "exterior",
+          "alt": "Denza D9 rear with Arrow tail-lights",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/effortleass_control.jpeg",
+          "type": "interior",
+          "alt": "Denza D9 dashboard with 15.6-inch display and digital cluster",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/luxury_degsin.jpeg",
+          "type": "interior",
+          "alt": "Denza D9 second-row zero-gravity captain seats",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_third_row_1000x1000.jpg",
+          "type": "interior",
+          "alt": "Denza D9 third-row seats",
+          "sourcePage": "https://www.denza.com/in/car/d9"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Whale Sea Blue",
+          "imageUrl": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_blue_side_1920x1080.jpg"
+        },
+        {
+          "name": "Arctic White"
+        },
+        {
+          "name": "Cosmos Black",
+          "imageUrl": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_studio_textleft_1920x1080.jpg.jpeg"
+        },
+        {
+          "name": "Starry Night Grey"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Advanced",
+          "priceExShowroom": 9000000,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": null,
+          "power": "340 kW (462 PS)",
+          "torque": "365 Nm",
+          "mileage": null,
+          "range": "730 km (NEDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "340 kW (462 PS)",
+          "Max Torque": "365 Nm",
+          "Fuel Type": "Electric",
+          "Drivetrain": "Front-wheel drive (single front permanent-magnet synchronous motor)"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "115.07 kWh (2nd-generation BYD Blade LFP)",
+          "Claimed Range": "730 km (NEDC); 608 km (WLTC)",
+          "DC Fast Charging Time": "10-97% in 9 min (per official brochure)",
+          "AC Charging Time": "Max AC charging power 11 kW (3-phase)",
+          "Motor Power": "340 kW",
+          "Motor Torque": "365 Nm"
+        },
+        "Dimensions": {
+          "Length": "5250 mm",
+          "Width": "1960 mm",
+          "Height": "1900 mm",
+          "Wheelbase": "3110 mm",
+          "Boot Space": "689 L (up to 2436 L)",
+          "Kerb Weight": "2915 kg",
+          "Seating Capacity": "7 (2+2+3)",
+          "Tyre Size": "235/60 R18 (Bridgestone)",
+          "Gross Vehicle Weight": "3490 kg"
+        },
+        "Safety": {
+          "Airbags": "9 (front, front-side, second-row side, front centre airbag, full-length side curtains)",
+          "ABS": "Yes, with EBD, HBA and ventilated discs",
+          "Electronic Stability Control": "ESC with VDC, DTCS, ETC, Roll Movement Intervention",
+          "ADAS": "ACC/ICC, FCW, AEB, RCW, RCTA/RCTB, BSD, FCTA/FCTB, ELKA, TSR, DOW, driver fatigue and distraction monitoring",
+          "Rear Camera": "3D HD transparent surround-view system",
+          "ISOFIX": "4 ISOFIX child seat anchors",
+          "Traction Control": "Dynamic Traction Control System (DTCS)"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "1.1 m2 panoramic glass roof with sunshade plus power sunroof",
+          "Climate Control": "Three-zone automatic climate control; rear vents in 2nd and 3rd rows; heat pump",
+          "Ventilated Seats": "Front and second-row seats ventilated and heated",
+          "Cruise Control": "Adaptive Cruise Control and Intelligent Cruise Control",
+          "Keyless Entry": "Keyless entry, Bluetooth digital key, NFC digital key",
+          "Push Button Start": "One-touch start",
+          "Power Seats": "Front 8-way power with 4-way lumbar, massage and memory; second-row captain seats 10-way power with 10-point massage, memory and power leg rest; third row 4-way power"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "15.6-inch floating central display",
+          "Apple CarPlay / Android Auto": "Yes / Yes",
+          "Speakers": "Devialet 16-speaker audio system",
+          "Connected Car Tech": "4G, OTA updates, remote start and remote climate control, Sentry Mode, 6-zone voice interaction",
+          "Instrument Cluster": "10.25-inch full-LCD 3D instrument cluster"
+        }
+      }
+    },
+    {
+      "slug": "denza-z9-gt",
+      "found": true,
+      "sourceUrl": "https://www.denza.com/in/car/z9gt",
+      "notes": "Official Denza India site www.denza.com/in (BYD India Pvt. Ltd.). Price is from the official price list page (denza.com/in/pricelist, embedded page data): 'DENZA Z9 GT', ex-showroom Rs 15,680,000, with Max Power 850 kW, Max Torque 1210 N.m, NEDC range 670 km, 122.49 kWh and 0-100 in 2.7 s. Only one trim is listed. The official brochure (denza.com/material/__CN/denza-site/in/brochure/DENZA_Z9gt_Brochure%20(3).pdf) labels its spec column 'Premium'. Launch reports round the price to Rs 1.57 crore (Autocar India) or Rs 1.56 crore (others). The India car is the all-electric version only. Specs come from the brochure spec table: tri-motor AWD with an AC asynchronous front motor (230 kW/410 Nm) and two permanent-magnet rear motors (310 kW/400 Nm each), giving ~850 kW (1156 PS) system output and 1210 Nm. Also from the brochure: 0-100 km/h in 2.7 s, top speed 270 km/h, 670 km NEDC range, 5.35 m turning radius with rear-wheel steering, DiSus-A dual-chamber air suspension, and the e3 functions Crab Walk and Pencil Compass Turn. The brochure lists 11 kW AC charging but no DC charging figure. Autocar India's '1,500 kW Flash charging, 10-97% in 9 min' figure is not on the official site, so it is not recorded here. The brochure lists the airbags but gives no total; Autocar India says 9. The brochure says 'genuine leather seat' while the model page mentions Nappa leather. Exterior colours are from the brochure: Fjord Green, Rime Gold and Obsidian Black. Its notes say Matte Copper, Evergreen and Snow White matte finishes are 'yet to be available'. Interior colours are Full Black (black suede with yellow stitching), Dark Chocolate + Perg Beige and Dark Chocolate + Red Velvet. No hex values are published. The Fjord Green colour image is the green studio shot from the site. The site also shows a silver/champagne car that may be Rime Gold, but it is not captioned, so that colour has no image. Images are from denza.com/in pages, all verified HTTP 200 image/jpeg, 132-443 KB. A homepage shot with a Chinese number plate and a lifestyle shot with a person were skipped. Autocar India (13 Nov 2026): fully imported, bookings Rs 10 lakh, warranty 6 yr/1.5 lakh km comprehensive and 8 yr/1.5 lakh km powertrain.",
+      "images": [
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/Product_Page_denza_z9gt_coast_desktop.jpg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT in green, front three-quarter view on a coastal road",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/Product_page_banner_denza_z9gt_desktop.jpg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT shooting brake in silver, front three-quarter view",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/z9gt_carimage.jpg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT front three-quarter studio view",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/reverse_desktop.jpeg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT by the lakeside",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/performance-design-with-intent.jpeg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT side profile with shooting-brake silhouette",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_drive_1000x1000.jpg",
+          "type": "exterior",
+          "alt": "Denza Z9 GT driving shot",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_interior_maroon_1920x1080.jpg.jpeg",
+          "type": "interior",
+          "alt": "Denza Z9 GT dashboard and cabin with Dark Chocolate + Red Velvet interior",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        },
+        {
+          "url": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_seats_1000x1000.jpg.jpeg",
+          "type": "interior",
+          "alt": "Denza Z9 GT seats",
+          "sourcePage": "https://www.denza.com/in/car/z9gt"
+        }
+      ],
+      "colours": [
+        {
+          "name": "Fjord Green",
+          "imageUrl": "https://www.denza.com/material/__CN/denza-site/in/z9gt_carimage.jpg"
+        },
+        {
+          "name": "Rime Gold"
+        },
+        {
+          "name": "Obsidian Black"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Premium",
+          "priceExShowroom": 15680000,
+          "fuelType": "Electric",
+          "transmission": null,
+          "engine": null,
+          "power": "850 kW (1156 PS)",
+          "torque": "1210 Nm",
+          "mileage": null,
+          "range": "670 km (NEDC)"
+        }
+      ],
+      "specs": {
+        "Performance": {
+          "Max Power": "850 kW (1156 PS) system; front 230 kW + rear 2 x 310 kW",
+          "Max Torque": "1210 Nm; front 410 Nm + rear 2 x 400 Nm",
+          "Fuel Type": "Electric",
+          "Top Speed": "270 km/h",
+          "Drivetrain": "All-wheel drive (three motors: front AC asynchronous, two rear permanent-magnet synchronous)"
+        },
+        "Battery & Range": {
+          "Battery Capacity": "122.49 kWh (BYD Blade battery, Cell-to-Body)",
+          "Claimed Range": "670 km (NEDC)",
+          "AC Charging Time": "11 kW AC charging port; 11 kW charging box supplied",
+          "Motor Power": "Front 230 kW; rear 310 kW x 2 (850 kW combined)",
+          "Motor Torque": "Front 410 Nm; rear 400 Nm x 2 (1210 Nm combined)"
+        },
+        "Dimensions": {
+          "Length": "5180 mm",
+          "Width": "1990 mm",
+          "Height": "1490 mm",
+          "Wheelbase": "3125 mm",
+          "Boot Space": "495 L plus front luggage compartment",
+          "Seating Capacity": "5",
+          "Tyre Size": "Front 255/45 R20 108Y, rear 275/40 R20 109Y (Pirelli)"
+        },
+        "Safety": {
+          "Airbags": "Front, front side, rear side, side curtain, and driver/front-passenger far-side airbags",
+          "ABS": "Yes, with EBD; drilled brake discs front and rear",
+          "Electronic Stability Control": "Yes",
+          "ADAS": "ACC, ICC, FCW, AEB, Front Cross Traffic Alert/Brake, BSD, DOW, RCW, Rear Cross Traffic Alert/Brake, Lane Departure Assist, ELKA, Curve Speed Warning, Automated Parking Assist and e3 Parking Assist; 6 front and 6 rear radars",
+          "Rear Camera": "360-degree view monitor",
+          "ISOFIX": "Outer rear seats"
+        },
+        "Comfort & Convenience": {
+          "Sunroof": "Panoramic glass sunroof with electric slide",
+          "Climate Control": "Four-zone climate control with rear-row control",
+          "Ventilated Seats": "Driver, front passenger and outer rear seats ventilated and heated",
+          "Keyless Entry": "Keyless entry and start; Bluetooth key and NFC key",
+          "Push Button Start": "Yes",
+          "Power Seats": "Driver and front passenger 8-way power with memory, massage, 4-way lumbar and thigh support; driver side-bolster adjustment; power-reclining outer rear seats with massage"
+        },
+        "Infotainment": {
+          "Touchscreen Size": "17.3-inch infotainment display plus 13.2-inch front-passenger screen",
+          "Apple CarPlay / Android Auto": "Yes / Yes",
+          "Speakers": "Devialet 20-speaker sound system",
+          "Connected Car Tech": "DiLink ecosystem, 4G, OTA updates, connected phone services, four-zone voice interaction",
+          "Instrument Cluster": "13.2-inch digital instrument panel; AR head-up display",
+          "Navigation": "GPS"
+        }
+      }
+    }
+  ]
+}

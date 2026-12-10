@@ -221,5 +221,12 @@
     "format": "png",
     "sourcePage": "https://www.jswmotors.com/",
     "notes": "Header logo from jswmotors.com (white on transparent, 590x75 PNG); recoloured to #111111 keeping the alpha channel so it shows on white tiles."
+  },
+  "denza": {
+    "url": "https://www.denza.com/material/denza-site/au/header/DENZA-3D-logo-20260319.png",
+    "format": "png",
+    "sourcePage": "https://www.denza.com/",
+    "onWhite": true,
+    "note": "Colour 3D DENZA logo on transparent background from the official Denza site header."
   }
 }

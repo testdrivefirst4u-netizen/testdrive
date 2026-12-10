@@ -6,7 +6,7 @@ import { PrismaClient } from "@prisma/client";
 const prisma = new PrismaClient();
 const APPLY = process.argv.includes("--apply");
 const PUBLISH = process.argv.includes("--publish");
-const SLUGS = ["honda-alpha", "jsw-combat"];
+const SLUGS = ["honda-alpha", "jsw-combat", "mercedes-benz-glc-electric", "mini-cooper-electric", "denza-d9", "denza-z9-gt"];
 
 (async () => {
   if (PUBLISH) {
@@ -20,6 +20,13 @@ const SLUGS = ["honda-alpha", "jsw-combat"];
     console.log(APPLY ? "create brand JSW" : "would create brand JSW");
     if (APPLY) jsw = await prisma.brand.create({ data: { name: "JSW", slug: "jsw", country: "India", description: "JSW Motors, the passenger-vehicle arm of India's JSW Group, builds cars at Chhatrapati Sambhajinagar, Maharashtra. Its first model is the Combat plug-in hybrid SUV.", status: "PUBLISHED" } });
   }
+  let denza = await prisma.brand.findFirst({ where: { slug: "denza" } });
+  if (!denza) {
+    console.log(APPLY ? "create brand Denza" : "would create brand Denza");
+    if (APPLY) denza = await prisma.brand.create({ data: { name: "Denza", slug: "denza", country: "China", description: "Denza is the luxury electric-vehicle brand of BYD, sold in India through BYD's dealer network.", status: "PUBLISHED" } });
+  }
+  const mercedes = await prisma.brand.findFirstOrThrow({ where: { slug: "mercedes-benz" } });
+  const mini = await prisma.brand.findFirstOrThrow({ where: { slug: "mini" } });
   const honda = await prisma.brand.findFirstOrThrow({ where: { slug: "honda" } });
   const evTpl = await prisma.vehicle.findFirstOrThrow({ where: { slug: "hyundai-creta-electric" }, select: { categoryId: true } });
   const suvTpl = await prisma.vehicle.findFirstOrThrow({ where: { slug: "mahindra-xuv-7xo" }, select: { categoryId: true } });
@@ -37,6 +44,10 @@ const SLUGS = ["honda-alpha", "jsw-combat"];
       engine: "1.5L Turbo Petrol PHEV", power: "359 hp (combined)", torque: "590 Nm (combined)", batteryCapacity: "18.4 kWh", range: "89 km electric (ARAI)",
       shortDescription: "JSW Motors' first car: a plug-in hybrid SUV with 359 hp, 89 km electric range and over 1,100 km total range.",
     },
+    { slug: "mercedes-benz-glc-electric", name: "GLC Electric", brandId: mercedes.id, categoryId: evTpl.categoryId, type: "EV" as const, isElectric: true, bodyType: "SUV", segment: "Luxury SUV", launchDate: new Date("2026-11-04"), seatingCapacity: 5 },
+    { slug: "mini-cooper-electric", name: "Cooper Electric", brandId: mini.id, categoryId: evTpl.categoryId, type: "EV" as const, isElectric: true, bodyType: "Hatchback", segment: "Luxury Hatchback", launchDate: new Date("2026-11-27"), seatingCapacity: 4 },
+    { slug: "denza-d9", name: "D9", brandId: denza?.id, categoryId: evTpl.categoryId, type: "EV" as const, isElectric: true, bodyType: "MPV", segment: "Luxury MPV", launchDate: new Date("2026-11-13") },
+    { slug: "denza-z9-gt", name: "Z9 GT", brandId: denza?.id, categoryId: evTpl.categoryId, type: "EV" as const, isElectric: true, bodyType: "Shooting Brake", segment: "Luxury Grand Tourer", launchDate: new Date("2026-11-13"), seatingCapacity: 5 },
   ];
 
   for (const n of NEW) {

@@ -1,0 +1,370 @@
+{
+ "startedAt": "2026-12-10T04:41:12.806Z",
+ "created": {
+  "images": [
+   "6b1a2d7d0d565fb7cddd48a9",
+   "6b1a2d840d565fb7cddd48aa",
+   "6b1a2d870d565fb7cddd48ab",
+   "6b1a2d8b0d565fb7cddd48ac",
+   "6b1a2d8f0d565fb7cddd48ad",
+   "6b1a2d930d565fb7cddd48ae",
+   "6b1a2da10d565fb7cddd48d1",
+   "6b1a2da30d565fb7cddd48d2",
+   "6b1a2da50d565fb7cddd48d3",
+   "6b1a2da70d565fb7cddd48d4",
+   "6b1a2da90d565fb7cddd48d5",
+   "6b1a2daa0d565fb7cddd48d6",
+   "6b1a2dac0d565fb7cddd48d7",
+   "6b1a2dae0d565fb7cddd48d8",
+   "6b1a2db80d565fb7cddd490a",
+   "6b1a2dba0d565fb7cddd490b",
+   "6b1a2dbb0d565fb7cddd490c",
+   "6b1a2dbd0d565fb7cddd490d",
+   "6b1a2dbf0d565fb7cddd490e",
+   "6b1a2dc10d565fb7cddd490f",
+   "6b1a2dc30d565fb7cddd4910",
+   "6b1a2dc40d565fb7cddd4911"
+  ],
+  "colours": [
+   "6b1a2d940d565fb7cddd48af",
+   "6b1a2d950d565fb7cddd48b0",
+   "6b1a2d960d565fb7cddd48b1",
+   "6b1a2daf0d565fb7cddd48d9",
+   "6b1a2daf0d565fb7cddd48da",
+   "6b1a2db10d565fb7cddd48db",
+   "6b1a2db10d565fb7cddd48dc",
+   "6b1a2dc60d565fb7cddd4912",
+   "6b1a2dc60d565fb7cddd4913",
+   "6b1a2dc60d565fb7cddd4914"
+  ],
+  "variants": [
+   "6b1a2d970d565fb7cddd48b2",
+   "6b1a2db10d565fb7cddd48dd",
+   "6b1a2dc60d565fb7cddd4915"
+  ],
+  "specGroups": [
+   "6b1a2d990d565fb7cddd48b3",
+   "6b1a2d9c0d565fb7cddd48b7",
+   "6b1a2d9d0d565fb7cddd48bd",
+   "6b1a2d9d0d565fb7cddd48bf",
+   "6b1a2d9e0d565fb7cddd48c5",
+   "6b1a2d9e0d565fb7cddd48ca",
+   "6b1a2db10d565fb7cddd48de",
+   "6b1a2db20d565fb7cddd48e3",
+   "6b1a2db30d565fb7cddd48ea",
+   "6b1a2db30d565fb7cddd48f4",
+   "6b1a2db40d565fb7cddd48fc",
+   "6b1a2db50d565fb7cddd4904",
+   "6b1a2dc70d565fb7cddd4916",
+   "6b1a2dc70d565fb7cddd491c",
+   "6b1a2dc80d565fb7cddd4922",
+   "6b1a2dc80d565fb7cddd492a",
+   "6b1a2dc90d565fb7cddd4931",
+   "6b1a2dca0d565fb7cddd4938"
+  ],
+  "specValues": [
+   "6b1a2d9a0d565fb7cddd48b4",
+   "6b1a2d9b0d565fb7cddd48b5",
+   "6b1a2d9b0d565fb7cddd48b6",
+   "6b1a2d9c0d565fb7cddd48b8",
+   "6b1a2d9c0d565fb7cddd48b9",
+   "6b1a2d9c0d565fb7cddd48ba",
+   "6b1a2d9c0d565fb7cddd48bb",
+   "6b1a2d9d0d565fb7cddd48bc",
+   "6b1a2d9d0d565fb7cddd48be",
+   "6b1a2d9d0d565fb7cddd48c0",
+   "6b1a2d9e0d565fb7cddd48c1",
+   "6b1a2d9e0d565fb7cddd48c2",
+   "6b1a2d9e0d565fb7cddd48c3",
+   "6b1a2d9e0d565fb7cddd48c4",
+   "6b1a2d9e0d565fb7cddd48c6",
+   "6b1a2d9e0d565fb7cddd48c7",
+   "6b1a2d9e0d565fb7cddd48c8",
+   "6b1a2d9e0d565fb7cddd48c9",
+   "6b1a2d9e0d565fb7cddd48cb",
+   "6b1a2d9e0d565fb7cddd48cc",
+   "6b1a2d9f0d565fb7cddd48cd",
+   "6b1a2d9f0d565fb7cddd48ce",
+   "6b1a2d9f0d565fb7cddd48cf",
+   "6b1a2d9f0d565fb7cddd48d0",
+   "6b1a2db20d565fb7cddd48df",
+   "6b1a2db20d565fb7cddd48e0",
+   "6b1a2db20d565fb7cddd48e1",
+   "6b1a2db20d565fb7cddd48e2",
+   "6b1a2db20d565fb7cddd48e4",
+   "6b1a2db20d565fb7cddd48e5",
+   "6b1a2db20d565fb7cddd48e6",
+   "6b1a2db20d565fb7cddd48e7",
+   "6b1a2db20d565fb7cddd48e8",
+   "6b1a2db20d565fb7cddd48e9",
+   "6b1a2db30d565fb7cddd48eb",
+   "6b1a2db30d565fb7cddd48ec",
+   "6b1a2db30d565fb7cddd48ed",
+   "6b1a2db30d565fb7cddd48ee",
+   "6b1a2db30d565fb7cddd48ef",
+   "6b1a2db30d565fb7cddd48f0",
+   "6b1a2db30d565fb7cddd48f1",
+   "6b1a2db30d565fb7cddd48f2",
+   "6b1a2db30d565fb7cddd48f3",
+   "6b1a2db30d565fb7cddd48f5",
+   "6b1a2db40d565fb7cddd48f6",
+   "6b1a2db40d565fb7cddd48f7",
+   "6b1a2db40d565fb7cddd48f8",
+   "6b1a2db40d565fb7cddd48f9",
+   "6b1a2db40d565fb7cddd48fa",
+   "6b1a2db40d565fb7cddd48fb",
+   "6b1a2db40d565fb7cddd48fd",
+   "6b1a2db40d565fb7cddd48fe",
+   "6b1a2db40d565fb7cddd48ff",
+   "6b1a2db40d565fb7cddd4900",
+   "6b1a2db50d565fb7cddd4901",
+   "6b1a2db50d565fb7cddd4902",
+   "6b1a2db50d565fb7cddd4903",
+   "6b1a2db50d565fb7cddd4905",
+   "6b1a2db50d565fb7cddd4906",
+   "6b1a2db50d565fb7cddd4907",
+   "6b1a2db50d565fb7cddd4908",
+   "6b1a2db50d565fb7cddd4909",
+   "6b1a2dc70d565fb7cddd4917",
+   "6b1a2dc70d565fb7cddd4918",
+   "6b1a2dc70d565fb7cddd4919",
+   "6b1a2dc70d565fb7cddd491a",
+   "6b1a2dc70d565fb7cddd491b",
+   "6b1a2dc70d565fb7cddd491d",
+   "6b1a2dc70d565fb7cddd491e",
+   "6b1a2dc80d565fb7cddd491f",
+   "6b1a2dc80d565fb7cddd4920",
+   "6b1a2dc80d565fb7cddd4921",
+   "6b1a2dc80d565fb7cddd4923",
+   "6b1a2dc80d565fb7cddd4924",
+   "6b1a2dc80d565fb7cddd4925",
+   "6b1a2dc80d565fb7cddd4926",
+   "6b1a2dc80d565fb7cddd4927",
+   "6b1a2dc80d565fb7cddd4928",
+   "6b1a2dc80d565fb7cddd4929",
+   "6b1a2dc90d565fb7cddd492b",
+   "6b1a2dc90d565fb7cddd492c",
+   "6b1a2dc90d565fb7cddd492d",
+   "6b1a2dc90d565fb7cddd492e",
+   "6b1a2dc90d565fb7cddd492f",
+   "6b1a2dc90d565fb7cddd4930",
+   "6b1a2dc90d565fb7cddd4932",
+   "6b1a2dc90d565fb7cddd4933",
+   "6b1a2dc90d565fb7cddd4934",
+   "6b1a2dc90d565fb7cddd4935",
+   "6b1a2dc90d565fb7cddd4936",
+   "6b1a2dca0d565fb7cddd4937",
+   "6b1a2dca0d565fb7cddd4939",
+   "6b1a2dca0d565fb7cddd493a",
+   "6b1a2dca0d565fb7cddd493b",
+   "6b1a2dca0d565fb7cddd493c",
+   "6b1a2dca0d565fb7cddd493d",
+   "6b1a2dca0d565fb7cddd493e"
+  ],
+  "specItems": []
+ },
+ "updated": [
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2687274a8fe97fd397",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2687274a8fe97fd397",
+   "before": {
+    "priceMin": null,
+    "priceMax": null,
+    "priceDisplay": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2787274a8fe97fd398",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2787274a8fe97fd398",
+   "before": {
+    "priceMin": null,
+    "priceMax": null,
+    "priceDisplay": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2787274a8fe97fd399",
+   "before": {
+    "featuredImage": null
+   }
+  },
+  {
+   "model": "vehicle",
+   "id": "6b1a2a2787274a8fe97fd399",
+   "before": {
+    "priceMin": null,
+    "priceMax": null,
+    "priceDisplay": null
+   }
+  }
+ ],
+ "imagekitFileIds": [
+  "6b1a2d7bead997d09a0ec2d0",
+  "6b1a2d82ead997d09a0edefe",
+  "6b1a2d85ead997d09a0eee69",
+  "6b1a2d89ead997d09a0f05b1",
+  "6b1a2d8dead997d09a0f16a0",
+  "6b1a2d91ead997d09a0f25e0",
+  "6b1a2d9fead997d09a0f5d4e",
+  "6b1a2da1ead997d09a0f62b2",
+  "6b1a2da3ead997d09a0f6a93",
+  "6b1a2da5ead997d09a0f71c7",
+  "6b1a2da6ead997d09a0f7f36",
+  "6b1a2da8ead997d09a0f88d7",
+  "6b1a2daaead997d09a0f9124",
+  "6b1a2dacead997d09a0f96d8",
+  "6b1a2dadead997d09a0f9bac",
+  "6b1a2dafead997d09a0fa0fe",
+  "6b1a2db6ead997d09a0fc838",
+  "6b1a2db7ead997d09a0fcfba",
+  "6b1a2db9ead997d09a0fdb09",
+  "6b1a2dbbead997d09a0fe18b",
+  "6b1a2dbdead997d09a0feb77",
+  "6b1a2dbfead997d09a0ff0df",
+  "6b1a2dc1ead997d09a0ff6f6",
+  "6b1a2dc2ead997d09a0ffc41",
+  "6b1a2dc4ead997d09a1000bd"
+ ],
+ "provenance": [
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-1_E3fjivowF.jpg",
+   "source": "https://content.presspage.com/uploads/3228/b94acea3-7ca8-475d-8fa8-a2b983733a3f/1920_DI26_000472480.jpg"
+  },
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-2_wj8mp0pQVx.jpg",
+   "source": "https://content.presspage.com/uploads/3228/91a19aeb-b436-4164-94eb-ef924987fb0e/1920_DI26_000472483.jpg"
+  },
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-3_7McWl6RmVc.jpg",
+   "source": "https://content.presspage.com/uploads/3228/1df035d4-bb4e-4dea-83a6-11a42594e939/1920_DI26_000472498.jpg"
+  },
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-4_4WoSvgXA7.jpg",
+   "source": "https://content.presspage.com/uploads/3228/c9fcad0d-efed-47a6-af99-bac8faa38de2/1920_DI26_000472493.jpg"
+  },
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-5_LF601tYPZ9.jpg",
+   "source": "https://content.presspage.com/uploads/3228/deeb162e-43e7-4d61-800c-045b3adef098/1920_DI26_000472489.jpg"
+  },
+  {
+   "vehicle": "mini-cooper-electric",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/mini-cooper-electric/mini-cooper-electric-exterior-6_90xqQTa6eq.jpg",
+   "source": "https://content.presspage.com/uploads/3228/253eeccd-c762-435b-a506-adb5e00006a2/1920_DI26_000472484.jpg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-exterior-1_kDRcq3QNGY.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/pricelist/D9_Price.jpeg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-exterior-2_KV3uiH9iO.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_studio_textleft_1920x1080.jpg.jpeg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-exterior-3_RYAJcjT6y.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_blue_side_1920x1080.jpg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-exterior-4_zkvlQBeyg.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_rear_road_1000x1000.jpg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-exterior-5_-N-_-EBRK.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/arrow_tail_light.jpeg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-interior-6_g2rchSvqN.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/effortleass_control.jpeg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-interior-7_iJdwgG5q25.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/luxury_degsin.jpeg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-interior-8_O_mifn0GO.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_third_row_1000x1000.jpg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-whale-sea-blue_TNFLp6_tD.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_blue_side_1920x1080.jpg"
+  },
+  {
+   "vehicle": "denza-d9",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-d9/denza-d9-cosmos-black_6ahqTpARPw.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzad9productimage/denza_d9_studio_textleft_1920x1080.jpg.jpeg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-1_HNWa0LsHN.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/Product_Page_denza_z9gt_coast_desktop.jpg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-2_VZ-POtcad.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/Product_page_banner_denza_z9gt_desktop.jpg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-3_taJlkT_Xr.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/z9gt_carimage.jpg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-4_wMIzgAXJi.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/reverse_desktop.jpeg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-5_hplR9hhJYv.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/performance-design-with-intent.jpeg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-exterior-6_r2KszvtFd.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_drive_1000x1000.jpg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-interior-7_pJAB8D_NjX.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_interior_maroon_1920x1080.jpg.jpeg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-interior-8_uD7Cnidp-.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/denzaz9gtproductimage/denza_z9gt_seats_1000x1000.jpg.jpeg"
+  },
+  {
+   "vehicle": "denza-z9-gt",
+   "url": "https://ik.imagekit.io/ojtwsqpyl/walley/vehicles/denza-z9-gt/denza-z9-gt-fjord-green_SDR_7qw7Z.webp",
+   "source": "https://www.denza.com/material/__CN/denza-site/in/z9gt_carimage.jpg"
+  }
+ ]
+}

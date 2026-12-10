@@ -149,6 +149,106 @@ ${src([["Autocar India, JSW Combat PHEV SUV launched at Rs 40.99 lakh (3 Dec 202
   };
 }
 
+async function glcElectric(): Promise<Post> {
+  const v = await get("mercedes-benz-glc-electric");
+  const [ix, ev6, mini] = await Promise.all(["bmw-ix1", "kia-ev6", "mini-cooper-electric"].map(get));
+  return {
+    kind: "news", when: "now", slug: "mercedes-benz-glc-electric-launched-price-range-india",
+    title: "Mercedes-Benz GLC Electric Launched at ₹78.5 Lakh: 711 km Range, 800V Charging, Made in India",
+    excerpt: "The all-electric GLC arrives in a single GLC 400 4MATIC version at an introductory ₹78.5 lakh, with a 94 kWh battery, 711 km WLTP range and 330 kW DC charging. It is assembled at Chakan.",
+    tags: ["Mercedes-Benz", "GLC Electric", "electric SUV", "luxury EV", "EV launch"], cover: cover(v), vehicleId: v?.id,
+    content: `
+<p>Mercedes-Benz India has launched the <strong>GLC Electric</strong> at an introductory price of <strong>₹78.5 lakh</strong> (ex-showroom, all-India). It comes in one version, the GLC 400 4MATIC, and is assembled locally at the company's Chakan plant near Pune. Mercedes says early allocations are sold out until March 2027.</p>
+<h2>Battery, range and performance</h2>
+${table(["", "GLC 400 4MATIC"], [["Price (ex-showroom)", "₹78.5 lakh (introductory)"], ["Battery", "94 kWh"], ["Claimed range", "711 km (WLTP)"], ["Motors / drive", "Two motors, all-wheel drive"], ["Power / torque", "about 490 hp / 800 Nm"], ["0–100 km/h", "4.3 seconds"], ["AC charging", "22 kW (standard)"], ["DC fast charging", "330 kW, 800-volt architecture"]])}
+<p>The 800-volt system is the headline: on a fast enough charger, it can add range far quicker than most electric SUVs on sale in India today, although chargers above 150 kW are still rare here.</p>
+<h2>Who it competes with</h2>
+<p>The GLC Electric sits above luxury EVs such as the ${a(ix, "BMW iX1")} and ${a(ev6, "Kia EV6")}, and goes up against the BMW iX3 and Audi Q6 e-tron. If you want a smaller premium EV, the newly launched ${a(mini, "Mini Cooper SE")} costs about ₹25 lakh less.</p>
+<h2>Buying in Hyderabad</h2>
+<p>Telangana charges no life tax or registration fee on electric vehicles until 31 December 2026. With deliveries now allotted into 2027, most GLC Electric buyers will register after that date. If the waiver is not extended, a car at this price would pay the top 21% life-tax slab, which adds roughly ₹16.5 lakh to the on-road price. Read our guide to the <a href="/blog/telangana-ev-road-tax-waiver-ends-december-2026-hyderabad">Telangana EV tax waiver deadline</a>.</p>
+<p>We will add full variant details and the GLC Electric Hyderabad on-road price page once Mercedes-Benz publishes the official specification sheet.</p>
+${src([["Autocar India, Mercedes-Benz GLC Electric launched at Rs 78.5 lakh (4 Nov 2026)", "https://www.autocarindia.com/car-news-amp/mercedes-benz-glc-electric-launched-at-rs-785-lakh-441238"]])}`,
+  };
+}
+
+async function miniCooperSe(): Promise<Post> {
+  const v = await get("mini-cooper-electric");
+  const now = v ? onroad(v, 5_390_000) : null;
+  const jan = v ? onroad(v, 5_390_000, AFTER_WAIVER) : null;
+  return {
+    kind: "news", when: "now", slug: "new-mini-cooper-se-launched-price-range-india",
+    title: "New Mini Cooper SE Launched at ₹53.9 Lakh: 402 km Range, 218 hp, Paul Smith Edition",
+    excerpt: "The new-generation electric Mini Cooper SE costs ₹53.9 lakh in Favoured trim, with a 54.2 kWh battery and 402 km WLTP range. A Paul Smith Edition costs ₹56.4 lakh.",
+    tags: ["Mini", "Mini Cooper SE", "electric hatchback", "luxury EV", "EV launch"], cover: cover(v), vehicleId: v?.id,
+    content: `
+<p>Mini has launched the new-generation ${a(v, "Cooper SE")} electric hatchback in India at <strong>₹53.9 lakh</strong> (ex-showroom) in Favoured trim. A special <strong>Paul Smith Edition</strong>, styled by the British fashion designer, costs <strong>₹56.4 lakh</strong>.</p>
+<h2>Mini Cooper SE price</h2>
+${table(["Version", "Ex-showroom"], [["Cooper SE Favoured", "₹53.9 lakh"], ["Cooper SE Paul Smith Edition", "₹56.4 lakh"]])}
+<h2>Battery, range and performance</h2>
+<ul>
+<li><strong>Battery:</strong> 54.2 kWh</li>
+<li><strong>Claimed range:</strong> 402 km (WLTP)</li>
+<li><strong>Motor:</strong> front-mounted, 218 hp and 330 Nm</li>
+<li><strong>0–100 km/h:</strong> 6.7 seconds</li>
+<li><strong>Charging:</strong> 11 kW AC; 95 kW DC, 10–80% in about 30 minutes</li>
+<li><strong>Battery warranty:</strong> 8 years</li>
+</ul>
+<h2>Design and cabin</h2>
+<p>The new Cooper keeps the classic round headlamps but has a cleaner, simpler body. Inside, almost every control has moved to a large round OLED touchscreen in the middle of the dashboard, with a knitted fabric dash and selectable 'experience modes' that change the screen, lighting and sounds.</p>
+${v ? `<p>See the <a href="${url(v)}">full Mini Cooper SE specifications, colours and photos</a>.</p>` : ""}
+${now && jan ? `<h2>Mini Cooper SE on-road price in Hyderabad</h2>
+<p>Because Telangana does not charge life tax on electric cars until 31 December 2026, the Cooper SE costs about <strong>${rupees(now)}</strong> on-road in Hyderabad if registered this month. From January 2027, if the waiver is not extended, that rises to about ${rupees(jan)}. <a href="${hyd(v!)}">See the full breakdown</a>.</p>` : ""}
+<p><a href="/test-drive">Book a test drive</a> to try it before you decide.</p>
+${src([["Autocar India, New Mini Cooper SE launched at Rs 53.9 lakh (27 Nov 2026)", "https://www.autocarindia.com/car-news/new-mini-cooper-se-launched-at-rs-539-lakh-441433"]])}`,
+  };
+}
+
+async function denzaD9(): Promise<Post> {
+  const v = await get("denza-d9");
+  const z9 = await get("denza-z9-gt");
+  const now = v ? onroad(v, 9_000_000) : null;
+  const jan = v ? onroad(v, 9_000_000, AFTER_WAIVER) : null;
+  return {
+    kind: "news", when: "now", slug: "denza-d9-electric-mpv-launched-price-range-india",
+    title: "Denza D9 Electric MPV Launched at ₹90 Lakh: 7 Seats, 115 kWh Battery, 730 km Range",
+    excerpt: "BYD's luxury brand Denza has entered India with the D9, a seven-seat electric MPV priced at ₹90 lakh, with a 115 kWh battery, 462 hp and Devialet audio. Bookings cost ₹10 lakh.",
+    tags: ["Denza", "Denza D9", "BYD", "electric MPV", "luxury EV", "EV launch"], cover: cover(v), vehicleId: v?.id,
+    content: `
+<p>Denza, the luxury brand of BYD, has launched the ${a(v, "D9")} electric MPV in India at <strong>₹90 lakh</strong> (ex-showroom). It is a seven-seater aimed at buyers who would otherwise look at the Toyota Vellfire or Kia Carnival but want an electric car. Bookings are open with a deposit of <strong>₹10 lakh</strong>, and Denza showrooms are opening in major cities including Hyderabad.</p>
+<h2>Key specifications</h2>
+${table(["", "Denza D9"], [["Price (ex-showroom)", "₹90 lakh"], ["Seats", "7"], ["Battery", "115.07 kWh LFP (Blade)"], ["Claimed range", "730 km (NEDC)"], ["Power", "462 hp, dual motor"], ["Audio", "Devialet premium sound system"]])}
+<h2>Cabin and comfort</h2>
+<p>The middle row has two powered captain's chairs with leg rests, massage and heating, the kind of rear-seat comfort that chauffeur-driven buyers look for. A large 115 kWh battery makes long highway trips, such as Hyderabad to Vijayawada, easy on a single charge.</p>
+<p>Denza has also launched the ${a(z9, "Z9 GT")} performance shooting brake alongside the D9.</p>
+${now && jan ? `<h2>Denza D9 on-road price in Hyderabad</h2>
+<p>Registered before 31 December 2026, while Telangana still waives life tax on EVs, the D9 costs about <strong>${rupees(now)}</strong> on-road in Hyderabad. From January 2027, if the waiver ends as planned, expect about ${rupees(jan)}, because cars above ₹50 lakh pay the top 21% life tax. <a href="${hyd(v!)}">See the full breakdown</a>.</p>` : ""}
+${src([["Autocar India, Denza D9 launched in India at Rs 90 lakh (13 Nov 2026)", "https://www.autocarindia.com/car-news-amp/denza-d9-launched-in-india-at-rs-90-lakh-441320"]])}`,
+  };
+}
+
+async function denzaZ9gt(): Promise<Post> {
+  const v = await get("denza-z9-gt");
+  const d9 = await get("denza-d9");
+  const now = v ? onroad(v, 15_680_000) : null;
+  const jan = v ? onroad(v, 15_680_000, AFTER_WAIVER) : null;
+  return {
+    kind: "news", when: "now", slug: "denza-z9-gt-launched-price-range-india",
+    title: "Denza Z9 GT Launched at ₹1.57 Crore: 1,156 hp, 0–100 in 2.7 Seconds, 670 km Range",
+    excerpt: "The Denza Z9 GT is a three-motor electric shooting brake with 1,156 hp and 1,210 Nm, a 122.5 kWh battery and 670 km NEDC range, priced at ₹1.568 crore.",
+    tags: ["Denza", "Denza Z9 GT", "BYD", "electric car", "luxury EV", "EV launch"], cover: cover(v), vehicleId: v?.id,
+    content: `
+<p>Alongside the D9 MPV, Denza has launched the ${a(v, "Z9 GT")} in India at <strong>₹1.568 crore</strong> (ex-showroom). It is a long, low electric shooting brake that rivals the Porsche Taycan Sport Turismo and Mercedes-AMG EQE in performance, and it is by far the most powerful BYD-group car sold here.</p>
+<h2>Key specifications</h2>
+${table(["", "Denza Z9 GT"], [["Price (ex-showroom)", "₹1.568 crore"], ["Battery", "122.5 kWh"], ["Motors", "Three (one front, two rear)"], ["Power / torque", "1,156 hp / 1,210 Nm"], ["0–100 km/h", "2.7 seconds"], ["Claimed range", "670 km (NEDC)"]])}
+<h2>Why it matters</h2>
+<p>With two motors at the back, the Z9 GT can send different amounts of power to each rear wheel, which helps it turn more sharply and stay stable. It also gets rear-wheel steering and adaptive air suspension.</p>
+<p>If you need seven seats instead, look at the ${a(d9, "Denza D9")} MPV.</p>
+${now && jan ? `<h2>Denza Z9 GT on-road price in Hyderabad</h2>
+<p>Registered before 31 December 2026, the Z9 GT costs about <strong>${rupees(now)}</strong> on-road in Hyderabad. From January 2027, without an extension of Telangana's EV waiver, the 21% life tax pushes that to about ${rupees(jan)}. <a href="${hyd(v!)}">See the full breakdown</a>.</p>` : ""}
+${src([["Autocar India, Denza Z9 GT launched at Rs 1.57 crore (13 Nov 2026)", "https://www.autocarindia.com/car-news/denza-z9-gt-launched-at-rs-1-57-crore-441318"]])}`,
+  };
+}
+
 async function novSales(): Promise<Post> {
   const brand = await prisma.brand.findFirst({ where: { slug: "maruti-suzuki" }, select: { id: true } });
   const cov = cover(await get("maruti-suzuki-dzire")) ?? cover(await get("maruti-suzuki-swift"));
@@ -321,7 +421,7 @@ ${table(["Model", "Ex-showroom price", "Battery", "Claimed range"], rows)}
 
 (async () => {
   const gslf = process.env.HYCROSS_GSLF ?? "₹19.19 lakh";
-  const posts = [await evWaiver(), await hondaAlpha(), await hycross(gslf), await xev9e(), await combat(), await novSales(), await priceHike(), await decVsJan(), await evSuvCompare()];
+  const posts = [await evWaiver(), await hondaAlpha(), await hycross(gslf), await xev9e(), await combat(), await novSales(), await priceHike(), await decVsJan(), await evSuvCompare(), await glcElectric(), await miniCooperSe(), await denzaD9(), await denzaZ9gt()];
 
   // Scheduled blogs: index 0 → 16 Dec 09:30 IST, 1 → 17 Dec (after the existing schedule ends on 15 Dec).
   const base = new Date("2026-12-16T04:00:00Z");
