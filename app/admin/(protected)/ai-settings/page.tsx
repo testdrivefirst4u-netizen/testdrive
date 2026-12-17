@@ -9,6 +9,17 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
 
+// Automation settings read by lib/auto-news.ts and lib/vehicle-updates.ts (defaults must match theirs).
+const AUTOMATION_DEFAULTS = {
+  auto_news_enabled: "true",
+  auto_news_per_day: "4",
+  auto_news_mode: "publish",
+  vehicle_watch_enabled: "true",
+  vehicle_price_checks_per_day: "10",
+  vehicle_auto_apply_prices: "false",
+};
+type AutomationKey = keyof typeof AUTOMATION_DEFAULTS;
+
 const AI_FEATURES = [
   { icon: "✍️", title: "Vehicle Description", desc: "Auto-generate rich vehicle descriptions" },
   { icon: "👍", title: "Pros & Cons", desc: "Generate balanced pros and cons for any vehicle" },
@@ -26,13 +37,40 @@ export default function AISettingsPage() {
   const [saving, setSaving] = useState(false);
   const [testing, setTesting] = useState(false);
   const [testResult, setTestResult] = useState<"success" | "error" | null>(null);
+  const [auto, setAuto] = useState(AUTOMATION_DEFAULTS);
+  const [savingAuto, setSavingAuto] = useState(false);
+  const setA = (k: AutomationKey, v: string) => setAuto((a) => ({ ...a, [k]: v }));
 
   useEffect(() => {
     fetch("/api/admin/settings?key=anthropic_api_key")
       .then((r) => r.json())
       .then((d) => { if (d.value) setSavedHint(d.value); })
       .catch(() => {});
+    Promise.all(
+      (Object.keys(AUTOMATION_DEFAULTS) as AutomationKey[]).map((k) =>
+        fetch(`/api/admin/settings?key=${k}`).then((r) => r.json()).then((d) => [k, d.value ?? AUTOMATION_DEFAULTS[k]] as const).catch(() => [k, AUTOMATION_DEFAULTS[k]] as const),
+      ),
+    ).then((pairs) => setAuto(Object.fromEntries(pairs) as typeof AUTOMATION_DEFAULTS));
   }, []);
+
+  async function saveAutomation() {
+    setSavingAuto(true);
+    try {
+      for (const [key, value] of Object.entries(auto)) {
+        const res = await fetch("/api/admin/settings", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ key, value, group: "automation", type: "string", label: key }),
+        });
+        if (!res.ok) throw new Error();
+      }
+      toast.success("Automation settings saved");
+    } catch {
+      toast.error("Failed to save");
+    } finally {
+      setSavingAuto(false);
+    }
+  }
 
   async function saveKey() {
     const res = await fetch("/api/admin/settings", {
@@ -157,6 +195,55 @@ export default function AISettingsPage() {
               Test Connection
             </Button>
           </div>
+        </CardContent>
+      </Card>
+
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Automation</CardTitle>
+          <CardDescription>What the AI does by itself every day. Changes apply from the next run.</CardDescription>
+        </CardHeader>
+        <CardContent className="space-y-5 text-sm">
+          <div className="space-y-3">
+            <p className="font-semibold">Daily news</p>
+            <label className="flex items-center gap-2">
+              <input type="checkbox" checked={auto.auto_news_enabled === "true"} onChange={(e) => setA("auto_news_enabled", String(e.target.checked))} />
+              Write news automatically every morning
+            </label>
+            <div className="flex flex-wrap items-center gap-3">
+              <Label className="w-40">Stories per day</Label>
+              <Input type="number" min={1} max={8} className="w-24" value={auto.auto_news_per_day} onChange={(e) => setA("auto_news_per_day", e.target.value)} />
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <Label className="w-40">When a story is written</Label>
+              <select className="h-9 rounded-md border px-3" value={auto.auto_news_mode} onChange={(e) => setA("auto_news_mode", e.target.value)}>
+                <option value="publish">Publish on schedule</option>
+                <option value="review">Save as draft for me to review</option>
+              </select>
+            </div>
+            <p className="text-xs text-gray-500">For Google AdSense, reviewing stories before they go live is safer: Google rejects sites with lots of unchecked automated content.</p>
+          </div>
+          <div className="space-y-3 border-t pt-4">
+            <p className="font-semibold">Vehicle catalogue</p>
+            <label className="flex items-center gap-2">
+              <input type="checkbox" checked={auto.vehicle_watch_enabled === "true"} onChange={(e) => setA("vehicle_watch_enabled", String(e.target.checked))} />
+              Check prices and look for new launches every day
+            </label>
+            <div className="flex flex-wrap items-center gap-3">
+              <Label className="w-40">Price checks per day</Label>
+              <Input type="number" min={5} max={30} className="w-24" value={auto.vehicle_price_checks_per_day} onChange={(e) => setA("vehicle_price_checks_per_day", e.target.value)} />
+            </div>
+            <label className="flex items-center gap-2">
+              <input type="checkbox" checked={auto.vehicle_auto_apply_prices === "true"} onChange={(e) => setA("vehicle_auto_apply_prices", String(e.target.checked))} />
+              Update prices automatically when they come from the manufacturer's own website
+            </label>
+            <p className="text-xs text-gray-500">Everything else waits in <a href="/admin/vehicle-updates" className="text-orange-600 hover:underline">Vehicle Updates</a>. New vehicles are always created as hidden drafts.</p>
+          </div>
+          <Button onClick={saveAutomation} className="bg-orange-600 hover:bg-orange-700" disabled={savingAuto}>
+            {savingAuto && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
+            Save automation settings
+          </Button>
         </CardContent>
       </Card>
 

@@ -115,6 +115,8 @@ export async function runAutoNews(opts: { count?: number; apply?: boolean } = {}
   if ((await getSetting("auto_news_enabled", "true")) === "false") return { written: [], skipped: ["auto news disabled in settings"] };
   const count = opts.count ?? Number(await getSetting("auto_news_per_day", "4"));
   const apply = opts.apply ?? true;
+  // "review" saves stories as drafts for an editor to check before they go live (safer for AdSense).
+  const review = (await getSetting("auto_news_mode", "publish")) === "review";
 
   const since = new Date(Date.now() - 21 * 86400e3);
   const [cands, recentRows, cat] = await Promise.all([
@@ -149,7 +151,7 @@ export async function runAutoNews(opts: { count?: number; apply?: boolean } = {}
       data: {
         title: w.title.slice(0, 140), slug, excerpt: w.excerpt?.slice(0, 300), content: html + sourcesHtml(w.sources),
         coverImage: cover, author: NEWS_AUTHOR, tags: (w.tags ?? []).slice(0, 6),
-        status: "PUBLISHED", publishedAt, vehicleId, type: "news",
+        status: review ? "DRAFT" : "PUBLISHED", publishedAt, vehicleId, type: "news",
       },
     });
   }
