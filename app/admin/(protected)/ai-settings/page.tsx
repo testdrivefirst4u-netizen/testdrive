@@ -20,7 +20,8 @@ const AI_FEATURES = [
 ];
 
 export default function AISettingsPage() {
-  const [apiKey, setApiKey] = useState("");
+  const [apiKey, setApiKey] = useState(""); // only a NEW key typed by the admin; the saved key never reaches the browser
+  const [savedHint, setSavedHint] = useState<string | null>(null); // e.g. "••••••••abcd"
   const [show, setShow] = useState(false);
   const [saving, setSaving] = useState(false);
   const [testing, setTesting] = useState(false);
@@ -29,19 +30,27 @@ export default function AISettingsPage() {
   useEffect(() => {
     fetch("/api/admin/settings?key=anthropic_api_key")
       .then((r) => r.json())
-      .then((d) => { if (d.value) setApiKey(d.value); })
+      .then((d) => { if (d.value) setSavedHint(d.value); })
       .catch(() => {});
   }, []);
+
+  async function saveKey() {
+    const res = await fetch("/api/admin/settings", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: "anthropic_api_key", value: apiKey.trim(), label: "Anthropic API Key", group: "ai", type: "string" }),
+    });
+    if (!res.ok) throw new Error("Failed to save");
+    const d = await res.json();
+    setSavedHint(d.value || null);
+    setApiKey("");
+    setShow(false);
+  }
 
   async function handleSave() {
     setSaving(true);
     try {
-      const res = await fetch("/api/admin/settings", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key: "anthropic_api_key", value: apiKey, label: "Anthropic API Key", group: "ai", type: "string" }),
-      });
-      if (!res.ok) throw new Error("Failed to save");
+      await saveKey();
       toast.success("API key saved");
     } catch {
       toast.error("Failed to save");
@@ -51,16 +60,12 @@ export default function AISettingsPage() {
   }
 
   async function handleTest() {
-    if (!apiKey) { toast.error("Enter an API key first"); return; }
+    if (!apiKey && !savedHint) { toast.error("Enter an API key first"); return; }
     setTesting(true);
     setTestResult(null);
     try {
-      // Save key first so the generate route can read it from DB
-      await fetch("/api/admin/settings", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ key: "anthropic_api_key", value: apiKey, label: "Anthropic API Key", group: "ai", type: "string" }),
-      });
+      // A newly typed key is saved first so the generate route can read it from the DB.
+      if (apiKey) await saveKey();
 
       const res = await fetch("/api/ai/generate", {
         method: "POST",
@@ -111,7 +116,8 @@ export default function AISettingsPage() {
                   type={show ? "text" : "password"}
                   value={apiKey}
                   onChange={(e) => setApiKey(e.target.value)}
-                  placeholder="sk-ant-..."
+                  placeholder={savedHint ? "Paste a new key to replace the saved one" : "sk-ant-..."}
+                  autoComplete="off"
                   className="pr-10 font-mono text-sm"
                 />
                 <button type="button" onClick={() => setShow(!show)} className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400">
@@ -119,6 +125,12 @@ export default function AISettingsPage() {
                 </button>
               </div>
             </div>
+            {savedHint && (
+              <p className="flex items-center gap-1.5 text-xs text-green-700">
+                <CheckCircle className="w-3.5 h-3.5" />
+                Key saved, ending in <span className="font-mono">{savedHint}</span>. It is hidden for security.
+              </p>
+            )}
             <p className="text-xs text-gray-500">
               Get your API key from{" "}
               <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer" className="text-orange-600 hover:underline">
@@ -140,7 +152,7 @@ export default function AISettingsPage() {
               {saving && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
               Save API Key
             </Button>
-            <Button variant="outline" onClick={handleTest} disabled={testing || !apiKey}>
+            <Button variant="outline" onClick={handleTest} disabled={testing || (!apiKey && !savedHint)}>
               {testing && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
               Test Connection
             </Button>
@@ -162,8 +174,8 @@ export default function AISettingsPage() {
                   <p className="font-medium text-sm">{f.title}</p>
                   <p className="text-xs text-gray-500">{f.desc}</p>
                 </div>
-                <Badge className={apiKey ? "bg-green-100 text-green-700 hover:bg-green-100" : "bg-gray-100 text-gray-500 hover:bg-gray-100"}>
-                  {apiKey ? "Ready" : "Needs key"}
+                <Badge className={savedHint ? "bg-green-100 text-green-700 hover:bg-green-100" : "bg-gray-100 text-gray-500 hover:bg-gray-100"}>
+                  {savedHint ? "Ready" : "Needs key"}
                 </Badge>
               </div>
             ))}
