@@ -1205,6 +1205,12 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType, summary, faqs
 
                 {/* Features */}
                 <TabsContent value='features' className='p-5 m-0'>
+                  {vehicle.features.length > 0 && (
+                    <p className='text-xs text-slate-500 mb-4'>
+                      Some features are only on higher variants. Check the
+                      variant with your dealer before booking.
+                    </p>
+                  )}
                   {Object.entries(featureGroups).length > 0 ? (
                     Object.entries(featureGroups).map(([cat, feats]) => (
                       <div key={cat} className='mb-5 last:mb-0'>
