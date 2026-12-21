@@ -1,6 +1,6 @@
 // Run the AI news / Top 10 writers by hand.
 //   npx tsx --env-file .env prisma/run-auto-content.ts news [count] [--dry]
-//   npx tsx --env-file .env prisma/run-auto-content.ts top10 [cars|bikes|ev|commercial ...] [--dry]
+//   npx tsx --env-file .env prisma/run-auto-content.ts top10 [cars|bikes|ev|threewheelers|commercial ...] [--dry]
 //   npx tsx --env-file .env prisma/run-auto-content.ts prices [count] [--dry]   (catalogue price check)
 //   npx tsx --env-file .env prisma/run-auto-content.ts launches [--dry]         (new-launch finder)
 import { runAutoNews } from "../lib/auto-news";

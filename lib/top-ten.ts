@@ -1,4 +1,4 @@
-// Monthly "Top 10" blogs (cars, two-wheelers, electric vehicles, commercial vehicles).
+// Monthly "Top 10" blogs (cars, two-wheelers, electric vehicles, three-wheelers, commercial vehicles).
 // Claude finds the latest published monthly sales figures on the web and writes the commentary;
 // prices, photos, links and Hyderabad on-road prices come from our own catalogue.
 import prisma from "@/lib/prisma";
@@ -12,6 +12,7 @@ export const TOP_TEN = {
   cars: { label: "cars", brief: "passenger cars and SUVs (petrol, diesel, CNG, hybrid and electric together), ranked by domestic wholesale or retail units for the month", types: ["CAR", "EV"] },
   bikes: { label: "two-wheelers", brief: "motorcycles and scooters (all fuel types), ranked by domestic units for the month, by model", types: ["BIKE", "SCOOTER", "EV"] },
   ev: { label: "electric vehicles", brief: "electric cars and SUVs, ranked by units for the month (Vahan registrations or company figures)", types: ["EV", "CAR"] },
+  threewheelers: { label: "three-wheelers", brief: "three-wheelers (passenger autos, cargo three-wheelers and e-rickshaws), ranked by MANUFACTURER using FADA's monthly retail table; each item is a maker, with its main models named in the comment; model-wise figures are not published, so say the ranking is by maker", types: ["COMMERCIAL"] },
   commercial: { label: "commercial vehicles", brief: "small and light commercial vehicles, pickups and trucks, ranked by model-wise domestic units for the month; if only maker-level figures exist, rank the best-selling models reported", types: ["COMMERCIAL"] },
 } as const;
 export type TopTenKind = keyof typeof TOP_TEN;

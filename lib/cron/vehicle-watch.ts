@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { checkPrices, findLaunches } from "@/lib/vehicle-updates";
 import { getSetting } from "@/lib/ai-writer";
+import { recordRun, readableError } from "@/lib/cron/record-run";
 
 /** Shared handler for the daily catalogue-watcher crons. Authorization: Bearer <CRON_SECRET>. */
 export async function vehicleWatchCron(req: NextRequest, task: "prices" | "launches") {
@@ -9,10 +10,19 @@ export async function vehicleWatchCron(req: NextRequest, task: "prices" | "launc
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   if ((await getSetting("vehicle_watch_enabled", "true")) === "false") return NextResponse.json({ skipped: "disabled in AI Settings" });
+  const job = task === "launches" ? "vehicle_launches" : "vehicle_prices";
   try {
-    return NextResponse.json(task === "launches" ? await findLaunches() : await checkPrices());
+    if (task === "launches") {
+      const r = await findLaunches();
+      await recordRun(job, true, `${r.found.length} new launches found`);
+      return NextResponse.json(r);
+    }
+    const r = await checkPrices();
+    await recordRun(job, !r.failed.length, r.failed.length ? readableError(r.failed[0]) : `${r.checked} prices checked, ${r.changes.length} changes found`);
+    return NextResponse.json(r);
   } catch (e) {
     console.error(`vehicle ${task} cron failed`, e);
+    await recordRun(job, false, readableError(e));
     return NextResponse.json({ error: (e as Error).message }, { status: 500 });
   }
 }

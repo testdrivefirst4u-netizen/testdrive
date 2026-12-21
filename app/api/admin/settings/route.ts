@@ -58,6 +58,14 @@ export async function POST(req: NextRequest) {
       if (existing) return NextResponse.json(mask(existing));
     }
 
+    // Don't let a mistyped or deleted Claude key replace a working one. Only a definite 401 blocks the save.
+    if (key === "anthropic_api_key" && value) {
+      const status = await fetch("https://api.anthropic.com/v1/models", {
+        headers: { "x-api-key": String(value).trim(), "anthropic-version": "2023-06-01" }, signal: AbortSignal.timeout(10000),
+      }).then((r) => r.status).catch(() => 0);
+      if (status === 401) return NextResponse.json({ error: "Anthropic rejected this key, so it was not saved. Copy the full key again or create a new one." }, { status: 400 });
+    }
+
     const setting = await prisma.setting.upsert({
       where: { key },
       update: { value: value?.toString() || "", type, group, label },

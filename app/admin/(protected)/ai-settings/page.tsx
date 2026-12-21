@@ -20,6 +20,10 @@ const AUTOMATION_DEFAULTS = {
 };
 type AutomationKey = keyof typeof AUTOMATION_DEFAULTS;
 
+// Written by lib/cron/record-run.ts after each automatic job.
+const JOBS = { auto_news: "Daily news", vehicle_prices: "Price check", vehicle_launches: "New launches", top_ten: "Monthly Top 10 lists" };
+type LastRun = { at: string; ok: boolean; message: string };
+
 const AI_FEATURES = [
   { icon: "✍️", title: "Vehicle Description", desc: "Auto-generate rich vehicle descriptions" },
   { icon: "👍", title: "Pros & Cons", desc: "Generate balanced pros and cons for any vehicle" },
@@ -39,6 +43,7 @@ export default function AISettingsPage() {
   const [testResult, setTestResult] = useState<"success" | "error" | null>(null);
   const [auto, setAuto] = useState(AUTOMATION_DEFAULTS);
   const [savingAuto, setSavingAuto] = useState(false);
+  const [runs, setRuns] = useState<Record<string, LastRun>>({});
   const setA = (k: AutomationKey, v: string) => setAuto((a) => ({ ...a, [k]: v }));
 
   useEffect(() => {
@@ -51,6 +56,10 @@ export default function AISettingsPage() {
         fetch(`/api/admin/settings?key=${k}`).then((r) => r.json()).then((d) => [k, d.value ?? AUTOMATION_DEFAULTS[k]] as const).catch(() => [k, AUTOMATION_DEFAULTS[k]] as const),
       ),
     ).then((pairs) => setAuto(Object.fromEntries(pairs) as typeof AUTOMATION_DEFAULTS));
+    fetch("/api/admin/settings?group=automation_status")
+      .then((r) => r.json())
+      .then((rows: { key: string; value: string }[]) => setRuns(Object.fromEntries(rows.map((s) => [s.key.replace("last_run_", ""), JSON.parse(s.value)]))))
+      .catch(() => {});
   }, []);
 
   async function saveAutomation() {
@@ -78,8 +87,8 @@ export default function AISettingsPage() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ key: "anthropic_api_key", value: apiKey.trim(), label: "Anthropic API Key", group: "ai", type: "string" }),
     });
-    if (!res.ok) throw new Error("Failed to save");
     const d = await res.json();
+    if (!res.ok) throw new Error(d.error || "Failed to save");
     setSavedHint(d.value || null);
     setApiKey("");
     setShow(false);
@@ -90,8 +99,8 @@ export default function AISettingsPage() {
     try {
       await saveKey();
       toast.success("API key saved");
-    } catch {
-      toast.error("Failed to save");
+    } catch (e) {
+      toast.error((e as Error).message);
     } finally {
       setSaving(false);
     }
@@ -118,9 +127,9 @@ export default function AISettingsPage() {
         setTestResult("error");
         toast.error(err.error || "Claude connection failed");
       }
-    } catch {
+    } catch (e) {
       setTestResult("error");
-      toast.error("Claude connection failed");
+      toast.error((e as Error).message || "Claude connection failed");
     } finally {
       setTesting(false);
     }
@@ -205,6 +214,24 @@ export default function AISettingsPage() {
           <CardDescription>What the AI does by itself every day. Changes apply from the next run.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-5 text-sm">
+          <div className="space-y-2 rounded-lg border p-3">
+            <p className="font-semibold">Last automatic runs</p>
+            {Object.entries(JOBS).map(([k, label]) => {
+              const r = runs[k];
+              return (
+                <div key={k} className="flex flex-wrap gap-x-3 gap-y-0.5">
+                  <span className="w-40 text-gray-500">{label}</span>
+                  {r ? (
+                    <span className={r.ok ? "text-green-700" : "font-medium text-red-700"}>
+                      {r.ok ? "Worked" : "Failed"}, {new Date(r.at).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" })}: {r.message}
+                    </span>
+                  ) : (
+                    <span className="text-gray-400">No run recorded yet</span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
           <div className="space-y-3">
             <p className="font-semibold">Daily news</p>
             <label className="flex items-center gap-2">

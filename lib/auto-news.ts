@@ -10,7 +10,7 @@ import {
 
 const FEEDS = [
   "car launch India", "bike launch India", "electric car India launch", "electric scooter India launch",
-  "commercial vehicle truck India launch", "car price hike India", "car sales India", "Bharat NCAP rating",
+  "commercial vehicle truck India launch", "truck bus pickup price India", "auto rickshaw three wheeler India launch", "electric three wheeler India", "car price hike India", "car sales India", "Bharat NCAP rating",
   "vehicle recall India", "Telangana vehicle registration road tax",
 ].map((q) => `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:2d")}&hl=en-IN&gl=IN&ceid=IN:en`);
 
@@ -52,7 +52,9 @@ async function candidates(): Promise<Candidate[]> {
 async function pickStories(count: number, cands: Candidate[], recent: string[]): Promise<Pick[]> {
   const reply = await ask(
     "You are the news editor choosing today's stories.",
-    `Today is ${new Date().toDateString()}. From the headlines below, choose up to ${count} DIFFERENT stories that matter most to people in India buying a car, bike, scooter, EV or commercial vehicle: launches with prices, price changes, bookings and deliveries, new variants, safety ratings, recalls, monthly sales, and tax/registration rules (especially Telangana).
+    `Today is ${new Date().toDateString()}. From the headlines below, choose up to ${count} DIFFERENT stories that matter most to people in India buying a car, bike, scooter, EV, three-wheeler or commercial vehicle: launches with prices, price changes, bookings and deliveries, new variants, safety ratings, recalls, monthly sales, and tax/registration rules (especially Telangana).
+
+Cover a mix of segments: four-wheelers, two-wheelers, three-wheelers (autos, cargo, e-rickshaws) and commercial vehicles (small trucks, pickups, vans, trucks, buses). Take one good story from each before a second from any, but never pick a weak story just to fill a segment.
 
 Skip: anything already covered in "Recently published", rumours and spy shots, motorsport, stock-market and earnings stories, international-only stories, and two headlines about the same event.
 
