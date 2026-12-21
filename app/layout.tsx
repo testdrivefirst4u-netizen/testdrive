@@ -72,6 +72,9 @@ const orgJsonLd = {
   name: 'TestDriveFirst',
   url: SITE_URL,
   logo: `${SITE_URL}/images/logo.png`,
+  description: 'TestDriveFirst is a Hyderabad-based site to compare prices and specs of new cars, bikes, electric and commercial vehicles in India, check on-road prices in Hyderabad and book test drives.',
+  areaServed: { '@type': 'Country', name: 'India' },
+  sameAs: ['https://www.facebook.com/broaddcast', 'https://www.instagram.com/broaddcast'],
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'customer service',

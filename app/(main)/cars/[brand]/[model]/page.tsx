@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import prisma from "@/lib/prisma";
 import { VehicleDetailPage } from "@/components/vehicle-detail-page";
 import { buildMetadata, vehicleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
+import { vehicleAnswers, vehicleSeoText, mergeFaqs, fullVehicleName } from "@/lib/vehicle-answers";
 
 export const revalidate = 3600; // revalidate ISR every 1 hour
 
@@ -54,9 +55,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!vehicle) return {};
 
   const seo = vehicle.seo;
+  const text = vehicleSeoText(vehicle);
   return buildMetadata({
-    title: seo?.metaTitle || `${vehicle.brand.name} ${vehicle.name} Price, Specs & Features`,
-    description: seo?.metaDescription || vehicle.shortDescription || `${vehicle.brand.name} ${vehicle.name} - Check price, specifications, features, mileage, colours and variants. Get best deals.`,
+    title: seo?.metaTitle || text.title,
+    description: seo?.metaDescription || text.description,
     keywords: seo?.metaKeywords || `${vehicle.brand.name} ${vehicle.name}, ${vehicle.name} price, ${vehicle.name} specifications`,
     ogImage: seo?.ogImage || vehicle.images[0]?.url || vehicle.featuredImage || undefined,
     canonicalPath: `/cars/${brand}/${model}`,
@@ -86,11 +88,13 @@ export default async function CarDetailPage({ params }: Props) {
     include: { brand: { select: { name: true, slug: true } }, images: { where: { sortOrder: 0 }, take: 1 } },
   });
 
+  const answers = await vehicleAnswers(vehicle);
+  const faqs = mergeFaqs(vehicle.faqs, answers.faqs);
+
   const jsonLd = [
     vehicleJsonLd({
-      name: vehicle.name,
-      brand: vehicle.brand.name,
-      description: vehicle.description,
+      name: fullVehicleName(vehicle), brand: vehicle.brand.name,
+      description: vehicle.description || answers.summary,
       priceMin: vehicle.priceMin,
       priceMax: vehicle.priceMax,
       image: vehicle.images[0]?.url,
@@ -103,9 +107,7 @@ export default async function CarDetailPage({ params }: Props) {
       { name: vehicle.brand.name, url: `/cars?brand=${brand}` },
       { name: vehicle.name,       url: `/cars/${brand}/${model}` },
     ]),
-    ...(vehicle.faqs.length > 0 ? [faqJsonLd(
-      vehicle.faqs.map(f => ({ question: f.question, answer: f.answer }))
-    )] : []),
+    ...(faqs.length > 0 ? [faqJsonLd(faqs)] : []),
     // Admin-authored custom JSON-LD (Seo.schema) — additive, alongside the standard schema above.
     ...(vehicle.seo?.schema ? [vehicle.seo.schema] : []),
   ];
@@ -113,7 +115,7 @@ export default async function CarDetailPage({ params }: Props) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <VehicleDetailPage vehicle={vehicle as any} similar={similar as any} vehicleType="car" />
+      <VehicleDetailPage summary={answers.summary} faqs={faqs} vehicle={vehicle as any} similar={similar as any} vehicleType="car" />
     </>
   );
 }

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { getSiteUrl } from "@/lib/site-url";
 import { Hero } from "@/components/hero";
 import { PopularBrands } from "@/components/popular-brands";
 import { VehicleSection } from "@/components/home/VehicleSection";
@@ -94,30 +93,6 @@ function CompareSkeleton() {
   );
 }
 
-const SITE_URL = getSiteUrl();
-
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "TestDriveFirst",
-  url: SITE_URL,
-  logo: `${SITE_URL}/images/logo.png`,
-  description: "Automotive marketplace for new cars, bikes, and electric vehicles in India.",
-  sameAs: ["https://www.facebook.com/broaddcast", "https://www.instagram.com/broaddcast"],
-};
-
-const webSiteJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "TestDriveFirst",
-  url: SITE_URL,
-  potentialAction: {
-    "@type": "SearchAction",
-    target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/cars?search={search_term_string}` },
-    "query-input": "required name=search_term_string",
-  },
-};
-
 /* ── Page ───────────────────────────────────────────── */
 export default async function HomePage() {
   let heroBanners: any[] = [], promoBanners: any[] = [];
@@ -156,7 +131,6 @@ export default async function HomePage() {
 
   return (
     <div className="bg-white">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationJsonLd, webSiteJsonLd]).replace(/</g, "\\u003c") }} />
       {/* City personalization strip */}
 
       {/* Hero */}

@@ -5,7 +5,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Calendar, User, ArrowLeft, Tag, Clock, ArrowRight, Newspaper } from "lucide-react";
 import prisma from "@/lib/prisma";
-import { buildMetadata, newsArticleJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { buildMetadata, newsArticleJsonLd, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
+import { articleFaqs } from "@/lib/article-answers";
 import { livePostWhere } from "@/lib/content";
 
 interface Props { params: Promise<{ slug: string }> }
@@ -72,6 +73,8 @@ export default async function NewsDetailPage({ params }: Props) {
   const tags: string[] = Array.isArray(article.tags) ? article.tags as string[] : [];
   const mins = readingTime(article.content);
 
+  const faqs = articleFaqs(article.content);
+
   const jsonLd = [
     newsArticleJsonLd({
       title:       article.title,
@@ -87,6 +90,7 @@ export default async function NewsDetailPage({ params }: Props) {
       { name: "News", url: "/news" },
       { name: article.title, url: `/news/${slug}` },
     ]),
+    ...(faqs.length ? [faqJsonLd(faqs)] : []),
     ...(article.seo?.schema ? [article.seo.schema] : []),
   ];
 

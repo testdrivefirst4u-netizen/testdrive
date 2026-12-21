@@ -1,6 +1,7 @@
 // Monthly "Top 10" blogs (cars, two-wheelers, electric vehicles, three-wheelers, commercial vehicles).
 // Claude finds the latest published monthly sales figures on the web and writes the commentary;
 // prices, photos, links and Hyderabad on-road prices come from our own catalogue.
+import { withAnswers, type Faq } from "@/lib/article-answers";
 import prisma from "@/lib/prisma";
 import { onRoadHyderabad, kindForType } from "@/lib/onroad-telangana";
 import {
@@ -20,7 +21,7 @@ export type TopTenKind = keyof typeof TOP_TEN;
 type Item = { rank: number; name: string; slug: string | null; units: number | null; change: string | null; comment: string };
 type Reply = {
   skip?: boolean; reason?: string;
-  month: string; title: string; excerpt: string; intro: string; items: Item[]; takeaways: string; sources: { title: string; url: string }[];
+  month: string; title: string; excerpt: string; quickAnswer?: string; faqs?: Faq[]; intro: string; items: Item[]; takeaways: string; sources: { title: string; url: string }[];
 };
 
 const fmt = (n: number) => n.toLocaleString("en-IN");
@@ -41,12 +42,13 @@ Then reply with only:
  "month":"e.g. November 2026",
  "title":"Top 10 best-selling ${def.label} in India: <Month Year> (keep under 80 characters)",
  "excerpt":"one or two sentences, under 200 characters, naming the number one model",
+ "quickAnswer":"1-2 plain-text sentences (under 45 words) that directly answer what a reader would search for, with the key number","faqs":[{"question":"a question a buyer would type into Google, naming the model","answer":"1-3 plain-text sentences that make sense on their own, using only facts in the article"}],
  "intro":"HTML: 2 short paragraphs on the month's market (total sales, growth, big movers)",
  "items":[{"rank":1,"name":"Brand Model","slug":"catalogue slug or null","units":12345,"change":"+12% YoY or null if unknown","comment":"2-3 sentences: why it sells, who it suits, starting price context. Plain text, no HTML."}],
  "takeaways":"HTML: one <h2>What this means for buyers</h2> section with 1-2 paragraphs (waiting periods, discounts, alternatives)",
  "sources":[{"title":"Publisher, headline","url":"https://..."}]
 }</json>
-Give exactly 10 items when the data exists. If you can't find reliable model-wise figures, reply <json>{"skip":true,"reason":"..."}</json>.`,
+Give exactly 10 items when the data exists, and exactly 3 faqs. If you can't find reliable model-wise figures, reply <json>{"skip":true,"reason":"..."}</json>.`,
     { web: true, maxSearches: 10, effort: "high", cacheSystem: `TestDriveFirst catalogue (slug | model | page URL | ex-showroom price):\n${catalogueText(cat)}` },
   );
   const r = extractJson<Reply>(reply);
@@ -76,7 +78,7 @@ Give exactly 10 items when the data exists. If you can't find reliable model-wis
   }
   html += r.takeaways;
   html += `<p>Shortlisted one of these? <a href="/compare">Compare them side by side</a> or <a href="/test-drive">book a free test drive</a>.</p>`;
-  html += sourcesHtml(r.sources ?? []);
+  html = withAnswers(html + sourcesHtml(r.sources ?? []), r.quickAnswer, r.faqs);
 
   const slug = await uniqueSlug("blog", r.title);
   const publishedAt = opts.publishAt ?? (await nextSlots("blog", 1, [9.5]))[0];

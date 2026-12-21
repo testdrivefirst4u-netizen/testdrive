@@ -34,12 +34,6 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
-import {
   Dialog,
   DialogContent,
   DialogHeader,
@@ -124,6 +118,10 @@ interface Vehicle {
 
 interface Props {
   vehicle: Vehicle;
+  /** Short plain-text answer shown under the photos */
+  summary?: string;
+  /** Questions shown on the page (also used for the page's FAQ data) */
+  faqs?: Array<{ question: string; answer: string }>;
   similar: Array<{
     id: string;
     name: string;
@@ -794,7 +792,7 @@ function DealerOffersSection({
 }
 
 /* ─── Main Page Component ─── */
-export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
+export function VehicleDetailPage({ vehicle, similar, vehicleType, summary, faqs = [] }: Props) {
   const [offerOpen, setOfferOpen] = useState(false);
   const [testDriveOpen, setTestDriveOpen] = useState(false);
   const [toastVisible, setToastVisible] = useState(false);
@@ -805,6 +803,9 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
   const [activeTab, setActiveTab] = useState('overview');
   const tabsRef = useRef<HTMLDivElement>(null);
   const isEV = vehicle.isElectric || vehicle.type === 'EV';
+  const fullName = vehicle.name.toLowerCase().startsWith(vehicle.brand.name.toLowerCase())
+    ? vehicle.name
+    : `${vehicle.brand.name} ${vehicle.name}`;
 
   function scrollToEmi() {
     setActiveTab('emi');
@@ -1065,6 +1066,13 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                   ))}
               </div>
             </div>
+
+            {summary && (
+              <section className='bg-white rounded-2xl border border-slate-100 shadow-sm p-5'>
+                <h2 className='font-bold text-slate-900 mb-2'>{fullName} at a glance</h2>
+                <p className='text-slate-600 text-sm leading-relaxed'>{summary}</p>
+              </section>
+            )}
 
             {/* Tabs */}
             <div
@@ -1366,28 +1374,26 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
               brandName={vehicle.brand.name}
             />
 
-            {/* FAQs */}
-            {vehicle.faqs.length > 0 && (
+            {/* FAQs: native <details> so the answers are in the page source for search engines */}
+            {faqs.length > 0 && (
               <div className='bg-white rounded-2xl border border-slate-100 shadow-sm p-5'>
                 <h2 className='font-bold text-slate-900 mb-4'>
-                  Frequently Asked Questions
+                  {fullName}: frequently asked questions
                 </h2>
-                <Accordion type='single' collapsible className='space-y-2'>
-                  {vehicle.faqs.map((faq) => (
-                    <AccordionItem
-                      key={faq.id}
-                      value={faq.id}
-                      className='border border-slate-100 rounded-xl px-4 data-[state=open]:border-blue-200 data-[state=open]:bg-blue-50/30'
+                <div className='space-y-2'>
+                  {faqs.map((faq) => (
+                    <details
+                      key={faq.question}
+                      className='group border border-slate-100 rounded-xl px-4 open:border-blue-200 open:bg-blue-50/30'
                     >
-                      <AccordionTrigger className='text-sm font-semibold py-3 hover:text-blue-800 hover:no-underline text-left'>
-                        {faq.question}
-                      </AccordionTrigger>
-                      <AccordionContent className='text-slate-600 text-sm pb-3 leading-relaxed'>
-                        {faq.answer}
-                      </AccordionContent>
-                    </AccordionItem>
+                      <summary className='flex items-center justify-between gap-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden py-3 text-slate-900 hover:text-blue-800'>
+                        <h3 className='text-sm font-semibold'>{faq.question}</h3>
+                        <span aria-hidden className='text-slate-400 text-lg leading-none transition-transform group-open:rotate-45'>+</span>
+                      </summary>
+                      <p className='text-slate-600 text-sm pb-3 leading-relaxed'>{faq.answer}</p>
+                    </details>
                   ))}
-                </Accordion>
+                </div>
               </div>
             )}
           </div>
@@ -1411,7 +1417,7 @@ export function VehicleDetailPage({ vehicle, similar, vehicleType }: Props) {
                 </span>
               </div>
               <h1 className='text-xl font-extrabold text-slate-900 leading-tight mb-1'>
-                {vehicle.name}
+                {fullName}
               </h1>
               {vehicle.availabilityStatus === 'discontinued' && (
                 <p className='inline-block mt-1 rounded-md bg-slate-100 px-2 py-1 text-xs font-semibold text-slate-600'>

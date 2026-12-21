@@ -2,6 +2,7 @@
 // writes an original article in the house style, adds images (our catalogue photos or the
 // manufacturer's own press image) and schedules the articles across the day.
 // Runs from /api/cron/auto-news and prisma/run-auto-news.ts.
+import { withAnswers, type Faq } from "@/lib/article-answers";
 import prisma from "@/lib/prisma";
 import {
   ask, extractJson, loadCatalogue, catalogueText, coverOf, vehicleUrl, priceText, oemImage, figure,
@@ -21,7 +22,7 @@ type Candidate = { title: string; source: string; date: string };
 type Pick = { headline: string; angle: string };
 type Written = {
   skip?: boolean; reason?: string;
-  title: string; excerpt: string; tags: string[]; vehicleSlugs: string[]; brand?: string;
+  title: string; excerpt: string; quickAnswer?: string; faqs?: Faq[]; tags: string[]; vehicleSlugs: string[]; brand?: string;
   officialPageUrl?: string | null; sources: { title: string; url: string }[]; html: string;
 };
 
@@ -81,8 +82,9 @@ Today: ${new Date().toDateString()}
 
 1. Research it with web_search / web_fetch. Confirm the key facts in at least two independent sources, and prefer the manufacturer's own press release or website. If the story can't be confirmed, or turns out to be old news, reply with <json>{"skip":true,"reason":"..."}</json>.
 2. Write a 350-600 word original news article in the house style. Structure: an opening paragraph with the news, then <h2> sections (e.g. prices, what's new, specifications, rivals, when you can buy). Use a <table> for variant prices when there are three or more. If it affects buyers in Hyderabad or Telangana, add one short paragraph on that. Link catalogue models you mention.
-3. Reply with only:
-<json>{"title":"headline under 90 characters, no clickbait, include the price if it is a launch","excerpt":"one or two sentences, under 200 characters","tags":["3-6 short tags"],"brand":"main brand name","vehicleSlugs":["catalogue slugs of the models this story is mainly about, most important first; [] if none"],"officialPageUrl":"URL of the manufacturer's own model or press page for this story, or null","sources":[{"title":"Publisher, headline","url":"https://..."}],"html":"article HTML"}</json>`,
+3. Include exactly 3 faqs. Do not repeat the quick answer or FAQs inside the html.
+4. Reply with only:
+<json>{"title":"headline under 90 characters, no clickbait, include the price if it is a launch","excerpt":"one or two sentences, under 200 characters","quickAnswer":"1-2 plain-text sentences (under 45 words) that directly answer what a reader would search for, with the key number","faqs":[{"question":"a question a buyer would type into Google, naming the model","answer":"1-3 plain-text sentences that make sense on their own, using only facts in the article"}],"tags":["3-6 short tags"],"brand":"main brand name","vehicleSlugs":["catalogue slugs of the models this story is mainly about, most important first; [] if none"],"officialPageUrl":"URL of the manufacturer's own model or press page for this story, or null","sources":[{"title":"Publisher, headline","url":"https://..."}],"html":"article HTML"}</json>`,
     { web: true, maxSearches: 8, effort: "high", cacheSystem: `TestDriveFirst catalogue (slug | model | page URL | ex-showroom price):\n${catalogue}` },
   );
   return extractJson<Written>(reply);
@@ -151,7 +153,7 @@ export async function runAutoNews(opts: { count?: number; apply?: boolean } = {}
     if (!apply) continue;
     await prisma.news.create({
       data: {
-        title: w.title.slice(0, 140), slug, excerpt: w.excerpt?.slice(0, 300), content: html + sourcesHtml(w.sources),
+        title: w.title.slice(0, 140), slug, excerpt: w.excerpt?.slice(0, 300), content: withAnswers(html + sourcesHtml(w.sources), w.quickAnswer, w.faqs),
         coverImage: cover, author: NEWS_AUTHOR, tags: (w.tags ?? []).slice(0, 6),
         status: review ? "DRAFT" : "PUBLISHED", publishedAt, vehicleId, type: "news",
       },
