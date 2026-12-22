@@ -9,8 +9,11 @@ export async function vehicleWatchCron(req: NextRequest, task: "prices" | "launc
   if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
-  if ((await getSetting("vehicle_watch_enabled", "true")) === "false") return NextResponse.json({ skipped: "disabled in AI Settings" });
   const job = task === "launches" ? "vehicle_launches" : "vehicle_prices";
+  if ((await getSetting("vehicle_watch_enabled", "true")) === "false") {
+    await recordRun(job, true, "Turned off in AI Settings");
+    return NextResponse.json({ skipped: "disabled in AI Settings" });
+  }
   try {
     if (task === "launches") {
       const r = await findLaunches();

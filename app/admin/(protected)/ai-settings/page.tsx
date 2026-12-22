@@ -236,7 +236,7 @@ export default function AISettingsPage() {
             <p className="font-semibold">Daily news</p>
             <label className="flex items-center gap-2">
               <input type="checkbox" checked={auto.auto_news_enabled === "true"} onChange={(e) => setA("auto_news_enabled", String(e.target.checked))} />
-              Write news automatically every morning
+              Write news every morning and Top 10 lists every month
             </label>
             <div className="flex flex-wrap items-center gap-3">
               <Label className="w-40">Stories per day</Label>

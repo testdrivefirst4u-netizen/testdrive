@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { writeTopTen, type TopTenKind } from "@/lib/top-ten";
-import { nextSlots } from "@/lib/ai-writer";
+import { nextSlots, getSetting } from "@/lib/ai-writer";
 import { recordRun, readableError } from "@/lib/cron/record-run";
 
 // Monthly (after sales figures come out): writes the Top 10 best-selling cars, two-wheelers,
@@ -12,6 +12,11 @@ export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET;
   if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+  // Uses the same switch as daily news ("Write news and Top 10 lists automatically").
+  if ((await getSetting("auto_news_enabled", "true")) === "false") {
+    await recordRun("top_ten", true, "Turned off in AI Settings");
+    return NextResponse.json({ skipped: "disabled in AI Settings" });
   }
   const kinds: TopTenKind[] = ["cars", "bikes", "ev", "threewheelers", "commercial"];
   const slots = await nextSlots("blog", kinds.length, [9.5], 12 * 60);

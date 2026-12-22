@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { runAutoNews } from "@/lib/auto-news";
 import { recordRun, readableError } from "@/lib/cron/record-run";
+import { getSetting } from "@/lib/ai-writer";
 
 // Daily: researches and writes the day's news, then schedules it across the day (IST).
 // Triggered by Vercel Cron (vercel.json) or any cron service with Authorization: Bearer <CRON_SECRET>.
@@ -11,6 +12,10 @@ export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET;
   if (!secret || req.headers.get("authorization") !== `Bearer ${secret}`) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+  if ((await getSetting("auto_news_enabled", "true")) === "false") {
+    await recordRun("auto_news", true, "Turned off in AI Settings");
+    return NextResponse.json({ skipped: "disabled in AI Settings" });
   }
   try {
     const r = await runAutoNews();
