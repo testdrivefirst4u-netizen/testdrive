@@ -164,7 +164,7 @@ export default async function BlogDetailPage({ params }: Props) {
                 prose-p:text-slate-700 prose-p:leading-relaxed
                 prose-a:text-blue-700 prose-a:no-underline hover:prose-a:underline
                 prose-img:rounded-2xl prose-img:shadow-md
-                prose-blockquote:border-blue-500 prose-blockquote:bg-blue-50 prose-blockquote:rounded-r-xl prose-blockquote:py-1
+                prose-blockquote:border-blue-500 prose-blockquote:bg-blue-50 prose-blockquote:rounded-r-xl prose-blockquote:py-1 prose-blockquote:not-italic prose-blockquote:font-normal [&_blockquote_p]:before:content-none [&_blockquote_p]:after:content-none
                 prose-strong:text-slate-900
                 prose-ul:text-slate-700 prose-ol:text-slate-700
                 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8"
